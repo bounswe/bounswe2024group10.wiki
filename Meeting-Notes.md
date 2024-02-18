@@ -2,7 +2,10 @@
 
 * Introduction
   * We introduced ourselves.
-* Issues were assigned.
-* Discussion on what needs to be done for each task.
-
+* Agenda
+  * Weekly online meetings (at least 1 sync meeting per week)
+  * At least one face-to-face meeting (and maybe a social event after the meeting)
+* Tasks
+  * Discussion on what needs to be done for each task.
+  * Assigned action items as Github issues (create wiki page, share meeting notes etc.)
 
