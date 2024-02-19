@@ -1,6 +1,6 @@
 Welcome to the bounswe2024group10 wiki!
 
-# Who We Are
+# Who Are We
  
 * Nazlıcan Aka 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
