@@ -13,3 +13,4 @@ fiAnaliz is an open-source crypto and stock market bot that I and a friend colla
 The bot is structured with a server and three clients (Discord, Telegram, Whatsapp), which adds to its modularity This multi-client feature has been particularly impressive to me, showcasing the bot's adaptability across different communication platforms.
 
 # [privateGPT](https://github.com/imartinez/privateGPT) (Gülşen Sabak)
+You can ask questions about your documents without an internet connection using the power of LLMs in privateGPT. It is 100% private; no data leaves your execution environment at any point. 
