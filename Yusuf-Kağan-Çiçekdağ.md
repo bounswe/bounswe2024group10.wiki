@@ -13,6 +13,7 @@
   * Playing [chess](https://lichess.org) (and sometimes [go](https://online-go.com))
   * Playing computer games (guess what my nickname is :) )
   * Listening to [music](https://www.youtube.com/watch?v=dQw4w9WgXcQ) (when combined with walking, it is way more enjoyable)
+  * Watching anime ([my favourite one](https://www.turkanime.co/anime/steins-gate))
 ### Contact
   * Mail -> yusuf.cicekdag@std.bogazici.edu.tr
   * [LinkedIn](https://www.linkedin.com/in/yusuf-kağan-çiçekdağ-2aa282225)
