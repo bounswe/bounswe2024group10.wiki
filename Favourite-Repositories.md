@@ -20,3 +20,6 @@ CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new ba
 
 # [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) (Oğuzhan Tuncer)
 A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.
+
+# [escnn](https://github.com/QUVA-Lab/escnn) (Yusuf Kağan Çiçekdağ)
+This is a PyTorch extension for equivariant deep learning, which provides implementations of neural network modules with the purpose of capturing symmetries of data under isometries of the image plane R^n (n-dimensional Euclidean space). These symmetrices can consist of translation, rotation, reflection, and their various combinations as an example for R^2 aka.Cartesian plane. What I also really like about this library is that its README and corresponding links are very clarifying and provide necessary guiding for more detailed parts.
