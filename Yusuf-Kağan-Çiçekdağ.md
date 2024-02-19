@@ -19,7 +19,9 @@
   *  * billards (if I can find someone else to play with)
   *  * cycling
   *  * waterpolo, etc.
-  * Travelling to interesting places (can be inside a city, country or a planet, it doesn't matter :) ) (probably better in case I walk, rather than using mechanic transportation vehicles)
+  * Travelling to interesting places 
+  *  * Can be inside a city, country or a planet, it doesn't matter :)
+  *  * Probably better in case I walk, rather than using mechanic transportation vehicles
 ### Contact
   * Mail -> yusuf.cicekdag@std.bogazici.edu.tr
   * [LinkedIn](https://www.linkedin.com/in/yusuf-kağan-çiçekdağ-2aa282225)
