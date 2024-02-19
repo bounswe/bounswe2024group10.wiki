@@ -16,4 +16,4 @@ The bot is structured with a server and three clients (Discord, Telegram, Whatsa
 You can ask questions about your documents without an internet connection using the power of LLMs in privateGPT. It is 100% private; no data leaves your execution environment at any point. 
 
 # [CFRU](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) (Ömer Faruk Erzurumluoğlu)
-CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new battle engine & lots of features. This is a product of dissambling, documenting & writing code for 20 years. 
+CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new battle engine & lots of features. This is a product of disassembling, documenting & writing code for 20 years. 
