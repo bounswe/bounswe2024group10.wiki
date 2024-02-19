@@ -1,5 +1,8 @@
 # February 18, 2024
 
+* Time: 21.10-22.15
+* Channel: Discord
+* Note taker -> Onur Kafkas
 * Introduction
   * We introduced ourselves.
 * Agenda
