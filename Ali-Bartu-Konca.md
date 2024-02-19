@@ -16,4 +16,4 @@
 ### Contact
 
     * Mail -> [ali.konca@std.bogazici.edu.tr](mailto:ali.konca@std.bogazici.edu.tr)
-    * [LinkedIn](https://tr.linkedin.com/in/alibartukonca)
+    *[LinkedIn](https://tr.linkedin.com/in/alibartukonca)
