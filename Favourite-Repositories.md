@@ -11,3 +11,5 @@ The Algorithms is an open source community for building, modeling, and documenti
 fiAnaliz is an open-source crypto and stock market bot that I and a friend collaborated on. It has various functionalities, including setting price alerts, displaying the total value of assets across Borsa Istanbul, NASDAQ, and cryptocurrencies, as well as providing 24-hour price charts. One aspect I particularly enjoyed was learning how to communicate through APIs during the development process.
 
 The bot is structured with a server and three clients (Discord, Telegram, Whatsapp), which adds to its modularity This multi-client feature has been particularly impressive to me, showcasing the bot's adaptability across different communication platforms.
+
+# [privateGPT](https://github.com/imartinez/privateGPT) (Gülşen Sabak)
