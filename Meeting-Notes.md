@@ -6,7 +6,7 @@
 * Introduction
   * We introduced ourselves.
 * Agenda
-  * Weekly online meetings (at least 1 sync meeting per week)
+  * Weekly online meetings, face to face if possible (at least 1 sync meeting per week)
   * At least one face-to-face meeting (and maybe a social event after the meeting)
 * Tasks
   * Discussion on what needs to be done for each task.
