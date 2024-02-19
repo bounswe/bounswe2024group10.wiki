@@ -26,4 +26,4 @@
   * Watched half of the video [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=2967s)
   * Joined our team meetings, also took the meeting notes in the second one
   * Created my personal page including a short introduction of myself as well as my list of contributions (currently that part just consists of this week, 12.02.2024-19.02.2024)
-  * Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the "[Favourite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)" page, gave some explanations and some reasons about why I like that repository.
+  * Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository.
