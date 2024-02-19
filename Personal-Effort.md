@@ -1,6 +1,6 @@
 Here, you can list the work you've done.
 
-### Week 1 -> 13.02.2024-20.02-2024
+### Week 1
 ## Hüseyin Karataş
  * Discovered issue labels.
  * Learned to create wikipages.
@@ -10,3 +10,8 @@ Here, you can list the work you've done.
  * Created new issues and assigned them to the necessary members include myself
  * Learned how to close assigned issues with comment and without comment
  * Discovered issue labels and github
+
+## Ömer Faruk Erzurumluoğlu
+* Learned how to use & assign issues
+* Learned how to generate wiki pages & how to use them
+* Learned how to use markdown language
