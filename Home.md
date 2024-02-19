@@ -1,6 +1,6 @@
-Welcome to the Wiki of Group 10
+Welcome to the Wiki page of Group 10
 
-Below is our group in its entirety. In the right part, you can find our personal pages, meeting plans and some other related documents. Without further ado, let's begin by introducing our team :)
+Below is our group in its entirety. In the right part, you can find our personal pages, meeting plans and some other project-related documents. Without further ado, let's begin by introducing ourselves :)
 
 # Who Are We
  
