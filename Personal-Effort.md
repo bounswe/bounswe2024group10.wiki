@@ -21,12 +21,6 @@ Here, you can list the work you've done.
 * Started learning how to use Github.
 * Assigned and closed issues about editing the wiki page.
 
-### Mesut Melih Akpınar
-* Organized the very first team meeting.
-* Showed the team how to use Github and explained terms like branch and pull request.
-* Created wikipage with "Personal Effort" and "Meeting Notes" pages.
-* Practiced about markdown language.
-
 ### Oğuzhan Tuncer
 * Discovered the issues, why to use them, how to assign people etc.
 * Discovered wiki pages, how to create them, how to edit them etc.
