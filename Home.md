@@ -5,7 +5,7 @@ Welcome to the bounswe2024group10 wiki!
 * Nazlıcan Aka 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * Yasin Atlı
-* Yusuf Kağan Çiçekdağ
+* [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
 * Ömer Faruk Erzurumluoğlu
 * Onur Kafkas
 * Hüseyin Karataş
