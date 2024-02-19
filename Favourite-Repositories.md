@@ -23,3 +23,6 @@ A list of programming tutorials in which aspiring software developers learn how 
 
 # [escnn](https://github.com/QUVA-Lab/escnn) (Yusuf Kağan Çiçekdağ)
 This is a PyTorch extension for equivariant deep learning, which provides implementations of neural network modules with the purpose of capturing symmetries of data under isometries of the image plane R<sup>n</sup> (n-dimensional Euclidean space). These symmetries can consist of translation, rotation, reflection, and their various combinations as an example for R<sup>2</sup> (aka. Cartesian plane). What I also really like about this library is that its README and corresponding links are very clarifying and provide necessary guiding especially for more detailed parts.
+
+# [DRFD](https://github.com/bradtraversy/design-resources-for-developers) (Hüseyin Karataş)
+This repository provides design resources for ui designers and front end developers. It makes way more easy to proceed in a project since it saves developer a lot of time from creating and finding design assets.
