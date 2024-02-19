@@ -1,5 +1,0 @@
-# Bruh
-
-Mizah
-
-## Mizah
