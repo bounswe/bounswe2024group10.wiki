@@ -3,7 +3,7 @@ Welcome to the bounswe2024group10 wiki!
 # Who We Are
  
 * Nazlıcan Aka 
-* Melih Akpınar
+* [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Team-Members#mesut-melih-akpınar)
 * Yasin Atlı
 * Yusuf Kağan Çiçekdağ
 * Ömer Faruk Erzurumluoğlu
