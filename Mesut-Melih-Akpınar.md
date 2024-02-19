@@ -1,4 +1,4 @@
-# Personal Info
+## Personal Info
 * Third-year Computer Engineering student at Bogazici University.
 * If you want we can discuss about tech industry, carnivore diet, finance and Turkish rap music.
 * Helped 100+ people to prepare resume for big-tech companies. If you're hunting a job or crafting a resume feel free to reach me out.
@@ -7,12 +7,12 @@
 * Currently working as a [High-Frequency Trader](https://en.wikipedia.org/wiki/High-frequency_trading) at Hexatech.
 * I believe I am good at C, C++ and Go.
 
-# Contact
+## Contact
 * [LinkedIn](https://linkedin.com/in/melihakpinar)
 * [Github](https://github.com/melihakpinar)
 
-# Contributions
-## Week 1
+## Contributions
+### Week 1
 * Organized the very first team meeting.
 * Showed the team how to use Github and explained terms like branch and pull request.
 * Created the first wiki page and my personal page.
