@@ -15,5 +15,5 @@
 ## Week 1
 * Organized the very first team meeting.
 * Showed the team how to use Github and explained terms like branch and pull request.
-* Created wikipage with "Personal Effort" and "Meeting Notes" pages.
+* Created the first wiki page and my personal page.
 * Practiced about markdown language.
