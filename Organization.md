@@ -15,7 +15,7 @@ Communicator:
 * Onur Kafkas
 
 # Meeting Plan
-* Participators: Members of Group 10
+* Participators: All group members.
 * Place: Discord, or face to face if possible
-* Purpose: In general progress update, depends on our tasks
+* Purpose: In general progress update, feedbacks, depends on our tasks
 * When: TBA
