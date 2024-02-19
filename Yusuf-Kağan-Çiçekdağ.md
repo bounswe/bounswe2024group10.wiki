@@ -11,7 +11,7 @@
   * (as programming languages & libraries) Python, Java, C/C++, (to some extent) PyTorch
 ### Hobbies
   * Playing [chess](https://lichess.org) (and sometimes [go](https://online-go.com))
-  * Playing computer games (guess what my nickname is :) )
+  * Playing computer games (guess what my nickname is [:)](pqrq) )
   * Listening to [v](https://en.wikipedia.org/wiki/Rock_music)[a](https://en.wikipedia.org/wiki/1990s_in_music)[r](https://en.wikipedia.org/wiki/City_pop)[i](https://en.wikipedia.org/wiki/T.A.T.u.)[o](https://en.wikipedia.org/wiki/Incidental_music)[u](https://en.wikipedia.org/wiki/Psychedelic_music)[s](https://en.wikipedia.org/wiki/Turkish_hip_hop) [t](https://en.wikipedia.org/wiki/1980s_in_music)[y](https://en.wikipedia.org/wiki/Alternative_rock)[p](https://en.wikipedia.org/wiki/2000s_in_music)[e](https://en.wikipedia.org/wiki/Rock_music_in_Russia)[s](https://en.wikipedia.org/wiki/Anime_song) [o](https://en.wikipedia.org/wiki/Anatolian_rock)[f](https://en.wikipedia.org/wiki/Electronic_music) [music](https://www.youtube.com/watch?v=dQw4w9WgXcQ) (when combined with walking, it is way more enjoyable)
   * Watching anime ([my favourite one](https://www.turkanime.co/anime/steins-gate))
   * Doing some sports (eg. football (as gk or defense), billards (if I can find someone else to play with), cycling, waterpolo, etc.)
