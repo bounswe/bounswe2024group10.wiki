@@ -6,10 +6,6 @@ Here, you can list the work you've done.
  * Learned to create wikipages.
  * Created new issues and assigned them to necessary members.
 
-### Gülşen Sabak
- * Created new issues and assigned them to the necessary members including myself
- * Learned how to close assigned issues with comment and without comment
- * Discovered issue labels and github
 
 ### Ömer Faruk Erzurumluoğlu
 * Learned how to use & assign issues
