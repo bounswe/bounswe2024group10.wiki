@@ -11,4 +11,5 @@
 * Tasks
   * Discussion on what needs to be done for each task.
   * Assigned action items as Github issues (create wiki page, share meeting notes etc.)
+  * Assigned issues for creating personal Wiki pages, asking some questions to assistants, and some issues given for practice
 
