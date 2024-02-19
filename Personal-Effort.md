@@ -15,8 +15,3 @@ Here, you can list the work you've done.
 * Learned how to use & assign issues
 * Learned how to generate wiki pages & how to use them
 * Learned how to use markdown language
-
-### Oğuzhan Tuncer
-* Discovered the issues, why to use them, how to assign people etc.
-* Discovered wiki pages, how to create them, how to edit them etc.
-* Discussed with team members about the structure of the wiki pages.
