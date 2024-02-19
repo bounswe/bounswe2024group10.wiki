@@ -8,6 +8,9 @@
 ### Hobbies
   * Reading books and comics
   * Learning about algorithms
+### Contact
+  * Mail -> ali.konca@std.bogazici.edu.tr
+  * [LinkedIn](https://tr.linkedin.com/in/alibartukonca)
 
 
 
