@@ -2,6 +2,7 @@
 
 Here, you can list the work you've done.
 
-# Hüseyin Karataş/karatashsyn
+##  Hüseyin Karataş
+### Week 1
  * Discovered issue labels.
  * Learned to create wikipages.
