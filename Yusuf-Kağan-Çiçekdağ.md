@@ -14,6 +14,7 @@
   * Playing computer games (guess what my nickname is :) )
   * Listening to [music](https://www.youtube.com/watch?v=dQw4w9WgXcQ) (when combined with walking, it is way more enjoyable)
   * Watching anime ([my favourite one](https://www.turkanime.co/anime/steins-gate))
+  * Doing some sports (eg. football (as gk or defense), billards (if I can find someone else to play with), cycling, waterpolo, etc.)
 ### Contact
   * Mail -> yusuf.cicekdag@std.bogazici.edu.tr
   * [LinkedIn](https://www.linkedin.com/in/yusuf-kağan-çiçekdağ-2aa282225)
