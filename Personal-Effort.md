@@ -7,7 +7,7 @@ Here, you can list the work you've done.
  * Created new issues and assigned them to necessary members.
 
 ### Gülşen Sabak
- * Created new issues and assigned them to the necessary members include myself
+ * Created new issues and assigned them to the necessary members including myself
  * Learned how to close assigned issues with comment and without comment
  * Discovered issue labels and github
 
@@ -15,3 +15,8 @@ Here, you can list the work you've done.
 * Learned how to use & assign issues
 * Learned how to generate wiki pages & how to use them
 * Learned how to use markdown language
+
+### Ali Bartu Konca
+* Started learning JavaScript, HTML and CSS.  
+* Started learning how to use Github.
+* Assigned and closed issues about editing the wiki page.
