@@ -1,7 +1,7 @@
 # February 19, 2024
 
 * Details
-  * Time: 21.00 - ??
+  * Time: 21.00 - 22.00
   * Channel: Discord
   * Note taker -> Yusuf Kağan Çiçekdağ 
 
