@@ -1,5 +1,6 @@
 ## Personal Information
 * Third year Computer Engineering student at Boğaziçi University.
+* I like tackling challenges and learning.
 
 ## Contributions
 ### Week 1
