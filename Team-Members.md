@@ -16,5 +16,5 @@
 
 * Third-year Computer Engineering student at Bogazici University.
 * Completed two internships @Google as a Site Reliability Engineer.
-* Currently working as a Trader at Hexatech.
+* Currently working as a high frequency trader at Hexatech and I love money.
 * If you want we can discuss about carnivore diet, Turkish rap and politics.
