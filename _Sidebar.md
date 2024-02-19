@@ -3,8 +3,8 @@
 * [Favourite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
 ### Meetings
-* [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Abcdef)
-* [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes)
+* [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes)
+* [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-18-2024)
 
 ### Personal Pages
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
