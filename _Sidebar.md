@@ -5,3 +5,4 @@
   * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
   * [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
   * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
+  * [Oğuzhan Tuncer] (https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)
