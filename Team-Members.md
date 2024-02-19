@@ -22,5 +22,5 @@
 * 130th place out of 9000+ teams in Google Hash Code, silver medal in National Olympiad in Informatics, and I am currently teaching algorithms and advanced data structures at inzva.
 * I believe I am good at C, C++ and Go.
 ### Contact
-* [LinkedIn](linkedin.com/in/melihakpinar
+* [LinkedIn](linkedin.com/in/melihakpinar)
 * [Github](github.com/melihakpinar)
