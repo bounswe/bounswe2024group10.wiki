@@ -1,17 +1,17 @@
 Here, you can list the work you've done.
 
-### Week 1
-## Hüseyin Karataş
+## Week 1
+### Hüseyin Karataş
  * Discovered issue labels.
  * Learned to create wikipages.
  * Created new issues and assigned them to necessary members.
 
-## Gülşen Sabak
+### Gülşen Sabak
  * Created new issues and assigned them to the necessary members include myself
  * Learned how to close assigned issues with comment and without comment
  * Discovered issue labels and github
 
-## Ömer Faruk Erzurumluoğlu
+### Ömer Faruk Erzurumluoğlu
 * Learned how to use & assign issues
 * Learned how to generate wiki pages & how to use them
 * Learned how to use markdown language
