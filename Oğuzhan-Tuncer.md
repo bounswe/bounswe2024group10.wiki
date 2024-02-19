@@ -1,3 +1,5 @@
+## Personal Information
+> Third year Computer Engineering student at Boğaziçi University.
 ## Contributions
 ### Week 1
 * Discovered the issues, why to use them, how to assign people etc.
