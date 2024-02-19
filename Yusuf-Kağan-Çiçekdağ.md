@@ -20,7 +20,7 @@
   *  * cycling
   *  * waterpolo, etc.
   * Travelling to interesting places 
-  *  * Can be inside a city, [c](https://en.wikipedia.org/wiki/Thailand)[o](https://en.wikipedia.org/wiki/Taiwan)[u](https://en.wikipedia.org/wiki/Batumi)[n](https://en.wikipedia.org/wiki/Italy)[tr](https://en.wikipedia.org/wiki/Turkey)y or a planet, it doesn't matter :)
+  *  * Can be inside a city, [c](https://en.wikipedia.org/wiki/Thailand)[o](https://en.wikipedia.org/wiki/Taiwan)[u](https://en.wikipedia.org/wiki/Batumi)[n](https://en.wikipedia.org/wiki/Italy)[t](https://en.wikipedia.org/wiki/Turkey)[r](https://en.wikipedia.org/wiki/Istanbul)[y](https://en.wikipedia.org/wiki/İzmir) or a planet, it doesn't matter :)
   *  * Probably better in case I walk, rather than using mechanic transportation vehicles
 ### Contact
   * Mail -> yusuf.cicekdag@std.bogazici.edu.tr
