@@ -10,6 +10,6 @@ Welcome to the bounswe2024group10 wiki!
 * Onur Kafkas
 * Hüseyin Karataş
 * [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
-* Gülşen Sabak
+* [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak)
 * Cem Sarpkaya
 * Oğuzhan Tuncer
