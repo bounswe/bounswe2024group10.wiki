@@ -3,7 +3,7 @@
 * [Favourite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
 ### Meetings
-* [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Plan)
+* [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan
 * [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-18-2024)
 
 ### Personal Pages
