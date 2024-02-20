@@ -4,8 +4,8 @@ This page is about our favourite repositories.
 This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
 Created by Japanese software developper Austin Zeng.
 
-# [The Algorithms](https://github.com/TheAlgorithms) (Ali Bartu Konca)  
-The Algorithms is an open source community for building, modeling, and documenting interesting algorithms in various languages. I find it really exciting and hope to be able to contribute some day!
+# [The Algorithms](https://github.com/TheAlgorithms/Python) (Ali Bartu Konca)  
+The Algorithms is an open source community for building, modeling, and documenting interesting algorithms in various languages. My favorite language when analyzing and understanding algorithms is Python. I find it really exciting and hope to be able to contribute some day!
 
 # [fiAnaliz](https://github.com/fiAnaliz/fiAnaliz) (Melih Akpınar)
 fiAnaliz is an open-source crypto and stock market bot that I and a friend collaborated on. It has various functionalities, including setting price alerts, displaying the total value of assets across Borsa Istanbul, NASDAQ, and cryptocurrencies, as well as providing 24-hour price charts. One aspect I particularly enjoyed was learning how to communicate through APIs during the development process.
