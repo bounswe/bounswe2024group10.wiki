@@ -4,7 +4,7 @@ Below is our group in its entirety. In the right part, you can find our personal
 
 # Who Are We
  
-* Nazlıcan Aka 
+* [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazlıcan-Aka) 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * Yasin Atlı
 * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
