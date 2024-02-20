@@ -26,3 +26,6 @@ This is a PyTorch extension for equivariant deep learning, which provides implem
 
 # [DRFD](https://github.com/bradtraversy/design-resources-for-developers) (Hüseyin Karataş)
 This repository provides design resources for ui designers and front end developers. It makes way more easy to proceed in a project since it saves developer a lot of time from creating and finding design assets.
+
+# [The Algorithms](https://github.com/TheAlgorithms) (Nazlıcan Aka)
+This repository includes all algorithms implemented in Python, java, JavaScript, C, Go, C++, and for other different languages. Very useful and helpful for programmers. 
