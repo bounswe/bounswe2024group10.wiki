@@ -2,6 +2,7 @@
 * [Home](https://github.com/bounswe/bounswe2024group10/wiki)
 * [Favourite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
+* [Templates](https://github.com/bounswe/bounswe2024group10/wiki/Templates)
 
 ### Meetings
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
