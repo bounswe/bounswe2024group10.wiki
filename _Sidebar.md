@@ -19,4 +19,4 @@
 * [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu)
 
 ### Templates
-[Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
+* [Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
