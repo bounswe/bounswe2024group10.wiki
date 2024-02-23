@@ -11,3 +11,6 @@
 
 ## Contributions
 ### Week 1
+* I created the favourite repositories wiki page.
+* I designed and added the new labels.
+* I created my own personal wiki page.
