@@ -14,4 +14,4 @@ Below is our group in its entirety. In the right part, you can find our personal
 * [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
 * [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak)
 * Cem Sarpkaya
-* Oğuzhan Tuncer
+* [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)
