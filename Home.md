@@ -6,7 +6,7 @@ Below is our group in its entirety. In the right part, you can find our personal
  
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazlıcan-Aka) 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
-* Yasin Atlı
+* [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
 * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
 * [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu)
 * Onur Kafkas
