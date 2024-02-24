@@ -34,5 +34,6 @@
  | --- | --- | --- | --- |
  | Updated my personal page, added a table for weekly contributions. | 20 Mins | 30 Mins | N/A |
  | Minor modifications to sidebar | 10 Mins | 5 Mins | N/A |
+ | Updated my favorite repository based on the feedback in class. | 20 mins | 25 mins | N/A | 
 
 </details>
