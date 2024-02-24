@@ -17,7 +17,12 @@
   * [LinkedIn](https://tr.linkedin.com/in/alibartukonca)
 
 ### Contributions
-* Week 1
-  * Started learning JavaScript, HTML and CSS.  
-  * Started learning how to use Github.
-  * Assigned and closed issues about editing the wiki page.
+<details>
+  <summary>Week 1</summary>
+
+ | Task | Estimated Duration | Actual Duration | Issue |
+ | --- | --- | --- | --- |
+ | Started learning JavaScript, HTML and CSS.| Soon | Soon | Soon |
+ | Started learning how to use Github.| Soon | Soon | Soon | Soon |
+ | Assigned and closed issues about editing the wiki page.| Soon | Soon | Soon |
+</details>
