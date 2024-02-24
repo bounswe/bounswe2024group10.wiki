@@ -22,7 +22,17 @@
 
  | Task | Estimated Duration | Actual Duration | Issue |
  | --- | --- | --- | --- |
- | Started learning JavaScript, HTML and CSS.| Soon | Soon | Soon |
- | Started learning how to use Github.| Soon | Soon | Soon | Soon |
- | Assigned and closed issues about editing the wiki page.| Soon | Soon | Soon |
+ | Started learning JavaScript, HTML and CSS.| 3 hours | 4 Hours | N/A |
+ | Started learning how to use Github.| 1 Hour | 1.5 Hours | N/A |
+ | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | Soon |
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+ | Task | Estimated Duration | Actual Duration | Issue |
+ | --- | --- | --- | --- |
+ | Soon | Soon | Soon | Soon |
+ | Soon | Soon | Soon | Soon |
+ | Soon | Soon | Soon | Soon |
 </details>
