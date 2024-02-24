@@ -11,6 +11,7 @@
 ### Hobbies
   * Reading books and comics
   * Learning about algorithms
+  * Tennis 
 
 ### Contact
   * [Mail](mailto:ali.konca@std.bogazici.edu.tr)
