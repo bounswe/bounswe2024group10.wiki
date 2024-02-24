@@ -1,5 +1,5 @@
 ## Personal Info
-*Hello, I am Yasin ATLI. I am a junior computer engineering student at Bogazici University.
+* Hello, I am Yasin ATLI. I am a junior computer engineering student at Bogazici University.
 * I like coding and exploring various algorithms.
 * I do like collecting Turkish and World banknotes and coins. (I also have a small collection of them.)
 
