@@ -24,7 +24,7 @@
  | --- | --- | --- | --- |
  | Started learning JavaScript, HTML and CSS.| 3 hours | 4 Hours | N/A |
  | Started learning how to use Github.| 1 Hour | 1.5 Hours | N/A |
- | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | Soon |
+ | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | [#13](https://github.com/bounswe/bounswe2024group10/issues/13), [#14](https://github.com/bounswe/bounswe2024group10/issues/14) |
 </details>
 
 <details>
@@ -32,7 +32,7 @@
 
  | Task | Estimated Duration | Actual Duration | Issue |
  | --- | --- | --- | --- |
- | Soon | Soon | Soon | Soon |
- | Soon | Soon | Soon | Soon |
- | Soon | Soon | Soon | Soon |
+ | Updated my personal page, added a table for weekly contributions. | 20 Mins | 30 Mins | N/A |
+ | Minor modifications to sidebar | 10 Mins | 5 Mins | N/A |
+
 </details>
