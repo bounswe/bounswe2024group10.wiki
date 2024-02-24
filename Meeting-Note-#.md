@@ -7,4 +7,9 @@ Details
 * Agenda
   * Topics and decisions
 * Action Items
-  * What is done, who did and when
+  
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| What will be done. | Who will do it. | When should it be done. |
+
+
