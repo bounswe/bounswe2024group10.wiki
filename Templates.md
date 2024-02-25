@@ -45,6 +45,9 @@ Extra Information
 ### Contributions
 * Written week by week in reversed chronological order (eg. the most recent week will be at the top)
 * For each week, one will write his/her contributions in the format below:
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| What will be done. | What is the estimated time for that task. | How long did the task take. | What type of work should be done | Which issue(s) is that task related with |
 
 
 
