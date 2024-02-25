@@ -21,6 +21,6 @@
 
 ### 📝 Templates
 * [Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
-* [Title Template]()
-* [Issue Template]()
-* [Personal Page Template]()
+* [Title Template](https://github.com/bounswe/bounswe2024group10/wiki/Title-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2024group10/wiki/Issue-Template)
+* [Personal Page Template](https://github.com/bounswe/bounswe2024group10/wiki/Personal-Page-Template)
