@@ -42,6 +42,10 @@ Extra Information
 * * (Not sure about whether it is more convenient in the "mail address" part or not.)
 * Some extra things can be added if desired
 
+### Contributions
+* Written week by week in reversed chronological order (eg. the most recent week will be at the top)
+* For each week, one will write his/her contributions in the format below:
+
 
 
 
