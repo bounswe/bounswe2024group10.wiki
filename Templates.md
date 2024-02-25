@@ -20,3 +20,29 @@ For issues about actions:
 * Estimation / Last Date
 
 Extra Information
+
+# Personal Page Template
+### Title
+Our name and surname
+
+### Personal Info
+* Information about ourselves
+
+### Skills
+* One can write his/her skills here, they can be academic/social/programming skills, or other skills.
+
+### Hobbies
+* One can write his/her hobbies here
+
+### Contact
+* Mail address
+* LinkedIn profile
+* GitHub profile
+* (some extra things can be added)
+
+
+
+
+
+
+
