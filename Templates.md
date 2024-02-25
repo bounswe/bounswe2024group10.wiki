@@ -23,22 +23,24 @@ Extra Information
 
 # Personal Page Template
 ### Title
-Our name and surname
+* Our name and surname
 
 ### Personal Info
-* Information about ourselves
+* Information about ourselves, anything is okey :)
 
 ### Skills
-* One can write his/her skills here, they can be academic/social/programming skills, or other skills.
+* One can write his/her skills here, they can be academic/social/programming skills, or some other skills as well.
 
 ### Hobbies
-* One can write his/her hobbies here
+* One can write his/her hobbies here. Creativity is highly appreciated :)
 
 ### Contact
 * Mail address
 * LinkedIn profile
 * GitHub profile
-* (some extra things can be added)
+* * A good convention for these is to write the appropriate contact type in the page and embed the link inside that contact type. 
+* * (Not sure about whether it is more convenient in the "mail address" part or not.)
+* Some extra things can be added if desired
 
 
 
