@@ -1,0 +1,1 @@
+* Only first letters of the words should be in capital letters and the adverbs should be in all small letters. (Ex/ Into to Darkness) 
