@@ -35,3 +35,12 @@
   * Joined our team meetings, also took the meeting notes in the [second one](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024).
   * Created [my personal page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ) including a short introduction of myself as well as my list of contributions (currently that part just consists of this week, 12.02.2024-19.02.2024)
   * Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository.
+
+* Week 2
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
+| --- | --- | --- | --- | --- |
+| Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
+| --- | --- | --- | --- | --- |
+| Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
