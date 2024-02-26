@@ -37,6 +37,7 @@
   * Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository.
 
 * Week 2
+
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
