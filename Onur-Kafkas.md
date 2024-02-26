@@ -1,6 +1,3 @@
-## Title
-* Onur Kafkas
-
 ## Personal Info
 * Senior year computer engineering student. I did an Erasmus last year at Munich Technical University and speak a bit of German. 
 * I have most of my work experience with Java (especially Spring Boot) and Javascript. 
