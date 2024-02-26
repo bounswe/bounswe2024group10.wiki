@@ -46,4 +46,4 @@
 | Team Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly. | None |
 | Template Creation | 1 hour | ~ 1 hour | Created the personal Wikipage template, edited Wikipage accordingly. | [#17](https://github.com/bounswe/bounswe2024group10/issues/17) |
 | Wikipage edit | 10 minutes | ~ 10 minutes | Edited the "Home" wikipages, created "Templates" title and added our templates under that title. | None |
-| Contributions of myself | 30 minutes | ~ 50 minutes | Added my contributions for second week in my personal page. | [#22](https://github.com/bounswe/bounswe2024group10/issues/22) |
+| Contributions of myself | 30 minutes | ~ 1 hour | Added my contributions for second week in my personal page. | [#22](https://github.com/bounswe/bounswe2024group10/issues/22) |
