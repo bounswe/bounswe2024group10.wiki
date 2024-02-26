@@ -15,8 +15,10 @@ fiAnaliz is an open-source crypto and stock market bot that I and a friend colla
 
 The bot is structured with a server and three clients (Discord, Telegram, Whatsapp), which adds to its modularity This multi-client feature has been particularly impressive to me, showcasing the bot's adaptability across different communication platforms.
 
-# [privateGPT](https://github.com/imartinez/privateGPT) (Gülşen Sabak)
-You can ask questions about your documents without an internet connection using the power of LLMs in privateGPT. It is 100% private; no data leaves your execution environment at any point. 
+# [InvokeAI](https://github.com/invoke-ai/InvokeAI) (Gülşen Sabak)
+InvokeAI is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. 
+### What I like about this repository:
+* I'm passionate about photography and drawing, which is why I'm always intrigued by artificial intelligence that enhances visual creativity. There are moments when I find myself unable to capture or create images exactly as I envision them. During such times, I'm fascinated by the opportunity to push the boundaries of my creativity with the aid of artificial intelligence. That's why, I love InvokeAI.
 
 # [CFRU](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) (Ömer Faruk Erzurumluoğlu)
 CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new battle engine & lots of features. This is a product of disassembling, documenting & writing code for 20 years. 
