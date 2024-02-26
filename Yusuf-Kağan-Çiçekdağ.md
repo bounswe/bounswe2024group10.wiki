@@ -40,6 +40,6 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Meeting| ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly | None |
-| Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
+| Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly | None |
+| Template Creation | 1 hour | ~ 1 hour | Created the personal Wikipage template | Will be written |
 | Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
