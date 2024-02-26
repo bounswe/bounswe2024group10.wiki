@@ -41,7 +41,5 @@
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
-| --- | --- | --- | --- | --- |
 | Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
-| --- | --- | --- | --- | --- |
 | Task1 | EsDur1 | ActDur1 | Type1 | Issue1 |
