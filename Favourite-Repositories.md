@@ -5,7 +5,10 @@ This is the most downloaded game in the 2015 which is written in Swift language 
 Created by Japanese software developper Austin Zeng.
 
 # [JavaScript Algorithms](https://github.com/trekhleb/javascript-algorithms) (Ali Bartu Konca)  
-I have found this repository when I was learning about JavaScript. You can find implementations of many popular data structures and algorithms in this repository. Each algorithm or data structure is labeled based on its difficulty making it easy to navigate for beginners. What I like about it is that everything is organized in a clean way so you can find what you are looking for easily, and also everything has its own README page where they explain how it works with examples and sometimes even with images ! Really cool if you also like to understand how certain algorithms or data structures work like me.
+I have found this repository when I was learning about JavaScript. You can find implementations of many popular data structures and algorithms in this repository. Each algorithm or data structure is labeled based on its difficulty making it easy to navigate for beginners. 
+### What I like about this repository:
+* Algorithms are categorized based on topics so you can find what you are looking for easily.
+* Everything has its own README page where they explain how it works with examples and sometimes even with images ! Really cool if you also like to understand how certain algorithms or data structures work like me.
 
 # [fiAnaliz](https://github.com/fiAnaliz/fiAnaliz) (Melih Akpınar)
 fiAnaliz is an open-source crypto and stock market bot that I and a friend collaborated on. It has various functionalities, including setting price alerts, displaying the total value of assets across Borsa Istanbul, NASDAQ, and cryptocurrencies, as well as providing 24-hour price charts. One aspect I particularly enjoyed was learning how to communicate through APIs during the development process.
