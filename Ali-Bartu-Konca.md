@@ -33,8 +33,8 @@
 
  | Task | Estimated Duration | Actual Duration | Issue |
  | --- | --- | --- | --- |
- | Updated my personal page, added a table for weekly contributions. | 20 Mins | 30 Mins | N/A |
+ | Updated my personal page, added a table for weekly contributions so it looks cleaner. | 20 Mins | 30 Mins | N/A |
  | Minor modifications to sidebar | 10 Mins | 5 Mins | N/A |
- | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | N/A | 
+ | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) | 
 
 </details>
