@@ -33,17 +33,17 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Github basics research | aa | aa | Learned some GitHub basics, such as creating/editing Wiki pages, assigning/closing issues, etc.  | Never |
-| aa | aa | aa | Watched half of the video [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=2967s) | Gonna |
-| aa | aa | aa | Joined our team meetings, also took the meeting notes in the [second one](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024). | Give |
-| --- | --- | --- | Created [my personal page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ) including a short introduction of myself as well as my list of contributions (currently that part just consists of this week, 12.02.2024-19.02.2024) | You |
-| --- | --- | --- | Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository. | Up |
+| Github basics research | --- | --- | Learned some GitHub basics, such as creating/editing Wiki pages, assigning/closing issues, etc.  | Never |
+| Learning Git | --- | --- | Watched half of the video [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=2967s) | Gonna |
+| Team Meetings | --- | --- | Joined our team meetings, also took the meeting notes in the [second one](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024). | Give |
+| Personal Page Creation | --- | --- | Created [my personal page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ) including a short introduction of myself as well as my list of contributions (currently that part just consists of this week, 12.02.2024-19.02.2024) | You |
+| Favourite Repository | --- | --- | Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository. | Up |
 
 * Week 2
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly. | None |
+| Team Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly. | None |
 | Template Creation | 1 hour | ~ 1 hour | Created the personal Wikipage template, edited Wikipage accordingly. | [#17](https://github.com/bounswe/bounswe2024group10/issues/17) |
 | Wikipage edit | 10 minutes | ~ 10 minutes | Edited the "Home" wikipages, created "Templates" title and added our templates under that title. | None |
 | Contributions of myself | 30 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
