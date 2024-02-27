@@ -16,3 +16,6 @@ For issues about actions:
 * Estimation / Last Date
 
 Extra Information
+
+### Conclusion
+Write a conclusion as a comment before closing the issue.
