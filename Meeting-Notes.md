@@ -1,3 +1,29 @@
+# February 22, 2024
+
+* Details
+  * Time: 21.00 - 22.00
+  * Channel: Discord
+  * Note taker -> Nazlıcan Aka
+
+* Agenda
+  * Discussed about what Suzan Hoca and course assistants recommended about team' s wiki page.
+  * Criticized about our wiki page and talked about how to improved it.
+  * Talked about What should we need to add to team' s wiki page and who will do it.
+
+* Action Items
+  * Every week different person will take notes during the meeting and upload them to wiki page.
+  * Necessary labels will be added by Yasin Atlı.
+  * Meeting template will be created by Gülşen Sabak and Nazlıcan Aka.
+  * Issue template will be created by Ömer Faruk.
+  * Personal page template will be created by Yusuf Kağan.
+  * Favorite issue template will be created by Oğuzhan.
+  * Everyone will control and change their favorite wiki page according to quality of git features.
+  * Reminded that before closing an issue do not forget to write conclusion.
+  * Everyone will create an issue about their templates, and will not close it until getting confirmation from other group members.
+  * Remainder was made for people who did not finish their personal page.
+
+------------------------------------------------------------------------------
+
 # February 19, 2024
 
 * Details
