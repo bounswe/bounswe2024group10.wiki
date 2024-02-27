@@ -19,6 +19,7 @@
 * [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu)
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka)
 * [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
+* [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas)
 
 ### 📝 Templates
 * [Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
