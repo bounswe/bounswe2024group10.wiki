@@ -11,7 +11,17 @@
 
 ## Contributions
 ### Week 1
-* Attended to first meeting & discussed our path
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Learned about, generated & closed issues | 1 hour | ~ 1 hour 10 minutes | Research | None |
+| 
+### Week 1
 * Learned about, generated & closed issues
 * Learned Markdown language 
 * Wrote my wiki page.
+* Wrote my favorite repository
+### Week 2
+* Attended to the meeting
+* Wrote the issue template
+* Rewrote my personal wiki according to the template
+* Took notes in the course
