@@ -8,6 +8,13 @@
 * [Github](https://github.com/NazlicanAka)
 
 ## Contributions
+
+### Week 2
+* Helped to organize the third meeting.
+* Took meeting notes.
+* Uploaded meeting notes according to meeting template.
+* Shared lecture notes with my team and discuss about in the meeting. 
+
 ### Week 1
 * Organized the second meeting to complete first week assignment.
 * Investigated about git and learn about git commands and gitbash.
