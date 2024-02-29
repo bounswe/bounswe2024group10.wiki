@@ -13,7 +13,7 @@
 * Action Items
   * Every week different person will take notes during the meeting and upload them to wiki page.
   * Necessary labels will be added by Yasin Atlı.
-  * Meeting template will be created by Gülşen Sabak and Nazlıcan Aka.
+  * Meeting template will be created by Gülşen Sabak.
   * Issue template will be created by Ömer Faruk.
   * Personal page template will be created by Yusuf Kağan.
   * Favorite issue template will be created by Oğuzhan.
@@ -21,6 +21,13 @@
   * Reminded that before closing an issue do not forget to write conclusion.
   * Everyone will create an issue about their templates, and will not close it until getting confirmation from other group members.
   * Remainder was made for people who did not finish their personal page.
+
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Adding Label | Yasin Atlı | ? |
+| Creating meeting template | Gülşen Sabak | ? |
+| Creating issue template | Ömer Faruk | ? |
+| Personal page template | Yusuf Kağan | ? |
 
 ------------------------------------------------------------------------------
 
