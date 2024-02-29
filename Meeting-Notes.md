@@ -4,6 +4,7 @@
   * Time: 21.00 - 22.00
   * Channel: Discord
   * Note taker -> Nazlıcan Aka
+  * Participants -> Nazlıcan, Gülşen, Oğuzhan, Yusuf Kağan, ...
 
 * Agenda
   * Discussed about what Suzan Hoca and course assistants recommended about team' s wiki page.
