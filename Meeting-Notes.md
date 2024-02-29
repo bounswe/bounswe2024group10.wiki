@@ -18,7 +18,7 @@
   * Issue template will be created by Ömer Faruk.
   * Personal page template will be created by Yusuf Kağan.
   * Favorite issue template will be created by Oğuzhan.
-  * Everyone will control and change their favorite wiki page according to quality of git features.
+  * Everyone will control and change their favorite repository according to quality of git features.
   * Reminded that before closing an issue do not forget to write conclusion.
   * Everyone will create an issue about their templates, and will not close it until getting confirmation from other group members.
   * Remainder was made for people who did not finish their personal page.
@@ -29,6 +29,8 @@
 | Creating meeting template | Gülşen Sabak | ? |
 | Creating issue template | Ömer Faruk | ? |
 | Personal page template | Yusuf Kağan | ? |
+| Update favorite repository page | Everyone | ? |
+
 
 ------------------------------------------------------------------------------
 
