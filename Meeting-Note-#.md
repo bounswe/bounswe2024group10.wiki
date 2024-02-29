@@ -2,6 +2,7 @@ Details
   * Time: 
   * Channel: 
   * Note taker -> 
+  * Participants ->
 * Introduction
   * Introduction of the meeting
 * Agenda
