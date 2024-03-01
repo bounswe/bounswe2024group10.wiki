@@ -15,7 +15,9 @@ Communicator:
 * Onur Kafkas
 
 # Meeting Plan
-* Participators: All group members.
-* Place: Discord, or face to face if possible
-* Purpose: In general progress update, feedbacks, depends on our tasks
-* When: Tuesday 20.00
+| Purpose | Channel | When | Who |
+| --- | --- | --- | --- |
+| Urgent issues | Whatsapp or discord chat | Urgently | All members |
+| Progress update | Discord or face to face if possible | Whenever necessary | All members |
+| General discussion | Discord of face to face if possible | Once a week | All members |
+| Discussion about feedbacks | Discord or Whatsapp | Urgently | All members |
