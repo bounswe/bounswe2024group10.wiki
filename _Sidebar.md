@@ -4,7 +4,7 @@
 
 ###  Research
 * [Domain Analysis]()
-* [Our Favorite Repositories]((https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories))
+* [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
 ### 🎯 Meetings
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
