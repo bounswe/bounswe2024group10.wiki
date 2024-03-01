@@ -18,8 +18,11 @@
 * ⬛ Yusuf Kağan Çiçekdağ
     
 ### 📝 Agenda:
-  * The purpose of the meeting  
-* What will we discuss 
+* The purpose of the meeting  
+* What will we discuss
+
+### 💬 Discussion:
+* What was discussed and decided 
 
 ### 🛠️ Action Items: 
    
