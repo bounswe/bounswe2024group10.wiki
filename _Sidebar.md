@@ -2,7 +2,7 @@
 * [Home](https://github.com/bounswe/bounswe2024group10/wiki)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 
-###  Research
+### 🔍 Research
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
