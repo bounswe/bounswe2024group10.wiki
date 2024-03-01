@@ -1,68 +1,110 @@
 # February 22, 2024
 
-* Details
-  * Time: 21.00 - 22.00
-  * Channel: Discord
-  * Note taker -> Nazlıcan Aka
-  * Participants -> Nazlıcan, Gülşen, Oğuzhan, Yusuf Kağan, ...
+### ⏰ Time: 21.00 - 22.00
+### 👥 Channel: Discord
+### ✏️ Note taker: Nazlıcan Aka
+### ✅ Participants:
+* ⬛ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ⬛ Hüseyin Karataş
+* ⬛ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ⬛ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ⬛ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * General progress update.
+  * Discuss how to improve the wikipage.
+  * Discuss the topics covered in class.
+  * Unfortunately a suitable time couldn't be found for this week so some group members couldn't attend to the meeting.
 
-* Agenda
-  * Discussed about what Suzan Hoca and course assistants recommended about team' s wiki page.
-  * Criticized about our wiki page and talked about how to improved it.
-  * Talked about What should we need to add to team' s wiki page and who will do it.
+### 💬 Discussion
+  * Reminded some of the group members to finish their personal pages.
+  * Discussed our wikipage's shortcomings and how to make it better based on feedback in class.
+  * Decided that every week different person will take notes during the meeting and upload them to wiki page.
+  * Reminded everyone to write a conclusion on the issue before closing it.
 
-* Action Items
-  * Every week different person will take notes during the meeting and upload them to wiki page.
-  * Necessary labels will be added by Yasin Atlı.
-  * Meeting template will be created by Gülşen Sabak.
-  * Issue template will be created by Ömer Faruk.
-  * Personal page template will be created by Yusuf Kağan.
-  * Favorite issue template will be created by Oğuzhan.
-  * Everyone will control and change their favorite repository according to quality of git features.
-  * Reminded that before closing an issue do not forget to write conclusion.
-  * Everyone will create an issue about their templates, and will not close it until getting confirmation from other group members.
-  * Remainder was made for people who did not finish their personal page.
-
+### 🛠️ Action Items: 
+   
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| Adding Label | Yasin Atlı | ? |
-| Creating meeting template | Gülşen Sabak | ? |
-| Creating issue template | Ömer Faruk | ? |
-| Personal page template | Yusuf Kağan | ? |
-| Update favorite repository page | Everyone | ? |
-
-
+| Add necessary labels | Yasin Atlı | 25/02 23.59 |
+| Create meeting note template | Gülşen Sabak | 25/02 23.59 |
+| Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
+| Create favorite repository template | Oğuzhan Tuncer | 25/02 23.59 |
+| Fix the favorite repository explanation according to its git features  | Everyone | 25/02 23.59 |
+| Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
+| Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
 ------------------------------------------------------------------------------
 
 # February 19, 2024
+### ⏰ Time: 21.00 - 22.00
+### 👥 Channel: Discord
+### ✏️ Note taker: Yusuf Kağan Çiçekdağ
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * Discuss what should be done about the assignment.
+  * Review our work based on the PS. 
 
-* Details
-  * Time: 21.00 - 22.00
-  * Channel: Discord
-  * Note taker -> Yusuf Kağan Çiçekdağ 
+### 💬 Discussion
+  * Reviewed what everyone has done.
+  * Made some changes to the wiki according to the assignment.
+  * Got to know each other better. 
 
-* Tasks
-  * Fixed the design of our pages and sidebar (by Mesut Melih Akpınar)
-  * Review of our assignments and meeting plans
-  * Made an in-team Q&A
-  * Revised the topics mentioned in the 19.02.2024 problem session
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Create a sidebar | Mesut Melih Akpınar | 19/02 23.59 |
+| Change the personal pages based on the discussions | Everyone | 19/02 23.59 |
 
 ------------------------------------------------------------------------------
 
 # February 18, 2024
 
-* Details
-  * Time: 21.10 - 22.15
-  * Channel: Discord
-  * Note taker -> Onur Kafkas
-* Introduction
-  * We introduced ourselves.
-* Agenda
-  * Weekly online meetings, face to face if possible (at least 1 sync meeting per week)
-  * At least one face-to-face meeting (and maybe a social event after the meeting)
-* Tasks
-  * Decided on the meeting plan
-  * Discussion on what needs to be done for each task.
-  * Assigned action items as Github issues (create wiki page, share meeting notes etc.)
-  * Assigned issues for creating personal Wiki pages, asking some questions to assistants, and some issues given just for sake of practice
+### ⏰ Time: 21.10 - 22.15
+### 👥 Channel: Discord
+### ✏️ Note taker: Onur Kafkas
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * Meet for the first time
+  * Discuss organization and communication plan
+  * Discuss what each member knows about the general topics of the course. 
+
+### 💬 Discussion
+* Introduced ourselves.
+* Decided on a meeting plan and organization.  
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Create personal pages | Everyone | 19/02 23.59 |
+| Ask questions about the format of the personal pages | Yusuf Kağan Çiçekdağ | 18/02 17.00 |
+| Creating basic issues for practice | Everyone | 18/02 23.59 |
+| Research on Git | Everyone | 21/02 23.59 |
 
