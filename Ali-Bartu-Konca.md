@@ -36,10 +36,10 @@
  | Updated my personal page, added a table for weekly contributions so it looks cleaner. | 20 Mins | 30 Mins | Documentation | N/A |
  | Minor modifications to sidebar | 10 Mins | 5 Mins | Documentation | N/A |
  | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | Documentation | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) | 
- | Updated the meeting note template | 20 Mins | 20 Mins | Documentation | N/A |
- | Updated the previous meeting notes according to the template | 40 Mins | 1 h | Documentation | N/A |
+ | Updated the meeting note template | 20 Mins | 20 Mins | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
+ | Updated the previous meeting notes according to the template | 40 Mins | 1 h | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
  | Added appropriate labels to the previous issues. | 15 mins | 25 mins | Documentation | N/A |
  | Added the label "discussion" and changed some label names | 10 mins | 10 mins | Documentation | N/A |
- | Created the header "Research" for the "Favorite Repositories" and "Domain Analysis" pages. | 15 mins | 10 mins | Documentation | [27](https://github.com/bounswe/bounswe2024group10/issues/27) |
+ | Created the header "Research" for the "Favorite Repositories" and "Domain Analysis" pages. | 15 mins | 10 mins | Documentation | [#27](https://github.com/bounswe/bounswe2024group10/issues/27) |
 
 </details>
