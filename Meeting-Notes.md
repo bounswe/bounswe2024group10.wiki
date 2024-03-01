@@ -21,7 +21,7 @@
   * Discuss the topics covered in class.
   * Unfortunately a suitable time couldn't be found for this week so some group members couldn't attend to the meeting.
 
-### 💬 Discussion
+### 💬 Discussion:
   * Reminded some of the group members to finish their personal pages.
   * Discussed our wikipage's shortcomings and how to make it better based on feedback in class.
   * Decided that every week different person will take notes during the meeting and upload them to wiki page.
@@ -60,7 +60,7 @@
   * Discuss what should be done about the assignment.
   * Review our work based on the PS. 
 
-### 💬 Discussion
+### 💬 Discussion:
   * Reviewed what everyone has done.
   * Made some changes to the wiki according to the assignment.
   * Got to know each other better. 
@@ -96,7 +96,7 @@
   * Discuss organization and communication plan
   * Discuss what each member knows about the general topics of the course. 
 
-### 💬 Discussion
+### 💬 Discussion:
 * Introduced ourselves.
 * Decided on a meeting plan and organization.  
 ### 🛠️ Action Items: 
