@@ -8,7 +8,17 @@
 * [Github](https://github.com/karatashsyn)
 
 ## Contributions
-### Week 1
-* Created Issues for the team members and myself.
-* Played around the github, learned about labels and wikipages.
-* Created Personal Wiki page to inform myself and document my personal effort throughout the semester.
+<details>
+  <summary>Week 1</summary>
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Created Issues for the team members and myself| 30 Minutes | 25 Minutes | Documentation | N/A |
+ | Played around the github, learned about labels and wikipages.| 30 Minutes | 30 minutes | Research | N/A |
+ | Created Personal Wiki page to inform myself and document my personal effort throughout the semester. | 40 Minutes | 45 Minutes | Documentation | N/A |
+</details>
+<details>
+  <summary>Week 2</summary>
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Edited my personal wikipage template | 15 Minutes | 15 Minutes | Documentation | N/A |
+</details>
