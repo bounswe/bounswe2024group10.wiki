@@ -1,9 +1,22 @@
-## Personal Info
+###Title
+* Hüseyin Karataş
+
+### Personal Info
 * My third year at Boğaziçi University.
 * I have been working on frontend technologies and do work part time.
 * I'm interested in music. I have been playing some intstruments since my childhood.
 
-## Contact
+###Skills
+*JavaScript
+*Java
+*HTML/CSS
+
+###Hobbies
+*Reading
+*Playing Instruments
+*Singing
+
+### Contact
 * [LinkedIn](https://www.linkedin.com/in/huseyin-karatas)
 * [Github](https://github.com/karatashsyn)
 
@@ -20,5 +33,5 @@
   <summary>Week 2</summary>
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Edited my personal wikipage template | 15 Minutes | 15 Minutes | Documentation | N/A |
+ | Edited my personal wikipage template | 15 Minutes | 15 Minutes | Documentation | [#25](https://github.com/bounswe/bounswe2024group10/issues/25) |
 </details>
