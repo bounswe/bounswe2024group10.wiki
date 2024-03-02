@@ -7,7 +7,7 @@
 * [LinkedIn](https://www.linkedin.com/in/huseyin-karatas)
 * [Github](https://github.com/karatashsyn)
 
-## Activities
+## Contributions
 ### Week 1
 * Created Issues for the team members and myself.
 * Played around the github, learned about labels and wikipages.
