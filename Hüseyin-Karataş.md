@@ -1,4 +1,4 @@
-###Title
+### Title
 * Hüseyin Karataş
 
 ### Personal Info
@@ -6,15 +6,15 @@
 * I have been working on frontend technologies and do work part time.
 * I'm interested in music. I have been playing some intstruments since my childhood.
 
-###Skills
-*JavaScript
-*Java
-*HTML/CSS
+### Skills
+* JavaScript
+* Java
+* HTML/CSS
 
-###Hobbies
-*Reading
-*Playing Instruments
-*Singing
+### Hobbies
+* Reading
+* Playing Instruments
+* Singing
 
 ### Contact
 * [LinkedIn](https://www.linkedin.com/in/huseyin-karatas)
