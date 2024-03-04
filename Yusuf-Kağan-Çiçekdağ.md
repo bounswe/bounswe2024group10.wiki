@@ -52,7 +52,7 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Face to Face Team Meeting | ~ 1-1.5 hour | ~ 1 hour | Met with my team face to face, drank something (tea), played Tabu :) | None |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session, distributed our tasks among each other | (Meeting link) |
-| Research | ~ 1 hour | ??? | Made domain research about mobile application development, put my results in "Domain Research" page | Currently I do not know |
+| Face to Face Team Meeting | ~ 1-1.5 hour | ~ 1 hour | Met with my team face to face, drank something (tea), played Tabu :) | [Meeting link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-29-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session, distributed our tasks among each other | [Meeting link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-4-2024) |
+| Research | ~ 1 hour | ??? | Made domain research about mobile application development, put my results in "Domain Research" page |[#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
 | Contributions of myself | 20 minutes | ??? | Added my contributions for second week in my personal page. | None |
