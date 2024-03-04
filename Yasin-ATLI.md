@@ -25,8 +25,8 @@
  | --- | --- | --- | --- | --- |
  |  | 20 Mins | 30 Mins | Documentation | N/A |
  |  | 30 mins | 40 mins | Documentation | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) | 
- | I designed and added the new labels. | 20 Mins | 20 Mins | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
- | Updated the previous meeting notes according to the template | 40 Mins | 1 h | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
+ | I designed and added the new labels. | 20 Mins | 20 Mins | Documentation | [#21](https://github.com/bounswe/bounswe2024group10/issues/21) |
+
 
 </details>
 <details>
@@ -36,5 +36,5 @@
  | --- | --- | --- | --- | --- |
  | I created my own personal wiki page.| 3 hours | 4 Hours | Research | N/A |
  | Started learning how to use Github.| 1.5 Hour | 2 Hours | Research | [#3](https://github.com/bounswe/bounswe2024group10/issues/3) |
- | I created the favourite repositories wiki page.| 1 Hour | 40 Minutes | Documentation | [#13](https://github.com/bounswe/bounswe2024group10/issues/13), [#14](https://github.com/bounswe/bounswe2024group10/issues/14) |
+ | I created the favourite repositories wiki page.| 1 Hour | 40 Minutes | Documentation | [#7](https://github.com/bounswe/bounswe2024group10/issues/7), [#14](https://github.com/bounswe/bounswe2024group10/issues/14) |
 </details>
