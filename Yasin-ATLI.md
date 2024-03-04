@@ -24,7 +24,7 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  |  | 20 Mins | 30 Mins | Resarch | N/A |
- |  | 30 mins | 40 mins | Documentation | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) | 
+ |  | 30 mins | 40 mins | Documentation | [#](https://github.com/bounswe/bounswe2024group10/issues/) | 
  | I designed and added the new labels. | 20 Mins | 30 Mins | Optimization | [#21](https://github.com/bounswe/bounswe2024group10/issues/21) |
 
 
@@ -34,7 +34,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | I created my own personal wiki page.| 3 hours | 4 Hours | Research | N/A |
- | Started learning how to use Github.| 1.5 Hour | 2 Hours | Research | [#3](https://github.com/bounswe/bounswe2024group10/issues/3) |
- | I created the favourite repositories wiki page.| 1 Hour | 40 Minutes | Documentation |  |
+ | I started the reseach about wikidata.| 2 hours | 3 Hours | Research | N/A |
+ | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
+ | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
 </details>
