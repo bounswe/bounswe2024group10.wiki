@@ -8,6 +8,7 @@
 
 ### 🎯 Meetings
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
+* [Notes: 29/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-29-2024)
 * [Notes: 22/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-22-2024)
 * [Notes: 19/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024)
 * [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-18-2024)
