@@ -22,6 +22,8 @@ InvokeAI is a leading creative engine for Stable Diffusion models, empowering pr
 
 # [CFRU](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) (Ömer Faruk Erzurumluoğlu)
 CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new battle engine & lots of features. This is a product of disassembling, documenting & writing code for 20 years. 
+### What I like about this repository:
+* The people who are contrubiting hundreds of hours to something that they will not earn any money & real life achievement just because they love something and want to show their passion about it. The GBA is an old and strict system but regular people learn more about computer science than a regular software developer in order to beat the challenges of the GBA and the close source game.
 
 # [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) (Oğuzhan Tuncer)
 A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.
