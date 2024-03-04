@@ -43,7 +43,7 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly. | None |
+| Team Meeting | ~ 1 hour | 40 minutes | Attended our team meeting, discussed the last lecture and distributed our tasks accoringly. | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis) |
 | Template Creation | 1 hour | ~ 1 hour | Created the personal Wikipage template, edited Wikipage accordingly. | [#17](https://github.com/bounswe/bounswe2024group10/issues/17) |
 | Wikipage edit | 10 minutes | ~ 10 minutes | Edited the "Home" wikipages, created "Templates" title and added our templates under that title. | None |
 | Contributions of myself | 30 minutes | ~ 1 hour | Added my contributions for second week in my personal page. | [#22](https://github.com/bounswe/bounswe2024group10/issues/22) |
@@ -52,7 +52,7 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Face to Face Team Meeting | ~ 1-1.5 hour | ~ 1 hour | Met with my team face to face, drank something (tea), played Tabu :) | [Meeting link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-29-2024) |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session, distributed our tasks among each other | [Meeting link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-4-2024) |
-| Research | ~ 1 hour | ??? | Made domain research about mobile application development, put my results in "Domain Research" page |[#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
-| Contributions of myself | 20 minutes | ??? | Added my contributions for second week in my personal page. | None |
+| Face to Face Team Meeting | ~ 1-1.5 hour | ~ 1 hour | Met with my team face to face, drank something (tea), played Tabu :) | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-29-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session, distributed our tasks among each other | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-4-2024) |
+| Research | ~ 1 hour | ~ 30-40 minutes | Made domain research about mobile application development, put my [results](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis#mobile-application-development) in ["Domain Research"](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis) page |[#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
+| Contributions of myself | 20 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
