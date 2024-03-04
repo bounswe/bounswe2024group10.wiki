@@ -29,3 +29,4 @@
 * [Title Template](https://github.com/bounswe/bounswe2024group10/wiki/Title-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2024group10/wiki/Issue-Template)
 * [Personal Page Template](https://github.com/bounswe/bounswe2024group10/wiki/Personal-Page-Template)
+* [Favorite Repository Template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template)
