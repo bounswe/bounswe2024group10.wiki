@@ -32,7 +32,15 @@ A list of programming tutorials in which aspiring software developers learn how 
 This is a PyTorch extension for equivariant deep learning, which provides implementations of neural network modules with the purpose of capturing symmetries of data under isometries of the image plane R<sup>n</sup> (n-dimensional Euclidean space). These symmetries can consist of translation, rotation, reflection, and their various combinations as an example for R<sup>2</sup> (aka. Cartesian plane). What I also really like about this library is that its README and corresponding links are very clarifying and provide necessary guiding especially for more detailed parts.
 
 # [DRFD](https://github.com/bradtraversy/design-resources-for-developers) (Hüseyin Karataş)
+## Image
+![](https://raw.githubusercontent.com/bradtraversy/design-resources-for-developers/master/headerimage.png)
+## Description
 This repository provides design resources for ui designers and front end developers. It makes way more easy to proceed in a project since it saves developer a lot of time from creating and finding design assets.
+## Languages/Technologies
+This repo includes free files and file resources for front end development in the redme file. So it is a code-free repository.
+## Why did I choose this repo as my favorite?
+It provides wide range of options and resources for front end development. It helps me to make my applications look way better in terms of design.
+Additionally, it saves time since it prevents me from creating assets from scratch.
 
 # [Free Code Camp](https://github.com/freeCodeCamp) (Nazlıcan Aka)
 Freecodecamp is a nonprofit organization that provides a free learning platform for learning to code. Additionally, FreeCodeCamp's Github Profile hosts numerous other valuable repositories, including boilerplates for various programming languages.
