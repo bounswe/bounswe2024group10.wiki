@@ -1,3 +1,36 @@
+# February 29, 2024
+### ⏰ Time: 17.00 - 18.00
+### 👥 Channel: We met at a cafe near the campus
+### ✏️ Note taker: 
+* Oğuzhan Tuncer
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ⬛ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+* Gather to meet face to face.
+* Get to know each better.
+
+### 💬 Discussion:
+* More informal meeting to know each other better.
+* First ever face to face meeting of the team.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Get to know your team members | Every member of the group | ASAP |
+
+
+
 # February 22, 2024
 
 ### ⏰ Time: 21.00 - 22.00
