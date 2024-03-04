@@ -1,3 +1,43 @@
+# March 4, 2024
+### ⏰ Time: 21.00 - 21.35
+### 👥 Channel: Discord
+### ✏️ Note taker: Gülşen Sabak
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ⬛ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * General progress update.
+  * Discuss the topics covered in class.
+
+### 💬 Discussion:
+  * Research topics are seperated among us.
+  * Talking about the last modifications that is mentioned in the previous lecture 
+  * Talking about the general terms in domain analysis part
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Research about linked data | Ömer Faruk Erzurumluoğlu | 05.03.2024 |
+| Issue template configuration | Ali Baru Konca | 05.03.2024 |
+| Research about Wikidata API  | Melih Akpınar | 05.03.2024 |
+| Research about Application Programming Interface (API) use and development | Onur Kafkas | 05.03.2024 |
+| Research about  SPARQL semantic queries | Nazlıcan Aka | 05.03.2024 |
+| Research about  Mobile application development | Yusuf Kağan Çiçekdağ | 05.03.2024 |
+| Research about  Web application development | Gülşen Sabak | 05.03.2024 |
+| Research about  Wikidata | Yasin Atlı | 05.03.2024 |
+
+
+
 # February 29, 2024
 ### ⏰ Time: 17.00 - 18.00
 ### 👥 Channel: We met at a cafe near the campus
