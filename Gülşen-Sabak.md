@@ -44,8 +44,8 @@
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
-   | Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session | None |
-   | Research | ~ 30 minutes | ~ 30 minutes | Made domain research about web application development, put my results in "Domain Research" page | None |
+   | Team Meeting (online) | 40 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session | None |
+   | Research | ~ 30 minutes | 30 minutes | Made domain research about web application development, put my results in "Domain Research" page | None |
    | Adding meeting notes | 20 minutes | 25 minutes | Added meeting notes and update the sidebar. | None |
    | Adding my week 3 contributions | 20 minutes | 15 minutes | Added my contributions for third week in my personal page. | None |
 </details>
