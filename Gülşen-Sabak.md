@@ -40,7 +40,10 @@
 </details>
 
 <details>
-   <summary><Week 3</summary>
+  <summary>Week 3</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
    | Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session | (Meeting link) |
    | Research | ~ 30 minutes | ~ 30 minutes | Made domain research about web application development, put my results in "Domain Research" page | None |
    | Adding meeting notes | 20 minutes | 25 minutes | Added meeting notes and update the sidebar. | None |
