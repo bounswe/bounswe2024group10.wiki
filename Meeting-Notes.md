@@ -1,8 +1,7 @@
 # February 29, 2024
 ### ⏰ Time: 17.00 - 18.00
 ### 👥 Channel: We met at a cafe near the campus
-### ✏️ Note taker: 
-* Oğuzhan Tuncer
+### ✏️ Note taker: Oğuzhan Tuncer
 ### ✅ Participants:
 * ✅ Ali Bartu Konca
 * ✅ Gülşen Sabak
