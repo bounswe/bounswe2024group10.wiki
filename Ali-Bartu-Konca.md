@@ -37,7 +37,6 @@
  | Added appropriate labels to the previous issues. | 15 mins | 25 mins | Documentation | N/A |
  | Added the label "discussion" and changed some label names | 10 mins | 10 mins | Documentation | N/A |
  | Created the header "Research" for the "Favorite Repositories" and "Domain Analysis" pages. | 15 mins | 10 mins | Documentation | [#27](https://github.com/bounswe/bounswe2024group10/issues/27) |
- | Made two templates for issues and configured them | 45 mins | 1 hour | Wiki | [#29](https://github.com/bounswe/bounswe2024group10/issues/29) |
 </details>
 
 <details>
