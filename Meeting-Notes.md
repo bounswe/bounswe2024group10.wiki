@@ -1,3 +1,35 @@
+# March 7, 2024
+### ⏰ Time: 22.00 - 22.30
+### 👥 Channel: Discord
+### ✏️ Note taker: Oğuzhan Tuncer
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ⬛ Melih Akpınar
+* ⬛ Nazlıcan Aka
+* ⬛ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ⬛ Ömer Faruk Erzurumluoğlu
+* ⬛ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * Progress of the researches.
+  * Analysis of the assignment description.
+
+### 💬 Discussion:
+  * Requirement analysis will be done individually.
+  * Analysis results from each team member will be discussed in the next meeting.
+  * Researches part of the wiki needs to be improved.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Requirement analysis | Every member of the team | 11.03.2024 |
+
+
 # March 4, 2024
 ### ⏰ Time: 21.00 - 21.35
 ### 👥 Channel: Discord
