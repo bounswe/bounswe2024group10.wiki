@@ -4,8 +4,13 @@ This page is about our favourite repositories.
 This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
 Created by Japanese software developper Austin Zeng.
 
-# [JavaScript Algorithms](https://github.com/trekhleb/javascript-algorithms) (Ali Bartu Konca)  
-I have found this repository when I was learning about JavaScript. You can find implementations of many popular data structures and algorithms in this repository. Each algorithm or data structure is labeled based on its difficulty making it easy to navigate for beginners. 
+# [JavaScript Algorithms](https://github.com/trekhleb/javascript-algorithms) (Ali Bartu Konca)
+### Image:
+![](https://repository-images.githubusercontent.com/126577260/3c924980-61ac-11e9-8e4e-6e50e0cec366)  
+### Description:
+I have found this repository when I was learning about JavaScript. You can find implementations of many popular data structures and algorithms in this repository. Each algorithm or data structure is labeled based on its difficulty making it easy to navigate for beginners.
+### Language:
+JavaScript
 ### What I like about this repository:
 * Algorithms are categorized based on topics so you can find what you are looking for easily.
 * Everything has its own README page where they explain how it works with examples and sometimes even with images ! Really cool if you also like to understand how certain algorithms or data structures work like me.
