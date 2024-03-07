@@ -8,11 +8,9 @@
 
 ### 🎯 Meetings
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
+* [Notes: 07/03/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024)
 * [Notes: 04/03/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-04-2024)
 * [Notes: 29/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-29-2024)
-* [Notes: 22/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-22-2024)
-* [Notes: 19/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024)
-* [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-18-2024)
 
 ### 👤 Personal Pages
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
