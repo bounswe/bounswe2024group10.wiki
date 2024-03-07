@@ -27,7 +27,12 @@
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| Requirement analysis | Every member of the team | 11.03.2024 |
+| Choose a domain for the project | Every member of the team | 11.03.2024 22.00 |
+| Identify the requirements | Every member of the team | 11.03.2024 22.00 |
+| Identify a list of questions that should be clarified by the customer | Every member of the team | 11.03.2024 22.00 |
+| Help with the research of WikiData and SPARQL | Ali Bartu Konca | 11.03.2024 22.00 |
+
+
 
 
 # March 4, 2024
