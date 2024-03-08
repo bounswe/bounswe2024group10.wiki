@@ -31,7 +31,7 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Rewrite my personal page according to template | 1 hour | 2 hours | Documentation | None |
+| Rewrite my personal page according to template | 1 hour | 2 hours | Documentation | [#20](https://github.com/bounswe/bounswe2024group10/issues/18) |
 | Face-to-face meeting | 1 hour | 1.5 hour | Documentation | None |
 | Weekly meeting | 1 hour | 30 min | Documentation | None |
 
@@ -57,6 +57,6 @@
 | Learned about, generated & closed issues | 1 hour | ~ 1 hour 10 minutes | Research | None |
 | Learned Markdown language | 20 min | ~10 min | Research | None |
 | Wrote my wiki page | 20 min | ~40 min | Documentation | None |
-| Wrote my favorite repository | 10 min | ~30 min | Documentation | None |
+| Wrote my favorite repository | 10 min | ~30 min | Documentation | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) |
 
 </details>
