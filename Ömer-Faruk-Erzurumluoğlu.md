@@ -19,6 +19,37 @@
 
 ## Contributions
 <details> 
+    <summary> Week 4 </summary>
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+
+</details>
+
+<details> 
+    <summary> Week 3 </summary>
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Rewrite my personal page according to template | 1 hour | 2 hours | Documentation | None |
+| Face-to-face meeting | 1 hour | 1.5 hour | Documentation | None |
+| Weekly meeting | 1 hour | 30 min | Documentation | None |
+
+</details>
+
+
+<details> 
+    <summary> Week 2 </summary>
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Attended to the weekly meeting | 1 hour | 40 minutes | Meeting | None |
+| Wrote the issue template | 20 min | 40 min | Documentation | None |
+| Took notes in the course | 1 hour | 1 hour | Documentation | None |
+
+</details>
+
+<details> 
     <summary> Week 1 </summary>
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
@@ -29,8 +60,3 @@
 | Wrote my favorite repository | 10 min | ~30 min | Documentation | None |
 
 </details>
-### Week 2
-* Attended to the meeting
-* Wrote the issue template
-* Rewrote my personal wiki according to the template
-* Took notes in the course
