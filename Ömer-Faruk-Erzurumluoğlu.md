@@ -18,16 +18,15 @@
 * Mail: omer.erzurumluoglu@std.bogazici.edu.tr
 
 ## Contributions
-### Week 1
+<details> 
+    <summary> Week 1 </summary>
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | Learned about, generated & closed issues | 1 hour | ~ 1 hour 10 minutes | Research | None |
-| Learned Markdown language | 
-### Week 1
-* Learned about, generated & closed issues
-* Learned Markdown language 
-* Wrote my wiki page.
-* Wrote my favorite repository
+| Learned Markdown language | 20 min | ~10 min | Research | None |
+| Wrote my wiki page | 20 min | ~40 min | Documentation | None |
+| Wrote my favorite repository | 10 min | ~30 min | Documentation | None |
+</details>
 ### Week 2
 * Attended to the meeting
 * Wrote the issue template
