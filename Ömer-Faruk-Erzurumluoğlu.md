@@ -44,7 +44,7 @@
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | Attended to the weekly meeting | 1 hour | 40 minutes | Meeting | None |
-| Wrote the issue template | 20 min | 40 min | Documentation | None |
+| Wrote the issue template | 20 min | 40 min | Documentation | [#18]{https://github.com/bounswe/bounswe2024group10/issues/18} |
 | Took notes in the course | 1 hour | 1 hour | Documentation | None |
 
 </details>
