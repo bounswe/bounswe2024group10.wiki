@@ -26,7 +26,20 @@ InvokeAI is a leading creative engine for Stable Diffusion models, empowering pr
 * I'm passionate about photography and drawing, which is why I'm always intrigued by artificial intelligence that enhances visual creativity. There are moments when I find myself unable to capture or create images exactly as I envision them. During such times, I'm fascinated by the opportunity to push the boundaries of my creativity with the aid of artificial intelligence. That's why, I love InvokeAI.
 
 # [CFRU](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) (Ömer Faruk Erzurumluoğlu)
+![image](https://github.com/bounswe/bounswe2024group10/assets/93865454/96fa32c4-1748-4ff0-b321-53284bf500c7)
+### Description
+
 CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new battle engine & lots of features. This is a product of disassembling, documenting & writing code for 20 years. 
+
+### Languages
+* C: The language most of the code is written, since this is an update to a close sourced game written in this language
+* Python: Used for compilation process, since the compilation has many stages. Eg/ compress png files, midi to binary conversion, compilation of the code, insertion etc.
+* Assembly: Used for hooking and using tricks
+
+### Why did I choose this repo as my favorite?
+
+
+Most of the code is written in C but it uses Python for compilation & assembly for hooking and writing things that can not be written in C. 
 ### What I like about this repository:
 * The people who are contrubiting hundreds of hours to something that they will not earn any money & real life achievement just because they love something and want to show their passion about it. The GBA is an old and strict system but regular people learn more about computer science than a regular software developer in order to beat the challenges of the GBA and the close source game.
 
