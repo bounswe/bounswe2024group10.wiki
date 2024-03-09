@@ -203,9 +203,10 @@ These components define the main structure and purpose of the REST API requests.
 
 Here are some examples of using REST API, using the <a href="https://jsonplaceholder.typicode.com/" target="_blank" >JSONPlaceholder API</a> , which is an extremely basic mock API built for testing and learning purposes. Each endpoints below will send `GET` requests to the API. Click to see API responses for requests.
 
-
-
-[/todos/1](https://jsonplaceholder.typicode.com/todos/1){:target="_blank"}
+https://jsonplaceholder.typicode.com/posts
+https://jsonplaceholder.typicode.com/posts/4
+https://jsonplaceholder.typicode.com/comments
+https://jsonplaceholder.typicode.com/comments?postId=1
 
 
 
