@@ -34,7 +34,9 @@ Linked data concept is built upon RDF triples. An RDF triple follows the Subject
 
 - A. Painter painted A Nice Day
 - A Painter has the gender female
-![](https://drive.usercontent.google.com/download?id=1sRcd7hw4h8cWtaiaEtk9IgmX8dSCgmuc)
+
+
+![](https://drive.usercontent.google.com/download?id=1peXWCnV3SYh-_KQAe5T_ikkhTVj8h7E3)
 
 For relations and results to be meaningful, each node should be unique so that two different clients will not see different results related to that node.
 
