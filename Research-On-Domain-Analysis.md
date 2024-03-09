@@ -21,6 +21,7 @@
 ## Purpose, Vision
 
 One of the visions of the linked data concept is for the Internet to become a global database, making interconnected data widely accessible.
+Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
 
 ## Structure
 
@@ -118,5 +119,3 @@ Below is a simplified example of an HTML5 code snippet for a biography page that
 </body>
 </html>
 
-~~~
-Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
