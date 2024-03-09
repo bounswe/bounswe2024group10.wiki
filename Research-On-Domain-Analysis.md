@@ -118,6 +118,5 @@ Below is a simplified example of an HTML5 code snippet for a biography page that
 </body>
 </html>
 
-
-
+~~~
 Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
