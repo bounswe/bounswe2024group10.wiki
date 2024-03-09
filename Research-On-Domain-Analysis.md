@@ -122,3 +122,33 @@ Below is a simplified example of an HTML5 code snippet for a biography page that
 </body>
 </html>
 
+
+# API Use and Development
+
+API stands for Application Programming Interface. It is a set of rules and protocols that allow one software application to interact with another.
+
+APIs play a crucial role in enabling isolated systems and software to work together.
+
+### Types of APIs
+
+1. **RESTful APIs:**
+
+   REST stands for Representational State Transfer. It uses standard HTTP methods such as GET, POST, DELETE, etc. Currently, RESTful APIs are the most popular type for web and mobile applications due to their simplicity and scalability.
+
+2. **GraphQL APIs:**
+
+   GraphQL provides clients with the option to retrieve only the data they need, offering more flexibility than REST APIs. It is also more efficient and reduces over-fetching.
+
+3. **Authentication APIs:**
+
+   Authentication APIs simplify the authentication and authorization process for applications.
+
+4. **Payment APIs:**
+
+   APIs that provide a set of functions and methods for online payments. Developers can integrate online payment systems into their mobile or web applications. Examples include Stripe and PayPal APIs.
+
+### Examples of REST API Usage
+
+Here are some examples of using REST API, using the JSONPlaceholder API, which is an extremely basic mock API built for testing and learning purposes.
+
+
