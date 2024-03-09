@@ -11,3 +11,38 @@
 
 ### Links:
 * A brief explanation about mobile app development can be found [here](https://buildfire.com/understanding-mobile-app-development-lifecycle/).
+
+
+
+# Linked Data
+
+**Linked Data** is structured data interlinked with other data, making it more useful through queries on the internet. It builds upon standard Web technologies such as HTTP, RDF, and URIs. Instead of merely displaying web pages and data for human readers, linked data extends them to be visible and share information in a way that can be read automatically by computers.
+
+## Purpose, Vision
+
+One of the visions of the linked data concept is for the Internet to become a global database, making interconnected data widely accessible.
+
+## Structure
+
+Linked data is represented by a graph data structure, providing more flexibility at the entity level compared to tabular data representation. Google has Knowledge Graph, and Facebook has OpenGraph for this purpose.
+
+## RDF
+
+**RDF**, which stands for Resource Description Framework, is a framework for representing information on the web. It is a specification developed by the World Wide Web Consortium (W3C) for describing resources on the web in a machine-readable way. Note that not every website on the internet might adopt RDF standards.
+
+Linked data concept is built upon RDF triples. An RDF triple follows the Subject - Predicate - Object pattern:
+
+- A. Painter painted A Nice Day
+- A Painter has the gender female
+
+For relations and results to be meaningful, each node should be unique so that two different clients will not see different results related to that node.
+
+Every authority has a unique universal resource identifier (URI). Checking [Virtual International Authority File (VIAF)](https://viaf.org/), we can see that all authorities have a unique ID.
+
+**Triple Store** is a purpose-built database to store RDF triples.
+
+**SPARQL** is the language to query and retrieve RDF triples.
+
+## Additional Notes
+
+Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
