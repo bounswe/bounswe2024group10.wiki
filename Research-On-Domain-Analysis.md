@@ -205,9 +205,10 @@ Here are some examples of using REST API, using the <a href="https://jsonplaceho
 
 [Get all posts](https://jsonplaceholder.typicode.com/posts)
 
-
 [Get post with postId:4](https://jsonplaceholder.typicode.com/posts/4)
+
 [Get all comments](https://jsonplaceholder.typicode.com/comments)
+
 [Get the comments belonging the post with id 1](https://jsonplaceholder.typicode.com/comments?postId=1)
 
 
