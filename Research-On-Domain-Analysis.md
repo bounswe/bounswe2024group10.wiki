@@ -121,7 +121,7 @@ Below is a simplified example of an HTML5 code snippet for a biography page that
   </section>
 </body>
 </html>
-
+```html
 
 # API Use and Development
 
