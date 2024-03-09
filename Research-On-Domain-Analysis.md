@@ -48,6 +48,8 @@ Every authority has a unique universal resource identifier (URI). Checking [Virt
 
 **SPARQL** is the language to query and retrieve RDF triples.
 
+![](https://drive.usercontent.google.com/download?id=1sewvsSfkqgDVClhjaoeLluHU0oJdK7P_)
+
 ## Additional Notes
 
 Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
