@@ -147,6 +147,54 @@ APIs play a crucial role in enabling isolated systems and software to work toget
 
    APIs that provide a set of functions and methods for online payments. Developers can integrate online payment systems into their mobile or web applications. Examples include Stripe and PayPal APIs.
 
+To utilize a REST Api, we should send request to server which serves the API we want to use. Let us dive deeper to api request:
+
+# REST API Request Components
+
+A REST (Representational State Transfer) API request is typically composed of several components, each serving a specific purpose in communicating with a web service. Here are the key components of a REST API request:
+
+1. **Endpoint (URL):**
+   - **Definition:** The URL that uniquely identifies the resource or service the client wants to interact with.
+   - **Example:** `https://api.example.com/users`
+
+2. **HTTP Method (Verb):**
+   - **Definition:** Specifies the type of operation the client wants to perform on the resource. Common HTTP methods include GET, POST, PUT, PATCH, and DELETE.
+   - **Example:** `GET` to retrieve data, `POST` to create a new resource, `PUT` or `PATCH` to update an existing resource, and `DELETE` to remove a resource.
+
+3. **Headers:**
+   - **Definition:** Additional information sent with the request, typically in the form of key-value pairs. Headers can include authentication tokens, content types, and more.
+   - **Example:** 
+     ```http
+     Authorization: Bearer your_access_token
+     Content-Type: application/json
+     ```
+
+4. **Parameters (Query Parameters or Path Parameters):**
+   - **Definition:** Additional data sent with the request to modify the request or filter the response. Parameters can be included in the URL (query parameters) or within the URL path (path parameters).
+   - **Example (Query Parameters):** `https://api.example.com/users?role=admin&page=1`
+   - **Example (Path Parameters):** `https://api.example.com/users/{id}`
+
+5. **Request Body:**
+   - **Definition:** Contains data that the client wants to send to the server, typically used in `POST`, `PUT`, and `PATCH` requests. The format of the data (e.g., JSON or XML) is specified in the `Content-Type` header.
+   - **Example:** For a `POST` request to create a new user:
+     ```json
+     {
+       "username": "john_doe",
+       "email": "john@example.com",
+       "password": "secretpassword"
+     }
+     ```
+
+6. **Authentication:**
+   - **Definition:** Information used to authenticate the client's identity. Common methods include API keys, OAuth tokens, or basic authentication.
+   - **Example:** Using an API key:
+     ```http
+     Authorization: ApiKey your_api_key
+     ```
+
+These components collectively define the nature and purpose of the REST API request. The server processes the request based on these components and returns an appropriate response. Understanding these components is crucial for effectively interacting with RESTful APIs.
+
+
 ### Examples of REST API Usage
 
 Here are some examples of using REST API, using the JSONPlaceholder API, which is an extremely basic mock API built for testing and learning purposes.
