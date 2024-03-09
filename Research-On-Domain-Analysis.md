@@ -1,11 +1,11 @@
-## Web Application Development
+# Web Application Development
 * Web application development is defined as creating software and web-based applications that run on a web server and can be accessed over the internet using web browsers. This process involves designing, developing, testing, and deploying web-based systems that allow users to interact with data and perform tasks online.
 
 ### Links:
 * You can look this [youtube](https://www.youtube.com/watch?v=Qr4QMBUPxWo) link for further information about python web applicatin development 
 * For general knowledge you can look this [youtube](https://www.youtube.com/watch?v=gQojMIhELvM&list=PLoYCgNOIyGAB_8_iq1cL8MVeun7cB6eNc) tutorial
 
-## Mobile Application Development
+# Mobile Application Development
 * Mobile app(lication) development is the process used to create software for smartphones, tablets, and mobile devices. The overall process includes writing code to create the software and designing the app.
 * The major points of mobile application is to design the software compatible with mobile phones' infrastructure such as battery, hardware, operating system (which is usually Android or iOS), etc.
 
@@ -14,20 +14,23 @@
 
 
 
+
+
+
 # Linked Data
 
 **Linked Data** is structured data interlinked with other data, making it more useful through queries on the internet. It builds upon standard Web technologies such as HTTP, RDF, and URIs. Instead of merely displaying web pages and data for human readers, linked data extends them to be visible and share information in a way that can be read automatically by computers.
 
-## Purpose, Vision
+### Purpose, Vision
 
 One of the visions of the linked data concept is for the Internet to become a global database, making interconnected data widely accessible.
 Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
 
-## Structure
+### Structure
 
 Linked data is represented by a graph data structure, providing more flexibility at the entity level compared to tabular data representation. Google has Knowledge Graph, and Facebook has OpenGraph for this purpose.
 
-## RDF
+### RDF
 
 **RDF**, which stands for Resource Description Framework, is a framework for representing information on the web. It is a specification developed by the World Wide Web Consortium (W3C) for describing resources on the web in a machine-readable way. Note that not every website on the internet might adopt RDF standards.
 
@@ -51,7 +54,7 @@ Every authority has a unique universal resource identifier (URI). Checking [Virt
 
 ![](https://drive.usercontent.google.com/download?id=1sewvsSfkqgDVClhjaoeLluHU0oJdK7P_)
 
-## Additional Notes / Examples
+### Additional Notes / Examples
 Below is a simplified example of an HTML5 code snippet for a biography page that adopts RDF principles using JSON-LD (Json Linked Data)
 
 ```html
