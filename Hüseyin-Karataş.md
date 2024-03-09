@@ -22,11 +22,19 @@
 
 ## Contributions
 <details>
+  <summary>Week 4</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Made research on ***Linked Data** and **API Usage**, documented them on the [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis#linked-data) page. | 4 Hours |  3 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+</details>
+
+<details>
   <summary>Week 3</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Group Meet | 60 Minutes | 30 Minutes | Attended the meeting, discussed ps and further requirements | none |
+ | Attended the meeting, discussed ps and further requirements | 60 Minutes | 30 Minutes | Meet | none |
 </details>
 
 <details>
