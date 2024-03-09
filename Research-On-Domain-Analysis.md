@@ -50,6 +50,74 @@ Every authority has a unique universal resource identifier (URI). Checking [Virt
 
 ![](https://drive.usercontent.google.com/download?id=1sewvsSfkqgDVClhjaoeLluHU0oJdK7P_)
 
-## Additional Notes
+## Additional Notes / Examples
+Below is a simplified example of an HTML5 code snippet for a biography page that adopts RDF principles using JSON-LD (Json Linked Data)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biography Page</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "John Doe",
+      "birthDate": "1990-01-15",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Cityville, USA"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Example"
+      },
+      "jobTitle": "Web Developer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Example Company"
+      },
+      "description": "John Doe is a web developer with a passion for creating interactive and user-friendly websites.",
+      "image": "john-doe.jpg"
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>John Doe</h1>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>John Doe is a web developer with a passion for creating interactive and user-friendly websites.</p>
+  </section>
+
+  <section>
+    <h2>Biographical Information</h2>
+    <ul>
+      <li><strong>Birth Date:</strong> January 15, 1990</li>
+      <li><strong>Birth Place:</strong> Cityville, USA</li>
+      <li><strong>Alma Mater:</strong> University of Example</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Professional Details</h2>
+    <ul>
+      <li><strong>Job Title:</strong> Web Developer</li>
+      <li><strong>Works For:</strong> Example Company</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Image</h2>
+    <img src="john-doe.jpg" alt="John Doe">
+  </section>
+</body>
+</html>
+
+
 
 Note that no single entity owns or controls all Linked Data. It's a collaborative effort of organizations, individuals, and institutions. By using RDF, websites can provide structured and semantically rich data, enabling better interoperability between different systems and applications.
