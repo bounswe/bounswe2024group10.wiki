@@ -21,4 +21,5 @@ Some other possible ideas that comes to my mind:
 * "Cookies"
 * Ads
 * Another "lite" version of the (probably mobile) application, which occupies less space in the mobile device (not really related to the web API, I guess)
+* Subscription system - "Join" system - Donation system
 
