@@ -21,6 +21,13 @@
 * [Github](https://github.com/karatashsyn)
 
 ## Contributions
+<details>
+  <summary>Week 3</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Group Meet | 60 Minutes | 30 Minutes | Attended the meeting, discussed ps and further requirements | none |
+</details>
 
 <details>
   <summary>Week 2</summary>
