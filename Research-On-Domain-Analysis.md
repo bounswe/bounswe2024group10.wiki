@@ -40,6 +40,8 @@ Linked data concept is built upon RDF triples. An RDF triple follows the Subject
 
 For relations and results to be meaningful, each node should be unique so that two different clients will not see different results related to that node.
 
+![](https://drive.usercontent.google.com/download?id=1T-1jnxfPrXyyGp7bvLC3l5tM6vxR6PZK)
+
 Every authority has a unique universal resource identifier (URI). Checking [Virtual International Authority File (VIAF)](https://viaf.org/), we can see that all authorities have a unique ID.
 
 **Triple Store** is a purpose-built database to store RDF triples.
