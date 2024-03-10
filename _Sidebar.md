@@ -1,11 +1,11 @@
 ### 💻 Project
 * [Home](https://github.com/bounswe/bounswe2024group10/wiki)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
+* [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 
 ### 🔍 Research
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
-* [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 
 ### 🎯 Meetings
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
