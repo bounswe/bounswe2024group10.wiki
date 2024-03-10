@@ -14,6 +14,7 @@ For issues about actions:
 * Theme of the Action
 * Files to Change
 * Estimation / Last Date
+* Assignees / To-do List (with checkboxes) 
 
 Extra Information
 
