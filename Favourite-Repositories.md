@@ -37,11 +37,10 @@ CFRU is a compilable patcher for Pokemon FireRed. Vanilla CFRU contains a new ba
 * Assembly: Used for hooking and using tricks
 
 ### Why did I choose this repo as my favorite?
+The people who are contributing hundreds of hours to something that they will not earn any money & real life achievement just because they love something and want to show their passion about it. The GBA is an old and strict system but regular people learn more about computer science than a regular software developer in order to beat the challenges of the GBA and the close source game.
 
-
-Most of the code is written in C but it uses Python for compilation & assembly for hooking and writing things that can not be written in C. 
-### What I like about this repository:
-* The people who are contrubiting hundreds of hours to something that they will not earn any money & real life achievement just because they love something and want to show their passion about it. The GBA is an old and strict system but regular people learn more about computer science than a regular software developer in order to beat the challenges of the GBA and the close source game.
+### About the wiki of the repo
+The issues are written by people which report bugs, want new features or suggest better ways to implement things. Since the common communication mean for the contributors is Discord. The wiki of the repo has only installation guide. 
 
 # [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) (Oğuzhan Tuncer)
 A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.
