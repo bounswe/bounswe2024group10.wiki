@@ -241,3 +241,7 @@ Here are some examples of using REST API, using the <a href="https://jsonplaceho
 ### Actions
 - The API supports a range of actions, including fetching page content, editing pages, searching, and more.
 - Some actions may require authentication, and OAuth is commonly used for secure access.
+
+# Wikidata 
+Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
+Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. Wikidata also provides support to many other sites and services beyond just Wikimedia projects.
