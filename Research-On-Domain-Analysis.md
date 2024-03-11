@@ -281,6 +281,7 @@ WHERE
   ?country   wdt:P463     wd:Q458.
   #country   #member of   #European Union
 }```
+
 * Here, we simply ask for the countries that are part of the European Union.
 
 * Do you recognize the subject-predicate-object statement? We just select those countries, for which the condition holds: the country ( ?country ) is a member of (wdt:P463) the European Union (wd:Q458).
