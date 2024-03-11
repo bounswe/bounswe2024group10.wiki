@@ -227,3 +227,17 @@ Here are some examples of using REST API, using the <a href="https://jsonplaceho
 - The API provides methods to retrieve information about items, properties, queries, and more.
 - One can retrieve data in various formats such as JSON, XML, and others.
 - SPARQL (SPARQL Protocol and RDF Query Language) is commonly used to query Wikidata. SPARQL queries can be executed using the API.
+
+## MediaWiki Action API
+- The MediaWiki Action API provides a way to access and interact with MediaWiki-powered wikis programmatically.
+- Designed to allow developers to perform various actions, retrieve data, and manipulate content on MediaWiki wikis.
+
+### Documentation
+- Official documentation for the MediaWiki Action API is available on the [MediaWiki website](https://www.mediawiki.org/wiki/API:Main_page).
+
+### Endpoint
+- The API endpoint is typically `https://www.mediawiki.org/w/api.php`.
+
+### Actions
+- The API supports a range of actions, including fetching page content, editing pages, searching, and more.
+- Some actions may require authentication, and OAuth is commonly used for secure access.
