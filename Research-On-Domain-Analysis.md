@@ -244,4 +244,4 @@ Here are some examples of using REST API, using the <a href="https://jsonplaceho
 
 # Wikidata 
 Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
-Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. Wikidata also provides support to many other sites and services beyond just Wikimedia projects.
+Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. Loosely, it can be described [Wikidata](https://www.wikidata.org/) as Wikipedias database with over 46 million data items (April 2018).Wikidata also provides support to many other sites and services beyond just Wikimedia projects.
