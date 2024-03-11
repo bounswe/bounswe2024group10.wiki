@@ -274,7 +274,7 @@ If you want to dive deeper into the concept of SPARQL, I recommend this [Youtube
 
 ### How to Query from Wikidata? 
 * To get data from Wikidata you simply use triples (like to one above) to write a SPARQL query. Let’s have a look how such a SPARQL query might look like. Note, that we are using specific identifiers to define the right relationship and item:
-```SPARQL
+```sparql
 SELECT ?country
 WHERE 
 {
