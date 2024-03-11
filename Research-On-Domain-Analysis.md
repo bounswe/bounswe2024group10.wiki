@@ -280,7 +280,7 @@ WHERE
 {
   ?country   wdt:P463     wd:Q458.
   #country   #member of   #European Union
-}```
+} ```
 
 
 * Here, we simply ask for the countries that are part of the European Union.
