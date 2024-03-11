@@ -249,6 +249,7 @@ Wikidata acts as central storage for the structured data of its Wikimedia sister
 
 ### Available Data
 Like Wikipedia, there are all kinds of data stored in Wikidata. As such, when you are looking for a specific dataset or if you want to answer a curious question, it can be a good start looking for that data at Wikidata first.
+
 Example questions:
 * What is the capital city of every member of the European Union and how many inhabitants live there?
 * Which countries use 112 as an emergency number?
