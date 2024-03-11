@@ -253,3 +253,11 @@ Like Wikipedia, there are all kinds of data stored in Wikidata. As such, when yo
 Example questions:
 * What is the capital city of every member of the European Union and how many inhabitants live there?
 * Which countries use 112 as an emergency number?
+
+### Features
+* A free and open knowledge base that can be read and edited by both humans and machines.
+* It contains various data types (e.g. text, images, quantities, coordinates, geographic shapes, dates).
+* It uses SPARQL.
+
+### Idea and Concept of the SPARQL
+* SPARQL is a query language for RDF databases. In contrast to relational databases like SQL, items are not part of any tables. Instead, items are linked with each other like a graph or network:
