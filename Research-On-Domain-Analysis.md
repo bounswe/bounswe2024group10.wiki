@@ -271,3 +271,13 @@ To describe these relations, we can use a triple(A triple is a statement contain
 * Germany (subject) is a member of (predicate) the European Union (object).
 
 If you want to dive deeper into the concept of SPARQL, I recommend this [Youtube Video](https://www.youtube.com/watch?v=FvGndkpa4K0).
+
+### How to Query from Wikidata? 
+* To get data from Wikidata you simply use triples (like to one above) to write a SPARQL query. Let’s have a look how such a SPARQL query might look like. Note, that we are using specific identifiers to define the right relationship and item:
+```SPARQL
+SELECT ?country
+WHERE 
+{
+  ?country   wdt:P463     wd:Q458.
+  #country   #member of   #European Union
+}```
