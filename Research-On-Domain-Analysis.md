@@ -211,5 +211,19 @@ Here are some examples of using REST API, using the <a href="https://jsonplaceho
 
 [Get the comments belonging the post with id 1](https://jsonplaceholder.typicode.com/comments?postId=1)
 
+# Wikidata API
 
+## Wikibase Rest API
+- Wikidata is a free and collaborative knowledge base that can be edited by anyone, serving as a central repository for structured data.
+- The Wikidata API allows developers to access and interact with the data stored in Wikidata programmatically.
 
+### Documentation
+- The official documentation for the Wikidata API can be found on the [Wikimedia website](https://doc.wikimedia.org/Wikibase/master/js/rest-api/).
+
+### Endpoint
+- The Wikibase Rest API endpoint is `https://wikidata.org/w/rest.php/wikibase/v0`.
+
+### Data Retrieval
+- The API provides methods to retrieve information about items, properties, queries, and more.
+- One can retrieve data in various formats such as JSON, XML, and others.
+- SPARQL (SPARQL Protocol and RDF Query Language) is commonly used to query Wikidata. SPARQL queries can be executed using the API.
