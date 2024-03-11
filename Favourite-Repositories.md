@@ -15,10 +15,22 @@ Created by Japanese software developper Austin Zeng.
 * Algorithms are categorized based on topics so you can find what you are looking for easily.
 * Everything has its own README page where they explain how it works with examples and sometimes even with images ! Really cool if you also like to understand how certain algorithms or data structures work like me.
 
-# [fiAnaliz](https://github.com/fiAnaliz/fiAnaliz) (Melih Akpınar)
-fiAnaliz is an open-source crypto and stock market bot that I and a friend collaborated on. It has various functionalities, including setting price alerts, displaying the total value of assets across Borsa Istanbul, NASDAQ, and cryptocurrencies, as well as providing 24-hour price charts. One aspect I particularly enjoyed was learning how to communicate through APIs during the development process.
+# [fiAnaliz](https://github.com/fiAnaliz/fiAnaliz) (Mesut Melih Akpınar)
 
-The bot is structured with a server and three clients (Discord, Telegram, Whatsapp), which adds to its modularity This multi-client feature has been particularly impressive to me, showcasing the bot's adaptability across different communication platforms.
+### Image
+![System Diagram of fiAnaliz](https://raw.githubusercontent.com/fiAnaliz/fiAnaliz/main/images/system-diagram.png)
+### Description
+fiAnaliz is an open-source crypto and stock market bot developed by me and a friend of me. The bot offers various functionalities, including setting price alerts, displaying the total value of assets across Borsa Istanbul, NASDAQ, and cryptocurrencies, and providing 24-hour price charts. Notably, it facilitates communication through APIs, enhancing the learning experience for developers.
+
+### Languages/Technologies
+* Python: Used for server development
+* Node JS: Used for developing the following interfaces:
+** Discord API
+** Telegram API
+** Whatsapp API
+
+### Why did I choose this repo as my favorite?
+I chose fiAnaliz as my favorite repository due to its diverse features, including multi-client support for Discord, Telegram, and Whatsapp. The modularity of the bot, with a structured server and separate clients, demonstrates its adaptability across different communication platforms. The experience of working with APIs during development has been particularly educational and enriching.
 
 # [InvokeAI](https://github.com/invoke-ai/InvokeAI) (Gülşen Sabak)
 InvokeAI is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. 
