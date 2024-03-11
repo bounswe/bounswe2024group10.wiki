@@ -1,3 +1,39 @@
+# March 11, 2024
+### ⏰ Time: 22.00 - 23.30
+### 👥 Channel: Discord
+### ✏️ Note taker: Ali Bartu Konca
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ⬛ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+  * Conduct the requirement specification for the project.
+  * Assign teams for mockup and scenerio for the project.
+
+### 💬 Discussion:
+  * As a group we have written the requirements, the glossary and some questions that should be asked to the customer for clarification.
+  * We will ask for clarification about the mockup, then assign the teams.
+  * We have created a roadmap for our project.
+  * Reminded everyone to change their personal webpages and favorite repositories according to our templates until the deadline for submition.
+  * Reminded everyone the deadline for submitting our repository.
+  * We will meet before the deadline to check what we have done.
+
+### 🛠️ Action Items: 
+
+| Groups will be assigned tomorrow so no action items as of now. |
+| - |
+
+
+
+
 # March 7, 2024
 ### ⏰ Time: 22.00 - 22.30
 ### 👥 Channel: Discord
