@@ -262,3 +262,12 @@ Example questions:
 ### Idea and Concept of the SPARQL
 * SPARQL is a query language for RDF databases. In contrast to relational databases like SQL, items are not part of any tables. Instead, items are linked with each other like a graph or network:
 ![](https://i.ibb.co/Xb5nWtS/1-HH5qv-BUo-Lyxcx9-QCJdi-SA.png)
+
+To describe these relations, we can use a triple(A triple is a statement containing a subject predicate and object):
+
+* Germany (subject) has the capital (predicate) Berlin (object).
+* Berlin (subject) has the coordinates (predicate) 3.5million (object).
+* The European Union (subject) has the member (predicate) Germany (object).
+* Germany (subject) is a member of (predicate) the European Union (object).
+
+If you want to dive deeper into the concept of SPARQL, I recommend this [Youtube Video](https://www.youtube.com/watch?v=FvGndkpa4K0).
