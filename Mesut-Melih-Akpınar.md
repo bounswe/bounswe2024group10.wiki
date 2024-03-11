@@ -12,8 +12,6 @@
 * [Github](https://github.com/melihakpinar)
 
 ## Contributions
-### Week 1
-* Organized the very first team meeting.
-* Showed the team how to use Github and explained terms like branch and pull request.
-* Created the first wiki page and my personal page.
-* Practiced about markdown language.
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Research about Wikidata API | < 1h | <  1h | Research and documentation | [#26](../issues/26) |
