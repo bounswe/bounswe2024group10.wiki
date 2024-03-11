@@ -261,3 +261,4 @@ Example questions:
 
 ### Idea and Concept of the SPARQL
 * SPARQL is a query language for RDF databases. In contrast to relational databases like SQL, items are not part of any tables. Instead, items are linked with each other like a graph or network:
+![](https://i.ibb.co/Xb5nWtS/1-HH5qv-BUo-Lyxcx9-QCJdi-SA.png)
