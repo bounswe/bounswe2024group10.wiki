@@ -28,7 +28,7 @@
 
 ### 🛠️ Action Items: 
 
-| Groups will be assigned tomorrow so no action items as of now. |
+| Groups will be assigned tomorrow so no action items for now. |
 | - |
 
 
