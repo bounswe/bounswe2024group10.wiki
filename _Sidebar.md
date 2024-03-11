@@ -1,7 +1,7 @@
 ### 💻 Project
 * [Home](https://github.com/bounswe/bounswe2024group10/wiki)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
-* [Requirement Spec](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
+* [Requirements Spec](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 
 ### 🔍 Research
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
