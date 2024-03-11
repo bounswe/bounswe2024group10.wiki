@@ -1,3 +1,6 @@
+# Domain:
+Animal sightings.
+
 # Glossary:
 
 - Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
@@ -9,7 +12,6 @@
  1. Users shall be able to open an account. 
     * 1.1. Users shall be able to put up a profile picture.
     * 1.2. Users shall be able to write their personal information.
-
 
  2. Users shall be able to look for information about a particular animal.
     * 2.1. Users shall be able to search other profiles.
