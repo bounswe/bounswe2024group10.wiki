@@ -9,49 +9,55 @@ Animal sightings.
 - Guest users: Users who do not have an account.
 - Users* : Users which have opened an account.  
 
-# Requirements:
- ### Account
- 1. Users shall be able to open an account. 
-    * 1.1. Users shall be able to put up a profile picture.
-    * 1.2. Users shall be able to write their personal information.
- 2. Guest users shall be able to use the application, however some functions will be disabled which will be mentioned.
+# Functional Requirements:
+* ### 1. Account
+    * 1.1. Users shall be able to open an account. 
+        * 1.1.1. Users shall be able to put up a profile picture.
+        * 1.1.2. Users shall be able to write their personal information.
+    * 1.2. Guest users shall be able to use the application.
+        * 1.2.1. System shall disable some functions for the guests.
 
- ### Search
- 3. System shall implement semantic search. 
-    * 3.1. Users shall be able to look for information about a particular animal. 
-        * 3.1.1. System shall recommend similar types of animals if the initial animal is not found.
-        * 3.1.2. System shall show the posts featuring that animal.
-    * 3.2. Users shall be able to search locations.
-        * 3.2.1. System shall give information about the location i.e. which animal types live there.
-        * 3.2.2. System shall show the posts located in that location. 
-    * 3.3. System shall fetch the information from Wikidata.
- 4. System shall implement basic text search.
-    * 4.1. Users shall be able to search another user by their username.
- 5. System shall keep a history of the searches of users*.
-    * 5.1. Users* shall be able to delete their history at will.
+* ### 2. Search
+    * 2.1. System shall implement semantic search. 
+        * 2.1.1. Users shall be able to look for information about a particular animal. 
+            * 2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
+            * 2.1.1.1. System shall show the posts featuring that animal.
+        * 2.1.2. Users shall be able to search locations.
+            * 2.1.2.1. System shall give information about the location i.e. which animal types live there.
+            * 2.1.2.2. System shall show the posts located in that location. 
+        * 2.1.3. System shall fetch the information from Wikidata.
+     * 2.2. System shall implement basic text search.
+        * 2.2.1. Users shall be able to search another user by their username.
+     * 2.3. System shall keep a history of the searches of users*.
+        * 2.3.1. Users* shall be able to delete their history at will.
 
- ### Posts 
- 4. Users* shall be able to post pictures of animals.
-    * 4.1. Users* shall be able to put captions to posts.
-    * 4.4. Users* shall be able to add a location to the post.
-    * 4.8. Verified users shall be able to send alerts for a post.
-      * 4.8.1. Guest users shall not see the alerts. 
-      * 4.8.2. Users* shall be able to filter which animals they wish to see the alerts of.
-      * 4.8.3. Users* shall be able to filter which accounts they wish to see the alerts from. 
- 5. Users* shall be able to like posts.
-    * 5.1. Users shall be able to see which users have liked a post. 
- 6. Users* shall be able to comment on posts.
-    * 6.1. Users shall be able to see which users have commented on a post.
- 7. Users* shall be able to bookmark posts.
- 8. Users shall be able to find information about the animal in the post.
+* ### 3. Posts 
+    * 3.1. Users* shall be able to post pictures of animals.
+        * 3.1.1. Users* shall be able to put captions to posts.
+        * 3.1.2. Users* shall be able to add a location to the post.
+        * 3.1.3. Verified users shall be able to send alerts for a post.
+            * 3.1.3.1. Guest users shall not see the alerts. 
+            * 3.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
+            * 3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from. 
+    * 3.2. Users* shall be able to like posts.
+       * 3.2.2. Users shall be able to see which users have liked a post. 
+    * 3.3. Users* shall be able to comment on posts.
+       * 3.3.1. Users shall be able to see which users have commented on a post.
+    * 3.4. Users* shall be able to bookmark posts.
+       * 3.4.1. User shall not be able to see which users have bookmarked a post.
+    * 3.5. Users shall be able to find information about the animal in the post.
 
-### Feed
+* ### 4. Feed
+    * 4.1. System shall refresh the feed page to show the latest posts when it is first booted.
+    * 4.2. Users shall be able to refresh the feed page at will.
+    * 
 
 
 
+* ### 5. Groups
+    * 5.1. Users shall be able to form groups.
 
-### Groups
-5. Users shall be able to form and join groups.
+# Non-Functional Requirements:
 
 7. System shall store the information about the users in a proper, 
 efficient and secure manner.
@@ -60,7 +66,9 @@ efficient and secure manner.
 
 9. System should be regularly maintained.  
 
-10. System response time should be low. 
+* 10. System response time should be low.
+    * 10.1. The feed page's refresh time should be low.  
+    * 10.2. The search's fetching time should be low.  
 
 11. System should be scalable.
 
@@ -79,8 +87,6 @@ shared contents (different then 5.3, which does not include posts
 of people, but rather their personal information stored inside their profile), depending on their 
 connection and possible cases in 1.2
 
-3. Will there be cookies in the web version ? 
-
 4. Should there be a subscription system in which a user 
 can post pictures which only the subscribers can see ?
 
@@ -98,9 +104,9 @@ possible visibility options and what will they show to other profiles
 
 7. Will the users be able to send each other messages ?  
 
-8. Will there be Turkish language support ?
+* 8. Will there be Turkish language support ?
    * 8.1. In which languages can the users search the animals (Latin, English, Turkish...)  
-9. How specific should the dates be for the posts ?
+* 9. How specific should the dates be for the posts ?
    * 9.1. Can the date be different from the moment the post has been sent ?
-10. How specific should the location be for the posts ?
+* 10. How specific should the location be for the posts ?
    * 10.1. Can the location on the post be different from the location where the post has been sent.  
