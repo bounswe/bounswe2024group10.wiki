@@ -1,47 +1,62 @@
 # Domain:
-Rare animal sightings.
+Animal sightings.
 
 # Glossary:
 
-- Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
-- Verified Users: Users who have provided the necessary evidence for being
-- Emergency Case: When an animal needs emergency care.
-- Group: A network of users ... 
-- Guest users: Users who do not have an account.  
+- Rarity Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
+- Verified Users: Users who have provided the necessary evidence for being experts in fields that are related to animals.  
+- Group: A network of users who have a feed exclusive to them. 
+- Guest users: Users who do not have an account.
+- Users* : Users which have opened an account.  
 
 # Requirements:
  ### Account
  1. Users shall be able to open an account. 
     * 1.1. Users shall be able to put up a profile picture.
     * 1.2. Users shall be able to write their personal information.
- 2. 
- ### Searching
- 2. Users shall be able to look for information about a particular animal.
-    * 2.1. Users shall be able to search other profiles.
+ 2. Guest users shall be able to use the application, however some functions will be disabled which will be mentioned.
+
+ ### Search
+ 3. System shall implement semantic search. 
+    * 3.1. Users shall be able to look for information about a particular animal. 
+        * 3.1.1. System shall recommend similar types of animals if the initial animal is not found.
+        * 3.1.2. System shall show the posts featuring that animal.
+    * 3.2. Users shall be able to search locations.
+        * 3.2.1. System shall give information about the location i.e. which animal types live there.
+        * 3.2.2. System shall show the posts located in that location. 
+    * 3.3. System shall fetch the information from Wikidata.
+ 4. System shall implement basic text search.
+    * 4.1. Users shall be able to search another user by their username.
+ 5. System shall keep a history of the searches of users*.
+    * 5.1. Users* shall be able to delete their history at will.
+
  ### Posts 
- 3. Users shall be able to post pictures of animals.
-    * 3.1. Users shall be able to put captions to posts.
-    * 3.2. Users shall be able to comment to posts.
-    * 3.2. Users shall be able to like posts.
-    * 3.3. Users shall be able to label the rarity of the animal.
-    * 3.4. Users shall be able to add a location to the post.
-    * 3.5. Users shall be able to bookmark posts.
-    * 3.6. Users shall be able to find information about the animal in the post.
-    * 3.7. Users shall be able to mark the post as "Emergency Case".
-    * 3.8. Users shall be able to send alerts.
-      * 3.8.1. Users shall be able to filter which animals they wish to see the alerts of.
-      * 3.8.2. Users shall be able to filter which accounts they wish to see the alerts from. 
+ 4. Users* shall be able to post pictures of animals.
+    * 4.1. Users* shall be able to put captions to posts.
+    * 4.4. Users* shall be able to add a location to the post.
+    * 4.8. Verified users shall be able to send alerts for a post.
+      * 4.8.1. Guest users shall not see the alerts. 
+      * 4.8.2. Users* shall be able to filter which animals they wish to see the alerts of.
+      * 4.8.3. Users* shall be able to filter which accounts they wish to see the alerts from. 
+ 5. Users* shall be able to like posts.
+    * 5.1. Users shall be able to see which users have liked a post. 
+ 6. Users* shall be able to comment on posts.
+    * 6.1. Users shall be able to see which users have commented on a post.
+ 7. Users* shall be able to bookmark posts.
+ 8. Users shall be able to find information about the animal in the post.
 
-4. Users shall be able to see what other users have liked. 
+### Feed
 
+
+
+
+### Groups
 5. Users shall be able to form and join groups.
-
-6. System shall fetch the information about the animals from Wikidata.
 
 7. System shall store the information about the users in a proper, 
 efficient and secure manner.
 
-8. System shall abide by the rules dictated by KVKK.
+8. System shall abide by the rules dictated by GDPR.
 
 9. System should be regularly maintained.  
 
@@ -64,8 +79,6 @@ shared contents (different then 5.3, which does not include posts
 of people, but rather their personal information stored inside their profile), depending on their 
 connection and possible cases in 1.2
 
-2. Will there be ads ?
-
 3. Will there be cookies in the web version ? 
 
 4. Should there be a subscription system in which a user 
@@ -87,3 +100,7 @@ possible visibility options and what will they show to other profiles
 
 8. Will there be Turkish language support ?
    * 8.1. In which languages can the users search the animals (Latin, English, Turkish...)  
+9. How specific should the dates be for the posts ?
+   * 9.1. Can the date be different from the moment the post has been sent ?
+10. How specific should the location be for the posts ?
+   * 10.1. Can the location on the post be different from the location where the post has been sent.  
