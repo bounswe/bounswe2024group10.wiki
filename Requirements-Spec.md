@@ -1,21 +1,24 @@
 # Domain:
-Animal sightings.
+Rare animal sightings.
 
 # Glossary:
 
 - Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
-- Verified Users: To be decided.
+- Verified Users: Users who have provided the necessary evidence for being
 - Emergency Case: When an animal needs emergency care.
 - Group: A network of users ... 
+- Guest users: Users who do not have an account.  
 
-# Functional Requirements:
+# Requirements:
+ ### Account
  1. Users shall be able to open an account. 
     * 1.1. Users shall be able to put up a profile picture.
     * 1.2. Users shall be able to write their personal information.
-
+ 2. 
+ ### Searching
  2. Users shall be able to look for information about a particular animal.
     * 2.1. Users shall be able to search other profiles.
-  
+ ### Posts 
  3. Users shall be able to post pictures of animals.
     * 3.1. Users shall be able to put captions to posts.
     * 3.2. Users shall be able to comment to posts.
@@ -34,9 +37,6 @@ Animal sightings.
 5. Users shall be able to form and join groups.
 
 6. System shall fetch the information about the animals from Wikidata.
-
-
-# Non-Functional Requirements: 
 
 7. System shall store the information about the users in a proper, 
 efficient and secure manner.
@@ -83,8 +83,7 @@ can this visibility be changed by the user, if yes what would be the
 possible visibility options and what will they show to other profiles 
 (and of course, what they will not)?
 
-6. What will be the name of the system ? 
-
 7. Will the users be able to send each other messages ?  
 
-8. Will there be Turkish language support ?  
+8. Will there be Turkish language support ?
+   * 8.1. In which languages can the users search the animals (Latin, English, Turkish...)  
