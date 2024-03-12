@@ -19,6 +19,17 @@
 
 ### Contributions
 
+
+<details>
+  <summary>Week 5</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Added some elements to the requirements and categorized them. | 1 hour | 1 hour 30 mins | Project | N/A |
+
+
+</details>
+
 <details>
   <summary>Week 4</summary>
 
@@ -26,6 +37,9 @@
  | --- | --- | --- | --- | --- |
  | Made two templates for issues and configured them | 45 mins | 1 hour 15 mins | Wiki | [#29](https://github.com/bounswe/bounswe2024group10/issues/29) |
  | Updated my favorite repository based on the template. | 5 mins | 5 mins | Wiki | [#32](https://github.com/bounswe/bounswe2024group10/issues/32) |
+| Wrote the requirements spec with the help of my team | 1 hour | 1 hour 15 mins | Project | N/A |
+| Organized a meeting. | 1 hour | 1 hour 30 mins | Organization | N/A | 
+
 </details>
 
 <details>
