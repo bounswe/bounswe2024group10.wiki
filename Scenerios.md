@@ -55,9 +55,9 @@ the available information on the cat on the app.
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account.
-* 1.1.2.1. Authorized users shall be able to post pictures of animals.
-* 1.1.2.1.2. Authorized users shall be able to add a location to the post
-* 1.1.2.1.3. Authorized users shall be able to add a date to the post.
+* 1.1.2.1. Authenticated users shall be able to post pictures of animals.
+* 1.1.2.1.2. Authenticated users shall be able to add a location to the post
+* 1.1.2.1.3. Authenticated users shall be able to add a date to the post.
 * 1.1.2.1.5.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name. 
 * 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name.
 * 1.1.2.5. Users shall be able to find information about the animal in the post 
@@ -141,7 +141,7 @@ to post it and have those discussions he has read before.
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account. 
-* 1.1.2.1. Authorized users shall be able to post pictures of animals. 
+* 1.1.2.1. Authenticated users shall be able to post pictures of animals. 
 * 1.1.2.3. Authenticated users shall be able to comment on posts. 
 * 1.1.2.3.1. Users shall be able to see which users have commented on a post.
 * 1.2.2.1. System shall implement semantic search.
