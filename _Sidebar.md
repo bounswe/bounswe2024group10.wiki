@@ -5,6 +5,7 @@
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 
 ### 🔍 Research
+* [Wikidata & Wikidata API]()
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
