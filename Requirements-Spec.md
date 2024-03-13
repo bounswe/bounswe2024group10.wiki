@@ -3,13 +3,13 @@ Animal sightings.
 
 # Glossary:
 
-- Rarity Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
-- Verified Users: Users who have provided the necessary evidence for being experts in fields that are related to animals.
-- "Unknown" Nametag: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
-- Group: A network of users who have a feed exclusive to them.
-- Moderator: The users* who are responsible for inviting, accepting other users* to their groups. 
-- Guest users: Users who do not have an account.
-- Users* : Users which have opened an account.  
+- **Rarity Alert**: The special notification that is sent from verified users to other users when a rare animal is sighted.
+- **Verified Users**: Users who have provided the necessary evidence for being experts in fields that are related to animals.
+- **"Unknown" Nametag**: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
+- **Group**: A network of users* who have a feed exclusive to them.
+- **Moderator**: The users* who are responsible for inviting, accepting other users* to their groups. 
+- **Guest users**: Users who do not have an account.
+- **Users*** : Users which have opened an account.  
 
 # Functional Requirements:
 * ### 1. Account
@@ -59,31 +59,34 @@ Animal sightings.
     * 4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
         * 4.2.1. Users* shall be able to refuse the invite.
         * 4.2.2. Users* shall be able to send a request to the moderators to join the group.
-    * 4.3.  
+    * 4.3. Users* shall be able to send posts only the users* in that group can see.
+        * 4.3.1. Users* shall be able to see the these posts in their feed.
+        * 4.3.2. Users* can see the all of the posts in a group by searching the group and entering the group's page. 
+    * 4.4. Users* can send group-exclusive alerts.
 
 * ### 5. Feed
     * 5.1. System shall refresh the feed page to show the latest posts when it is first booted.
     * 5.2. Users shall be able to refresh the feed page at will.
-    * 
-
-
+    * 5.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones. 
 
 # Non-Functional Requirements:
 
-7. System shall store the information about the users in a proper, 
-efficient and secure manner.
+6. System shall store the information about the users in a proper, efficient and secure manner.
 
-8. System shall abide by the rules dictated by GDPR.
+7. System shall abide by the rules dictated by GDPR.
 
-9. System should be regularly maintained.  
+8. System should be regularly maintained.  
 
-* 10. System response time should be low.
-    * 10.1. The feed page's refresh time should be low.  
-    * 10.2. The search's fetching time should be low.  
+9. System response time should be low.
+    * 9.1. The feed page's refresh time should be low.  
+    * 9.2. The search's fetching time should be low.  
 
-11. System should be scalable.
+10. System should be scalable.
 
-12. System should have a user-friendly interface.
+11. System should have a user-friendly interface.
+
+12. System should allow users* to join multiple groups.
+    * 12.1. System shall allow many users* to join a group.
 
 # Topics Which Should Be Clarified:
 
@@ -93,31 +96,26 @@ in the abovementioned "connection" mechanism? (e.g. (Instagram) directly
 following an open account vs sending a follow request to a private account)
    * 1.2.  Can users "block" or "suspend" each other? If yes, how would the 
 connection rules change depending on blockedness/suspendedness factors?
-   * 1.3. How would the connected users see each other's 
-shared contents (different then 5.3, which does not include posts 
-of people, but rather their personal information stored inside their profile), depending on their 
-connection and possible cases in 1.2
+   * 1.3. How would the connected users see each other's shared contents, depending on their connection and possible cases in 1.2
 
-4. Should there be a subscription system in which a user 
-can post pictures which only the subscribers can see ?
+2. Should there be a subscription system in which a user can post pictures which only the subscribers can see ?
+   * 2.1. If yes should there be a way to pay inside the system, or with methods outside of the system's control ?
 
-5. What will be the contents of each person's personal profiles?
-   * 5.1.  Can these information be changed, if yes, would the number of possible 
-changes have an upper limit, if yes what would be that upper limit? 
-(e.g. changing the username at most once)
-   * 5.2. How will these personal information be stored? Should the administrators 
+3. What will be the contents of each person's personal profiles?
+   * 3.1.  Can these information be changed, if yes, would the number of possible changes have an upper limit, if yes what would be that upper limit? (e.g. changing the username at most once)
+   * 3.2. How will these personal information be stored? Should the administrators 
 be able to see private information of users 
 (like their passwords, (if exists) credit card numbers, etc.)
-   * 5.3.  Which of these information can be seen by other users of the system, 
+   * 3.3.  Which of these information can be seen by other users of the system, 
 can this visibility be changed by the user, if yes what would be the 
 possible visibility options and what will they show to other profiles 
 (and of course, what they will not)?
 
-7. Will the users be able to send each other messages ?  
+4. Will the users be able to send each other messages ?  
 
-* 8. Will there be Turkish language support ?
-   * 8.1. In which languages can the users search the animals (Latin, English, Turkish...)  
-* 9. How specific should the dates be for the posts ?
-   * 9.1. Can the date be different from the moment the post has been sent ?
-* 10. How specific should the location be for the posts ?
-   * 10.1. Can the location on the post be different from the location where the post has been sent.  
+5. Will there be Turkish language support ?
+   * 5.1. In which languages can the users search the animals (Latin, English, Turkish...)  
+6. How specific should the dates be for the posts ?
+   * 6.1. Can the date be different from the moment the post has been sent ?
+7. How specific should the location be for the posts ?
+   * 7.1. Can the location on the post be different from the location where the post has been sent ?
