@@ -3,7 +3,7 @@ Animal sightings.
 
 # Glossary:
 
-- **Rarity Alert**: The special notification that is sent from verified users to other users when a rare animal is sighted.
+- **Alert**: The special notification that is sent from verified users to other users when a rare animal is sighted.
 - **Verified Users**: Users who have provided the necessary evidence for being experts in fields that are related to animals.
 - **"Unknown" Nametag**: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
 - **Group**: A network of users* who have a feed exclusive to them.
@@ -78,51 +78,75 @@ Animal sightings.
         * 6.1.1. The feed page's refresh time should be low.  
         * 6.1.1. The search's fetching time should be low. 
     
-     * 6.2. System should allow users* to join multiple groups.
+    * 6.2. System should allow users* to join multiple groups.
         * 6.2.1. System shall allow many users* to join a group.
+    * 6.3. System should be scalable.
+    * 6.4. System should be regularly maintained.
 
 * ### 7. Security
      * 7.1. System shall abide by the rules dictated by GDPR.
-         * 7.1.1. Developers shall closely follow the news about the GDPR.
+         * 7.1.1. Developers shall closely follow the news about GDPR.
+     * 7.2. System shall store the information about the users in a proper, efficient and secure manner.
 
-8. System should be regularly maintained.  
+* ### 8. Usability
+     * 8.1. System should have a user-friendly interface.
 
-  
-
-10. System should be scalable.
-
-11. System should have a user-friendly interface.
-System shall store the information about the users in a proper, efficient and secure manner.
 
 
 # Topics Which Should Be Clarified:
 
-1. Is "connection of different users" possible, if yes how would this be implemented? Will these connections be mutual (e.g. "friendship" in Facebook) or one-sided (e.g. "following" in Instagram)
-   * 1.1.  Depending on the users' personal settings, can there be differences 
+* ### 1. User Interactions
+   * 1.1. Is "connection of different users" possible, if yes how would this be implemented? Will these connections be mutual (e.g. "friendship" in Facebook) or one-sided (e.g. "following" in Instagram)
+      * 1.1.1.  Depending on the users' personal settings, can there be differences 
 in the abovementioned "connection" mechanism? (e.g. (Instagram) directly 
 following an open account vs sending a follow request to a private account)
-   * 1.2.  Can users "block" or "suspend" each other? If yes, how would the 
+      * 1.1.2.  Can users "block" or "suspend" each other? If yes, how would the 
 connection rules change depending on blockedness/suspendedness factors?
-   * 1.3. How would the connected users see each other's shared contents, depending on their connection and possible cases in 1.2
+      * 1.1.3. How would the connected users see each other's shared contents, depending on their connection and possible cases in 1.2
+          * 1.1.3.1. Should there be a separate feed to see the connected users' posts ?
+   * 1.2. Should there be a report option for users ?
+   * 1.3. Will the users be able to send each other messages ? 
 
-2. Should there be a subscription system in which a user can post pictures which only the subscribers can see ?
-   * 2.1. If yes should there be a way to pay inside the system, or with methods outside of the system's control ?
+* ### 2. Subscription
+   * 2.1. Should there be a subscription system in which a user can post pictures which only the subscribers can see ?
+      * 2.1.1. If yes should there be a way to pay inside the system, or with methods outside of the system's control ?
 
-3. What will be the contents of each person's personal profiles?
-   * 3.1.  Can these information be changed, if yes, would the number of possible changes have an upper limit, if yes what would be that upper limit? (e.g. changing the username at most once)
-   * 3.2. How will these personal information be stored? Should the administrators 
+* ### 3. Profile contents
+   * 3.1. What will be the contents of each person's personal profiles?
+      * 3.1.1.  Can these information be changed, if yes, would the number of possible changes have an upper limit, if yes what would be that upper limit? (e.g. changing the username at most once)
+      * 3.1.2. How will these personal information be stored? Should the administrators 
 be able to see private information of users 
 (like their passwords, (if exists) credit card numbers, etc.)
-   * 3.3.  Which of these information can be seen by other users of the system, 
+      * 3.1.3.  Which of these information can be seen by other users of the system, 
 can this visibility be changed by the user, if yes what would be the 
 possible visibility options and what will they show to other profiles 
 (and of course, what they will not)?
 
-4. Will the users be able to send each other messages ?  
+* ### 4. Posts
+   * 4.1. How specific should the dates be for the posts ?
+      * 4.1.1. Can the date be different from the moment the post has been sent ?
+      * 4.1.2. Should it be mandatory to put dates on posts ?  
+   * 4.2. How specific should the location be for the posts ?
+      * 4.2.1. Can the location on the post be different from the location where the post has been sent ?
+      * 4.2.2. Should it be mandatory to put locations on posts ?
+   * 4.3. Can the number of bookmarks be seen ?
+   * 4.4. Should the users* be able to hide the number of likes and comments on their posts ? 
 
-5. Will there be Turkish language support ?
-   * 5.1. In which languages can the users search the animals (Latin, English, Turkish...)  
-6. How specific should the dates be for the posts ?
-   * 6.1. Can the date be different from the moment the post has been sent ?
-7. How specific should the location be for the posts ?
-   * 7.1. Can the location on the post be different from the location where the post has been sent ?
+* ### 5. Search
+   * 5.1. Which information should we give for an animal ?
+   * 5.2. Will there be Turkish language support ?
+      * 5.2.1. In which languages can the users search the animals (Latin, English, Turkish...) 
+
+* ### 6. Alerts
+   * 6.1. Should there be a limit for alerts even though those who can send alerts are verified users ?
+      * 6.1.1. If there should, should it be daily, weekly or monthly ?
+
+* ### 7. Verification
+   * 7.1. How can we make sure a user is an expert ?
+
+* ### 8. Accounts
+   * 8.1. Can there be white spaces in a username ?
+   * 8.2. Will there be certain password requirements ?
+
+* ### 9. Advertisements
+   * 9.1. Will the users be able to advertise ?
