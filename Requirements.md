@@ -28,13 +28,14 @@ Animal sightings.
     * 1.1.2.1. Authorized users shall be able to post pictures of animals.
         * 1.1.2.1.1. Authorized users shall be able to put captions to posts.
         * 1.1.2.1.2. Authorized users shall be able to add a location to the post.
-        * 1.1.2.1.3. Verified users shall be able to send alerts for a post.
-            * 1.1.2.1.3.1. Guest users shall not see the alerts. 
-            * 1.1.2.1.3.2. Authenticated users shall be able to filter which animals they wish to see the alerts of.
-            * 1.1.2.1.3.3. Authenticated users shall be able to filter which accounts they wish to see the alerts from.
-        * 1.1.2.1.4. Authenticated users shall be able to put the animal's name to the post.
-            * 1.1.2.1.4.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name.
-                * 1.1.2.1.4.1.1. Verified users shall be able to put the animal's correct name. 
+        * 1.1.2.1.3. Authorized users shall be able to add a date to the post.
+        * 1.1.2.1.4. Verified users shall be able to send alerts for a post.
+            * 1.1.2.1.4.1. Guest users shall not see the alerts. 
+            * 1.1.2.1.4.2. Authenticated users shall be able to filter which animals they wish to see the alerts of.
+            * 1.1.2.1.4.3. Authenticated users shall be able to filter which accounts they wish to see the alerts from.
+        * 1.1.2.1.5. Authenticated users shall be able to put the animal's name to the post.
+            * 1.1.2.1.5.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name.
+                * 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name. 
     * 1.1.2.2. Authenticated users shall be able to like posts.
        * 1.1.2.2.1. Users shall be able to see which users have liked a post. 
     * 1.1.2.3. Authenticated users shall be able to comment on posts.
@@ -44,15 +45,15 @@ Animal sightings.
     * 1.1.2.5. Users shall be able to find information about the animal in the post.
     * 1.1.2.6. Users shall be able to find information about the location in the post.
 
-* 1.1.4. Groups
-    * 1.1.4.1. Authenticated users shall be able to form groups.
-    * 1.1.4.2. Authenticated users shall be able to join a group if a moderator from that group sends them an invite.
-        * 1.1.4.2.1. Authenticated users shall be able to refuse the invite.
-        * 1.1.4.2.2. Authenticated users shall be able to send a request to the moderators to join the group.
-    * 1.1.4.3. Authenticated users shall be able to send posts only the users* in that group can see.
-        * 1.1.4.3.1. Authenticated users shall be able to see the these posts in their feed.
-        * 1.1.4.3.2. Authenticated users shall be able to see all of the posts in a group by searching the group and entering the group's page. 
-    * 1.1.4.4. Authenticated users can send group-exclusive alerts.
+* 1.1.3. Groups
+    * 1.1.3.1. Authenticated users shall be able to form groups.
+    * 1.1.3.2. Authenticated users shall be able to join a group if a moderator from that group sends them an invite.
+        * 1.1.3.2.1. Authenticated users shall be able to refuse the invite.
+        * 1.1.3.2.2. Authenticated users shall be able to send a request to the moderators to join the group.
+    * 1.1.3.3. Authenticated users shall be able to send posts only the users* in that group can see.
+        * 1.1.3.3.1. Authenticated users shall be able to see the these posts in their feed.
+        * 1.1.3.3.2. Authenticated users shall be able to see all of the posts in a group by searching the group and entering the group's page. 
+    * 1.1.3.4. Authenticated users can send group-exclusive alerts.
 * ### 1.2. System Requirements
  * 1.2.1. Feed
     * 1.2.1.1.1. System shall refresh the feed page to show the latest posts when it is first booted.
