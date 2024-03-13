@@ -26,6 +26,8 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  | Added some elements to the requirements and categorized them. | 1 hour | 1 hour 30 mins | Project | N/A |
+ | Written the scenerios for the project | 1 hour | 1 hour 30 mins | Project | [#33](https://github.com/bounswe/bounswe2024group10/issues/33) |
+ | Added some questions and categorized the elicitation questions list | 30 mins | 40 mins | Project | N/A |
 
 
 </details>
