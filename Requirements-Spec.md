@@ -13,11 +13,13 @@ Animal sightings.
 
 # Functional Requirements:
 * ### 1. Account
-    * 1.1. Users shall be able to open an account. 
-        * 1.1.1. Users shall be able to put up a profile picture.
-        * 1.1.2. Users shall be able to write their personal information.
+    * 1.1. Users shall be able to open an account.
+        * 1.1.1. Users shall enter their e-mail, username, and password to open an account.  
+        * 1.1.2. Users shall be able to put up a profile picture.
+        * 1.1.3. Users shall be able to write their personal information.
     * 1.2. Guest users shall be able to use the application.
         * 1.2.1. System shall disable some functions for the guests.
+    * 1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out. 
 
 * ### 2. Search
     * 2.1. System shall implement semantic search. 
@@ -31,7 +33,7 @@ Animal sightings.
      * 2.2. System shall implement basic text search.
         * 2.2.1. Users shall be able to search another user by their username.
         * 2.2.2. Users shall be able to find groups by their name.
-        * 2.2.3. User shall be able to find "Unknown" name tagged posts.
+        * 2.2.3. Users shall be able to find "Unknown" name tagged posts.
      * 2.3. System shall keep a history of the searches of users*.
         * 2.3.1. Users* shall be able to delete their history at will.
 
@@ -71,22 +73,27 @@ Animal sightings.
 
 # Non-Functional Requirements:
 
-6. System shall store the information about the users in a proper, efficient and secure manner.
+* ### 6. Performance
+    * 6.1. System response time should be low.
+        * 6.1.1. The feed page's refresh time should be low.  
+        * 6.1.1. The search's fetching time should be low. 
+    
+     * 6.2. System should allow users* to join multiple groups.
+        * 6.2.1. System shall allow many users* to join a group.
 
-7. System shall abide by the rules dictated by GDPR.
+* ### 7. Security
+     * 7.1. System shall abide by the rules dictated by GDPR.
+         * 7.1.1. Developers shall closely follow the news about the GDPR.
 
 8. System should be regularly maintained.  
 
-9. System response time should be low.
-    * 9.1. The feed page's refresh time should be low.  
-    * 9.2. The search's fetching time should be low.  
+  
 
 10. System should be scalable.
 
 11. System should have a user-friendly interface.
+System shall store the information about the users in a proper, efficient and secure manner.
 
-12. System should allow users* to join multiple groups.
-    * 12.1. System shall allow many users* to join a group.
 
 # Topics Which Should Be Clarified:
 
