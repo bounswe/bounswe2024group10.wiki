@@ -105,3 +105,4 @@ Animal sightings.
 
 * ### 2.3. Usability
      * 2.3.1. System should have a user-friendly interface.
+Prepared by: Ali Bartu Konca, 2021400177
