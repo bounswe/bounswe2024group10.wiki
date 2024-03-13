@@ -94,34 +94,36 @@ Animal sightings.
 * ### 2.1. Performance
 
     * 2.1.1. System Response Time
-        * 2.1.1.1. The feed page's refresh time shall be low, aiming for a maximum of 2 seconds to ensure a seamless browsing experience for users, enhancing engagement and satisfaction.
+        * 2.1.1.1. The feed page's refresh time shall be kept low, aiming for a maximum of 2 seconds to ensure a seamless browsing experience for users, enhancing engagement and satisfaction.
         * 2.1.1.2. The search's fetching time shall be minimized to provide quick and responsive search results within 1 second, enabling users to efficiently find relevant content and information.
     
     * 2.1.2. Scalability
-        * 2.1.2.1. A memory-efficient DB design shall be implemented in order to reduce the load.
+        * 2.1.2.1. A memory-efficient DB design shall be implemented to reduce the load on the system, ensuring smooth operation even during peak usage periods.
         * 2.1.2.2. The system should seamlessly accommodate a large number of users joining multiple groups, ensuring optimal performance even with high user concurrency.
 
     * 2.1.3. System Maintenance
-        * 2.1.3.1. The system should undergo regular maintenance to uphold performance standards.
-        * 2.1.3.2. Cloud architecture should be done carefully.
-            * 2.1.3.2.1. A load balancer should be able to balance the server load across multiple machines.
-            * 2.1.3.2.2. At least two instances should be set up in order to prevent down-time.
+        * 2.1.3.1. The system shall undergo regular maintenance to uphold performance standards, including software updates, database optimizations, and server monitoring.
+        * 2.1.3.2. Cloud architecture should be carefully designed to ensure reliability and scalability.
+            * 2.1.3.2.1. A load balancer shall be implemented to distribute the server load evenly across multiple machines, preventing overloads and downtime.
+            * 2.1.3.2.2. At least two instances shall be set up to provide redundancy and fault tolerance, minimizing the risk of service interruptions.
 
 * ### 2.2. Security
 
      * 2.2.1. GDPR Compliance
-         * 2.2.1.1. System should always be up-to-date to the latest developments and updates in GDPR regulations.
+         * 2.2.1.1. The system should always stay up-to-date with the latest developments and updates in GDPR regulations, ensuring ongoing compliance with data protection laws.
+         * 2.2.1.2. Regular audits should be conducted to verify GDPR compliance and address any identified gaps or issues.
 
      * 2.2.2. Data Security
-         * 2.2.2.1. User information shall be stored securely in the database, utilizing industry-standard encryption protocols for both data in transit and data at rest.
-         * 2.2.2.2. Access controls shall be implemented to restrict unauthorized access, safeguarding user privacy and confidentiality.
+         * 2.2.2.1. User information shall be stored securely in the database, utilizing industry-standard encryption protocols for both data in transit and data at rest to prevent unauthorized access or data breaches.
+         * 2.2.2.2. Access controls shall be implemented to restrict unauthorized access to sensitive user data, protecting user privacy and confidentiality.
 
 * ### 2.3. Usability
 
      * 2.3.1. System shall feature a user-friendly UI prioritizing consistency.
+         * 2.3.1.1. The user interface shall adhere to established design principles, providing a consistent and intuitive experience for users across all interactions and screens.
      * 2.3.2. System shall be simple since there are many different types of people in the target audience.
-         * 2.3.2.1. Navigation shall be intuitive.
-         * 2.3.2.2. Usability testing shall be conducted for new features.
+         * 2.3.2.1. Navigation shall be intuitive, allowing users to easily find and access the features they need without confusion.
+         * 2.3.2.2. Usability testing shall be conducted for new features to ensure they meet user needs and expectations, with feedback incorporated to improve usability and user satisfaction.
 
 Prepared by:
 * Ali Bartu Konca, 2021400177
