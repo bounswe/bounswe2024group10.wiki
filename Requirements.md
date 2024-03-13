@@ -121,6 +121,7 @@ Animal sightings.
 
      * 2.3.1. System shall feature a user-friendly UI prioritizing consistency.
          * 2.3.1.1. The user interface shall adhere to established design principles, providing a consistent and intuitive experience for users across all interactions and screens.
+
      * 2.3.2. System shall be simple since there are many different types of people in the target audience.
          * 2.3.2.1. Navigation shall be intuitive, allowing users to easily find and access the features they need without confusion.
          * 2.3.2.2. Usability testing shall be conducted for new features to ensure they meet user needs and expectations, with feedback incorporated to improve usability and user satisfaction.
