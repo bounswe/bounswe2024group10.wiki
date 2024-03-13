@@ -25,9 +25,9 @@ Animal sightings.
     * 1.1.1.4. System shall offer the choice to keep to user logged in 
 
 * 1.1.2. Posts 
-    * 1.1.2.1. Users* shall be able to post pictures of animals.
-        * 1.1.2.1.1. Users* shall be able to put captions to posts.
-        * 1.1.2.1.2. Users* shall be able to add a location to the post.
+    * 1.1.2.1. Authorized users shall be able to post pictures of animals.
+        * 1.1.2.1.1. Authorized users shall be able to put captions to posts.
+        * 1.1.2.1.2. Authorized users shall be able to add a location to the post.
         * 1.1.2.1.3. Verified users shall be able to send alerts for a post.
             * 1.1.2.1.3.1. Guest users shall not see the alerts. 
             * 1.1.2.1.3.2. Authenticated users shall be able to filter which animals they wish to see the alerts of.
@@ -42,6 +42,7 @@ Animal sightings.
     * 1.1.2.4. Authenticated users shall be able to bookmark posts.
        * 1.1.2.4.1. User shall not be able to see which users have bookmarked a post.
     * 1.1.2.5. Users shall be able to find information about the animal in the post.
+    * 1.1.2.6. Users shall be able to find information about the location in the post.
 
 * 1.1.4. Groups
     * 1.1.4.1. Authenticated users shall be able to form groups.
