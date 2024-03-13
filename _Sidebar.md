@@ -2,7 +2,7 @@
 * [Home](https://github.com/bounswe/bounswe2024group10/wiki)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 * [Requirements Spec](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
-* [Elicitation Questions]()
+* [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 
 ### 🔍 Research
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
