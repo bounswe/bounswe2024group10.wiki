@@ -12,64 +12,65 @@ Animal sightings.
 - **Users*** : Users which have opened an account.  
 
 # 1. Functional Requirements:
-* ### 1.1. Account
-    * 1.1.1. Users shall be able to open an account.
-        * 1.1.1.1. Users shall enter their e-mail, username, and password to open an account.  
-        * 1.1.1.2. Users shall be able to put up a profile picture.
-        * 1.1.1.3. Users shall be able to write their personal information.
-    * 1.1.2. Guest users shall be able to use the application.
-        * 1.1.2.1. System shall disable some functions for the guests.
-    * 1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out. 
+* ### 1.1. User Requirements
 
-* ### 1.2. Search
-    * 1.2.1. System shall implement semantic search. 
-        * 1.2.1.1. Users shall be able to look for information about a particular animal. 
-            * 1.2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
-            * 1.2.1.1.1. System shall show the posts featuring that animal.
-        * 1.2.1.2. Users shall be able to search locations.
-            * 1.2.1.2.1. System shall give information about the location i.e. which animal types live there.
-            * 1.2.1.2.2. System shall show the posts located in that location. 
-        * 1.2.1.3. System shall fetch the information from Wikidata.
-     * 1.2.2. System shall implement basic text search.
-        * 1.2.2.1. Users shall be able to search another user by their username.
-        * 1.2.2.2. Users shall be able to find groups by their name.
-        * 1.2.2.3. Users shall be able to find "Unknown" name tagged posts.
-     * 1.2.3. System shall keep a history of the searches of users*.
-        * 1.2.3.1. Users* shall be able to delete their history at will.
+ * 1.1.1. Account
+    * 1.1.1.1. Users shall be able to open an account.
+        * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account.  
+        * 1.1.1.1.2. Users shall be able to put up a profile picture.
+        * 1.1.1.1.3. Users shall be able to write their personal information.
+    * 1.1.1.2. Guest users shall be able to use the application.
+        * 1.1.1.2.1. System shall disable some functions for the guests.
+    * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out. 
 
-* ### 1.3. Posts 
-    * 1.3.1. Users* shall be able to post pictures of animals.
-        * 1.3.1.1. Users* shall be able to put captions to posts.
-        * 1.3.1.2. Users* shall be able to add a location to the post.
-        * 1.3.1.3. Verified users shall be able to send alerts for a post.
-            * 1.3.1.3.1. Guest users shall not see the alerts. 
-            * 1.3.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
-            * 1.3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from.
-        * 1.3.1.4. Users* shall be able to put the animal's name to the post.
-            * 1.3.1.4.1. Users* shall be able to put the "Unknown" nametag if they do not know the animal's name.
-                * 1.3.1.4.1.1. Verified users shall be able to put the animal's correct name. 
-    * 1.3.2. Users* shall be able to like posts.
-       * 1.3.2.2. Users shall be able to see which users have liked a post. 
-    * 1.3.3. Users* shall be able to comment on posts.
-       * 1.3.3.1. Users shall be able to see which users have commented on a post.
-    * 1.3.4. Users* shall be able to bookmark posts.
-       * 1.3.4.1. User shall not be able to see which users have bookmarked a post.
-    * 1.3.5. Users shall be able to find information about the animal in the post.
+* 1.1.2. Posts 
+    * 1.1.2.1. Users* shall be able to post pictures of animals.
+        * 1.1.2.1.1. Users* shall be able to put captions to posts.
+        * 1.1.2.1.2. Users* shall be able to add a location to the post.
+        * 1.1.2.1.3. Verified users shall be able to send alerts for a post.
+            * 1.1.2.1.3.1. Guest users shall not see the alerts. 
+            * 1.1.2.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
+            * 1.1.2.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from.
+        * 1.1.2.1.4. Users* shall be able to put the animal's name to the post.
+            * 1.1.2.1.4.1. Users* shall be able to put the "Unknown" nametag if they do not know the animal's name.
+                * 1.1.2.1.4.1.1. Verified users shall be able to put the animal's correct name. 
+    * 1.1.2.2. Users* shall be able to like posts.
+       * 1.1.2.2.1. Users shall be able to see which users have liked a post. 
+    * 1.1.2.3. Users* shall be able to comment on posts.
+       * 1.1.2.3.1. Users shall be able to see which users have commented on a post.
+    * 1.1.2.4. Users* shall be able to bookmark posts.
+       * 1.1.2.4.1. User shall not be able to see which users have bookmarked a post.
+    * 1.1.2.5. Users shall be able to find information about the animal in the post.
 
-* ### 1.4. Groups
-    * 1.4.1. Users* shall be able to form groups.
-    * 1.4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
-        * 1.4.2.1. Users* shall be able to refuse the invite.
-        * 1.4.2.2. Users* shall be able to send a request to the moderators to join the group.
-    * 1.4.3. Users* shall be able to send posts only the users* in that group can see.
-        * 1.4.3.1. Users* shall be able to see the these posts in their feed.
-        * 1.4.3.2. Users* can see the all of the posts in a group by searching the group and entering the group's page. 
-    * 1.4.4. Users* can send group-exclusive alerts.
-
-* ### 1.5. Feed
-    * 1.5.1. System shall refresh the feed page to show the latest posts when it is first booted.
-    * 1.5.2. Users shall be able to refresh the feed page at will.
-    * 1.5.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones. 
+* 1.1.4. Groups
+    * 1.1.4.1. Users* shall be able to form groups.
+    * 1.1.4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
+        * 1.1.4.2.1. Users* shall be able to refuse the invite.
+        * 1.1.4.2.2. Users* shall be able to send a request to the moderators to join the group.
+    * 1.1.4.3. Users* shall be able to send posts only the users* in that group can see.
+        * 1.1.4.3.1. Users* shall be able to see the these posts in their feed.
+        * 1.1.4.3.2. Users* can see the all of the posts in a group by searching the group and entering the group's page. 
+    * 1.1.4.4. Users* can send group-exclusive alerts.
+* ### 1.2. System Requirements
+ * 1.2.1. Feed
+    * 1.2.1.1.1. System shall refresh the feed page to show the latest posts when it is first booted.
+    * 1.2.1.1.2. Users shall be able to refresh the feed page at will.
+    * 1.2.1.1.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones.
+ * 1.2.2. Search
+    * 1.2.2.1. System shall implement semantic search. 
+        * 1.2.2.1.1. Users shall be able to look for information about a particular animal. 
+            * 1.2.2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
+            * 1.2.2.1.1.2. System shall show the posts featuring that animal.
+        * 1.2.2.1.2. Users shall be able to search locations.
+            * 1.2.2.1.2.1. System shall give information about the location i.e. which animal types live there.
+            * 1.2.2.1.2.2. System shall show the posts located in that location. 
+        * 1.2.2.1.3. System shall fetch the information from Wikidata.
+     * 1.2.2.2. System shall implement basic text search.
+        * 1.2.2.2.1. Users shall be able to search another user by their username.
+        * 1.2.2.2.2. Users shall be able to find groups by their name.
+        * 1.2.2.2.3. Users shall be able to find "Unknown" name tagged posts.
+     * 1.2.2.3. System shall keep a history of the searches of users*.
+        * 1.2.2.3.1. Users* shall be able to delete their history at will. 
 
 # 2. Non-Functional Requirements:
 
