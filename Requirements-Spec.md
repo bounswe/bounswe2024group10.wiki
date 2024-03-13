@@ -4,8 +4,10 @@ Animal sightings.
 # Glossary:
 
 - Rarity Alert: The special notification that is sent from verified users to other users when a rare animal is sighted.
-- Verified Users: Users who have provided the necessary evidence for being experts in fields that are related to animals.  
-- Group: A network of users who have a feed exclusive to them. 
+- Verified Users: Users who have provided the necessary evidence for being experts in fields that are related to animals.
+- "Unknown" Nametag: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
+- Group: A network of users who have a feed exclusive to them.
+- Moderator: The users* who are responsible for inviting, accepting other users* to their groups. 
 - Guest users: Users who do not have an account.
 - Users* : Users which have opened an account.  
 
@@ -28,6 +30,8 @@ Animal sightings.
         * 2.1.3. System shall fetch the information from Wikidata.
      * 2.2. System shall implement basic text search.
         * 2.2.1. Users shall be able to search another user by their username.
+        * 2.2.2. Users shall be able to find groups by their name.
+        * 2.2.3. User shall be able to find "Unknown" name tagged posts.
      * 2.3. System shall keep a history of the searches of users*.
         * 2.3.1. Users* shall be able to delete their history at will.
 
@@ -38,7 +42,10 @@ Animal sightings.
         * 3.1.3. Verified users shall be able to send alerts for a post.
             * 3.1.3.1. Guest users shall not see the alerts. 
             * 3.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
-            * 3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from. 
+            * 3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from.
+        * 3.1.4. Users* shall be able to put the animal's name to the post.
+            * 3.1.4.1. Users* shall be able to put the "Unknown" nametag if they do not know the animal's name.
+                * 3.1.4.1.1. Verified users shall be able to put the animal's correct name. 
     * 3.2. Users* shall be able to like posts.
        * 3.2.2. Users shall be able to see which users have liked a post. 
     * 3.3. Users* shall be able to comment on posts.
@@ -47,15 +54,19 @@ Animal sightings.
        * 3.4.1. User shall not be able to see which users have bookmarked a post.
     * 3.5. Users shall be able to find information about the animal in the post.
 
-* ### 4. Feed
-    * 4.1. System shall refresh the feed page to show the latest posts when it is first booted.
-    * 4.2. Users shall be able to refresh the feed page at will.
+* ### 4. Groups
+    * 4.1. Users* shall be able to form groups.
+    * 4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
+        * 4.2.1. Users* shall be able to refuse the invite.
+        * 4.2.2. Users* shall be able to send a request to the moderators to join the group.
+    * 4.3.  
+
+* ### 5. Feed
+    * 5.1. System shall refresh the feed page to show the latest posts when it is first booted.
+    * 5.2. Users shall be able to refresh the feed page at will.
     * 
 
 
-
-* ### 5. Groups
-    * 5.1. Users shall be able to form groups.
 
 # Non-Functional Requirements:
 
