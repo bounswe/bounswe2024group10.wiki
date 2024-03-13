@@ -11,87 +11,85 @@ Animal sightings.
 - **Guest users**: Users who do not have an account.
 - **Users*** : Users which have opened an account.  
 
-# Functional Requirements:
-* ### 1. Account
-    * 1.1. Users shall be able to open an account.
-        * 1.1.1. Users shall enter their e-mail, username, and password to open an account.  
-        * 1.1.2. Users shall be able to put up a profile picture.
-        * 1.1.3. Users shall be able to write their personal information.
-    * 1.2. Guest users shall be able to use the application.
-        * 1.2.1. System shall disable some functions for the guests.
-    * 1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out. 
+# 1. Functional Requirements:
+* ### 1.1. Account
+    * 1.1.1. Users shall be able to open an account.
+        * 1.1.1.1. Users shall enter their e-mail, username, and password to open an account.  
+        * 1.1.1.2. Users shall be able to put up a profile picture.
+        * 1.1.1.3. Users shall be able to write their personal information.
+    * 1.1.2. Guest users shall be able to use the application.
+        * 1.1.2.1. System shall disable some functions for the guests.
+    * 1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out. 
 
-* ### 2. Search
-    * 2.1. System shall implement semantic search. 
-        * 2.1.1. Users shall be able to look for information about a particular animal. 
-            * 2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
-            * 2.1.1.1. System shall show the posts featuring that animal.
-        * 2.1.2. Users shall be able to search locations.
-            * 2.1.2.1. System shall give information about the location i.e. which animal types live there.
-            * 2.1.2.2. System shall show the posts located in that location. 
-        * 2.1.3. System shall fetch the information from Wikidata.
-     * 2.2. System shall implement basic text search.
-        * 2.2.1. Users shall be able to search another user by their username.
-        * 2.2.2. Users shall be able to find groups by their name.
-        * 2.2.3. Users shall be able to find "Unknown" name tagged posts.
-     * 2.3. System shall keep a history of the searches of users*.
-        * 2.3.1. Users* shall be able to delete their history at will.
+* ### 1.2. Search
+    * 1.2.1. System shall implement semantic search. 
+        * 1.2.1.1. Users shall be able to look for information about a particular animal. 
+            * 1.2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
+            * 1.2.1.1.1. System shall show the posts featuring that animal.
+        * 1.2.1.2. Users shall be able to search locations.
+            * 1.2.1.2.1. System shall give information about the location i.e. which animal types live there.
+            * 1.2.1.2.2. System shall show the posts located in that location. 
+        * 1.2.1.3. System shall fetch the information from Wikidata.
+     * 1.2.2. System shall implement basic text search.
+        * 1.2.2.1. Users shall be able to search another user by their username.
+        * 1.2.2.2. Users shall be able to find groups by their name.
+        * 1.2.2.3. Users shall be able to find "Unknown" name tagged posts.
+     * 1.2.3. System shall keep a history of the searches of users*.
+        * 1.2.3.1. Users* shall be able to delete their history at will.
 
-* ### 3. Posts 
-    * 3.1. Users* shall be able to post pictures of animals.
-        * 3.1.1. Users* shall be able to put captions to posts.
-        * 3.1.2. Users* shall be able to add a location to the post.
-        * 3.1.3. Verified users shall be able to send alerts for a post.
-            * 3.1.3.1. Guest users shall not see the alerts. 
-            * 3.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
-            * 3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from.
-        * 3.1.4. Users* shall be able to put the animal's name to the post.
-            * 3.1.4.1. Users* shall be able to put the "Unknown" nametag if they do not know the animal's name.
-                * 3.1.4.1.1. Verified users shall be able to put the animal's correct name. 
-    * 3.2. Users* shall be able to like posts.
-       * 3.2.2. Users shall be able to see which users have liked a post. 
-    * 3.3. Users* shall be able to comment on posts.
-       * 3.3.1. Users shall be able to see which users have commented on a post.
-    * 3.4. Users* shall be able to bookmark posts.
-       * 3.4.1. User shall not be able to see which users have bookmarked a post.
-    * 3.5. Users shall be able to find information about the animal in the post.
+* ### 1.3. Posts 
+    * 1.3.1. Users* shall be able to post pictures of animals.
+        * 1.3.1.1. Users* shall be able to put captions to posts.
+        * 1.3.1.2. Users* shall be able to add a location to the post.
+        * 1.3.1.3. Verified users shall be able to send alerts for a post.
+            * 1.3.1.3.1. Guest users shall not see the alerts. 
+            * 1.3.1.3.2. Users* shall be able to filter which animals they wish to see the alerts of.
+            * 1.3.1.3.3. Users* shall be able to filter which accounts they wish to see the alerts from.
+        * 1.3.1.4. Users* shall be able to put the animal's name to the post.
+            * 1.3.1.4.1. Users* shall be able to put the "Unknown" nametag if they do not know the animal's name.
+                * 1.3.1.4.1.1. Verified users shall be able to put the animal's correct name. 
+    * 1.3.2. Users* shall be able to like posts.
+       * 1.3.2.2. Users shall be able to see which users have liked a post. 
+    * 1.3.3. Users* shall be able to comment on posts.
+       * 1.3.3.1. Users shall be able to see which users have commented on a post.
+    * 1.3.4. Users* shall be able to bookmark posts.
+       * 1.3.4.1. User shall not be able to see which users have bookmarked a post.
+    * 1.3.5. Users shall be able to find information about the animal in the post.
 
-* ### 4. Groups
-    * 4.1. Users* shall be able to form groups.
-    * 4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
-        * 4.2.1. Users* shall be able to refuse the invite.
-        * 4.2.2. Users* shall be able to send a request to the moderators to join the group.
-    * 4.3. Users* shall be able to send posts only the users* in that group can see.
-        * 4.3.1. Users* shall be able to see the these posts in their feed.
-        * 4.3.2. Users* can see the all of the posts in a group by searching the group and entering the group's page. 
-    * 4.4. Users* can send group-exclusive alerts.
+* ### 1.4. Groups
+    * 1.4.1. Users* shall be able to form groups.
+    * 1.4.2. Users* shall be able to join a group if a moderator from that group sends them an invite.
+        * 1.4.2.1. Users* shall be able to refuse the invite.
+        * 1.4.2.2. Users* shall be able to send a request to the moderators to join the group.
+    * 1.4.3. Users* shall be able to send posts only the users* in that group can see.
+        * 1.4.3.1. Users* shall be able to see the these posts in their feed.
+        * 1.4.3.2. Users* can see the all of the posts in a group by searching the group and entering the group's page. 
+    * 1.4.4. Users* can send group-exclusive alerts.
 
-* ### 5. Feed
-    * 5.1. System shall refresh the feed page to show the latest posts when it is first booted.
-    * 5.2. Users shall be able to refresh the feed page at will.
-    * 5.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones. 
+* ### 1.5. Feed
+    * 1.5.1. System shall refresh the feed page to show the latest posts when it is first booted.
+    * 1.5.2. Users shall be able to refresh the feed page at will.
+    * 1.5.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones. 
 
-# Non-Functional Requirements:
+# 2. Non-Functional Requirements:
 
-* ### 6. Performance
-    * 6.1. System response time should be low.
-        * 6.1.1. The feed page's refresh time should be low.  
-        * 6.1.1. The search's fetching time should be low. 
+* ### 2.1. Performance
+    * 2.1.1. System response time should be low.
+        * 2.1.1.1. The feed page's refresh time should be low.  
+        * 2.1.1.2. The search's fetching time should be low. 
     
-    * 6.2. System should allow users* to join multiple groups.
-        * 6.2.1. System shall allow many users* to join a group.
-    * 6.3. System should be scalable.
-    * 6.4. System should be regularly maintained.
+    * 2.1.2. System should allow users* to join multiple groups.
+        * 2.1.2.1. System shall allow many users* to join a group.
+    * 2.1.3. System should be scalable.
+    * 2.1.4. System should be regularly maintained.
 
-* ### 7. Security
-     * 7.1. System shall abide by the rules dictated by GDPR.
-         * 7.1.1. Developers shall closely follow the news about GDPR.
-     * 7.2. System shall store the information about the users in a proper, efficient and secure manner.
+* ### 2.2. Security
+     * 2.2.1. System shall abide by the rules dictated by GDPR.
+         * 2.2.1.1. Developers shall closely follow the news about GDPR.
+     * 2.2.2. System shall store the information about the users in a proper, efficient and secure manner.
 
-* ### 8. Usability
-     * 8.1. System should have a user-friendly interface.
-
-
+* ### 2.3. Usability
+     * 2.3.1. System should have a user-friendly interface.
 
 # Topics Which Should Be Clarified:
 
