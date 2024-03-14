@@ -26,6 +26,7 @@
    | --- | --- | --- | --- | --- |
    | Fitting my favorite repository into template| 20 minutes | 15 minutes | Documentation | None |
    | Fitting my personal page into template | ~ 20 minutes | 20 minutes | Documentation | None |
+   | Adding more şnformation about web application development | ~ 30 minutes | 35 minutes | Research| None |
 </details>
 
 <details>
