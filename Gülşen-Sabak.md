@@ -58,3 +58,13 @@
    | Team Meeting (online) | 50 minutes | 1h 30 minutes | Attended the meeting | None |
    | Creating the requirements spec with my team | ~ 30 minutes | 1h 15 minutes | Project | None |
 </details>
+
+
+<details>
+  <summary>Week 5</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Fitting my favorite repository into template| 20 minutes | 15 minutes | Documentation | None |
+   | Fitting my personal page into template | ~ 20 minutes | 20 minutes | Documentation | None |
+</details>
