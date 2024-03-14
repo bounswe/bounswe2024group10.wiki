@@ -41,7 +41,6 @@
 <details>
 
 <details>
-
   <summary>Week 3</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
@@ -52,7 +51,6 @@
 
 
 <details>
-
   <summary>Week 2</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
@@ -66,7 +64,6 @@
 </details>
 
 <details>
-
   <summary>Week 1</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
