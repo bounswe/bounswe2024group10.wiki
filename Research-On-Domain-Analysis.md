@@ -1,5 +1,35 @@
 # Web Application Development
+### Abstract
 * Web application development is defined as creating software and web-based applications that run on a web server and can be accessed over the internet using web browsers. This process involves designing, developing, testing, and deploying web-based systems that allow users to interact with data and perform tasks online.
+
+### Details
+* A web application is an interactive program that runs on a web server and is accessed through a web browser. A web app is built so that the user interface provides data back to the development team that designed it. This data offers insights into customer interests, usage, and preferences that can prove invaluable to product and marketing strategies. The data can also inform optimization and other client-centered aspects of the mobile app or desktop applications.
+
+* A big difference between web applications and webpages is that user experience dictates web application design. Traditional web design is based on server-side programmers making decisions about what might enhance usability. In contrast, a web application has an [application program interface (API)](https://www.upwork.com/resources/apis-for-mobile-apps) that takes in large-scale data from the user side and then funnels that information into automation.
+
+* For example, if a company has implemented an e-commerce web application that can track and report on which products a potential customer lingered over the longest, similar items can be suggested by the web application the next time the customer logs in. If that same company only had a website, the user’s experience would be based on what was available to every customer: a static and standardized set of options.
+
+* Most mobile applications that appear on smartphones are web apps. Here’s a brief list of common web applications:
+
+  *  Facebook, Instagram, Twitter, and other social media platforms
+  *  Gmail, Yahoo, AOL, and any web-based email programs
+  * Any self-service customer portal
+  * Query sites, such as Quora and Google
+
+* It’s important to note the [distinctions that exist between native web apps and mobile apps](https://www.upwork.com/resources/native-hybrid-web-app-differences). Mobile apps live on the device and are designed to run on a specified platform (such as iOS or Android). Examples would include Facebook Messenger and Google Maps. A Google search that takes you directly to the internet browser would be an example of a web app, while Google Maps is a mobile app.
+
+* Remember that web applications are all about input, and traditional sites are all about output. If you want customers to enter their information, you’re likely looking at a web application. If you just want customers to read static information that they don’t contribute to as a user, a webpage might better suit your business needs.
+
+* Developing a web app is all about setting goals for the app’s purpose. What need does the app fulfill? The user interface should be designed with that answer in mind. Information about the consumer will come from the user interface, so developers should design the app to receive and respond to that information. Web development entails tasks like:
+
+  * Making sure the web app offers compatibility with both Android and iOS
+  * Identifying life cycle and optimization metrics
+  * Building an intelligent, iterative user interface
+
+### Progressive web applications
+* Progressive web applications are a newer type of web application which behaves like and often outperforms native applications. They are web applications which follow a slightly different methodology, and involve an additional set of technologies such as service workers, manifests, push notifications. Progressive web applications can be downloaded to your device, and stored on your homescreen which makes them accessible, and ’native-like’, and unlike web applications they can be accessed and used offline.
+
+
 
 ### Links:
 * You can look this [youtube](https://www.youtube.com/watch?v=Qr4QMBUPxWo) link for further information about python web applicatin development 
