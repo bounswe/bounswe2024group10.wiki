@@ -28,7 +28,7 @@
  | Create the first milestone and link related issues to it | 15 mins | 15 mins | Project | [#39](https://github.com/bounswe/bounswe2024group10/issues/39) |
  | Do research about how to do mock ups | 1 hour | 40 mins | Project | N/A |
  | In the meeting help to create base of requirements | 1 hour | 1 hour | Meeting | N/A |  
- | Edit my personal page and contributions | 1 hour | 1 hour | Wiki | [#40]          [(https://github.com/bounswe/bounswe2024group10/issues/40)](https://github.com/bounswe/bounswe2024group10/issues/40)|  
+ | Edit my personal page and contributions | 1 hour | 1 hour | Wiki | [#40](https://github.com/bounswe/bounswe2024group10/issues/40) |
 </details>
 
 <details>
