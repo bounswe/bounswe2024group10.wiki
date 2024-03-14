@@ -1,42 +1,40 @@
-# Title
+### Title
 * Gülşen Sabak
-# Personal Info
+
+### Personal Info
 * Hi, my name is Gülşen. I am a 3rd year computer engineering student at Boğaziçi University. I am interested in neural networks and artifical intelligence. 
 
-# Skills
+### Skills
 * Python
 * Java
 * C
 
-# Hobbies
+### Hobbies
 * Reading books and articles
 * Doing pilates
 
-# Contact
+### Contact
 * [Gmail](gulsensabak02@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/gulsensabak/)
 * [GitHub](https://github.com/gulsensabak)
 
 ### Contributions
 <details>
-  <summary>Week 1</summary>
+  <summary>Week 5</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
- | --- | --- | --- | --- | --- |
- | Created new issues and assigned them to the necessary members including myself| 30 Minutes | 25 Minutes | Documentation | N/A |
- | Discovered issue labels and github.| 40 Minutes | 1 Hour | Research | N/A |
- | Learned how to close assigned issues with comment and without comment| 40 Minutes | 30 Minutes | Documentation | N/A |
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Fitting my favorite repository into template| 20 minutes | 15 minutes | Documentation | None |
+   | Fitting my personal page into template | ~ 20 minutes | 20 minutes | Documentation | None |
 </details>
 
 <details>
-  <summary>Week 2</summary>
+  <summary>Week 4</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
- | --- | --- | --- | --- | --- |
- | Updated my personal page with respect template, added a table for weekly contributions. | 20 Mins | 25 Mins | Documentation | N/A |
- | Creation of Meeting notes template | 30 Mins | 25 Mins | Documentation | [#19](https://github.com/bounswe/bounswe2024group10/issues/19) |
- | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | Documentation | N/A | 
-
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Team Meeting (online) | 50 minutes | 1h 30 minutes | Attended the meeting | None |
+   | Creating the requirements spec with my team | ~ 30 minutes | 1h 15 minutes | Project | None |
 </details>
 
 <details>
@@ -51,20 +49,31 @@
 </details>
 
 <details>
-  <summary>Week 4</summary>
+  <summary>Week 2</summary>
 
-   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
-   | --- | --- | --- | --- | --- |
-   | Team Meeting (online) | 50 minutes | 1h 30 minutes | Attended the meeting | None |
-   | Creating the requirements spec with my team | ~ 30 minutes | 1h 15 minutes | Project | None |
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Updated my personal page with respect template, added a table for weekly contributions. | 20 Mins | 25 Mins | Documentation | N/A |
+ | Creation of Meeting notes template | 30 Mins | 25 Mins | Documentation | [#19](https://github.com/bounswe/bounswe2024group10/issues/19) |
+ | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | Documentation | N/A | 
+
 </details>
 
 
 <details>
-  <summary>Week 5</summary>
+  <summary>Week 1</summary>
 
-   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
-   | --- | --- | --- | --- | --- |
-   | Fitting my favorite repository into template| 20 minutes | 15 minutes | Documentation | None |
-   | Fitting my personal page into template | ~ 20 minutes | 20 minutes | Documentation | None |
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Created new issues and assigned them to the necessary members including myself| 30 Minutes | 25 Minutes | Documentation | N/A |
+ | Discovered issue labels and github.| 40 Minutes | 1 Hour | Research | N/A |
+ | Learned how to close assigned issues with comment and without comment| 40 Minutes | 30 Minutes | Documentation | N/A |
 </details>
+
+
+
+
+
+
+
+
