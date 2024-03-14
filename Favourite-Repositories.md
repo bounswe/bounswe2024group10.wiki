@@ -33,9 +33,22 @@ fiAnaliz is an open-source crypto and stock market bot developed by me and a fri
 I chose fiAnaliz as my favorite repository due to its diverse features, including multi-client support for Discord, Telegram, and Whatsapp. The modularity of the bot, with a structured server and separate clients, demonstrates its adaptability across different communication platforms. The experience of working with APIs during development has been particularly educational and enriching.
 
 # [InvokeAI](https://github.com/invoke-ai/InvokeAI) (Gülşen Sabak)
+
+### Image
+![](https://private-user-images.githubusercontent.com/31807370/294221310-6e3728c7-e90e-4711-905c-3b55844ff5be.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA0NDcwNjAsIm5iZiI6MTcxMDQ0Njc2MCwicGF0aCI6Ii8zMTgwNzM3MC8yOTQyMjEzMTAtNmUzNzI4YzctZTkwZS00NzExLTkwNWMtM2I1NTg0NGZmNWJlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMTQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzE0VDIwMDYwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA1OTM4MjM4MjIxZWY3NDU4M2ViN2RmNDgxMjk4MTFkYTllODE2MjQwNzQxNjJhOTUyMTRlMWY3ZmU3OTc5YWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.FJJfr4CSW3o0Sl_AvfdQsWHpHBHhCIL3ZmX-_66OV0U)
+
+### Description
 InvokeAI is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. 
-### What I like about this repository:
+
+### Language
+* Python
+* JavaScript
+
+### Why did I choose this repo as my favorite:
 * I'm passionate about photography and drawing, which is why I'm always intrigued by artificial intelligence that enhances visual creativity. There are moments when I find myself unable to capture or create images exactly as I envision them. During such times, I'm fascinated by the opportunity to push the boundaries of my creativity with the aid of artificial intelligence. That's why, I love InvokeAI.
+
+### About the wiki of the repo
+* The issues are labeled as bugs and enhancement. Also there is a label as 4.0.0. I think it represents the new version of the InvokeAI. In addition, wiki has a file as Release Checklist which contains the initial steps, uplading and preparing the release branch, final release from main branch and publicity.
 
 # [CFRU](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) (Ömer Faruk Erzurumluoğlu)
 ![image](https://github.com/bounswe/bounswe2024group10/assets/93865454/96fa32c4-1748-4ff0-b321-53284bf500c7)
