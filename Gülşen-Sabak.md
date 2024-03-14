@@ -49,3 +49,12 @@
    | Adding meeting notes | 20 minutes | 25 minutes | Added meeting notes and update the sidebar. | None |
    | Adding my week 3 contributions | 20 minutes | 15 minutes | Added my contributions for third week in my personal page. | None |
 </details>
+
+<details>
+  <summary>Week 4</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Team Meeting (online) | 50 minutes | 1h 30 minutes | Attended the meeting | None |
+   | Creating the requirements spec with my team | ~ 30 minutes | 1h 15 minutes | Project | None |
+</details>
