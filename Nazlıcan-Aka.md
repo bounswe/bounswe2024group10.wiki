@@ -29,16 +29,16 @@
  | Do research about how to do mock ups | 1 hour | 40 mins | Project | N/A |
  | In the meeting help to create base of requirements | 1 hour | 1 hour | Meeting | N/A |  
  | Edit my personal page and contributions | 1 hour | 1 hour | Wiki | [#40]  (https://github.com/bounswe/bounswe2024group10/issues/40)|  
-
 </details>
+
 
 <details>
   <summary>Week 4</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |  
-
 <details>
+
 
 <details>
   <summary>Week 3</summary>
@@ -46,7 +46,6 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  | Attend face to face meeting | 1 hour | 1 hour | Meeting | N/A |
- 
 </details>
 
 
@@ -60,7 +59,6 @@
  | Uploaded meeting notes according to meeting template. | 45 mins | 40 mins | Wiki/Meeting | N/A |
  | In the meeting help to create base of requirements | 1 hour | 1 hour | Meeting | [#23](https://github.com/bounswe/bounswe2024group10/issues/23) | 
  | Shared lecture notes with my team and discuss about in the meeting. | 30 mins | 15 mins | Meeting | N/A |
-
 </details>
 
 <details>
@@ -73,5 +71,4 @@
  | Went to the first week problem session class and took notes and shared with my teammates. | 45 mins | 40 mins | Meeting | N/A |
  | Created my personel wiki page | 30 mins | 30 mins | Wiki | [#15](https://github.com/bounswe/bounswe2024group10/issues/15) | 
  | Practiced about markdown language | 30 mins | 15 mins | Search | N/A |
-
 </details>
