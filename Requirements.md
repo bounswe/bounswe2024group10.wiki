@@ -52,7 +52,7 @@ Animal sightings.
        * 1.1.2.2.2. Users shall be able to see how many users have liked a post. 
     * 1.1.2.3. Authenticated users shall be able to comment on posts.
        * 1.1.2.3.1. Users shall be able to see which users have commented on a post.
-       * 1.1.2.3.2. Users shall be able to see what those comments are.
+       * 1.1.2.3.2. Users shall be able to see the comments.
     * 1.1.2.4. Authenticated users shall be able to bookmark posts.
        * 1.1.2.4.1. User shall not be able to see which users have bookmarked a post.
     * 1.1.2.5. Users shall be able to find information about the animal in the post.
