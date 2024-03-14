@@ -27,9 +27,11 @@ Animal sightings.
 
  * 1.1.1. Account
     * 1.1.1.1. Users shall be able to open an account.
-        * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account.  
+        * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account to become an authanticated user.  
+            * 1.1.1.1.1.1. Authanticated users shall be able to enter the application using their own username and password.
+            * 1.1.1.1.1.2. Authanticated users shall be able to make the application remember their username and password.
         * 1.1.1.1.2. Users shall be able to put up a profile picture.
-        * 1.1.1.1.3. Users shall be able to write their personal information.
+        * 1.1.1.1.3. Users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
     * 1.1.1.2. Guest users shall be able to use the application.
         * 1.1.1.2.1. System shall disable some functions for the guests.
     * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out.,
@@ -57,16 +59,7 @@ Animal sightings.
        * 1.1.2.4.1. User shall not be able to see which users have bookmarked a post.
     * 1.1.2.5. Users shall be able to find information about the animal in the post.
     * 1.1.2.6. Users shall be able to find information about the location in the post.
-
-* 1.1.3. Groups
-    * 1.1.3.1. Authenticated users shall be able to form groups.
-    * 1.1.3.2. Authenticated users shall be able to join a group if a moderator from that group sends them an invite.
-        * 1.1.3.2.1. Authenticated users shall be able to refuse the invite.
-        * 1.1.3.2.2. Authenticated users shall be able to send a request to the moderators to join the group.
-    * 1.1.3.3. Authenticated users shall be able to send posts only the users in that group can see.
-        * 1.1.3.3.1. Authenticated users shall be able to see the these posts in their feed.
-        * 1.1.3.3.2. Authenticated users shall be able to see all of the posts in a group by searching the group and entering the group's page. 
-    * 1.1.3.4. Authenticated users can send group-exclusive alerts.
+    * 1.1.2.7. Guest users shall not be able to post pictures of animals.
 
 * ### 1.2. System Requirements
 
@@ -131,3 +124,4 @@ Animal sightings.
 Prepared by:
 * Ali Bartu Konca, 2021400177
 * Mesut Melih Akpınar, 2020400024
+* Nazlıcan Aka, 2020400027
