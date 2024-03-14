@@ -67,3 +67,6 @@ possible visibility options and what will they show to other profiles
 * ### 10. Feed
    * 10.1. What details will be shown to the user when browsing through posts in the feed?
    * 10.2. Which information will be used to determine the posts on the feed page
+
+Prepared by:
+Ali Bartu Konca 2021400177
