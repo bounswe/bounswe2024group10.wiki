@@ -61,7 +61,7 @@ Animal sightings.
     * 1.1.3.2. Authenticated users shall be able to join a group if a moderator from that group sends them an invite.
         * 1.1.3.2.1. Authenticated users shall be able to refuse the invite.
         * 1.1.3.2.2. Authenticated users shall be able to send a request to the moderators to join the group.
-    * 1.1.3.3. Authenticated users shall be able to send posts only the users* in that group can see.
+    * 1.1.3.3. Authenticated users shall be able to send posts only the users in that group can see.
         * 1.1.3.3.1. Authenticated users shall be able to see the these posts in their feed.
         * 1.1.3.3.2. Authenticated users shall be able to see all of the posts in a group by searching the group and entering the group's page. 
     * 1.1.3.4. Authenticated users can send group-exclusive alerts.
