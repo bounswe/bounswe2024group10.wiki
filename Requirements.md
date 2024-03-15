@@ -4,7 +4,8 @@ Animal sightings.
 # Glossary:
 * **User**: A person who is using the app or the website. They do not necessarily have to have an account.
 * **Alert**: The special notification that is sent from verified users to other users when a rare animal is sighted.
-* **Verified Users**: Users who have provided the necessary evidence for being experts in fields that are related to animals.
+* **Verified Users**: Users who have a certain amount of karma.
+* **Karma**: The difference between the likes a user has recevied and the dislikes.
 * **"Unknown" Nametag**: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
 * **Guest users**: Users who do not have an account.
 * **Authenticated User** : Users which have opened an account.
@@ -49,15 +50,18 @@ Animal sightings.
                 * 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name. 
     * 1.1.2.2. Authenticated users shall be able to like posts.
        * 1.1.2.2.1. Users shall be able to see which users have liked a post.
-       * 1.1.2.2.2. Users shall be able to see how many users have liked a post. 
-    * 1.1.2.3. Authenticated users shall be able to comment on posts.
-       * 1.1.2.3.1. Users shall be able to see which users have commented on a post.
-       * 1.1.2.3.2. Users shall be able to see the comments.
-    * 1.1.2.4. Authenticated users shall be able to bookmark posts.
-       * 1.1.2.4.1. User shall not be able to see which users have bookmarked a post.
-    * 1.1.2.5. Users shall be able to find information about the animal in the post.
-    * 1.1.2.6. Users shall be able to find information about the location in the post.
-    * 1.1.2.7. Guest users shall not be able to post pictures of animals.
+       * 1.1.2.2.2. Users shall be able to see how many users have liked a post.
+    * 1.1.2.3. Authenticated users shall be able to dislike posts.
+       * 1.1.2.3.1. Users shall not be able to see which users have disliked a post.
+       * 1.1.2.3.2. Users shall be able to see how many users have disliked a post.
+    * 1.1.2.4. Authenticated users shall be able to comment on posts.
+       * 1.1.2.4.1. Users shall be able to see which users have commented on a post.
+       * 1.1.2.4.2. Users shall be able to see the comments.
+    * 1.1.2.5. Authenticated users shall be able to bookmark posts.
+       * 1.1.2.5.1. User shall not be able to see which users have bookmarked a post.
+    * 1.1.2.6. Users shall be able to find information about the animal in the post.
+    * 1.1.2.7. Users shall be able to find information about the location in the post.
+    * 1.1.2.8. Guest users shall not be able to post pictures of animals.
 
 * ### 1.2. System Requirements
 
@@ -72,7 +76,7 @@ Animal sightings.
             * 1.2.2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
             * 1.2.2.1.1.2. System shall show the posts featuring that animal.
         * 1.2.2.1.2. Users shall be able to search locations.
-            * 1.2.2.1.2.1. System shall give information about the location i.e. which animal types live there.
+            * 1.2.2.1.2.1. System shall give information about the location.
             * 1.2.2.1.2.2. System shall show the posts located in that location. 
         * 1.2.2.1.3. System shall fetch the information from Wikidata.
      * 1.2.2.2. System shall implement basic text search.
