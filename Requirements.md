@@ -6,8 +6,6 @@ Animal sightings.
 * **Alert**: The special notification that is sent from verified users to other users when a rare animal is sighted.
 * **Verified Users**: Users who have provided the necessary evidence for being experts in fields that are related to animals.
 * **"Unknown" Nametag**: The special name that is given to the animal's name in the post when it is unknown and the poster requires information.    
-* **Group**: A network of authenticated users who have a feed exclusive to them.
-* **Moderator**: The authenticated users that are responsible for inviting other users to the group or accepting their request. They also check the posts in the group to see if there is inappropriate content.
 * **Guest users**: Users who do not have an account.
 * **Authenticated User** : Users which have opened an account.
 * **Bookmark**: Recording the address of a post to enable quick access in future.  
@@ -29,12 +27,12 @@ Animal sightings.
     * 1.1.1.1. Users shall be able to open an account.
         * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account to become an authanticated user.  
             * 1.1.1.1.1.1. Authanticated users shall be able to enter the application using their own username and password.
-            * 1.1.1.1.1.2. Authanticated users shall be able to make the application remember their username and password.
+            * 1.1.1.1.1.2. Authanticated users should be able to make the application remember their username and password.
         * 1.1.1.1.2. Users shall be able to put up a profile picture.
         * 1.1.1.1.3. Users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
     * 1.1.1.2. Guest users shall be able to use the application.
         * 1.1.1.2.1. System shall disable some functions for the guests.
-    * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out.,
+    * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out.
     * 1.1.1.4. System shall offer the choice to keep to user logged in 
 
 * 1.1.2. Posts 
@@ -79,8 +77,7 @@ Animal sightings.
         * 1.2.2.1.3. System shall fetch the information from Wikidata.
      * 1.2.2.2. System shall implement basic text search.
         * 1.2.2.2.1. Users shall be able to search another user by their username.
-        * 1.2.2.2.2. Users shall be able to find groups by their name.
-        * 1.2.2.2.3. Users shall be able to find "Unknown" name tagged posts.
+        * 1.2.2.2.2. Users shall be able to find "Unknown" name tagged posts.
      * 1.2.2.3. System shall keep a history of the searches of authenticated users.
         * 1.2.2.3.1. Authenticated users shall be able to delete their history at will. 
 
@@ -94,7 +91,6 @@ Animal sightings.
     
     * 2.1.2. Scalability
         * 2.1.2.1. A memory-efficient DB design shall be implemented to reduce the load on the system, ensuring smooth operation even during peak usage periods.
-        * 2.1.2.2. The system should seamlessly accommodate a large number of users joining multiple groups, ensuring optimal performance even with high user concurrency.
 
     * 2.1.3. System Maintenance
         * 2.1.3.1. The system shall undergo regular maintenance to uphold performance standards, including software updates, database optimizations, and server monitoring.
