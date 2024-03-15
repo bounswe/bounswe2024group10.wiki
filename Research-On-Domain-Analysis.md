@@ -36,15 +36,56 @@
 * For general knowledge you can look this [youtube](https://www.youtube.com/watch?v=gQojMIhELvM&list=PLoYCgNOIyGAB_8_iq1cL8MVeun7cB6eNc) tutorial
 
 # Mobile Application Development
-* Mobile app(lication) development is the process used to create software for smartphones, tablets, and mobile devices. The overall process includes writing code to create the software and designing the app.
-* The major points of mobile application is to design the software compatible with mobile phones' infrastructure such as battery, hardware, operating system (which is usually Android or iOS), etc.
+### Definition: 
+Mobile app(lication) development is the process used to create software for smartphones, tablets, and mobile devices. The overall process includes writing code to create the software and designing the app.
+
+### Main goal: 
+The major points of mobile application is to design the software compatible with mobile phones' infrastructure such as battery, hardware, operating system (which is usually Android or iOS), etc.
+
+### Native vs. Cross-Platform Development: 
+* Native mobile apps: They are applications developed to target either Android or iOS. Depending on which operating system you are developing for, your applications are usually coded in a specific programming language.
+* Cross-Platform mobile apps: With this approach, one create cross-platform mobile applications from a single codebase. The goal of cross-platform app development is to target different operating systems with one project.
+* Pros of Native Development
+* * Better performance: You create and optimize native apps for a specific platform. You also compile them using the platform’s core programming language and APIs. This makes them very fast, more efficient, and responsive to users’ actions.
+* * Tight security: Native apps can enhance the security of your user’s data. They have access to platform-specific built-in security features.
+* * Quality UX: Native apps have a smoother user input and output experience. The look and feel are consistent because they inherit the device’s OS interfaces. They follow design guides for the specific OS, making the flow of the app feel more natural.
+Full feature set access: Native mobile apps can access all features and functionalities of the device, providing a richer, more integrated user experience. They also gain access to services like push notifications, which are key to driving user engagement.
+* * Minimal bugs: Native app developers get access to updated SDKs as soon as they are released. These updates always ship with improvements and new features.
+
+* Cons of Native Development
+* * Cost: Native mobile applications are usually costly to deploy. You need to have separate teams of developers for the specific platforms. For example, you need developers proficient in Java or Kotlin to create a native Android app. You will also need extra Swift/Objective-C developers for native iOS.
+* * Development time: Separate teams working on similar apps for separate platforms take time. Maintenance and enhancements also require a lot of effort.
+* * Lack of code reusability: You have to create and keep code in separate projects to target different mobile operating systems.
+
+* Pros of Cross-Platform Development
+* * Low costs: Cross-platform mobile development needs only a single team of developers. They need to be knowledgeable in the chosen framework. The app reaches a wider audience to start gaining traction and testing the market.
+* * Code reusability: Cross-platform frameworks allow you to use a single codebase. This ensures consistency in the business logic used.
+* * Rapid development: By reusing code and improving productivity, you get to market faster. Cross-platform frameworks have also optimized the process of app testing during development.
+* * Easier maintenance: Updating a cross-platform app is easier. This is because you are dealing with a single codebase. All builds targeting the different platforms use the same code, ensuring consistency.
+
+* Cons of Cross-Platform Development
+* * Larger digital footprint: Cross-platform apps are usually larger. You need to pay attention to the mobile optimization options available.
+* * Difficult integrations: Cross-platform frameworks do not integrate all platform-specific features. Some hardware-specific integrations like using GPUs might need skills in native app development.
+* * Lower performance: Cross-platform frameworks usually bundle a custom runtime to run your app. It is responsible for communicating with platform-specific services. This adds another layer of computation, which can lead to lower performance.
+* * Delayed platform features: New SDK releases typically include new features and updates. With cross-platform frameworks, you have to wait for a separate update to access these newer features.
+
+
+### User Interface (UI) Design: 
+
+### User Experience (UX) Design Principles
+
+### Backend Services and APIs: 
+
+### Data Management and Storage: 
+
+### Security Considerations: 
+
+
+
 
 ### Links:
 * A brief explanation about mobile app development can be found [here](https://buildfire.com/understanding-mobile-app-development-lifecycle/).
-
-
-
-
+* https://circleci.com/blog/native-vs-cross-platform-mobile-dev/
 
 
 # Linked Data
