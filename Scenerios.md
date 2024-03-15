@@ -103,9 +103,7 @@ just to look at cat pictures.
 
 ### User Goals:
 
-* He heard his coworkers talking about the app and that they have joined a group named "Dads who are cat owners". 
-He really liked the idea so he decided to open an account by entering a username his son came up with, even putting his cat as a profile picture, and requested to join the group. He was really thrilled when he got accepted.
-Now he looks at other dads' cats and often shares his with funny captions. He always wanted to make comments to join discussions and bookmark cute posts to find them later, before opening account, and now he is really happy since he can do them.
+* He heard his coworkers talking about the app and that they are following each other and are posting their own pets and liking each other's pictures. He really liked the idea so he decided to open an account by entering a username his son came up with, even putting his cat as a profile picture, and started following his coworkers. Now he looks at his coworkers' pets and often shares his with funny captions. He always wanted to make comments to join discussions and bookmark cute posts to find them later, before opening an account, and now he is really happy since he can do them.
 
 ### Preconditions:
 
@@ -117,14 +115,12 @@ Now he looks at other dads' cats and often shares his with funny captions. He al
 * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account.
 * 1.1.1.1.2. Users shall be able to put up a profile picture.
 * 1.1.1.2. Guest users shall be able to use the application
-* 1.1.2.3. Authenticated users shall be able to comment on posts.
-* 1.1.2.3.2. Users shall be able to see the comments.
-* 1.1.2.4. Authenticated users shall be able to bookmark posts.
-* 1.1.3.1. Authenticated users shall be able to form groups.
-* 1.1.3.2.2. Authenticated users shall be able to send a request to the moderators to join the group.
-* 1.1.3.3.2. Authenticated users shall be able to see all of the posts in a group by searching the group and entering the group's page.
+* 1.1.2.4. Authenticated users shall be able to comment on posts.
+* 1.1.2.4.2. Users shall be able to see the comments.
+* 1.1.2.5. Authenticated users shall be able to bookmark posts.
 * 1.1.2.1. Authanticated users shall be able to post pictures of animals. 
 * 1.1.2.1.1. Authanticated users shall be able to put captions to posts
+* 1.1.1.5. Authenticated users shall be able to follow other authenticated users.
 
 ## 5. User who is on the way to become a professional
 
