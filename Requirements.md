@@ -13,7 +13,6 @@ Animal sightings.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 * **Tag**: A string that helps identifying a post by the animal's name, location or the date.
 * **Caption**: A title or brief explanation accompanying the picture in the post.
-* **Admin**: Users who are responsible from checking the posts, comments, and captions to see if there is inappropriate content. 
 * **User Interface (UI)**: The space where interactions between users and the system occur.
 * **Comment**: A written remark expressing an opinion or reaction under an art item.
 * **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
@@ -88,9 +87,9 @@ Animal sightings.
         * 1.2.2.1.1. Users shall be able to look for information about a particular animal. 
             * 1.2.2.1.1.1. System shall recommend similar types of animals if the initial animal is not found.
             * 1.2.2.1.1.2. System shall show the posts featuring that animal.
-        * 1.2.2.1.2. Users shall be able to search locations.
-            * 1.2.2.1.2.1. System shall give information about the location.
-            * 1.2.2.1.2.2. System shall show the posts located in that location.
+        * 1.2.2.1.2. Users should be able to search locations.
+            * 1.2.2.1.2.1. System should give information about the location.
+            * 1.2.2.1.2.2. System should show the posts located in that location.
         * 1.2.2.1.3. Users should be able to search animals by their properties. 
         * 1.2.2.1.4. System shall fetch the information from Wikidata.
      * 1.2.2.2. System shall implement basic text search.
