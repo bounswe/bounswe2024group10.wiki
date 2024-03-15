@@ -35,6 +35,7 @@ Animal sightings.
         * 1.1.1.2.1. System shall disable some functions for the guests.
     * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out.
     * 1.1.1.4. System shall offer the choice to keep to user logged in 
+    * 1.1.1.5. Authenticated users shall be able to follow other authenticated users.
 
 * 1.1.2. Posts 
     * 1.1.2.1. Authanticated users shall be able to post pictures of animals.
