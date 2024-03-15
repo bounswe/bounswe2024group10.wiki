@@ -106,7 +106,15 @@ A mobile backend takes care of:
 * Management of the app’s business logic
 * Authorization and authentication that control access to data
 
-(the API part is currently being skipped)
+* An API — application program interface — is used in mobile apps just like it is in web apps. It allows developers to access another application or platform. 
+
+Here's how APIs fit into mobile application development:
+![API-Platform](https://github.com/bounswe/bounswe2024group10/assets/128151393/15356514-8217-4374-a399-635436bca9b0)
+
+Here are some benefits of mobile APIs:
+* Consumer Apps: For some apps — especially consumer ones — mobile APIs provide the tool that enables user interaction with data from multiple applications.
+* Manufacturing Apps: In a traditional context (desktop, on-premises), an API will help you bring together functionality from a lot of different apps.
+* Enterprise Apps: Many enterprise apps are more singularly focused. But they still require that authentication and security be locked down to protect corporate intellectual property. In all instances, the API (or multiple APIs) strengthen the application fundamentals: by allowing it to be flexible (whereby developers can use, and add to, its functionality), secure, yet all the while, totally usable.
 
 ### Data Management and Storage: 
 * One of the primary responsibilities of a mobile app developer is handling data within his/her applications. Efficient data management is crucial for ensuring a seamless user experience, maintaining app performance, and safeguarding user privacy.
