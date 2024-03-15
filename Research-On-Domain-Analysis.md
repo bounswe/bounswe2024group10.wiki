@@ -96,8 +96,36 @@ Here are some UX design conventions:
 * One analogy is to picture UX design as a car with UI design as the driving console.
 
 ### Backend Services and APIs: 
+* A mobile app backend is the brain of a mobile app. Among other things, the backend takes care of data processing, storage, and security. 
+* The backend operates on the server, and it’s that part of the app that you don’t see, but your mobile app depends on it for functionality.
+
+A mobile backend takes care of:
+* Data processing and storage independent of a smartphone’s capabilities
+* Data sync and sharing across multiple devices and platforms
+* Content updates within the mobile app
+* Management of the app’s business logic
+* Authorization and authentication that control access to data
+
+(the API part is currently being skipped)
 
 ### Data Management and Storage: 
+* One of the primary responsibilities of a mobile app developer is handling data within his/her applications. Efficient data management is crucial for ensuring a seamless user experience, maintaining app performance, and safeguarding user privacy.
+
+Some local data storage solutions are explained below:
+* SQLite: SQLite is a lightweight and widely used relational database management system that can be integrated into mobile apps. It offers excellent performance, supports complex queries, and is available for both iOS and Android platforms.
+* SharedPreferences/UserDefaults: For storing small amounts of key-value data, SharedPreferences (Android) or UserDefaults (iOS) can be used. These are lightweight and ideal for simple settings and preferences.
+* File Storage: If your app deals with large files or unstructured data, such as images, audio, or video, consider using file storage mechanisms. Utilize appropriate directory structures and optimize file access for efficient data retrieval.
+
+Here are some possible security measurements for safe data storage:
+* Use HTTPS and SSL/TLS: Always transmit data over secure connections using HTTPS with SSL/TLS encryption. This ensures data integrity and prevents eavesdropping.
+* Employ Authentication and Authorization: Implement robust authentication mechanisms to prevent unauthorized access. Utilize token-based authentication, OAuth, or other industry-standard protocols to authenticate users and control access to sensitive data.
+* Encrypt Stored Data: If your app stores sensitive user information locally, employ encryption techniques to safeguard the data. Utilize algorithms like AES or RSA for encryption and securely manage encryption keys.
+
+Here are some good practices for efficient data synchronization:
+* Use Incremental Updates: Instead of transferring complete datasets, implement incremental updates where only modified or new data is synchronized. This reduces bandwidth usage and improves synchronization speed.
+* Handle Conflict Resolution: Handle conflicts that may arise during data synchronization, such as concurrent edits or deletions. Implement conflict resolution strategies to ensure data consistency across devices.
+* Implement Background Sync: To provide a seamless user experience, perform data synchronization in the background. Use background services or push notifications to trigger synchronization when new data is available.
+* Regularly Backup and Test Data Restoration: Data loss can be catastrophic for users. Implement regular data backups on both the client and server sides. Additionally, periodically test data restoration processes to ensure data integrity and recovery in case of any unforeseen events or disasters.
 
 ### Security Considerations: 
 
@@ -109,6 +137,9 @@ Here are some UX design conventions:
 * https://circleci.com/blog/native-vs-cross-platform-mobile-dev/
 * https://www.interaction-design.org/literature/topics/ui-design
 * https://www.interaction-design.org/literature/topics/ux-design
+* https://www.nomtek.com/blog/mobile-app-backend
+* https://mobterest.medium.com/best-practices-for-handling-data-in-mobile-applications-a-guide-for-mobile-app-developers-4cdd2fb108fc
+* https://www.synopsys.com/glossary/what-is-mobile-application-security.html
 
 
 # Linked Data
