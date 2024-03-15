@@ -128,18 +128,32 @@ Here are some good practices for efficient data synchronization:
 * Regularly Backup and Test Data Restoration: Data loss can be catastrophic for users. Implement regular data backups on both the client and server sides. Additionally, periodically test data restoration processes to ensure data integrity and recovery in case of any unforeseen events or disasters.
 
 ### Security Considerations: 
+* All popular mobile platforms provide security controls designed to help software developers build secure applications. However, it is often left to the developer to choose from myriad of security options. A lack of vetting can lead to security feature implementation that can be easily circumvented by attackers.
 
+Common issues that affect mobile apps include:
+* Storing or unintentionally leaking sensitive data in ways that it could be read by other applications on the user’s phone.
+* Implementing poor authentication and authorization checks that could be bypassed by malicious applications or users.
+* Using data encryption methods that are known to be vulnerable or can be easily broken.
+* Transmitting sensitive data without encryption over the Internet.
 
-
+Here are some possible security measures:
+* Encrypting the source code
+* Using a code-signing certificate
+* Leveraging penetration testing
+* Securing data in transit
+* Only using authorized APIs
+* Securing the backend
+* Being careful with third-party libraries
+* Deploying tamper detection
+* Practising continual testing and updating
 
 ### Links:
 * A brief explanation about mobile app development can be found [here](https://buildfire.com/understanding-mobile-app-development-lifecycle/).
-* https://circleci.com/blog/native-vs-cross-platform-mobile-dev/
-* https://www.interaction-design.org/literature/topics/ui-design
-* https://www.interaction-design.org/literature/topics/ux-design
-* https://www.nomtek.com/blog/mobile-app-backend
-* https://mobterest.medium.com/best-practices-for-handling-data-in-mobile-applications-a-guide-for-mobile-app-developers-4cdd2fb108fc
-* https://www.synopsys.com/glossary/what-is-mobile-application-security.html
+* [Native vs Cross-Platform Development](https://circleci.com/blog/native-vs-cross-platform-mobile-dev/)
+* [UI](https://www.interaction-design.org/literature/topics/ui-design)/[UX](https://www.interaction-design.org/literature/topics/ux-design) design
+* [Backend](https://www.nomtek.com/blog/mobile-app-backend)
+* [Data Storage and Management](https://mobterest.medium.com/best-practices-for-handling-data-in-mobile-applications-a-guide-for-mobile-app-developers-4cdd2fb108fc)
+* [Security](https://www.synopsys.com/glossary/what-is-mobile-application-security.html)
 
 
 # Linked Data
