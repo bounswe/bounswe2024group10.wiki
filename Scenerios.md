@@ -3,7 +3,7 @@
 ## 1. User who is an expert photographer 
 
 ### User Persona:
- 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2Fphotos-of-female-photographer-google-search--636344622325638871%2F&psig=AOvVaw1Ij3lP1h4HoFmqyKDghpvl&ust=1710576370149000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCOjo-eHn9YQDFQAAAAAdAAAAABAE)
 * Kardelen K. is a 27 year old graduate student who is a semi-professional 
 photographer and an animal enthusiast who especially likes birds. On the weekends 
 she goes to ponds, lakes and forests to takes pictures of the birds she sees. 
