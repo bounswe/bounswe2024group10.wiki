@@ -71,8 +71,26 @@ Full feature set access: Native mobile apps can access all features and function
 
 
 ### User Interface (UI) Design: 
+* User interface (UI) design is the process designers use to build interfaces in software or computerized devices, focusing on looks or style. Designers aim to create interfaces which users find easy to use and pleasurable. UI design refers to graphical user interfaces and other forms—e.g., voice-controlled interfaces.
+They usually come in three formats:
+* Graphical user interfaces (GUIs)—Users interact with visual representations on digital control panels. A computer’s desktop is a GUI.
+* Voice-controlled interfaces (VUIs)—Users interact with these through their voices. Most smart assistants—e.g., Siri on iPhone and Alexa on Amazon devices—are VUIs.
+* Gesture-based interfaces—Users engage with 3D design spaces through bodily motions: e.g., in virtual reality (VR) games.
+There are some basic conventions for a better UI design:
+* Users judge designs quickly and care about usability and likeability.
+* UIs should also be enjoyable (or at least satisfying and frustration-free).
+* UIs should communicate brand values and reinforce users’ trust.
 
 ### User Experience (UX) Design Principles
+* User experience (UX) design is the process design teams use to create products that provide meaningful and relevant experiences to users. 
+* It involves the design of the entire process of acquiring and integrating the product, including aspects of branding, design, usability and function.
+Here are some UX design conventions:
+* UX designers consider the "Who", "Why", "What", and "How" of product use
+* It is user-centered
+
+### Differences between UI and UX
+* UI design is more concerned with the surface and overall feel of a design. UI design is a craft where you the designer build an essential part of the user experience. UX design covers the entire spectrum of the user experience. 
+* One analogy is to picture UX design as a car with UI design as the driving console.
 
 ### Backend Services and APIs: 
 
@@ -86,6 +104,8 @@ Full feature set access: Native mobile apps can access all features and function
 ### Links:
 * A brief explanation about mobile app development can be found [here](https://buildfire.com/understanding-mobile-app-development-lifecycle/).
 * https://circleci.com/blog/native-vs-cross-platform-mobile-dev/
+* https://www.interaction-design.org/literature/topics/ui-design
+* https://www.interaction-design.org/literature/topics/ux-design
 
 
 # Linked Data
