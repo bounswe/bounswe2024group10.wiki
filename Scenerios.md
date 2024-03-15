@@ -3,7 +3,7 @@
 ## 1. User who is an expert photographer 
 
 ### User Persona:
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2Fphotos-of-female-photographer-google-search--636344622325638871%2F&psig=AOvVaw1Ij3lP1h4HoFmqyKDghpvl&ust=1710576370149000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCOjo-eHn9YQDFQAAAAAdAAAAABAE)
+![](https://img.freepik.com/free-photo/young-woman-casual-clothes-standing-holding-retro-camera_171337-17286.jpg?size=626&ext=jpg)  
 * Kardelen K. is a 27 year old graduate student who is a semi-professional 
 photographer and an animal enthusiast who especially likes birds. On the weekends 
 she goes to ponds, lakes and forests to takes pictures of the birds she sees. 
@@ -37,7 +37,7 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 ## 2. Casual user who saw an interesting animal 
 
 ### User Persona:
-
+![](https://media.istockphoto.com/id/1444077739/photo/college-study-and-education-student-man-portrait-with-back-to-school-backpack-and-portfolio.jpg?s=612x612&w=0&k=20&c=PAQmqKzYd3OiKhlfrT1DVMQNkGu-drX4rtJ5p6y7D8c=)
 * Semih T. is a 20 year old undergraduate student in Boğaziçi Uni. who likes 
 animals and pets cats whenever he sees them. 
 
@@ -67,7 +67,7 @@ the available information on the cat on the app.
 ## 3. Expert user 
 
 ### User Persona:
-
+![](https://en.pimg.jp/110/030/363/1/110030363.jpg)
 * Ayşe F. is a 40 year old veterinarian who adores animals and is highly 
 knowledgable about them. Unfortunately she doesn't have much free time to 
 go out and take pictures of animals. 
@@ -96,7 +96,7 @@ experiences with that animal if she had any. She also searches for the
 ## 4. Casual user who likes pictures of animals
 
 ### User Persona:
-
+![](https://media.istockphoto.com/id/1125429456/tr/foto%C4%9Fraf/a%C3%A7%C4%B1k-mavi-kap%C3%BC%C5%9Fonlu-ve-g%C3%B6zl%C3%BCk-tak%C4%B1yor-50-ya%C5%9F%C4%B1nda-bir-adam-portresi.jpg?s=612x612&w=0&k=20&c=X3BqId45eHPk3br9xbKmJW8JYDr3Rs-i8KlhlgE_TyI=)
 * Cengiz L. is a 50 year old office worker who found out he 
 deeply cares about animals when they got a cat to their house a year ago. He was using the app casually, without opening an account, 
 just to look at cat pictures.
@@ -125,7 +125,7 @@ just to look at cat pictures.
 ## 5. User who is on the way to become a professional
 
 ### User Persona:
-
+![](https://media.istockphoto.com/id/484286872/photo/enjoying-his-studies.jpg?s=612x612&w=0&k=20&c=FcxG3DNVGzUBNbXbeDhp37kK1wmZUtVbz8EWr4Cdmz4=)
 * Berk Y. is a 23 year old veterinarian undergraduate. He studies hard for becoming
 a veterinarian since he loves animals. 
 
