@@ -13,7 +13,7 @@ Animal sightings.
 * **Semantic search**: Data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 * **Tag**: A string that helps identifying a post by the animal's name, location or the date.
 * **Caption**: A title or brief explanation accompanying the picture in the post.
-* **Admin**: Verified users who are responsible from checking the posts, comments, and captions to see if there is inappropriate content. 
+* **Admin**: Users who are responsible from checking the posts, comments, and captions to see if there is inappropriate content. 
 * **User Interface (UI)**: The space where interactions between users and the system occur.
 * **Comment**: A written remark expressing an opinion or reaction under an art item.
 * **Username**: A string that allows registered users to log in their accounts. It will be publicly visible to other users and shall be unique.
@@ -29,19 +29,28 @@ Animal sightings.
         * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account to become an authanticated user.  
             * 1.1.1.1.1.1. Authanticated users shall be able to enter the application using their own username and password.
             * 1.1.1.1.1.2. Authanticated users should be able to make the application remember their username and password.
-        * 1.1.1.1.2. Users shall be able to put up a profile picture.
-        * 1.1.1.1.3. Users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
+            * 1.1.1.1.1.3. Authenticated users should be able to change their usernames once a month.
+        * 1.1.1.1.2. Authanticated users shall be able to put up a profile picture.
+            * 1.1.1.1.2.1. Authanticated users shall be able to change their profile pictures.
+        * 1.1.1.1.3. Authanticated users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
+            * 1.1.1.1.3.1. Authanticated users shall be able to change this information.
     * 1.1.1.2. Guest users shall be able to use the application.
         * 1.1.1.2.1. System shall disable some functions for the guests.
-    * 1.1.1.3. Users shall enter their e-mail or username and password to re-enter their account if they are logged out.
-    * 1.1.1.4. System shall offer the choice to keep to user logged in 
+    * 1.1.1.3. Authanticated users shall enter their e-mail or username and password to re-enter their account if they are logged out.
+    * 1.1.1.4. System should offer the choice to keep to user logged in 
     * 1.1.1.5. Authenticated users shall be able to follow other authenticated users.
+    * 1.1.1.6. Authenticated users should be able to block another authenticated user.
+    * 1.1.1.7. Authenticated users shall be able to delete their accounts.
+    * 1.1.1.8. Authenticated users shall be able to change their password.
 
 * 1.1.2. Posts 
     * 1.1.2.1. Authanticated users shall be able to post pictures of animals.
         * 1.1.2.1.1. Authanticated users shall be able to put captions to posts.
         * 1.1.2.1.2. Authanticated users shall be able to add a location to the post.
+            * 1.1.2.1.2.1. System should integrate the location with Google Maps.
         * 1.1.2.1.3. Authanticated users shall be able to add a date to the post.
+            * 1.1.2.1.3.1. Authenticated users shall be able to add a differente date than the moment they are posting.
+            * 1.1.2.1.3.2. System shall also display the real time the post was posted.
         * 1.1.2.1.4. Verified users shall be able to send alerts for a post.
             * 1.1.2.1.4.1. Guest users shall not see the alerts. 
             * 1.1.2.1.4.2. Authenticated users shall be able to filter which animals they wish to see the alerts of.
@@ -58,11 +67,14 @@ Animal sightings.
     * 1.1.2.4. Authenticated users shall be able to comment on posts.
        * 1.1.2.4.1. Users shall be able to see which users have commented on a post.
        * 1.1.2.4.2. Users shall be able to see the comments.
+       * 1.1.2.4.3. Authenticated users shall be able to report comments.
     * 1.1.2.5. Authenticated users shall be able to bookmark posts.
        * 1.1.2.5.1. User shall not be able to see which users have bookmarked a post.
     * 1.1.2.6. Users shall be able to find information about the animal in the post.
     * 1.1.2.7. Users shall be able to find information about the location in the post.
     * 1.1.2.8. Guest users shall not be able to post pictures of animals.
+    * 1.1.2.9. Authenticated users should be able to report inappropriate content  
+    * 1.1.2.10. Authenticated users shall be able to delete their posts.
 
 * ### 1.2. System Requirements
 
@@ -78,13 +90,24 @@ Animal sightings.
             * 1.2.2.1.1.2. System shall show the posts featuring that animal.
         * 1.2.2.1.2. Users shall be able to search locations.
             * 1.2.2.1.2.1. System shall give information about the location.
-            * 1.2.2.1.2.2. System shall show the posts located in that location. 
-        * 1.2.2.1.3. System shall fetch the information from Wikidata.
+            * 1.2.2.1.2.2. System shall show the posts located in that location.
+        * 1.2.2.1.3. Users should be able to search animals by their properties. 
+        * 1.2.2.1.4. System shall fetch the information from Wikidata.
      * 1.2.2.2. System shall implement basic text search.
         * 1.2.2.2.1. Users shall be able to search another user by their username.
         * 1.2.2.2.2. Users shall be able to find "Unknown" name tagged posts.
      * 1.2.2.3. System shall keep a history of the searches of authenticated users.
-        * 1.2.2.3.1. Authenticated users shall be able to delete their history at will. 
+        * 1.2.2.3.1. Authenticated users shall be able to delete their history at will.
+ * 1.2.3. Deleted Accounts
+     * 1.2.3.1. System shall keep the deleted accounts in the database until 1 month after deletion.
+        * 1.2.3.1.1. System shall remove the deleted accounts from the database 1 month after deletion.      
+     * 1.2.3.2. System shall keep the posts of the deleted users.
+        * 1.2.3.2.1. System shall display the username of the post as "deleted user".
+ * 1.2.4. Passwords
+     * 1.2.4.1. System shall hash the passwords.
+        * 1.2.4.1.1. System shall keep the passwords in the database in the hashed form. 
+     * 1.2.4.2. System shall let users change their passwords if they forget it.
+
 
 # 2. Non-Functional Requirements:
 
