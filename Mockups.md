@@ -1,5 +1,6 @@
 # Mockup 1
 
+(mistakenly written here, will be added to the "Scenarios" part)
 ### Event: A user sees an animal nearby, of which he had thought it is a rare animal.
 
 * User sees the animal, thinks it is a rare animal so he took its photo.
