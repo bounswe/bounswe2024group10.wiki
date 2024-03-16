@@ -1,8 +1,24 @@
 This page is about our favourite repositories.
 
 # [2048 Game](https://github.com/austinzheng/swift-2048) (Yasin Atlı)
+# Title
+Your favourite repo's name. (Also connect the link of the repo)
+## Image
+Add and image related to your favourite repository.
+## Description
 This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
 Created by Japanese software developper Austin Zeng.
+## Languages/Technologies
+Here write the languages and technologies used in the repository. Give them as a list of bullet poinst. Ex:
+* Lang1: Brief description
+* Lang2: Brief description
+## Why did I choose this repo as my favorite?
+Write why did you choose this repo? Tell about its unique featureas and learning value. 
+## About the wiki of the repo
+Does it have a wiki? Do the maintainers of the repo use the issues as they should be used?
+## Additional Notes
+Write any other relevant information. You may write your personal experience, specific contributions etc.
+
 
 # [JavaScript Algorithms](https://github.com/trekhleb/javascript-algorithms) (Ali Bartu Konca)
 ### Image:
