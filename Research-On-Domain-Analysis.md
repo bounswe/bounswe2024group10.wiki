@@ -433,3 +433,16 @@ If you want to dive deeper into the concept of SPARQL, I recommend this [Youtube
 * Here, we simply ask for the countries that are part of the European Union.
 
 * Do you recognize the subject-predicate-object statement? We just select those countries, for which the condition holds: the country ( ?country ) is a member of (wdt:P463) the European Union (wd:Q458).
+
+# Semantic Search
+### Definition
+* Semantic search is a search engine technology that interprets the meaning of words and phrases. The results of a semantic search will return content matching the meaning of a query, as opposed to content that literally matches words in the query.
+### Algorithm
+1. When a query is launched, the search engine transforms the query into embeddings, which are numerical representations of data and related contexts. They are stored in vectors.
+2. The [kNN algorithm](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), or k-nearest neighbor algorithm, then matches vectors of existing documents (a semantic search concerns text) to the query vectors.
+3. The semantic search then generates results and ranks them based on conceptual relevance.
+### Main Concepts
+* Semantic Mapping
+Semantic mapping is about visualizing relationships between concepts and entities (as well as relationships between related concepts and entities).
+![image](https://github.com/bounswe/bounswe2024group10/assets/93865454/f85de63f-e106-43eb-8371-cf506a57f99e)
+(to be continued...)
