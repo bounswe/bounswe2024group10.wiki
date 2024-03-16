@@ -1,4 +1,4 @@
-#Mockup 1
+# Mockup 1
 
 Event: A user sees an animal nearby, of which he had thought it is a rare animal.
 
