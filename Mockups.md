@@ -15,7 +15,9 @@ Event: A user sees an animal nearby, of which he had thought it is a rare animal
 * * Message: In the "Add Message" part, the user will write some explanatory message about the animal and will request help from authorized users for finding the type of the animal.
 * After filling in appropriate information, the user will press "Share Post" button and shares his post.
 * Now his post is avaliable on his account, and the user is redirected again to his "Home Page".
-* The user will click the logo "My Account" ("My Account" may not be written on the logo, it is not mandatory. Just a logo with a basic head design is sufficient). This logo will redirect the user to his account.
+* The user will click the head logo at the rightmost top of the screen. After clicking the logo, some buttons appear with names "My Account", "Logout", etc. The user will click on "My Account" button, which will redirect the user to his account.
 * After entering his account, he sees his posts. His last post is at the top. He reads his posts and presses "Like" button, likes his post :')
-* Above his 
+* Then he clicks the same head logo again. After appropriate buttons appear, he will click "Logout" button and logs out from his account. Then he closes the app.
+
+Prepared by: Yusuf Kağan Çiçekdağ
 
