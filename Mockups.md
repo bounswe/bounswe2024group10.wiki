@@ -1,6 +1,6 @@
 # Mockup 1
 
-Event: A user sees an animal nearby, of which he had thought it is a rare animal.
+### Event: A user sees an animal nearby, of which he had thought it is a rare animal.
 
 * User sees the animal, thinks it is a rare animal so he took its photo.
 * User opens the mobile app, as he does not have his computer nearby. 
