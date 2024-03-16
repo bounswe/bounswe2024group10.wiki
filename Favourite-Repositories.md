@@ -1,10 +1,7 @@
 This page is about our favourite repositories.
 
 # [2048 Game](https://github.com/austinzheng/swift-2048) (Yasin Atlı)
-# Title
-Your favourite repo's name. (Also connect the link of the repo)
-## Image
-Add and image related to your favourite repository.
+![](https://assets.abcya.com/webp_a76f3577-78e7-4fb9-9018-e11161475d2a.jpg)
 ## Description
 This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
 Created by Japanese software developper Austin Zeng.
