@@ -38,3 +38,20 @@
  | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
  | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
 </details>
+<details>
+  <summary>Week 4</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | I started the reseach about wikidata.| 2 hours | 3 Hours | Research | N/A |
+ | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
+ | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
+</details><details>
+  <summary>Week 5</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | I started the reseach about wikidata.| 2 hours | 3 Hours | Research | N/A |
+ | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
+ | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
+</details>
