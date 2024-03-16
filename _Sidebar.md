@@ -4,6 +4,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 * [Scenerios](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
 
 ### 🔍 Research
 * [Wikidata & Wikidata API](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata-&-Wikidata-API)
