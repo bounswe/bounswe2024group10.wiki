@@ -9,7 +9,7 @@
 
 | | Ali Bartu Konca | Gülşen Sabak | Hüseyin Karataş | Melih Akpınar | Nazlıcan Aka | Onur Kafkas | Oğuzhan Tuncer | Ömer Faruk Erzurumluoğlu | Yasin Atlı | Yusuf Kağan Çiçekdağ |
 |- | -| -|- |- |-|- |- |- |-| - |
-| 1st meeting | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1st meeting | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Create personal pages | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create basic issues for practice | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Research on Git | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
