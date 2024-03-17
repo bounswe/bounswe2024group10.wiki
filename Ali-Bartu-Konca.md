@@ -31,6 +31,7 @@
  | I helped my team divide some tasks. | 20 mins | 40 mins | Research/Wiki/Project | N/A |
  | I opened the issues for these tasks | 30 mins | 30 mins | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34), [#35](https://github.com/bounswe/bounswe2024group10/issues/35), [#36](https://github.com/bounswe/bounswe2024group10/issues/36), [#37](https://github.com/bounswe/bounswe2024group10/issues/37), [#38](https://github.com/bounswe/bounswe2024group10/issues/38) |    
  | Organized a meeting with Kutay Altıntaş, reviewed our requirements and asked our elicitation questions. | 1 hour | 1 hour | Project | N/A |
+ | Prepared the responsibility assignment matrix  | 1 hour | 45 mins | Wiki/Project | N/A |
 </details>
 
 <details>
