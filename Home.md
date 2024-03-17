@@ -5,7 +5,7 @@ You can find necessary information about our group and goals. At the right part,
 # Our Team
 ![](https://drive.usercontent.google.com/download?id=1P4tUmZa-seWOQXgvEWMwBW0kaPj8Y36Z)
  
-## More detailed info can be accessed on our members' personal pages listed below.
+***More detailed info can be accessed on our members' personal pages listed below.***
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak)
 * [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)
