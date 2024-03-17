@@ -2,7 +2,7 @@
 
 Below is our group in its entirety. In the right part, you can find our personal pages, meeting plans and some other project-related documents. Without further ado, let's begin by introducing ourselves :)
 
-# Who Are We
+# Our Team
  
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazlıcan-Aka) 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
