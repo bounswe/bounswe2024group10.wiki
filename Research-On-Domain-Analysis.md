@@ -469,3 +469,4 @@ Put simply, semantic analysis is an attempt to bridge the gap between search alg
 1. A human being wants to find something and a search engine has two tasks to solve – Understand what the user wants and match that intent to web documents that do the best job meeting it
 2. A search engine needs to understand what it is they want to find. The semantic analysis is used to better understand the search query intent
 3. A search engine needs to match that query intent with web pages it has in the index. The semantic coding can be used to explain to a search engine what it is on the page and whether it matches the query intent.
+(Will add an how to build semantic search system part.)
