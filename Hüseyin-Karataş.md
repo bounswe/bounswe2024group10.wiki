@@ -26,7 +26,8 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Modified the [Home Page](https://github.com/bounswe/bounswe2024group10/wiki). It now includes repository members' photos, and project overview.  | 2 Hours |  2 Hours | Documentation | [36](https://github.com/bounswe/bounswe2024group10/issues/36)|
+ | Modified the [Home Page](https://github.com/bounswe/bounswe2024group10/wiki). It now includes repository members' photos, and project overview. Also added this to the read.me file of the our code base.  | 2 Hours |  2 Hours | Documentation | [36](https://github.com/bounswe/bounswe2024group10/issues/36)|
+
 </details>
 
 <details>
