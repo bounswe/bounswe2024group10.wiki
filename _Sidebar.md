@@ -1,17 +1,21 @@
 ### 💻 Project
-* [Home](https://github.com/bounswe/bounswe2024group10/wiki)
+
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 * [Scenerios](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
 * [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
+* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 
 ### 🔍 Research
 * [Wikidata & Wikidata API](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata-&-Wikidata-API)
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
-### 🎯 Meetings
+
+<details>
+  <summary> 🎯 Meetings</summary>
+
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
 * [Notes: 11/03/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-11-2024)
 * [Notes: 07/03/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024)
@@ -20,8 +24,10 @@
 * [Notes: 22/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-22-2024)
 * [Notes: 19/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-19-2024)
 * [Notes: 18/02/2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#february-18-2024)
+</details>
+<details>
+  <summary> 👤 Personal Pages </summary>
 
-### 👤 Personal Pages
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
 * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
@@ -32,10 +38,14 @@
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka)
 * [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
 * [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas)
+ </details>
+<details>
 
-### 📝 Templates
+<summary> 📝 Templates </summary>
+
 * [Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
 * [Title Template](https://github.com/bounswe/bounswe2024group10/wiki/Title-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2024group10/wiki/Issue-Template)
 * [Personal Page Template](https://github.com/bounswe/bounswe2024group10/wiki/Personal-Page-Template)
 * [Favorite Repository Template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template)
+</details>
