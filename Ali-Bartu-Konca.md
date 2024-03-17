@@ -76,7 +76,6 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Started learning JavaScript, HTML and CSS.| 3 hours | 4 Hours | Research | N/A |
  | Started learning how to use Github.| 1.5 Hour | 2 Hours | Research | [#3](https://github.com/bounswe/bounswe2024group10/issues/3) |
  | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | Documentation | [#13](https://github.com/bounswe/bounswe2024group10/issues/13), [#14](https://github.com/bounswe/bounswe2024group10/issues/14) |
 </details>
