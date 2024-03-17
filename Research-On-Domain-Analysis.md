@@ -434,6 +434,7 @@ If you want to dive deeper into the concept of SPARQL, I recommend this [Youtube
 
 * Do you recognize the subject-predicate-object statement? We just select those countries, for which the condition holds: the country ( ?country ) is a member of (wdt:P463) the European Union (wd:Q458).
 
+
 # Semantic Search
 ### Definition
 * Semantic search is a search engine technology that interprets the meaning of words and phrases. The results of a semantic search will return content matching the meaning of a query, as opposed to content that literally matches words in the query.
@@ -463,10 +464,11 @@ From years of serving search results to users and analyzing their interactions w
 
 
 ![image](https://github.com/bounswe/bounswe2024group10/assets/93865454/ea47538d-96a2-4a9c-8da5-3f440a164e8c)
+
+2. A built semantic search system to understand [example](https://towardsai.net/p/machine-learning/how-to-build-your-first-semantic-search-system-my-step-by-step-guide-with-code) to understand "how to" process of semantic search.
 ### Conclusion
 Put simply, semantic analysis is an attempt to bridge the gap between search algorithm, web pages it returns and the search engine’s users:
 
 1. A human being wants to find something and a search engine has two tasks to solve – Understand what the user wants and match that intent to web documents that do the best job meeting it
 2. A search engine needs to understand what it is they want to find. The semantic analysis is used to better understand the search query intent
 3. A search engine needs to match that query intent with web pages it has in the index. The semantic coding can be used to explain to a search engine what it is on the page and whether it matches the query intent.
-(Will add an how to build semantic search system part.)
