@@ -181,8 +181,6 @@
 | Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
 | Create favorite repository template | Oğuzhan Tuncer | 25/02 23.59 |
 | Fix the favorite repository explanation according to its git features  | Everyone | 25/02 23.59 |
-| Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
-| Create issue template | Ömer Faruk Erzurumluoğlu | 25/02 23.59 |
 ------------------------------------------------------------------------------
 
 # February 19, 2024
