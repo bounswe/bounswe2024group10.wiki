@@ -18,5 +18,6 @@ You can find necessary information about our group and goals. At the right part,
 * [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F)
 
 # Our Project
+![](https://drive.usercontent.google.com/download?id=1ffmqwvph3Z4nXij6SElahwPEXjl-lG5Q)
 
 
