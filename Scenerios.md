@@ -8,7 +8,7 @@
 photographer and an animal enthusiast who especially likes birds. On the weekends 
 she goes to ponds, lakes and forests to takes pictures of the birds she sees. 
 
-### User Goals:
+### User Story:
 
 * She shares these pictures on the app by putting the date, location and the bird's 
 name on the post for other users to check them out. One day she sees a bird which she has
@@ -20,6 +20,17 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 
 * Kardelen has opened an account since she can post pictures.
 * Kardelen is a verified user since she can use the alert function.
+
+### User actions:
+
+* Kardelen opened an account.
+* Kardelen opened the app with her account.
+* Kardelen posted a picture.
+* Kardelen entered the animal's name to the post.
+* Kardelen entered the location to the post.
+* Kardelen entered the date to the post.
+* Kardelen posted a picture with an "Alert" tag.
+* The other photographer has seen the alert.
 
 
 ### Addressed Requirements:
@@ -41,7 +52,7 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 * Semih T. is a 20 year old undergraduate student in Boğaziçi Uni. who likes 
 animals and pets cats whenever he sees them. 
 
-### User  Goals:
+### User  Story:
 
 * One day he sees a really unique looking cat in South Campus. He asks his friend what the type of the cat is and
 his friend also doesn't know, so Semih takes a picture of the cat and posts it
@@ -53,6 +64,18 @@ the available information on the cat on the app.
 ### Preconditions:
  
 * Semih has opened an account since he can post pictures.
+
+### User Actions:
+
+* Semih opened an account.
+* Semih opened the app with his account.
+* Semih posted a picture.
+* Semih entered the location to the post.
+* Semih entered the date to the post.
+* Semih put the "Unknown" name tag to the post.
+* Another verified user put the animal's correct name.
+* Semih found information about the cat.
+
 
 ### Addressed Requirements:
 
@@ -72,7 +95,7 @@ the available information on the cat on the app.
 knowledgable about them. Unfortunately she doesn't have much free time to 
 go out and take pictures of animals. 
 
-### User Goals:
+### User Story:
 
 * But whenever she is on a break, she goes on the app and looks at the posts and joins the discussion sharing her 
 experiences with that animal if she had any. She also searches for the
@@ -82,6 +105,15 @@ experiences with that animal if she had any. She also searches for the
 
 * Ayşe has opened an account since she can join the discussions i.e. comment.
 * Ayşe is a verified user since she can add names to the posts with "Unknown" tag.
+
+### User Actions:
+
+* Ayşe opened an account.
+* Ayşe opened the website with her account.
+* Ayşe commented on posts.
+* Ayşe read other comments.
+* Ayşe searched for "Unknown" tagged posts.
+* Ayşe put the name of the unknown animals.
 
 ### Addressed Requirements:
 
@@ -101,13 +133,26 @@ experiences with that animal if she had any. She also searches for the
 deeply cares about animals when they got a cat to their house a year ago. He was using the app casually, without opening an account, 
 just to look at cat pictures.
 
-### User Goals:
+### User Story:
 
 * He heard his coworkers talking about the app and that they are following each other and are posting their own pets and liking each other's pictures. He really liked the idea so he decided to open an account by entering a username his son came up with, even putting his cat as a profile picture, and started following his coworkers. Now he looks at his coworkers' pets and often shares his with funny captions. He always wanted to make comments to join discussions and bookmark cute posts to find them later, before opening an account, and now he is really happy since he can do them.
 
 ### Preconditions:
 
 * Cengiz has opened an account since he can join a group, comment, post and bookmark.
+
+### User Actions:
+
+* Cengiz used the app as a guest.
+* Cengiz read the comments as a guest.
+* Cengiz opened an account.
+* Cengiz put up a profile picture.
+* Cengiz opened the app with his account.
+* Cengiz followed his coworkers.
+* Cengiz posted pictures of his cat.
+* Cengiz puts captions to posts.
+* Cengiz makes comments.
+* Cengiz bookmarks posts.
 
 ### Addressed Requirements:
 
@@ -129,7 +174,7 @@ just to look at cat pictures.
 * Berk Y. is a 23 year old veterinarian undergraduate. He studies hard for becoming
 a veterinarian since he loves animals. 
 
-### User Goals:
+### User Story:
 
 * If he encounters a different animal while
 he is studying, he drops the book, goes on the app and searches for that animal.
@@ -142,6 +187,16 @@ to post it and have those discussions he has read before.
 ### Preconditions:
 
 * Berk has opened an account since he can possibly post and comment.
+
+### User Actions:
+
+* Berk opened an account.
+* Berk opened the app with his account.
+* Berk searched an animal's name.
+* Berk found info on that animal.
+* Berk found posts about that animal.
+* Berk read some comments.
+* Berk posted a picture.
 
 ### Addressed Requirements:
 
