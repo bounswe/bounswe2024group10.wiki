@@ -20,4 +20,12 @@ You can find necessary information about our group and goals. At the right part,
 # Our Project
 ![](https://drive.usercontent.google.com/download?id=1ffmqwvph3Z4nXij6SElahwPEXjl-lG5Q)
 
+Animal Trove is an application in which people can share animals they see all around the world. It is a perfect platform for the animal lovers and zoology community since exciting and rare animals can be shared with location info.
+
+### You can access the project-related documents below.
+![Mockups]()
+![Scenarios]()
+![Elicitation Questions]()
+![Requirements]()
+
 
