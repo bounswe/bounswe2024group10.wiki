@@ -35,3 +35,5 @@ experiences with that animal if she had any. She also searches for the
 * 1.1.2.3.1. Users shall be able to see which users have commented on a post.
 * 1.2.2.2. System shall implement basic text search.
 * 1.2.2.2.3. Users shall be able to find "Unknown" name tagged posts.
+
+Prepared by: Ali Bartu Konca, 2021400177
