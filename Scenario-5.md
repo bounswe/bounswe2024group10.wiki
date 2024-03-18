@@ -29,6 +29,14 @@ to post it and have those discussions he has read before.
 * Berk read some comments.
 * Berk posted a picture.
 
+### Animal seacrh
+
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ea23cb28-e252-4de8-8aa8-cc85d0d9cd93" width = 400 height = 600>
+
+### Search result
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/afde3d13-d9e0-4801-9d95-4e261c090851" width = 400 height = 600>
+
+
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account. 
