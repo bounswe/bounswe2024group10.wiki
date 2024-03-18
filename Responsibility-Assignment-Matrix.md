@@ -14,7 +14,7 @@
 | Create basic issues for practice | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Research on Git | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 2nd meeting | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
-| Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Update personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 3rd meeting | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
