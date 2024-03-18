@@ -22,8 +22,8 @@
 | Create meeting note template | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Fix the favorite repository explanation according to its git features | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |
 | Add necessary labels to issues | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |   
-| 4th meeting | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
-| 5th meeting | 🟦 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |
+| 4th meeting | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
+| 5th meeting | 🟦 | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |
 | Research about Wikidata | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Research about linked data | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Issue template configuration | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
@@ -35,7 +35,7 @@
 | 6th meeting | 🟦 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Choose a domain for the project | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
 | Identify a list of questions that should be clarified by the customer | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| 7th meeting | 🟦 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
+| 7th meeting | 🟦 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
 | Write the requirements | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Write the scenerios | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Prepare the mockups | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
