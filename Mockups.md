@@ -57,5 +57,12 @@ Prepared by: Yusuf Kağan Çiçekdağ
 ### Likes
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/14cb049d-e181-4adb-b991-f4eed5cfc72f" width = 400 height = 600>
 
+### Unknown Search 
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/3faa52c9-9c45-47c3-b63c-0cc3ae64ea1e" width = 400 height = 600>
+
+### Unknown Post
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81788e59-92c0-4e98-9d65-dbb7087b4fa7" width = 400 height = 600>
+
+
 
 
