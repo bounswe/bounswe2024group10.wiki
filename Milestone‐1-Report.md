@@ -35,7 +35,8 @@
   * ### 1.3.1 Personal Effort
 
 | Name| Contributions| 
-| - | - | 
+| - | - |
+| Yasin ATLI | - |  
 
   * ## 1.4. Decisions and Choices
 
