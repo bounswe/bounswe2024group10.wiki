@@ -9,13 +9,13 @@ Created by Japanese software developper Austin Zeng.
 
 ---
 
-I've modified the game based on the Fibonacci series without altering the game logic. Additionally, I've added a score label, a highscore bar, and a challenge mode.
+* I've modified the game based on the Fibonacci series without altering the game logic. Additionally, I've added a score label, a highscore bar, and a challenge mode.
 
-In this game, players are still presented with the original gameplay. However, now there's a score label displaying their current score and a highscore bar indicating the highest score achieved.
+* In this game, players are still presented with the original gameplay. However, now there's a score label displaying their current score and a highscore bar indicating the highest score achieved.
 
-The challenge mode adds an extra layer of difficulty. Players can opt into this mode where the sequence of numbers they encounter becomes more complex, following the Fibonacci series with higher values or requiring faster responses.
+* The challenge mode adds an extra layer of difficulty. Players can opt into this mode where the sequence of numbers they encounter becomes more complex, following the Fibonacci series with higher values or requiring faster responses.
 
-These modifications enhance the gaming experience while maintaining the core mechanics and adding a new layer of challenge for players to enjoy.
+* These modifications enhance the gaming experience while maintaining the core mechanics and adding a new layer of challenge for players to enjoy.
 ## Languages/Technologies
 * Lang1: SwiftUI and UIToolKit
 ## Why did I choose this repo as my favorite?
