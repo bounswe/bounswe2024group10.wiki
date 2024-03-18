@@ -12,7 +12,7 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 
 ### 🔍 Research
-* [Wikidata & Wikidata API](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata-&-Wikidata-API)
+* [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL)
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
