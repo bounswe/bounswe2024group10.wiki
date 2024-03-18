@@ -9,7 +9,7 @@ Created by Japanese software developper Austin Zeng.
 ## Languages/Technologies
 * Lang1: SwiftUI and UIToolKit
 ## Why did I choose this repo as my favorite?
-Write why did you choose this repo? Tell about its unique featureas and learning value. 
+Developing both a mobile application and a game using Swift language's most important tools, I enhance user experience and ensure user-friendly design to make playing the game enjoyable, while also engaging players' intellect without neglecting it. 
 ## Additional Notes
 * Also, ,I modified the game. Here's the modification I made to the game based on the Fibonacci series without changing the game logic, along with the addition of a score label, a highscore bar, and a challenge mode:
 
