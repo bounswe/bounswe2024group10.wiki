@@ -39,3 +39,5 @@ just to look at cat pictures.
 * 1.1.2.1. Authenticated users shall be able to post pictures of animals. 
 * 1.1.2.1.1. Authenticated users shall be able to put captions to posts
 * 1.1.1.5. Authenticated users shall be able to follow other authenticated users.
+
+Prepared by: Ali Bartu Konca, 2021400177
