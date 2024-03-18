@@ -81,19 +81,19 @@ And lastly we have our templates which have been revised a number of times. Thes
 
 1. Executive Summary Prepared By: Ali Bartu Konca 2021400177
 
-# 4 Evaluation of Tools and Processes
-## 4.1 Github
+# 3 Evaluation of Tools and Processes
+## 3.3 Github
 * Github is the platform that we used mostly. We distributes our tasks by using GitHub issues. We were not used to use GitHub effectively before the CMPE 352. Most of us stated to use GitHub with this course. Additionally, we have been learning about GitHub features during the ps and lecture hours. Therefore, our ability to use GitHub effectively was improved with respect to the first week of the course. 
 * Furthermore, GitHub is important resource for us to keep track of the status of tasks and issues. We opened project and milestone and linked related issues to them to make it easy to monitor state of issues. This facilitate to review other’ s tasks.
 * Additionally, GitHub is the page that we submit and record our efforts, meeting, deliverebles, research, templates and personal pages. So, for one who wants to get more information about our project and our team can use GitHub. We have created GitHub, so that anyone who is not familiar with the GitHub interface also use it easily. 
-## 4.2 Discord
+## 3.3. Discord
 * Our one of the main communication platforms is Discord. We used Discord in order to both communicate within the team and with our instructors. Our instructors gave feedbacks and assignments from Discord. We have also used Discord during the meetings, important notes are shared by discord to make it visible from both the instructors and the team members. Discord is well design platform for us to make our meetings because it does not have time limitation and we are all familiar with the interface of the Discord. 
-## 4.3 WhatsApp
+## 3.3. WhatsApp
 * The other most used communication platform was WhatsApp. We used WhatsApp because WhatsApp is the fastest platform that we can communicate. We are using it for urgent actions, polls for meeting times and deciding, separating tasks into people. After getting confirmation from the people who will do the task, related issue is created in the GitHub. But the important thing is that what we have been discussing in the WhatsApp is not visible from our instructors. Thus, we should also put them into GitHub. It is important to ensure that our work does not go unnoticed by our instructors.
-## 4.4 Figma
+## 3.4. Figma
 * Figma is used while creating mobile and web application mockups. It is a great tool for creating mockups in terms of ease of use and diversity of tools. Additionally, it was easy to be used by different people at the same time and people can see one another’ s work while the person is doing her job. Because we have already learned how to use it effectively; probably, we will use it later too.
-## 4.5 when2meet
+## 3.5. when2meet
 * The first meeting of team was determined from when2meet platform. At first it was hard to determine a date and time for the meeting because everyone has different available time. But later, most of us are available mondays and thursdays, so we did not use it later. But, it was a great tool to determine the most available time. If we need again, we can use it comfortably. 
-## Google meetings
+## 3.6. Google meetings
 * We used it while doing our team with our assistant to clarify elicitation questions. It is our second choice to meet, we can meet in Google meetings if one of us have problem with discord probably.
-4. Evaluation of Tools and Processes are prepared by: Nazlıcan Aka 2020400027
+3. Evaluation of Tools and Processes are prepared by: Nazlıcan Aka 2020400027
