@@ -41,3 +41,5 @@ to post it and have those discussions he has read before.
 * 1.2.2.1.1.2. System shall show the posts featuring that animal.
 * 1.2.2.1.2. Users shall be able to search locations.
 * 1.2.2.1.2.1. System shall give information about the location i.e. which animal types live there.
+
+Prepared by: Ali Bartu Konca, 2021400177
