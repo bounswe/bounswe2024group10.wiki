@@ -9,13 +9,13 @@
 
 | | Ali Bartu Konca | Gülşen Sabak | Hüseyin Karataş | Melih Akpınar | Nazlıcan Aka | Onur Kafkas | Oğuzhan Tuncer | Ömer Faruk Erzurumluoğlu | Yasin Atlı | Yusuf Kağan Çiçekdağ |
 |- | -| -|- |- |-|- |- |- |-| - |
-| 1st meeting | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Create personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Create basic issues for practice | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Research on Git | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
-| 2nd meeting | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1st meeting | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
+| Create personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Create basic issues for practice | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Research on Git | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
+| 2nd meeting | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Update personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
+| Update personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
 | 3rd meeting | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create issue template | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
