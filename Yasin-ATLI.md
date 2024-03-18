@@ -54,5 +54,5 @@
  | I seperated scenarios to different pages. | 20 minutes | 20 minutes | Documentation | N/A |
  | I made minor changes related to sidebar.| 5 minute | 5 minute| Documentation | N/A  |
  | I created mobile mockups for all the scenarios .| 3 Hours | 4 Hours | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34) |
-| I created mobile mockups to better illustrate the requirements .| 2 Hours | 3 Hours | Documentation | [#43](https://github.com/bounswe/bounswe2024group10/issues/34)  |
+| I created mobile mockups to better illustrate the requirements .| 2 Hours | 3 Hours | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34)  |
 </details>
