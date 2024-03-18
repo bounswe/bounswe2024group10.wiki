@@ -43,15 +43,16 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | I started the reseach about wikidata.| 2 hours | 3 Hours | Research | N/A |
- | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
- | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
+ | I created a page about the research topic that I researched last week .| 1 hours | 1.30 Hours | Documentation | N/A |
+ | Started learning the tools that every group member has to be familiar with such as  Wikidata API and SPARQL.| 1.5 Hour | 2 Hours | Research | |
+ | .| 1 Hour | 40 Minutes | Documentation |  |
 </details><details>
   <summary>Week 5</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | I started the reseach about wikidata.| 2 hours | 3 Hours | Research | N/A |
- | Started learning the tools that we will use in the upcoming project.| 1.5 Hour | 2 Hours | Research | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
- | I redesigned my favourite repository wiki page .| 1 Hour | 40 Minutes | Documentation |  |
+ | I seperated scenarios to different pages. | 20 minutes | 20 minutes | Documentation | N/A |
+ | I made minor changes related to sidebar.| 5 minute | 5 minute| Documentation | N/A  |
+ | I created mobile mockups for all the scenarios .| 3 Hours | 3 Hours | Documentation | N/A |
+| I created mobile mockups to better illustrate the requirements .| 2 Hours | 2 Hours | Documentation | N/A  |
 </details>
