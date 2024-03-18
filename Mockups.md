@@ -57,11 +57,15 @@ by: Oğuzhan Tuncer
 by: Oğuzhan Tuncer
 
 ## Feed Page
-<img width="572" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/1784c7f6-bb5d-4b2f-8f73-6c3a889cd47e">
+<img width="592" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/1784c7f6-bb5d-4b2f-8f73-6c3a889cd47e">
 by: Oğuzhan Tuncer
 
 ## Feed and Comment
-<img width="716" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/a1d72da7-d1c9-4b20-b7f8-add5fcdd49bf">
+<img width="592" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/a1d72da7-d1c9-4b20-b7f8-add5fcdd49bf">
 by: Oğuzhan Tuncer
+
+## User Page
+<img width="592" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/4c73356f-1223-44f5-9b24-4e50f4f3ac95">
+
 
 
