@@ -5,6 +5,12 @@ This page is about our favourite repositories.
 ## Description
 * This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
 Created by Japanese software developper Austin Zeng. 
+
+## Languages/Technologies
+* Lang1: SwiftUI and UIToolKit
+## Why did I choose this repo as my favorite?
+Write why did you choose this repo? Tell about its unique featureas and learning value. 
+## Additional Notes
 * Also, ,I modified the game. Here's the modification I made to the game based on the Fibonacci series without changing the game logic, along with the addition of a score label, a highscore bar, and a challenge mode:
 
 ---
@@ -16,12 +22,6 @@ Created by Japanese software developper Austin Zeng.
 * The challenge mode adds an extra layer of difficulty. Players can opt into this mode where the sequence of numbers they encounter becomes more complex, following the Fibonacci series with higher values or requiring faster responses.
 
 * These modifications enhance the gaming experience while maintaining the core mechanics and adding a new layer of challenge for players to enjoy.
-## Languages/Technologies
-* Lang1: SwiftUI and UIToolKit
-## Why did I choose this repo as my favorite?
-Write why did you choose this repo? Tell about its unique featureas and learning value. 
-## Additional Notes
-Write any other relevant information. You may write your personal experience, specific contributions etc.
 
 
 # [JavaScript Algorithms](https://github.com/trekhleb/javascript-algorithms) (Ali Bartu Konca)
