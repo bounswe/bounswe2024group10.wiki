@@ -35,7 +35,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Made research on [Linked Data](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) and [API Usage](https://github.com/bounswe/bounswe2024group10/wiki/API-Development-&-Wikidata-API), documented them on the [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis#linked-data) page. | 4 Hours |  3 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+ | Made research on [Linked Data](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) and [API Usage](https://github.com/bounswe/bounswe2024group10/wiki/API-Development-&-Wikidata-API), documented them. | 4 Hours |  3 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
 </details>
 
 <details>
