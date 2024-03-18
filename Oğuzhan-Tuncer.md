@@ -10,7 +10,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task |
  | --- | --- | --- | --- |
- | Attended Kutay Altıntaş, we discussed the condition of our wiki and asked elicitation questions. | 1 hour | 1 hour | Project |
+ | Attended the meeting with Kutay Altıntaş, we discussed the condition of our wiki and asked elicitation questions. | 1 hour | 1 hour | Project |
  | Prepared the responsibility assignment matrix  | 1 hour | 45 mins | Wiki/Project |
  | Prepared some mockups  | 45 mins | 30 mins | Project |
 </details>
