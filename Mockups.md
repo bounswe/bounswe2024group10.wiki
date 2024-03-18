@@ -4,7 +4,7 @@
 ## Mobile
 
 ### Login Page 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81ae9398-4d72-42c5-8813-45b63da80009" height = 600>
+<img src="https://github.com/bounswe/bounswe2024group10/assets/100152836/5783f35c-e8cc-4116-b855-a2ec28565265" height = 600>
 by: Oğuzhan Tuncer
 
 ### Sign up
