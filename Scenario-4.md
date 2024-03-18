@@ -27,6 +27,17 @@ just to look at cat pictures.
 * Cengiz makes comments.
 * Cengiz bookmarks posts.
 
+### Creating profile
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81f7184a-4a7b-44d9-b8cb-d2879f3484e6" width = 400 height = 600>
+
+### Post in the Feed
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/475b6ef2-ecd2-45b4-af56-0d2b2c98b432" width = 400 height = 600>
+
+### Making comment
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/6a4a7b95-72d8-4566-bfc1-5a0ec2f1af22" width = 400 height = 600>
+
+
+
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account.
