@@ -43,6 +43,8 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 * 1.1.2.1.4.2. Authenticated users shall be able to filter which animals they wish to see the alerts of.
 * 1.1.2.1.4. Authenticated users shall be able to put the animal's name to the post.
 * 1.1.2.5. Users shall be able to find information about the animal in the post.
+
+
 ![](https://www.figma.com/file/WicLFsCgxJxhiksODtlhrN/CMPE-352?type=design&node-id=105-203&mode=design&t=B5lPXYH3WYIg6xiJ-4)
 
  
