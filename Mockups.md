@@ -51,6 +51,7 @@ by: Oğuzhan Tuncer
 ### Sign up
 <img width="593" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/ff9abc69-208f-4b3d-8d1a-76d52624d276">
 by: Oğuzhan Tuncer
+
 ### Login Page
 <img width="592" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/e65e9cba-7feb-45f0-b04b-62a4b4b73534">
 by: Oğuzhan Tuncer
