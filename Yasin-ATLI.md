@@ -24,7 +24,7 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  |  | 20 Mins | 30 Mins | Resarch | N/A |
- |  | 30 mins | 40 mins | Documentation | [#](https://github.com/bounswe/bounswe2024group10/issues/) | 
+ | I redesigned my personal page to show more clearly how I contribute weekly. | 30 mins | 40 mins | Documentation | [#](https://github.com/bounswe/bounswe2024group10/issues/) | 
  | I designed and added the new labels. | 20 Mins | 30 Mins | Optimization | [#21](https://github.com/bounswe/bounswe2024group10/issues/21) |
 
 
