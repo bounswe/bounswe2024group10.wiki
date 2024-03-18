@@ -7,7 +7,7 @@
 * [Scenerio 2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2)
 * [Scenerio 3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3)
 * [Scenerio 4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4)
-* [Scenerio 5](https://github.com/bounswe/bounswe2024group10/wiki/Scenarios)
+* [Scenerio 5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5)
 * [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 
