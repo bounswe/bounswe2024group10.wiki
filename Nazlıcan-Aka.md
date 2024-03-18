@@ -24,6 +24,7 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  | Create the project, linked issues, change status of issues | 30 mins | 15 mins | Project | [#43](https://github.com/bounswe/bounswe2024group10/issues/43) |
+ | Change my favorite repository according to favorite repository template | 30 mins | 30 mins | Project | [#32](https://github.com/bounswe/bounswe2024group10/issues/32) |
 
 </details>
 <details>
