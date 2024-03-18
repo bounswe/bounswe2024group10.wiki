@@ -53,6 +53,6 @@
  | --- | --- | --- | --- | --- |
  | I seperated scenarios to different pages. | 20 minutes | 20 minutes | Documentation | N/A |
  | I made minor changes related to sidebar.| 5 minute | 5 minute| Documentation | N/A  |
- | I created mobile mockups for all the scenarios .| 3 Hours | 3 Hours | Documentation | N/A |
-| I created mobile mockups to better illustrate the requirements .| 2 Hours | 2 Hours | Documentation | N/A  |
+ | I created mobile mockups for all the scenarios .| 3 Hours | 4 Hours | Documentation | N/A |
+| I created mobile mockups to better illustrate the requirements .| 2 Hours | 3 Hours | Documentation | N/A  |
 </details>
