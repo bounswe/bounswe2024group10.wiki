@@ -27,6 +27,9 @@ Prepared by: Yusuf Kağan Çiçekdağ
 ### Enter Page 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81ae9398-4d72-42c5-8813-45b63da80009" width = 400 height = 600>
 
+### Sign up
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/5a3d8668-eaae-45d3-ae25-7c31fa5700bd" width = 400 height = 600>
+
 ### User Profile
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ac089257-c688-43de-96d0-8a97ebfc8166" width = 400 height = 600>
 
@@ -38,3 +41,7 @@ Prepared by: Yusuf Kağan Çiçekdağ
 
 ### Animal Search
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/62c7633f-32d3-42f1-bfe5-3fba81daf8d5" width = 400 height = 600>
+
+### Profile Settings
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/70ffbc5e-920e-4e1e-9a85-4c578d27b22b" width = 400 height = 600>
+
