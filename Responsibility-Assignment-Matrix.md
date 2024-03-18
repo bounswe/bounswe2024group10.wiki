@@ -12,7 +12,7 @@
 | 1st meeting | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Create basic issues for practice | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| Research on Git | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
+| Research on Git | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
 | 2nd meeting | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Update personal pages | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
