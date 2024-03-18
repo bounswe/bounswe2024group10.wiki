@@ -20,7 +20,7 @@
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Create issue template | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create meeting note template | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Fix the favorite repository explanation according to its git features | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |
+| Fix the favorite repository explanation according to its git features | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |
 | Add necessary labels to issues | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |   
 | 4th meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
 | 5th meeting | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |
@@ -33,7 +33,7 @@
 | Research about Mobile application development | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Research about Web application development | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
 | 6th meeting | 🟦 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
-| Choose a domain for the project | ⬜ | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
+| Choose a domain for the project | ⬜ | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  
 | Identify a list of questions that should be clarified by the customer | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
 | Write the requirements | 🟥 | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
