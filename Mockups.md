@@ -48,6 +48,19 @@ by: Oğuzhan Tuncer
 
 ## Desktop
 
-### Sig up
+### Sign up
+<img width="593" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/ff9abc69-208f-4b3d-8d1a-76d52624d276">
+by: Oğuzhan Tuncer
+### Login Page
 <img width="592" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/e65e9cba-7feb-45f0-b04b-62a4b4b73534">
+by: Oğuzhan Tuncer
+
+## Feed Page
+<img width="572" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/1784c7f6-bb5d-4b2f-8f73-6c3a889cd47e">
+by: Oğuzhan Tuncer
+
+## Feed and Comment
+<img width="716" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/a1d72da7-d1c9-4b20-b7f8-add5fcdd49bf">
+by: Oğuzhan Tuncer
+
 
