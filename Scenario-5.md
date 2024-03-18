@@ -36,6 +36,12 @@ to post it and have those discussions he has read before.
 ### Search result
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/afde3d13-d9e0-4801-9d95-4e261c090851" width = 400 height = 600>
 
+### User Post
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/19dee68d-13fd-4d02-b54a-5c859ac14d0d" width = 400 height = 600>
+
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/d17002ab-6c8b-44c5-ade5-eb90ee830561" width = 400 height = 600>
+
+
 
 ### Addressed Requirements:
 
