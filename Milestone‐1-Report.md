@@ -34,4 +34,5 @@ Hello, this is our first milestone's report. Our domain for the semantic informa
  | Communication Plan | Completed | [Communication plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization) | 
  | Meeting Notes | Completed | [Meetings](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes) | 
  | Issues | Completed | [Issues](https://github.com/bounswe/bounswe2024group10/issues) |
- | Research
+ | Research | Completed | [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL), [Web & Mobile Application Development](https://github.com/bounswe/bounswe2024group10/wiki/Web-&-Mobile-Application-Development), [API Development & Wikidata API](https://github.com/bounswe/bounswe2024group10/wiki/API-Development-&-Wikidata-API), [Semantic Search](https://github.com/bounswe/bounswe2024group10/wiki/Semantic-Search), [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) | 
+ | Project Plan | Completed | https://github.com/bounswe/bounswe2024group10/blob/main/352.pod |
