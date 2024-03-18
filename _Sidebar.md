@@ -13,6 +13,7 @@
 
 ### 🔍 Research
 * [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL)
+* [Web & Mobile Application Development](https://github.com/bounswe/bounswe2024group10/wiki/Web-&-Mobile-Application-Development) 
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis)
 * [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories)
 
