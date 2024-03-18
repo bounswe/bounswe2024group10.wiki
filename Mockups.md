@@ -45,3 +45,17 @@ Prepared by: Yusuf Kağan Çiçekdağ
 ### Profile Settings
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/70ffbc5e-920e-4e1e-9a85-4c578d27b22b" width = 400 height = 600>
 
+### New Post
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/2f23f6d7-9c2d-4526-b4ca-1d7ff8ad41f4" width = 400 height = 600>
+
+### Post
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/6c0f582a-06d6-40fa-8909-098f74f94488" width = 400 height = 600>
+
+### Report Action
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/865da7fd-6f74-4f8e-aa7a-44dbc23d858e" width = 400 height = 600>
+
+### Likes
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/14cb049d-e181-4adb-b991-f4eed5cfc72f" width = 400 height = 600>
+
+
+
