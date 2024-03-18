@@ -78,9 +78,6 @@ And lastly we have our templates which have been revised a number of times. Thes
 | Yasin ATLI | Researched the Wikidata support tools and created the mobile mockups to better illustrate the requirements and user scenarios. The resulting Wikidata documentation can be seen at [Wikidata](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) .Also, mockups that I created can be seen at ([Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5),[Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) ) | 
 | Oğuzhan Tuncer | Created my [personal wiki page](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)  as well as the [favourite repository template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template) to gather a neat and comprehensive wiki page for our project. Kept some of the [meeting notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) so our team can follow along the decision taken in the meetings and the progress of the project. Learnt design basics in figma to create some the [mock-ups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) both for mobile devices and desktop devices. | 
 
-
-1. Executive Summary Prepared By: Ali Bartu Konca 2021400177
-
 # 3 Evaluation of Tools and Processes
 ## 3.3 Github
 * Github is the platform that we used mostly. We distributes our tasks by using GitHub issues. We were not used to use GitHub effectively before the CMPE 352. Most of us stated to use GitHub with this course. Additionally, we have been learning about GitHub features during the ps and lecture hours. Therefore, our ability to use GitHub effectively was improved with respect to the first week of the course. 
@@ -96,4 +93,7 @@ And lastly we have our templates which have been revised a number of times. Thes
 * The first meeting of team was determined from when2meet platform. At first it was hard to determine a date and time for the meeting because everyone has different available time. But later, most of us are available mondays and thursdays, so we did not use it later. But, it was a great tool to determine the most available time. If we need again, we can use it comfortably. 
 ## 3.6. Google meetings
 * We used it while doing our team with our assistant to clarify elicitation questions. It is our second choice to meet, we can meet in Google meetings if one of us have problem with discord probably.
+
+
+1. Executive Summary Prepared By: Ali Bartu Konca 2021400177
 3. Evaluation of Tools and Processes are prepared by: Nazlıcan Aka 2020400027
