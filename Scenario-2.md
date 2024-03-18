@@ -39,3 +39,5 @@ the available information on the cat on the app.
 * 1.1.2.1.5.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name. 
 * 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name.
 * 1.1.2.5. Users shall be able to find information about the animal in the post 
+
+Prepared by: Ali Bartu Konca, 2021400177
