@@ -115,5 +115,24 @@ This repo includes free files and file resources for front end development in th
 It provides wide range of options and resources for front end development. It helps me to make my applications look way better in terms of design.
 Additionally, it saves time since it prevents me from creating assets from scratch.
 
-# [Free Code Camp](https://github.com/freeCodeCamp) (Nazlıcan Aka)
-Freecodecamp is a nonprofit organization that provides a free learning platform for learning to code. Additionally, FreeCodeCamp's Github Profile hosts numerous other valuable repositories, including boilerplates for various programming languages.
+# [Spring boot](https://github.com/spring-projects/spring-boot/wiki) (Nazlıcan Aka)
+![springBoot](https://github.com/bounswe/bounswe2024group10/assets/101402955/8d1b2596-7322-4c75-9d81-402958650563)
+
+
+
+## Description
+This repository serves as a comprehensive guide and collection of examples for developers learning or working with Spring Boot, a powerful and popular Java-based framework for building enterprise-grade applications with ease.
+## Languages/Technologies
+The repository primarily focuses on examples and applications built using the Spring Boot framework, which is based on the Java programming language.
+## Why did I choose this repo as my favorite?
+This repository offers a wealth of examples covering various aspects of Spring Boot development, making it an excellent resource for both beginners and experienced developers looking to expand their knowledge.
+
+It provides a diverse range of examples, including RESTful APIs, web applications, microservices, and integrations with other technologies. This diversity ensures that developers can find examples relevant to their specific use cases and interests. 
+
+
+
+The maintainers of the repository are responsive to feedback, suggestions, and contributions from the community. This responsiveness enhances the collaborative nature of the repository and ensures that it remains relevant and up-to-date.
+## About the wiki of the repo
+It provides a well design and categorized wiki page. Anyone want to explore on the repository can access information easily. Also, good categorization of the wiki page leads to users to make connection between related information.
+
+Furthermore, the issue page of the repository is active and understandable thanks to explanatory labels.
