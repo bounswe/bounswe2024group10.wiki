@@ -32,10 +32,10 @@ the available information on the cat on the app.
 ### User Post
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/bf302853-db3e-432b-aace-8bd5230c8a22" width = 400 height = 600>
 
-### User Post
+### Setting the animal name and info
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/f703d3f7-ff62-41c7-9065-fcfbf18ee5ab" width = 400 height = 600>
 
-### User Post
+### Animal's New search
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/cb26f28c-b1f4-4ebb-90a8-6ebeb0969e87" width = 400 height = 600>
 
 ### Addressed Requirements:
