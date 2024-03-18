@@ -25,17 +25,17 @@ Animal sightings.
 
  * 1.1.1. Account
     * 1.1.1.1. Users shall be able to open an account.
-        * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account to become an authanticated user.  
-            * 1.1.1.1.1.1. Authanticated users shall be able to enter the application using their own username and password.
-            * 1.1.1.1.1.2. Authanticated users should be able to make the application remember their username and password.
+        * 1.1.1.1.1. Users shall enter their e-mail, username, and password to open an account to become an authenticated user.  
+            * 1.1.1.1.1.1. Authenticated users shall be able to enter the application using their own username and password.
+            * 1.1.1.1.1.2. Authenticated users should be able to make the application remember their username and password.
             * 1.1.1.1.1.3. Authenticated users should be able to change their usernames once a month.
-        * 1.1.1.1.2. Authanticated users shall be able to put up a profile picture.
-            * 1.1.1.1.2.1. Authanticated users shall be able to change their profile pictures.
-        * 1.1.1.1.3. Authanticated users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
-            * 1.1.1.1.3.1. Authanticated users shall be able to change this information.
+        * 1.1.1.1.2. Authenticated users shall be able to put up a profile picture.
+            * 1.1.1.1.2.1. Authenticated users shall be able to change their profile pictures.
+        * 1.1.1.1.3. Authenticated users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
+            * 1.1.1.1.3.1. Authenticated users shall be able to change this information.
     * 1.1.1.2. Guest users shall be able to use the application.
         * 1.1.1.2.1. System shall disable some functions for the guests.
-    * 1.1.1.3. Authanticated users shall enter their e-mail or username and password to re-enter their account if they are logged out.
+    * 1.1.1.3. Authenticated users shall enter their e-mail or username and password to re-enter their account if they are logged out.
     * 1.1.1.4. System should offer the choice to keep to user logged in 
     * 1.1.1.5. Authenticated users shall be able to follow other authenticated users.
     * 1.1.1.6. Authenticated users should be able to block another authenticated user.
@@ -43,11 +43,11 @@ Animal sightings.
     * 1.1.1.8. Authenticated users shall be able to change their password.
 
 * 1.1.2. Posts 
-    * 1.1.2.1. Authanticated users shall be able to post pictures of animals.
-        * 1.1.2.1.1. Authanticated users shall be able to put captions to posts.
-        * 1.1.2.1.2. Authanticated users shall be able to add a location to the post.
+    * 1.1.2.1. Authenticated users shall be able to post pictures of animals.
+        * 1.1.2.1.1. Authenticated users shall be able to put captions to posts.
+        * 1.1.2.1.2. Authenticated users shall be able to add a location to the post.
             * 1.1.2.1.2.1. System should integrate the location with Google Maps.
-        * 1.1.2.1.3. Authanticated users shall be able to add a date to the post.
+        * 1.1.2.1.3. Authenticated users shall be able to add a date to the post.
             * 1.1.2.1.3.1. Authenticated users shall be able to add a differente date than the moment they are posting.
             * 1.1.2.1.3.2. System shall also display the real time the post was posted.
         * 1.1.2.1.4. Verified users shall be able to send alerts for a post.
