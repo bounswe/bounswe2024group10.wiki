@@ -11,7 +11,7 @@
 |- | -| -|- |- |-|- |- |- |-| - |
 | 1st meeting | 🟩 | ⬜ | 🟩 | 🟦 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Create personal pages | 🟨 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
-| Create basic issues for practice | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
+| Create basic issues for practice | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Research on Git | 🟨 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 2nd meeting | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
