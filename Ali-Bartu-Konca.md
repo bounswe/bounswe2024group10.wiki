@@ -33,6 +33,9 @@
  | Organized a meeting with Kutay Altıntaş, reviewed our requirements and asked our elicitation questions. | 1 hour | 1 hour | Project | N/A |
  | Prepared the responsibility assignment matrix  | 1 hour | 45 mins | Wiki/Project | N/A |
  | Prepared some mockups  | 45 mins | 30 mins | Project | N/A |
+ | Written my efforts to the milestone-1 report | 20 mins | 20 mins | Project | [#45](https://github.com/bounswe/bounswe2024group10/issues/45) |
+ | Written the executive summary part of the milestone-1 report | 1.30 hours | 2 hours | Project | [#45](https://github.com/bounswe/bounswe2024group10/issues/45) |
+| Prepared the project plan  | 1 hour | 1 hour 30 mins | Project | N/A |
 </details>
 
 <details>
