@@ -68,10 +68,14 @@ And lastly we have our templates which have been revised a number of times. Thes
 
  The biggest issue we have faced could be coordinating in time. Whenever a task is given, we have to wait for the next meeting to properly coordinate, discuss the issue, and make a plan to divide tasks. This, in turn, causes us to do some tasks rather quickly but not as good as could have been. So we have to go back and fix/modify some of the things we have done. However, we are trying to overcome this issue by chatting in whatsapp more before the meeting so that everyone has an idea about the tasks.
 
-  Another issue was that if a clear deadline was not given for a task, that task would be delayed until the last possible moment. Unfortunately, we have witnessed this right before the milestone. However, this has been a lesson for us so we will monitor the tasks more closely in the following milestones and assignments. 
+  Another issue was that if a clear deadline was not given for a task, that task would be delayed until the last possible moment. Unfortunately, we have witnessed this right before the milestone. However, this has been a lesson for us so we will monitor the tasks more closely in the following milestones and assignments.
+
+* # 2. Project Plan 
+
+* We have provided the necessary information for our project plan [here](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan).
 
 
-* # 2. Contributions
+* # 3. Contributions
 
 | Name| Contributions| 
 | - | - |
