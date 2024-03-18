@@ -1,17 +1,21 @@
 
 # Mockups
 
-### Enter Page 
+### Login Page 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81ae9398-4d72-42c5-8813-45b63da80009" width = 400 height = 600>
+by: Oğuzhan Tuncer
 
 ### Sign up
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/5a3d8668-eaae-45d3-ae25-7c31fa5700bd" width = 400 height = 600>
+by: Oğuzhan Tuncer
 
 ### User Profile
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ac089257-c688-43de-96d0-8a97ebfc8166" width = 400 height = 600>
+by: Oğuzhan Tuncer
 
 ### Feed
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/0037dd9a-fdd0-4fde-91f0-2409ef5b4bbd" width = 400 height = 600>
+by: Oğuzhan Tuncer
 
 ### Feed with alert
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/8950efb7-3a2f-4040-ad24-4993911c1567" width = 400 height = 600>
