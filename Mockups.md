@@ -8,7 +8,7 @@
 by: Oğuzhan Tuncer
 
 ### Sign up
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/5a3d8668-eaae-45d3-ae25-7c31fa5700bd" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/5a3d8668-eaae-45d3-ae25-7c31fa5700bd" height = 600>
 by: Oğuzhan Tuncer
 
 ### User Profile
