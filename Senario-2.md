@@ -1,4 +1,4 @@
-## 2. Casual user who saw an interesting animal 
+## Casual user who saw an interesting animal 
 
 ### User Persona:
 ![](https://media.istockphoto.com/id/1444077739/photo/college-study-and-education-student-man-portrait-with-back-to-school-backpack-and-portfolio.jpg?s=612x612&w=0&k=20&c=PAQmqKzYd3OiKhlfrT1DVMQNkGu-drX4rtJ5p6y7D8c=)
