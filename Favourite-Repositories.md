@@ -3,8 +3,9 @@ This page is about our favourite repositories.
 # [2048 Game](https://github.com/austinzheng/swift-2048) (Yasin Atlı)
 ![](https://assets.abcya.com/webp_a76f3577-78e7-4fb9-9018-e11161475d2a.jpg)
 ## Description
-This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
-Created by Japanese software developper Austin Zeng. Also, ,I modified the game. Here's the modification I made to the game based on the Fibonacci series without changing the game logic, along with the addition of a score label, a highscore bar, and a challenge mode:
+* This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
+Created by Japanese software developper Austin Zeng. 
+* Also, ,I modified the game. Here's the modification I made to the game based on the Fibonacci series without changing the game logic, along with the addition of a score label, a highscore bar, and a challenge mode:
 
 ---
 
