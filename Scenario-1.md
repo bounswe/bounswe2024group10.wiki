@@ -31,6 +31,7 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 * The other photographer has seen the alert.
 ### User Post
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/5e1c20d3-c5eb-4b9c-a5d3-bcedc1cc7936" width = 400 height = 600>
+
 ### Post in the Feed
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/475b6ef2-ecd2-45b4-af56-0d2b2c98b432" width = 400 height = 600>
 
