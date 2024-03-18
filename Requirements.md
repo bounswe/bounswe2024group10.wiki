@@ -48,7 +48,7 @@ Animal sightings.
         * 1.1.2.1.2. Authenticated users shall be able to add a location to the post.
             * 1.1.2.1.2.1. System should integrate the location with Google Maps.
         * 1.1.2.1.3. Authenticated users shall be able to add a date to the post.
-            * 1.1.2.1.3.1. Authenticated users shall be able to add a differente date than the moment they are posting.
+            * 1.1.2.1.3.1. Authenticated users shall be able to add a different date than the moment they are posting.
             * 1.1.2.1.3.2. System shall also display the real time the post was posted.
         * 1.1.2.1.4. Verified users shall be able to send alerts for a post.
             * 1.1.2.1.4.1. Guest users shall not see the alerts. 
@@ -70,7 +70,7 @@ Animal sightings.
     * 1.1.2.5. Authenticated users shall be able to bookmark posts.
        * 1.1.2.5.1. User shall not be able to see which users have bookmarked a post.
     * 1.1.2.6. Users shall be able to find information about the animal in the post.
-    * 1.1.2.7. Users shall be able to find information about the location in the post.
+    * 1.1.2.7. Users should be able to find information about the location in the post.
     * 1.1.2.8. Guest users shall not be able to post pictures of animals.
     * 1.1.2.9. Authenticated users should be able to report inappropriate content  
     * 1.1.2.10. Authenticated users shall be able to delete their posts.
@@ -80,7 +80,7 @@ Animal sightings.
  * 1.2.1. Feed
     * 1.2.1.1.1. System shall refresh the feed page to show the latest posts when it is first booted.
     * 1.2.1.1.2. Users shall be able to refresh the feed page at will.
-    * 1.2.1.1.3. Users shall be able to sort the feed page to show the latest posts or the most liked ones.
+    * 1.2.1.1.3. Users should be able to sort the feed page to show the latest posts or the most liked ones.
 
  * 1.2.2. Search
     * 1.2.2.1. System shall implement semantic search. 
