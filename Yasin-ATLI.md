@@ -45,7 +45,7 @@
  | --- | --- | --- | --- | --- |
  | I created a page about the research topic that I researched last week .| 1 hours | 1.30 Hours | Documentation | [#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
  | Started learning the tools that every group member has to be familiar with such as  Wikidata API and SPARQL.| 1.5 Hour | 2 Hours | Research | N/A |
- | .| 1 Hour | 40 Minutes | Documentation |  |
+ | Researched about the mobile application development that we will be using in the project. | 1 Hour | 1 Minutes | Research| N/A |
 </details><details>
   <summary>Week 5</summary>
 
