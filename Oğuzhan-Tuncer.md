@@ -8,50 +8,41 @@
 <details>
   <summary>Week 5</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
- | --- | --- | --- | --- | --- |
- | Added some elements to the requirements and categorized them. | 1 hour | 1 hour 30 mins | Project | N/A |
- | Wrote the scenerios for the project | 1 hour | 1 hour 30 mins | Project | [#33](https://github.com/bounswe/bounswe2024group10/issues/33) |
- | Added some questions and categorized the elicitation questions list | 30 mins | 40 mins | Project | N/A |
- | I helped my team divide some tasks. | 20 mins | 40 mins | Research/Wiki/Project | N/A |
- | I opened the issues for these tasks | 25 mins | 20 mins | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34), [#35](https://github.com/bounswe/bounswe2024group10/issues/35), [#36](https://github.com/bounswe/bounswe2024group10/issues/36), [#37](https://github.com/bounswe/bounswe2024group10/issues/37), [#38](https://github.com/bounswe/bounswe2024group10/issues/38) |    
- | Organized a meeting with Kutay Altıntaş, reviewed our requirements and asked our elicitation questions. | 1 hour | 1 hour | Project | N/A |
- | Prepared the responsibility assignment matrix  | 1 hour | 45 mins | Wiki/Project | N/A |
- | Prepared some mockups  | 45 mins | 30 mins | Project | N/A |
+ | Task | Estimated Duration | Actual Duration | Type of Task |
+ | Attended Kutay Altıntaş, we discussed the condition of our wiki and asked elicitation questions. | 1 hour | 1 hour | Project |
+ | Prepared the responsibility assignment matrix  | 1 hour | 45 mins | Wiki/Project |
+ | Prepared some mockups  | 45 mins | 30 mins | Project |
 </details>
 
 <details>
   <summary>Week 4</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | Task | Estimated Duration | Actual Duration | Type of Task |
  | --- | --- | --- | --- | --- |
- | Made two templates for issues and configured them | 45 mins | 1 hour 15 mins | Wiki | [#29](https://github.com/bounswe/bounswe2024group10/issues/29) |
- | Updated my favorite repository based on the template. | 5 mins | 5 mins | Wiki | [#32](https://github.com/bounswe/bounswe2024group10/issues/32) |
-| Wrote the requirements spec with the help of my team | 1 hour | 1 hour 15 mins | Project | N/A |
-| Organized a meeting. | 1 hour | 1 hour 30 mins | Organization | N/A | 
+ | Updated my favorite repository based on the template. | 5 mins | 5 mins | Wiki | 
+ | Actively participated in requirement analysis | 1 hour | 1 hour | Project | 
+
 
 </details>
 
 <details>
   <summary>Week 3</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | Task | Estimated Duration | Actual Duration | Type of Task |
  | --- | --- | --- | --- | --- |
- | Updated the meeting note template | 20 Mins | 20 Mins | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
- | Updated the previous meeting notes according to the template | 40 Mins | 1 h | Documentation | [#24](https://github.com/bounswe/bounswe2024group10/issues/24) |
- | Added appropriate labels to the previous issues. | 15 mins | 25 mins | Documentation | N/A |
- | Added the label "discussion" and changed some label names | 10 mins | 10 mins | Documentation | N/A |
- | Created the header "Research" for the "Favorite Repositories" and "Domain Analysis" pages. | 15 mins | 10 mins | Documentation | [#27](https://github.com/bounswe/bounswe2024group10/issues/27) |
+ | Took the meeting notes and added it to the wiki| 20 Mins | Wiki |
+ | Created favourite repository template | 20 Mins | 20 Mins | Documentation |
+ | Added new labels for the issues | 15 mins | 25 mins | Documentation | 
 </details>
 
 <details>
   <summary>Week 2</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | Task | Estimated Duration | Actual Duration | Type of Task |
  | --- | --- | --- | --- | --- |
- | Updated my personal page, added a table for weekly contributions so it looks cleaner. | 20 Mins | 30 Mins | Documentation | N/A |
- | Minor modifications to sidebar | 10 Mins | 5 Mins | Documentation | N/A |
- | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | Documentation | [#16](https://github.com/bounswe/bounswe2024group10/issues/16) | 
+ | Updated my personal page | 20 Mins | 30 Mins | Documentation |
+ | Minor modifications to sidebar | 10 Mins | 5 Mins | Documentation |
+ | Updated my favorite repository based on the feedback in class. | 30 mins | 40 mins | Documentation | 
 
 
 </details>
@@ -59,8 +50,8 @@
 <details>
   <summary>Week 1</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | Task | Estimated Duration | Actual Duration | Type of Task | 
  | --- | --- | --- | --- | --- |
- | Started learning how to use Github.| 1.5 Hour | 2 Hours | Research | [#3](https://github.com/bounswe/bounswe2024group10/issues/3) |
- | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | Documentation | [#13](https://github.com/bounswe/bounswe2024group10/issues/13), [#14](https://github.com/bounswe/bounswe2024group10/issues/14) |
+ | Started learning how to use Github.| 1.5 Hour | 2 Hours | Research |
+ | Assigned and closed issues about editing the wiki page.| 1 Hour | 40 Minutes | Documentation |
 </details>
