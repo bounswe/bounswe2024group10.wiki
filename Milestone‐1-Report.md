@@ -32,13 +32,6 @@
  | Research | Completed | [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL), [Web & Mobile Application Development](https://github.com/bounswe/bounswe2024group10/wiki/Web-&-Mobile-Application-Development), [API Development & Wikidata API](https://github.com/bounswe/bounswe2024group10/wiki/API-Development-&-Wikidata-API), [Semantic Search](https://github.com/bounswe/bounswe2024group10/wiki/Semantic-Search), [Our Favorite Repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) | 
  | Project Plan | Completed | [Project Roadmap](https://github.com/bounswe/bounswe2024group10/blob/main/352.pod) |
 
-  * ### 1.3.1 Personal Effort
-
-| Name| Contributions| 
-| - | - |
-| Yasin ATLI | Researched the Wikidata support tools and created the mobile mockups to better illustrate the requirements and user scenarios. The resulting Wikidata documentation can be seen at [Wikidata](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) .Also, mockups that I created can be seen at ([Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5),[Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) ) | 
-| Oğuzhan Tuncer | Created my [personal wiki page](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)  as well as the [favourite repository template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template) to gather a neat and comprehensive wiki page for our project. Kept some of the [meeting notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) so our team can follow along the decision taken in the meetings and the progress of the project. Learnt design basics in figma to create some the [mock-ups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) both for mobile devices and desktop devices. | 
-
   * ## 1.4. Decisions and Choices
 
    * ### 1.4.1. Domain
@@ -76,5 +69,14 @@ And lastly we have our templates which have been revised a number of times. Thes
  The biggest issue we have faced could be coordinating in time. Whenever a task is given, we have to wait for the next meeting to properly coordinate, discuss the issue, and make a plan to divide tasks. This, in turn, causes us to do some tasks rather quickly but not as good as could have been. So we have to go back and fix/modify some of the things we have done. However, we are trying to overcome this issue by chatting in whatsapp more before the meeting so that everyone has an idea about the tasks.
 
   Another issue was that if a clear deadline was not given for a task, that task would be delayed until the last possible moment. Unfortunately, we have witnessed this right before the milestone. However, this has been a lesson for us so we will monitor the tasks more closely in the following milestones and assignments. 
+
+
+* # 2. Contributions
+
+| Name| Contributions| 
+| - | - |
+| Yasin ATLI | Researched the Wikidata support tools and created the mobile mockups to better illustrate the requirements and user scenarios. The resulting Wikidata documentation can be seen at [Wikidata](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) .Also, mockups that I created can be seen at ([Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5),[Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) ) | 
+| Oğuzhan Tuncer | Created my [personal wiki page](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)  as well as the [favourite repository template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template) to gather a neat and comprehensive wiki page for our project. Kept some of the [meeting notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) so our team can follow along the decision taken in the meetings and the progress of the project. Learnt design basics in figma to create some the [mock-ups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) both for mobile devices and desktop devices. | 
+
 
 1. Executive Summary Prepared By: Ali Bartu Konca 2021400177
