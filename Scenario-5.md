@@ -29,7 +29,7 @@ to post it and have those discussions he has read before.
 * Berk read some comments.
 * Berk posted a picture.
 
-### Animal seacrh         ### search
+### Animal search
 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ea23cb28-e252-4de8-8aa8-cc85d0d9cd93" width = 400 height = 600>
 
