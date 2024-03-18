@@ -36,7 +36,7 @@
 
 | Name| Contributions| 
 | - | - |
-| Yasin ATLI | Researched the Wikidata support tools and created the mobile mockups to better illustrate the requirements and user scenarios. The resulting Wikidata documentation can be seen at [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) .Also, mockups that I created can be seen at ([Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5),[Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) ) |  
+| Yasin ATLI | Researched the Wikidata support tools and created the mobile mockups to better illustrate the requirements and user scenarios. The resulting Wikidata documentation can be seen at [Wikidata](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL) .Also, mockups that I created can be seen at ([Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5),[Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups) ) |  
 
   * ## 1.4. Decisions and Choices
 
