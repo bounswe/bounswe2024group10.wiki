@@ -4,15 +4,21 @@ This page is about our favourite repositories.
 ![](https://assets.abcya.com/webp_a76f3577-78e7-4fb9-9018-e11161475d2a.jpg)
 ## Description
 This is the most downloaded game in the 2015 which is written in Swift language for IOS platforms.
-Created by Japanese software developper Austin Zeng.
+Created by Japanese software developper Austin Zeng. Also, ,I modified the game. Here's the modification I made to the game based on the Fibonacci series without changing the game logic, along with the addition of a score label, a highscore bar, and a challenge mode:
+
+---
+
+I've modified the game based on the Fibonacci series without altering the game logic. Additionally, I've added a score label, a highscore bar, and a challenge mode.
+
+In this game, players are still presented with the original gameplay. However, now there's a score label displaying their current score and a highscore bar indicating the highest score achieved.
+
+The challenge mode adds an extra layer of difficulty. Players can opt into this mode where the sequence of numbers they encounter becomes more complex, following the Fibonacci series with higher values or requiring faster responses.
+
+These modifications enhance the gaming experience while maintaining the core mechanics and adding a new layer of challenge for players to enjoy.
 ## Languages/Technologies
-Here write the languages and technologies used in the repository. Give them as a list of bullet poinst. Ex:
-* Lang1: Brief description
-* Lang2: Brief description
+* Lang1: SwiftUI and UIToolKit
 ## Why did I choose this repo as my favorite?
 Write why did you choose this repo? Tell about its unique featureas and learning value. 
-## About the wiki of the repo
-Does it have a wiki? Do the maintainers of the repo use the issues as they should be used?
 ## Additional Notes
 Write any other relevant information. You may write your personal experience, specific contributions etc.
 
