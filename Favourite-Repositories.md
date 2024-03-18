@@ -88,7 +88,13 @@ The people who are contributing hundreds of hours to something that they will no
 The issues are written by people which report bugs, want new features or suggest better ways to implement things. Since the common communication mean for the contributors is Discord. The wiki of the repo has only installation guide. 
 
 # [Project Based Learning](https://github.com/practical-tutorials/project-based-learning) (Oğuzhan Tuncer)
-A list of programming tutorials in which aspiring software developers learn how to build an application from scratch. These tutorials are divided into different primary programming languages. Tutorials may involve multiple technologies and languages.
+## Description
+This repository gathers a list of hands-on tutorials where learning by doing is the key philosophy. With a focus on real-world projects, it enables learners to develop their coding skills across various languages and frameworks by building functional, deployable projects. From creating web applications to programming games, it covers a wide range of topics that are essential for developers.
+## Languages/Technologies
+The repository includes a wide array of programming languages such as Python, JavaScript, Rust, and more, each with dedicated project tutorials that demonstrate core concepts in action.
+## Why did I choose this repo as my favorite?
+The repository is a goldmine for developers seeking to enhance their skills through practical experience, covering everything from simple scripts to complex applications.
+
 
 # [escnn](https://github.com/QUVA-Lab/escnn) (Yusuf Kağan Çiçekdağ)
 ## Description
