@@ -30,6 +30,7 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 * Kardelen posted a picture with an "Alert" tag.
 * The other photographer has seen the alert.
 
+<img src = " [mg_url](https://github.com/bounswe/bounswe2024group10/assets/88450917/5e1c20d3-c5eb-4b9c-a5d3-bcedc1cc7936)" width = 200 height = 250>
 
 
 ### Addressed Requirements:
@@ -46,7 +47,7 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 
 
 
-![image](https://github.com/bounswe/bounswe2024group10/assets/88450917/5e1c20d3-c5eb-4b9c-a5d3-bcedc1cc7936)
+
 
  
 Prepared by: Ali Bartu Konca, 2021400177
