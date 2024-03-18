@@ -46,6 +46,61 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 
 
 ![](https://www.figma.com/file/WicLFsCgxJxhiksODtlhrN/CMPE-352?type=design&node-id=105-203&mode=design&t=B5lPXYH3WYIg6xiJ-4)
+ANIMAL TROVE
+FIND!
+Prepared by: Yasin ATLI 2020400246
+Photo 
+Search: Unknown
+John Doe
+Followers
+Following
+. . .
+123K
+456K
+John Doe
+Follow
+. . .
+John Doe
+Unknown
+@Indonesia
+Type of the animal
+Panda
+Just saw this outside my hotel is it dangerous ? 
+Golden Pheasant
+@ Hisarustu
+Date
+18.03.2024
+44K
+123
+1.2K
+Location 
+. . .
+A panda in Hisarustu ?? That’s unbelievable.
+. . .
+China
+44K
+FurryFocus
+123
+1.2K
+. . .
+POST AS ALERT                   ✓
+Post Caption
+John Doe
+Encountering the golden pheasant filled me with pure excitement. Witnessing its magnificent golden plumage was truly mesmerizing! 🌿🧡
+Unknown
+@Canberra
+Anadolu Parsi
+Discovering the mysteries of the wild! Can you guess what fascinating creature I've stumbled upon? 🌿🔍
+@ Mecidiyekoy
+4K
+13
+100
+I’ve seen it in Metrobus station, was on its way to Sogutlucesme???
+. . .
+POST
+44K
+123
+1.2K
 
  
 Prepared by: Ali Bartu Konca, 2021400177
