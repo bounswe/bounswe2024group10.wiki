@@ -18,7 +18,14 @@
   * [GitHub profile](https://github.com/NazlicanAka)
 
 ### Contributions
+<details>
+  <summary>Week 6</summary>
 
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Create the project, linked issues, change status of issues | 30 mins | 15 mins | Project | [#43](https://github.com/bounswe/bounswe2024group10/issues/43) |
+
+</details>
 <details>
   <summary>Week 5</summary>
 
