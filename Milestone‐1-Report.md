@@ -71,4 +71,4 @@ And lastly we have our templates which have been revised a number of times. Thes
 
   Another issue was that if a clear deadline was not given for a task, that task would be delayed until the last possible moment. Unfortunately, we have witnessed this right before the milestone. However, this has been a lesson for us so we will monitor the tasks more closely in the following milestones and assignments. 
 
-   
+1. Executive Summary Prepared By: Ali Bartu Konca 2021400177
