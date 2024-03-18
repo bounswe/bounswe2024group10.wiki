@@ -3,7 +3,11 @@
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
-* [Scenerios](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Scenerio 1](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Scenerio 2](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Scenerio 3](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Scenerio 4](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
+* [Scenerio 5](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
 * [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 
