@@ -14,6 +14,7 @@
 ## Contributions
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
+| Wrote some non-functional requirements  | 2h | 3h | Research and documentation | |
 | Research about Wikidata API | < 4h | <  4h | Research and documentation | [#26](../issues/26) |
 | Create personal page | < 1h | <  1h | Documentation | |
 | Give a small tutorial about using git and share resources about Markdown with teammates | During meeting | 1h | Share knowledge | |
