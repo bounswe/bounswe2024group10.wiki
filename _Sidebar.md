@@ -10,6 +10,7 @@
 * [Scenerio 5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5)
 * [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
+* [Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)
 
 ### 🔍 Research
 * [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL)
