@@ -1,4 +1,4 @@
-# Scenerios
+# Scenario 1
 
 ## User who is an expert photographer 
 
