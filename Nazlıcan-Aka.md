@@ -36,7 +36,8 @@
  | Do research about how to do mock ups | 1 hour | 40 mins | Project | N/A |
  | In the meeting help to create base of requirements | 1 hour | 1 hour | Meeting | N/A |  
  | Edit my personal page and contributions | 1 hour | 1 hour | Wiki | [#40](https://github.com/bounswe/bounswe2024group10/issues/40) |
- | Edit my responsibilities in assignment matrix | 10 min | 1o min | Project | N/A |
+ | Edit my responsibilities in assignment matrix | 10 min | 10 min | Project | N/A |
+ | Attended to elicitation question meeting | 1 hour 30 min | 1 hour | Project/Meeting | N/A |
 </details>
 
 <details>
