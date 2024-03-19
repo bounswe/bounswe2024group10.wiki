@@ -36,9 +36,9 @@ to post it and have those discussions he has read before.
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/63fa6715-044d-486c-a893-f3448bebc96d" width = 400 height = 600>
 
 ### User Post
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/19dee68d-13fd-4d02-b54a-5c859ac14d0d" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/3c965009-22c1-41cc-b233-da27a4a0ee82" width = 400 height = 600>
 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/d17002ab-6c8b-44c5-ade5-eb90ee830561" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/0e763bf5-429f-4750-86bd-d3b143d95fb1" width = 400 height = 600>
 
 
 
