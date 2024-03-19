@@ -31,10 +31,10 @@ just to look at cat pictures.
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81f7184a-4a7b-44d9-b8cb-d2879f3484e6" width = 400 height = 600>
 
 ### Making comment
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/6a4a7b95-72d8-4566-bfc1-5a0ec2f1af22" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73a23c6d-c3aa-4be6-b75a-dfeed05692dc" width = 400 height = 600>
 
 ### Bookmarks
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73f693ef-6568-44d1-98eb-21cc9439c35e" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/e557334b-5271-4bbf-9d20-95af52a1223d" width = 400 height = 600>
 
 
 ### Addressed Requirements:
