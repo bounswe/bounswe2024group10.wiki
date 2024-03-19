@@ -140,6 +140,7 @@ Furthermore, the issue page of the repository is active and understandable thank
 # [Monkeytype](https://github.com/monkeytypegame/monkeytype) (Onur Kafkas)
 ## Image 
 <img width="317" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/75640044/2c3e6f90-d874-48e0-a286-08e744ae9bf2">
+
 ## Description
 This is the repository of the open-source website monkeytype.com. It is a website that I often use to practice my keyboard skills. It includes the backend, frontend and many other aspects of the website.
 ## Languages/Technologies
