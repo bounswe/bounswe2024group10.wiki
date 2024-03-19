@@ -103,3 +103,7 @@ by: Ömer Faruk Erzurumluoğlu
 ## Alert Feed
 <img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/5b8291f8-87c8-4a47-88e8-7a607e281187">
 by: Ömer Faruk Erzurumluoğlu
+
+## Animal Search
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/8a46c78f-712c-43fd-8e01-cb28a940f26f">
+by: Ömer Faruk Erzurumluoğlu
