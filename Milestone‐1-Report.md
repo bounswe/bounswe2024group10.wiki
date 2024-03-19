@@ -99,6 +99,8 @@ And lastly we have our templates which have been revised a number of times. Thes
 * The first meeting of team was determined from when2meet platform. At first it was hard to determine a date and time for the meeting because everyone has different available time. But later, most of us are available mondays and thursdays, so we did not use it later. But, it was a great tool to determine the most available time. If we need again, we can use it comfortably. 
 ## 3.6. Google meetings
 * We used it while doing our team with our assistant to clarify elicitation questions. It is our second choice to meet, we can meet in Google meetings if one of us have problem with discord probably.
+## 4.6. ProjectLibre
+* We used ProjectLibre when we were creating our project plan. We really enjoyed how easy it was to add tasks, assign them, and chain them to other tasks that were dependent on them. We could even chain tasks from the Gannt Chart itself just by clicking and dragging which makes it really user-friendly. We will keep using ProjectLibre over the course of the project, updating the tasks, the assignees, and the durations as we come to those points.
 
 
 1. Executive Summary, 2. Project Plan Prepared By: Ali Bartu Konca 2021400177
