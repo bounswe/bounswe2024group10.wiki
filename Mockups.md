@@ -67,6 +67,13 @@ by: Oğuzhan Tuncer
 <img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/100152836/4c73356f-1223-44f5-9b24-4e50f4f3ac95">
 by: Oğuzhan Tuncer
 
-## Trial picture, hope it works
+## (Trial picture, hope it works) Part 1
 <img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/128151393/8f9c6075-ef25-466b-a537-236e729cbee4">
+
+## Part 2
+
+
+## Part 3
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/128151393/01dce219-8250-4362-8c10-39d044101009">
+
 
