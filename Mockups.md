@@ -42,7 +42,8 @@ by: Oğuzhan Tuncer
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/6a656f56-233d-46da-8f16-d06a68385a63" height = 600>
 
 ### Unknown Search 
-<img src = " (https://github.com/bounswe/bounswe2024group10/assets/88450917/2655487d-fe82-4661-8367-78d001468e81" height = 600>
+
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/be79830b-da0b-414f-a750-ed5524c37de7" height = 600>
 
 ### Unknown Post
 
