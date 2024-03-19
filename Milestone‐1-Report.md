@@ -102,9 +102,9 @@ And lastly we have our templates which have been revised a number of times. Thes
 * Figma is used while creating mobile and web application mockups. It is a great tool for creating mockups in terms of ease of use and diversity of tools. Additionally, it was easy to be used by different people at the same time and people can see one another’ s work while the person is doing her job. Because we have already learned how to use it effectively; probably, we will use it later too.
 ## 4.5. when2meet
 * The first meeting of team was determined from when2meet platform. At first it was hard to determine a date and time for the meeting because everyone has different available time. But later, most of us are available mondays and thursdays, so we did not use it later. But, it was a great tool to determine the most available time. If we need again, we can use it comfortably. 
-## 3.6. Google meetings
+## 4.6. Google meetings
 * We used it while doing our team with our assistant to clarify elicitation questions. It is our second choice to meet, we can meet in Google meetings if one of us have problem with discord probably.
-## 4.6. ProjectLibre
+## 4.7. ProjectLibre
 * We used ProjectLibre when we were creating our project plan. We really enjoyed how easy it was to add tasks, assign them, and chain them to other tasks that were dependent on them. We could even chain tasks from the Gannt Chart itself just by clicking and dragging which makes it really user-friendly. We will keep using ProjectLibre over the course of the project, updating the tasks, the assignees, and the durations as we come to those points.
 
 
