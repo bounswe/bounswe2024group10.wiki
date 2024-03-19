@@ -136,3 +136,16 @@ The maintainers of the repository are responsive to feedback, suggestions, and c
 It provides a well design and categorized wiki page. Anyone want to explore on the repository can access information easily. Also, good categorization of the wiki page leads to users to make connection between related information.
 
 Furthermore, the issue page of the repository is active and understandable thanks to explanatory labels.
+
+# [Monkeytype](https://github.com/monkeytypegame/monkeytype) (Onur Kafkas)
+## Image 
+<img width="317" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/75640044/2c3e6f90-d874-48e0-a286-08e744ae9bf2">
+## Description
+This is the repository of the open-source website monkeytype.com. It is a website that I often use to practice my keyboard skills. It includes the backend, frontend and many other aspects of the website.
+## Languages/Technologies
+* Typescript: Most of the code is written in typescript, both the backend and frontend are mostly handled by typescript.
+* HTML: HTML is the second most common code that appears in the repo. As typescript handles most of the work, HTML handles the visual aspects of the website.
+## Why did I choose this repo as my favorite?
+This is a website that I find fascinating just because it is open-source. It works so smoothly and it's so useful, it seems clear that it was written by people who know to code very well.
+## About the wiki of the repo
+It doesn't have a wiki and there are lots of old issues that are still open. They either don't use the issues as they are supposed to or the website doesn't need that much attention in its current form. Although there seem to be 1659 issues that have been closed previously, so the code was quite active for some time.
