@@ -107,3 +107,7 @@ by: Ömer Faruk Erzurumluoğlu
 ## Animal Search
 <img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/8a46c78f-712c-43fd-8e01-cb28a940f26f">
 by: Ömer Faruk Erzurumluoğlu
+
+## Unknown Search
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/fc61a5d3-82a4-4216-881c-71790beac7eb">
+by: Ömer Faruk Erzurumluoğlu
