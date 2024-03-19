@@ -1,5 +1,6 @@
 ### 💻 Project
 
+* [1st Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%901-Report)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
