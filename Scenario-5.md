@@ -33,7 +33,7 @@ to post it and have those discussions he has read before.
 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ea23cb28-e252-4de8-8aa8-cc85d0d9cd93" width = 400 height = 600>
 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/afde3d13-d9e0-4801-9d95-4e261c090851" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/63fa6715-044d-486c-a893-f3448bebc96d" width = 400 height = 600>
 
 ### User Post
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/19dee68d-13fd-4d02-b54a-5c859ac14d0d" width = 400 height = 600>
