@@ -138,7 +138,6 @@ It provides a well design and categorized wiki page. Anyone want to explore on t
 Furthermore, the issue page of the repository is active and understandable thanks to explanatory labels.
 
 # [Monkeytype](https://github.com/monkeytypegame/monkeytype) (Onur Kafkas)
-## Image 
 <img width="317" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/75640044/2c3e6f90-d874-48e0-a286-08e744ae9bf2">
 
 ## Description
