@@ -27,12 +27,11 @@
 ### Creating Profile
 
 
-
 ### Making comment
 
 
 ### Bookmarks
-
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73f693ef-6568-44d1-98eb-21cc9439c35e" width = 400 height = 600>
 
 ### Addressed Requirements:
 * 1.1.1.1. Users shall be able to open an account.
