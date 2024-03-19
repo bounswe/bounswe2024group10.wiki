@@ -25,6 +25,7 @@
  | --- | --- | --- | --- | --- |
  | Create the project, linked issues, change status of issues | 30 mins | 15 mins | Project | [#43](https://github.com/bounswe/bounswe2024group10/issues/43) |
  | Change my favorite repository according to favorite repository template | 30 mins | 30 mins | Project | [#32](https://github.com/bounswe/bounswe2024group10/issues/32) |
+ | created 4. part, which is evaluation of tools and processes in the milestone-1 report | 30 min | 30 min | Project | [#45](https://github.com/bounswe/bounswe2024group10/issues/45) |
 
 </details>
 <details>
