@@ -34,7 +34,7 @@ experiences with that animal if she had any. She also searches for the
 
 ### Set animal name 
 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/b79f5f1f-6eb5-4ea5-be86-0e4860f040d5" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/d088d5eb-d274-45fe-93bb-75e50efc355b" width = 400 height = 600>
 
 
 
