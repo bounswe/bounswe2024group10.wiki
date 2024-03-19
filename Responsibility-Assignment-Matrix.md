@@ -9,20 +9,20 @@
 
 | | Ali Bartu Konca | Gülşen Sabak | Hüseyin Karataş | Melih Akpınar | Nazlıcan Aka | Onur Kafkas | Oğuzhan Tuncer | Ömer Faruk Erzurumluoğlu | Yasin Atlı | Yusuf Kağan Çiçekdağ |
 |- | -| -|- |- |-|- |- |- |-| - |
-| 1st meeting | 🟩 | 🟩 | 🟩 | 🟦 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
-| Create personal pages | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
+| 1st meeting | 🟩 | 🟩 | 🟩 | 🟦 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ |
+| Create personal pages | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Create basic issues for practice | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
-| Research on Git | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |  
-| 2nd meeting | 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
+| Research on Git | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ |  
+| 2nd meeting | 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
-| Update personal pages | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |  
+| Update personal pages | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 3rd meeting | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Create issue template | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create meeting note template | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Fix the favorite repository explanation according to its git features | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |
 | Add necessary labels to issues | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ |   
-| 4th meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
+| 4th meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 
 | 5th meeting | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |
 | Research about Wikidata | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Research about linked data | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -37,7 +37,7 @@
 | Identify a list of questions that should be clarified by the customer | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
 | Write the requirements | 🟥 | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Write the scenerios | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Write the scenarios | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Prepare the mockups | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Prepare the responsibility assignment matrix | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Ask the elicitation questions | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
