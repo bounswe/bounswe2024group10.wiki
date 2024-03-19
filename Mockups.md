@@ -96,5 +96,5 @@ by: Ömer Faruk Erzurumluoğlu
 by: Ömer Faruk Erzurumluoğlu
 
 ## Alert Feed
-<img width="600" alt="https://github.com/bounswe/bounswe2024group10/assets/93865454/5b8291f8-87c8-4a47-88e8-7a607e281187">
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/5b8291f8-87c8-4a47-88e8-7a607e281187">
 by: Ömer Faruk Erzurumluoğlu
