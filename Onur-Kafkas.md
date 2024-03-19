@@ -14,3 +14,20 @@
 * Discovered the functionalities of a git repository, figuring out how to assign issues, etc.
 * Met up with the team and got to know each other.
 * Created my wiki page.
+
+### Week 2
+* Updated my personal page to keep consistent with my teammates.
+* Made research and started out creating my favorite repository page.
+
+### Week 3
+* Researched my chosen topic of API use and development.
+* Attended the online team meeting and discussed research topics and PS session.
+
+### Week 4
+* Finished writing out my favorite repository page.
+* Analyzed the requirements.
+
+### Week 5
+* Made research on how to implement mockups.
+* Prepared mockups.
+* Edited my personal page about my weekly contributions.
