@@ -68,4 +68,5 @@ by: Oğuzhan Tuncer
 by: Oğuzhan Tuncer
 
 ## Trial picture, hope it works
-![image](https://github.com/bounswe/bounswe2024group10/assets/128151393/8f9c6075-ef25-466b-a537-236e729cbee4)
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/128151393/8f9c6075-ef25-466b-a537-236e729cbee4">
+
