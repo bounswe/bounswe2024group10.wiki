@@ -83,3 +83,18 @@ by: Yusuf Kağan Çiçekdağ
 <img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/128151393/01dce219-8250-4362-8c10-39d044101009">
 by: Yusuf Kağan Çiçekdağ
 
+## Profile Settings
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/d795240b-ac7d-4272-a1c3-0d70cba7c5dd">
+by: Ömer Faruk Erzurumluoğlu
+
+## Likes
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/6348aadd-c864-4a76-a87a-de64ae707a62">
+by: Ömer Faruk Erzurumluoğlu
+
+## Unknown Post
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2024group10/assets/93865454/1787f36e-b7a5-4f3f-b786-0acb87671e00">
+by: Ömer Faruk Erzurumluoğlu
+
+## Alert Feed
+<img width="600" alt="https://github.com/bounswe/bounswe2024group10/assets/93865454/5b8291f8-87c8-4a47-88e8-7a607e281187">
+by: Ömer Faruk Erzurumluoğlu
