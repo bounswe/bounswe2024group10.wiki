@@ -27,13 +27,14 @@ experiences with that animal if she had any. She also searches for the
 * Ayşe put the name of the unknown animals.
 
 ### Unknown search
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/c6146938-ea6f-4ed7-9bd7-4d02ed43eed1" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ec964b83-cf8e-47a3-9a02-7afa6ad9108a" width = 400 height = 600>
 
 ### Unknown post
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/8b04ca28-9c4f-49ad-ae3f-18e2dd8b42d1" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/b34bd6ca-b393-4d5c-bd5d-22036d563a42" width = 400 height = 600>
 
 ### Set animal name 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/97461351-fcc7-450d-9549-2ccf1f5ff243" width = 400 height = 600>
+
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/b79f5f1f-6eb5-4ea5-be86-0e4860f040d5" width = 400 height = 600>
 
 
 
