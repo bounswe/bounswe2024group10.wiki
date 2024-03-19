@@ -30,13 +30,15 @@ the available information on the cat on the app.
 * Semih found information about the cat.
 
 ### User Post
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/bf302853-db3e-432b-aace-8bd5230c8a22" width = 400 height = 600>
+![image]()
+
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/21d6fe6c-ab6e-4b2e-bdaa-fb6414c75a4f" width = 400 height = 600>
 
 ### Setting the animal name and info
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/f703d3f7-ff62-41c7-9065-fcfbf18ee5ab" width = 400 height = 600>
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/54359a10-722d-4124-b9db-49daeeb77f5b" width = 400 height = 600>
 
 ### Animal's New search
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/cb26f28c-b1f4-4ebb-90a8-6ebeb0969e87" width = 400 height = 600>
+<img src = "https://github.com/bounswe/bounswe2024group10/assets/88450917/55b7e6c1-762b-4bb8-aefd-eec2b6a7ea9c" width = 400 height = 600>
 
 ### Addressed Requirements:
 
