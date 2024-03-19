@@ -25,9 +25,11 @@
 * Almila bookmarks posts.
 
 ### Creating Profile
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/0b8a61af-6715-4427-89a4-af128ca57b45" width = 400 height = 600>
 
 
 ### Making comment
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/93975400-45d5-4470-9965-2c9838128774" width = 400 height = 600>
 
 
 ### Bookmarks
@@ -49,3 +51,11 @@
 
 
 Prepared by: Gülşen Sabak, 2020400072
+
+
+
+
+
+
+
+
