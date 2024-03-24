@@ -14,7 +14,7 @@
 | Create basic issues for practice | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Research on Git | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 2nd meeting | 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
-| Create sidebar | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create sidebar | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Update personal pages | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ |  
 | 3rd meeting | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
@@ -37,11 +37,11 @@
 | Identify a list of questions that should be clarified by the customer | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 
 | Write the requirements | 🟥 | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Write the scenarios | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Prepare the mockups | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
+| Write the scenarios | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Prepare the mockups | 🟨 | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 
 | Prepare the responsibility assignment matrix | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Ask the elicitation questions | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| Modify the homepage | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Modify the homepage | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Research about semantic search | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create the Gannt chart | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
 | Write the milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
