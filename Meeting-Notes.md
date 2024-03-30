@@ -15,17 +15,21 @@
 * ✅ Yusuf Kağan Çiçekdağ
     
 ### 📝 Agenda:
-* The purpose of the meeting  
-* What will we discuss
+* Make the coding plan for the project.
+* Create sequence diagrams for important interactions.
+* Review the existing ER diagrams and schemas.
 
 ### 💬 Discussion:
-* What was discussed and decided 
+* Established a roadmap for the project's coding phase, focusing on database setup as the initial step.
+* Reviewed existing ER diagrams and project schema.
+* Agreed to submit inquiries to the assistant regarding specific aspects of sequence diagrams needing clarification.
 
 ### 🛠️ Action Items: 
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| What will be done. | Who will do it. | When should it be done. |
+| Learn basic SQL | Every group member | ASAP |
+| Submit inquiries to the asistant | Ali Bartu Konca | ASAP |
 
 
 
