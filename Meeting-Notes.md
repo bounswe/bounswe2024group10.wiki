@@ -1,5 +1,5 @@
 # March 29, 2024
-### ⏰ Time: 29/03/2024
+### ⏰ Time: 17.00 - 17.30
 ### 👥 Channel: Discord
 ### ✏️ Note taker: Yasin ATLI 
 ### ✅ Participants:
