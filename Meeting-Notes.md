@@ -1,3 +1,36 @@
+# March 29, 2024
+### ⏰ Time: 29/03/2024
+### 👥 Channel: Discord
+### ✏️ Note taker: Yasin ATLI 
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ⬛ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ⬛ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ⬛ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+* The purpose of the meeting  
+* What will we discuss
+
+### 💬 Discussion:
+* What was discussed and decided 
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| What will be done. | Who will do it. | When should it be done. |
+
+
+
+
+
 # March 11, 2024
 ### ⏰ Time: 22.00 - 23.30
 ### 👥 Channel: Discord
