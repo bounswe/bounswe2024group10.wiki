@@ -1,3 +1,35 @@
+# April 6, 2024
+### ⏰ Time: 16.00 - 17.30
+### 👥 Channel: Discord
+### ✏️ Note taker: Hüseyin Karataş 
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ⬛ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+* Selecting the framework and database for the project.
+* Task distributions for Mobile Development, Database Design, Backend Design and Web Development.
+
+### 💬 Discussion:
+* Distributions of tasks among the team mates.
+* Considered cons and pros of the Mysql over Postgre and Spring Boot over Django.
+* Determined lead for each of the following teams: Backend Dev, Frontend Dev, Mobile Dev and DB Management.
+* Agreed to select Spring as backend framework and MySql as the project database.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Edit the team issues properly  | Every subteams' leaders | ASAP |
+
 # March 29, 2024
 ### ⏰ Time: 17.00 - 17.30
 ### 👥 Channel: Discord
