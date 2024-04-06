@@ -30,6 +30,10 @@
 | --- | --- | --- |
 | Edit the team issues properly  | Every subteams' leaders | ASAP |
 
+
+
+
+
 # March 29, 2024
 ### ⏰ Time: 17.00 - 17.30
 ### 👥 Channel: Discord
