@@ -19,6 +19,31 @@
 
 ### Contributions
 
+<details>
+  <summary>Week 8</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for creating ER diagram | 1 hour | | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
+ | Edited some of the issues | 15 mins | 15 mins | Documentation | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Research on sequence diagrams | 1 hour | 1 hour | Research | N/A |
+
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Exams |
+| - |
+
+</details>
 
 <details>
   <summary>Week 5</summary>
