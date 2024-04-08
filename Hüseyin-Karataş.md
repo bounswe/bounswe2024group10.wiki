@@ -22,6 +22,25 @@
 
 ## Contributions
 <details>
+  <summary>Week 8</summary>
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Created and edited the [issue related to Web App set up] issue   | 15 min | 10 min | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+</details>
+<details>
+  <summary>Week 7</summary>
+ | Task | Estimated Duration | Actual Duration | Type of Task | Research |
+ | --- | --- | --- | --- | --- |
+ | Refreshing React Basics   | 3 Hours |  2 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+</details>
+<details>
+  <summary>Week 6</summary>
+ | Task | Estimated Duration | Actual Duration | Type of Task | Research |
+ | --- | --- | --- | --- | --- |
+ | Research about SPARQL  | 1 Hours |  1 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+</details>
+
+<details>
   <summary>Week 5</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
