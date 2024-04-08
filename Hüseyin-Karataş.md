@@ -25,19 +25,20 @@
   <summary>Week 8</summary>
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Created and edited the [issue related to Web App set up] issue   | 15 min | 10 min | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+ | Created and edited the [issue related to Web App set up](https://github.com/bounswe/bounswe2024group10/issues/52) issue   | 15 min | 10 min | Research | [issue related to Web App set up](https://github.com/bounswe/bounswe2024group10/issues/52) |
+| Took the meeting notes and documented them here.| 40 Minutes | 40 minutes | Documentation | N/A |
 </details>
 <details>
   <summary>Week 7</summary>
- | Task | Estimated Duration | Actual Duration | Type of Task | Research |
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Refreshing React Basics   | 3 Hours |  2 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+ | Refreshing React Basics   | 3 Hours |  2 Hours | Research | N/A |
 </details>
 <details>
   <summary>Week 6</summary>
- | Task | Estimated Duration | Actual Duration | Type of Task | Research |
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Research about SPARQL  | 1 Hours |  1 Hours | Research | [30](https://github.com/bounswe/bounswe2024group10/issues/30)|
+ | Research about SPARQL  | 1 Hours |  1 Hours | Research | N/A |
 </details>
 
 <details>
