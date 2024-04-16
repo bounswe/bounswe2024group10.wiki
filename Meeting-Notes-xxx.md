@@ -1,41 +1,37 @@
-- !!There is not a major problem in our milestone!!
+- Good news: !! There is not a major problem in our milestone !!
 
-- Systemın altında search sıkıntılı, userda olması daha mantıklı
-- "User shall be able to semantically search" daha makul
+- Search under the "System" part is a bit problematic, it should better be under the "User" part
+- "User shall be able to semantically search" is more appropriate
 
-- Search under the "System" part is kind a
+- Things independent from the user: System
+- so most things are indeed user requirements
 
-- Userdan bağımsız şeyler: system
-- o yüzden çoğu şeyler user requirement
+- Follow exists but "unfollow" does not, bookmark exists but "unbookmark" does not (little details, most people missed them)
+- Things like username should be unique, we probably missed that part
+- (our milestone is generally correct, so he is mentioning about little details rather than major ones)
+- It should be complete and close to subjectiveness (yoruma kapalı)
 
-- Follow var unfollow yok, bookmark var unbookmark yok (ufak detaylar, bayağı kişi kaçırmış)
-- Username filan unique
-- (bizim genel olarak doğru sanırım, o yüzden ufak detaylardan bahsediyor)
-- Eksiksiz, yoruma kapalı olması önemli
+- He said that we have no web mockup (That part will be revised and our points will be updated accordingly, currently no problem I guess) 
+- It is kinda missing that we have no web scenarios, all scenarios were done for the mobile (this might be revised as well, I do not remember)
 
-- Web mockupı yok dedi (biz var dedik, tekrardan bakacak ona sanırım)
-- Senaryoya bağlamamız kötü olmuş, senaryolarda her şey mobilde kalmış
+- Forgot to do Git research, it should be done as well (some other groups missed that as well)
 
-- Git researchünü yapmayı unutmuşuz, diğerlerinde de kaçan olmuş, onu da yapmamız gerekiyormuş
+- Issues are not being used effectively, and the structure is not good enough
+- Issue commments are not being used effectively, no discussions are going around our issues
+- Issues are not a "reference point", !Use them! (it is not a basic to-do list, but rather a discission point)
 
-- Issueları pek efektif kullanmıyoruz, structure olarak da çok iyi değil 
-- Issue commentleri efektif kullanılmıyor, discussion dönmüyor
-- Issuelar *referans noktası* , KULLANIN!!!!!! (orası basit bir todo list değil, bir discussion noktası)
+- That's all, our group is generally good, so it ended shortly
 
+- The "tidiness" and "up-to-dateness" of Wiki is being checked and graded accordingly
 
-- Genel olarak bu şekilde, grup genel olarak iyi, o yüzden kısa kesti
+- !! WE ARE ALWAYS RESPONSIBLE FROM EVERYTHING UNDER OUR REPOSITORY !!
+- WE SHOULD ALWAYS FIX OUR PREVIOUS MISTAKES, WE ARE ALWAYS RESPONSIBLE FROM THEM (but with lower coefficients each time)
 
-- Web mockup muhabetine bakacak, notta güncelleme olacak sanırım :')
-- Wiki derli toplu mu, güncel mi, filan onlara da bakıyorlar
+- Know what's going around in other subgroups inside your grouop, but you do not need to get your hands dirty with everything (that's what he said, if false it will be told to us)
 
-- HER DEFASINDA REPODAKİ HER LEYDEN SORUMLUYUZ!!!!
-- HER ZAMAN GERİYE DÖNÜK EKSİKLERİ KAPATIN!!!!
+- React Native is prohibited in Cmpe451 :'(
 
-- Yan gruplarda ne döndüğünü bilin, ama her şeyde elinizi kirletmeye gerek yok (aksi doğruysa söylenecek)
-
-- 451 de React Native yasakmış, bruh
-
-- Çok cicili bicili bir tasarım beklenmiyor, ama bu bizim için sıkıntı değil, öyle onlar yüksek not alacak filan tarzı bir şey yok
+- No fancy design is expected, but that's not a problem for us, that does not mean that these ones will get higher points
 
 
 
