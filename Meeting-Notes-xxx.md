@@ -1,4 +1,9 @@
+# Overall 
 - Good news: !! There is not a major problem in our milestone !!
+
+- Our group has generally done well, so it ended shortly
+
+# Some little issues and their solutions about our milestone
 
 - Search under the "System" part is a bit problematic, it should better be under the "User" part
 - "User shall be able to semantically search" is more appropriate
@@ -11,16 +16,19 @@
 - (our milestone is generally correct, so he is mentioning about little details rather than major ones)
 - It should be complete and close to subjectiveness (yoruma kapalı)
 
+- Forgot to do Git research, it should be done as well (some other groups missed that as well)
+
+# "Web Mockup" part (will be revised)
 - He said that we have no web mockup (That part will be revised and our points will be updated accordingly, currently no problem I guess) 
 - It is kinda missing that we have no web scenarios, all scenarios were done for the mobile (this might be revised as well, I do not remember)
 
-- Forgot to do Git research, it should be done as well (some other groups missed that as well)
+# An important part missing: Usage of issues (will be continued)
 
 - Issues are not being used effectively, and the structure is not good enough
 - Issue commments are not being used effectively, no discussions are going around our issues
 - Issues are not a "reference point", !Use them! (it is not a basic to-do list, but rather a discission point)
 
-- That's all, our group is generally good, so it ended shortly
+
 
 - The "tidiness" and "up-to-dateness" of Wiki is being checked and graded accordingly
 
