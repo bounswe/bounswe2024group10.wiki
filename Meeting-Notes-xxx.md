@@ -42,7 +42,10 @@
 ### To-fix list
 
 - Search under the "System" part will be carried under the "User" part
-
+- "Unfollow, unbookmark" parts will be added (and their similars if required)
+- "Username should be unique" and if there are any other missing uniquenesses, they will be fixed as well
+- Git research
+- Improve the effectiveness and usage of issues
 
 
 
