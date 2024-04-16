@@ -7,8 +7,7 @@
 
 - Search under the "System" part is a bit problematic, it should better be under the "User" part
 - "User shall be able to semantically search" is more appropriate
-- Things independent from the user: System
-- so most things are indeed user requirements
+- Things independent from the user: System (so most things are indeed user requirements)
 
 - Follow exists but "unfollow" does not, bookmark exists but "unbookmark" does not (little details, most people missed them)
 - Things like username should be unique, we probably missed that part
@@ -40,7 +39,9 @@
 - !! WE ARE ALWAYS RESPONSIBLE FROM EVERYTHING UNDER OUR REPOSITORY !!
 - WE SHOULD ALWAYS FIX OUR PREVIOUS MISTAKES, WE ARE ALWAYS RESPONSIBLE FROM THEM (but with lower coefficients each time)
 
+### To-fix list
 
+- Search under the "System" part will be carried under the "User" part
 
 
 
