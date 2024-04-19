@@ -125,7 +125,6 @@ If you no longer need to collaborate with a particular remote repository, you ca
 ```
 git remote remove origin
 ```
-### 
-Remote repositories play a crucial role in collaborative software development, allowing teams to work together efficiently and effectively.
+###  Remote repositories play a crucial role in collaborative software development, allowing teams to work together efficiently and effectively.
 
 
