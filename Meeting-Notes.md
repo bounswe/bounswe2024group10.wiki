@@ -1,4 +1,50 @@
 
+### ⏰ Time: 
+* 16.00 - 18.00
+### 👥 Channel: 
+* Discord and face to face
+### ✏️ Note taker: 
+* Nazlıcan Aka 
+### ✅ Participants:
+* ⬛ Ali Bartu Konca
+* ⬛ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ⬛ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ⬛ Onur Kafkas
+* ⬛ Oğuzhan Tuncer
+* ⬛ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+* Frontend team lead is Hüseyin Karataş.
+* First meeting of frontend team.
+* Take the first step of frontend part of the project.
+* Do the distribution of tasks.
+
+### 💬 Discussion:
+* Created Project skeleton.
+* Set up React.
+* Created routing mechanism.
+* Created navbar.
+* Created mainLayout in order not to repeat navbar.
+* Distribution of tasks are done at the first step, related issues are assigned.
+* Created temporary basic styles.
+* Created mock data to facilitate creation of pages. 
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [#58](https://github.com/bounswe/bounswe2024group10/issues/58) | Nazlıcan Aka | 26.04.2024 |
+| [#59](https://github.com/bounswe/bounswe2024group10/issues/59) | Oğuzhan Tuncer | 26.04.2024 |
+| [#60](https://github.com/bounswe/bounswe2024group10/issues/60) | Yasin Atlı | 26.04.2024 |
+| [#61](https://github.com/bounswe/bounswe2024group10/issues/61) | Hüseyin Karataş | 26.04.2024 |
+
+
+
+
 
 
 
