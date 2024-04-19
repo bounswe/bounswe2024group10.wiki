@@ -26,7 +26,7 @@ It is used for:
 * Git does not store a separate copy of every file in every commit, but keeps track of changes made in each commit!
 
 ## Git branches
-* **Branch Creation:** 
+# **Branch Creation:** 
 While working in a Git repository, you may want to work on new features or changes without disturbing the current state. In this case, you create a separate branch from the current state. This allows you to add new features or make changes without altering the current working directory.Command Example:
 
 ```
