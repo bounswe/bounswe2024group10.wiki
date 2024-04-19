@@ -28,7 +28,9 @@ It is used for:
 # Git branches
 ## **Branch Creation** 
 While working in a Git repository, you may want to work on new features or changes without disturbing the current state. In this case, you create a separate branch from the current state. This allows you to add new features or make changes without altering the current working directory.
+
 **Command Example**:
+
 ```
 git branch new-feature
 ```
@@ -49,7 +51,7 @@ Each branch represents a specific state of the project. These states could be wh
 **Command Example**:
 
 ```
-git branch new-feature
+git branch bug-fix
 ```
 
 ## Branch Merging
@@ -58,7 +60,7 @@ Merging changes made in different branches is a powerful feature of Git. When a 
 **Command Example**:
 
 ```
-git branch new-feature
+git merge new-feature
 ```
 
 ## Deleting or Merging Branches
@@ -66,7 +68,7 @@ If a branch is no longer needed or has served its purpose, it can be deleted. Ad
 
 **Command Example (Deleting a Branch)**:
 ```
-git branch new-feature
+git branch -d new-feature
 ```
 
-Git branches are an essential tool for managing and organizing a project. When used correctly, they support parallel development processes, facilitate tracking and management of changes, and help keep the project organized.
+### Git branches are an essential tool for managing and organizing a project. When used correctly, they support parallel development processes, facilitate tracking and management of changes, and help keep the project organized.
