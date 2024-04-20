@@ -62,20 +62,22 @@ Animal sightings.
     * 1.1.2.2. Authenticated users shall be able to like posts.
        * 1.1.2.2.1. Users shall be able to see which users have liked a post.
        * 1.1.2.2.2. Users shall be able to see how many users have liked a post.
-    * 1.1.2.3. Authenticated users shall be able to dislike posts.
-       * 1.1.2.3.1. Users shall not be able to see which users have disliked a post.
-       * 1.1.2.3.2. Users shall be able to see how many users have disliked a post.
-    * 1.1.2.4. Authenticated users shall be able to comment on posts.
-       * 1.1.2.4.1. Users shall be able to see which users have commented on a post.
-       * 1.1.2.4.2. Users shall be able to see the comments.
-       * 1.1.2.4.3. Authenticated users shall be able to report comments.
-    * 1.1.2.5. Authenticated users shall be able to bookmark posts.
-       * 1.1.2.5.1. User shall not be able to see which users have bookmarked a post.
-    * 1.1.2.6. Users shall be able to find information about the animal in the post.
-    * 1.1.2.7. Users should be able to find information about the location in the post.
-    * 1.1.2.8. Guest users shall not be able to post pictures of animals.
-    * 1.1.2.9. Authenticated users should be able to report inappropriate content  
-    * 1.1.2.10. Authenticated users shall be able to delete their posts.
+    * 1.1.2.3. Authenticated users shall be able to remove a like from a post.
+    * 1.1.2.4. Authenticated users shall be able to dislike posts.
+       * 1.1.2.4.1. Users shall not be able to see which users have disliked a post.
+       * 1.1.2.4.2. Users shall be able to see how many users have disliked a post.
+    * 1.1.2.5. Authenticated users shall be able to comment on posts.
+       * 1.1.2.5.1. Users shall be able to see which users have commented on a post.
+       * 1.1.2.5.2. Users shall be able to see the comments.
+       * 1.1.2.5.3. Authenticated users shall be able to report comments.
+    * 1.1.2.6. Authenticated users shall be able to bookmark posts.
+       * 1.1.2.6.1. User shall not be able to see which users have bookmarked a post.
+    * 1.1.2.7. Authenticated users shall be able to unbookmark posts.
+    * 1.1.2.8. Users shall be able to find information about the animal in the post.
+    * 1.1.2.9. Users should be able to find information about the location in the post.
+    * 1.1.2.10. Guest users shall not be able to post pictures of animals.
+    * 1.1.2.11. Authenticated users should be able to report inappropriate content  
+    * 1.1.2.12. Authenticated users shall be able to delete their posts.
 
 * ### 1.2. System Requirements
 
