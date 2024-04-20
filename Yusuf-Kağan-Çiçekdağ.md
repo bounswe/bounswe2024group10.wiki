@@ -29,7 +29,7 @@
 
 ----------------------------------------------------
 ### Contributions
-* Week 1
+* Week 1 (13.02.2024 - 19.02.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 | Personal Page Creation | ~ 1 hour | ~ 40 minutes | Created [my personal page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ) including a short introduction of myself as well as my list of contributions (currently that part just consists of this week, 12.02.2024-19.02.2024) | None |
 | Favourite Repository | 20 minutes | ~ 15 minutes | Added [one of my favourite repositories](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories#escnn-yusuf-kağan-çiçekdağ) in the ["Favourite Repositories"](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repositories) page, gave some explanations and some reasons about why I like that repository. | None |
 
-* Week 2
+* Week 2 (20.02.2024-26.02.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@
 | Wikipage edit | 10 minutes | ~ 10 minutes | Edited the "Home" wikipages, created "Templates" title and added our templates under that title. | None |
 | Contributions of myself | 30 minutes | ~ 1 hour | Added my contributions for second week in my personal page. | [#22](https://github.com/bounswe/bounswe2024group10/issues/22) |
 
-* Week 3
+* Week 3 (27.02.2024-04.03.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
@@ -57,31 +57,41 @@
 | Research | ~ 1 hour | ~ 30-40 minutes | Made domain research about mobile application development, put my [results](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis#mobile-application-development) in ["Domain Research"](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis) page |[#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
 | Contributions of myself | 20 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
 
-* Week 4
+* Week 4 (05.03.2024-11.03.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
-* Week 5
+* Week 5 (12.03.2024-18.03.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
-* Week 6
+* Week 6 (19.03.2024-25.03.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
-* Week 7
+* Week 7 (26.03.2024-01.04.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
-* Week 8
+* Week 8 (02.04.2024-08.04.2024)
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
+
+* Week 9 (09.04.2024-15.04.2024)
+
+- Coincides with the Spring Break and Bayram, did not do anything that week.
+
+* Week 10 (16.04.2024-22.04.2024) (current week)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
