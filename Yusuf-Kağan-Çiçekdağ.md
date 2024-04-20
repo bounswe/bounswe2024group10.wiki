@@ -89,7 +89,7 @@
 
 * Week 9 (09.04.2024-15.04.2024)
 
-- Coincides with the Spring Break and Bayram, did not do anything that week.
+Coincides with the Spring Break and Bayram, did not do anything that week.
 
 * Week 10 (16.04.2024-22.04.2024) (current week)
 
