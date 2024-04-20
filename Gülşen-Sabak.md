@@ -20,13 +20,43 @@
 
 ### Contributions
 <details>
+  <summary>Week 9</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Open issues related to database| 20 minutes | 20 minutes | Documentation | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) [#65](https://github.com/bounswe/bounswe2024group10/issues/65) [#63](https://github.com/bounswe/bounswe2024group10/issues/63)|
+   | Finding research about wikidata connection | 10 minutes | 20 minutes | Documentation | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) |
+   | Edited and close the issue related database | 5 minutes | 5 minutes | Research| [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
+</details>
+<details>
+  <summary>Week 8</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Moderate a meeting for creating ER diagram| 1 hour | 1 hour | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+   | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+   | --- | --- | --- | --- | --- |
+   | Research on wikidata connections| 30 minutes | 45 minutes | Research | None |
+</details>
+
+<details>
+  <summary>Week 6</summary>
+   | Exams |
+</details>
+
+<details>
   <summary>Week 5</summary>
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
    | Fitting my favorite repository into template| 20 minutes | 15 minutes | Documentation | None |
    | Fitting my personal page into template | ~ 20 minutes | 20 minutes | Documentation | None |
-   | Adding more şnformation about web application development | ~ 30 minutes | 35 minutes | Research| None |
+   | Adding more information about web application development | ~ 30 minutes | 35 minutes | Research| None |
 </details>
 
 <details>
