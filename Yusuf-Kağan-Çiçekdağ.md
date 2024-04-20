@@ -56,3 +56,33 @@
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Attended the meeting, discussed 04.03.2024 PS session, distributed our tasks among each other | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-4-2024) |
 | Research | ~ 1 hour | ~ 30-40 minutes | Made domain research about mobile application development, put my [results](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis#mobile-application-development) in ["Domain Research"](https://github.com/bounswe/bounswe2024group10/wiki/Research-On-Domain-Analysis) page |[#26](https://github.com/bounswe/bounswe2024group10/issues/26) |
 | Contributions of myself | 20 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
+
+* Week 4
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
+
+* Week 5
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
+
+* Week 6
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
+
+* Week 7
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
+
+* Week 8
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| these | will | be | filled | later |
