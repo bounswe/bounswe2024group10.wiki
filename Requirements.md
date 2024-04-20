@@ -71,14 +71,15 @@ Animal sightings.
        * 1.1.2.6.1. Users shall be able to see which users have commented on a post.
        * 1.1.2.6.2. Users shall be able to see the comments.
        * 1.1.2.6.3. Authenticated users shall be able to report comments.
-    * 1.1.2.7. Authenticated users shall be able to bookmark posts.
-       * 1.1.2.7.1. User shall not be able to see which users have bookmarked a post.
-    * 1.1.2.8. Authenticated users shall be able to unbookmark posts.
-    * 1.1.2.9. Users shall be able to find information about the animal in the post.
-    * 1.1.2.10. Users should be able to find information about the location in the post.
-    * 1.1.2.11. Guest users shall not be able to post pictures of animals.
-    * 1.1.2.12. Authenticated users should be able to report inappropriate content  
-    * 1.1.2.13. Authenticated users shall be able to delete their posts.
+    * 1.1.2.7. Authenticated users shall be able to delete their comment on a post.
+    * 1.1.2.8. Authenticated users shall be able to bookmark posts.
+       * 1.1.2.8.1. User shall not be able to see which users have bookmarked a post.
+    * 1.1.2.9. Authenticated users shall be able to unbookmark posts.
+    * 1.1.2.10. Users shall be able to find information about the animal in the post.
+    * 1.1.2.11. Users should be able to find information about the location in the post.
+    * 1.1.2.12. Guest users shall not be able to post pictures of animals.
+    * 1.1.2.13. Authenticated users should be able to report inappropriate content  
+    * 1.1.2.14. Authenticated users shall be able to delete their posts.
 
 * ### 1.2. System Requirements
 
