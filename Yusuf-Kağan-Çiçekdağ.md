@@ -58,30 +58,36 @@
 | Contributions of myself | 20 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
 
 * Week 4 (05.03.2024-11.03.2024)
+March 7 meeting
+March 11 meeting
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
 * Week 5 (12.03.2024-18.03.2024)
+(no meetings?)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
 * Week 6 (19.03.2024-25.03.2024)
+(no meetings?)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
 * Week 7 (26.03.2024-01.04.2024)
+March 29 meeting
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
 * Week 8 (02.04.2024-08.04.2024)
+April 6 meeting
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
@@ -92,6 +98,9 @@
 Coincides with the Spring Break and Bayram, did not do anything that week.
 
 * Week 10 (16.04.2024-22.04.2024) (current week)
+first milestone feedback meeting
+first frontend meeting
+(upcoming) backend meeting
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
