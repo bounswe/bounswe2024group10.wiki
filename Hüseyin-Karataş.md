@@ -22,6 +22,20 @@
 
 ## Contributions
 <details>
+  <summary>Week 10</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Created and edited the [issue related to Web App set up](https://github.com/bounswe/bounswe2024group10/issues/52) issue   | 15 min | 10 min | Research | [52](https://github.com/bounswe/bounswe2024group10/issues/52) |
+| Took the meeting notes and documented them [here](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-6-2024).| 40 Minutes | 40 minutes | Documentation | N/A |
+</details>
+
+<details>
+  <summary>Week 9</summary>
+   Bayram
+</details>
+
+<details>
   <summary>Week 8</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
