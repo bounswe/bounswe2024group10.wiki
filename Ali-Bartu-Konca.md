@@ -18,13 +18,30 @@
   * [LinkedIn](https://tr.linkedin.com/in/alibartukonca)
 
 ### Contributions
+<details>
+  <summary>Week 10</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for coding the database | 1 hour | 1.30 hour | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+</details>
+
+
+<details>
+  <summary>Week 9</summary>
+
+| Ramadan Feast |
+| - |
+</details>
+
 
 <details>
   <summary>Week 8</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Attended a meeting for creating ER diagram | 1 hour | | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
+ | Attended a meeting for creating ER diagram | 1 hour | 1 hour | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
  | Edited some of the issues | 15 mins | 15 mins | Documentation | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
 </details>
 
