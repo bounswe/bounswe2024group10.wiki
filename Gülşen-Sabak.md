@@ -20,7 +20,7 @@
 
 ### Contributions
 <details>
-  <summary>Week 9</summary>
+  <summary>Week 10</summary>
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
@@ -29,6 +29,13 @@
    | Edited and close the issue related database | 5 minutes | 5 minutes | Project | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
    | Attended the feedback meeting for milestone 1 | 1 hour | 30 minutes | Project | N/A |
 </details>
+
+<details>
+  <summary>Week 6</summary>
+   | Bayram |
+</details>
+
+
 <details>
   <summary>Week 8</summary>
 
