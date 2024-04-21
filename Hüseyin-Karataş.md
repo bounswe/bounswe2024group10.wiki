@@ -26,8 +26,10 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Created and edited the [issue related to Web App set up](https://github.com/bounswe/bounswe2024group10/issues/52) issue   | 15 min | 10 min | Research | [52](https://github.com/bounswe/bounswe2024group10/issues/52) |
-| Took the meeting notes and documented them [here](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-6-2024).| 40 Minutes | 40 minutes | Documentation | N/A |
+ | Led the set up process for the web development through ReactJS. | 2 Hours | 3.5 Hours | Development | [52](https://github.com/bounswe/bounswe2024group10/issues/52) |
+
+ |Edited navigation bar and created Profile and ProfileSettings pages| 2 Hours | 1.5 Hours | Development | [61](https://github.com/bounswe/bounswe2024group10/issues/61) |
+
 </details>
 
 <details>
