@@ -24,10 +24,6 @@
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
-   | Open issues related to database| 20 minutes | 20 minutes | Project | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) [#65](https://github.com/bounswe/bounswe2024group10/issues/65) [#63](https://github.com/bounswe/bounswe2024group10/issues/63)|
-   | Finding research about wikidata connection | 10 minutes | 20 minutes | Research | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) |
-   | Edited and close the issue related database | 5 minutes | 5 minutes | Project | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
-   | Attended the feedback meeting for milestone 1 | 1 hour | 30 minutes | Project | N/A |
 </details>
 
 <details>
