@@ -37,7 +37,7 @@
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
-   | Moderate a meeting for creating ER diagram| 1 hour | 1 hour | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
+   | Moderate a meeting for creating ER diagram| 1 hour | 1 h 20 minutes | Project | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
 </details>
 
 <details>
