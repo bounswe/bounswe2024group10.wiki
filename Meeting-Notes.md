@@ -1,4 +1,4 @@
-
+# April 19, 2024
 ### ⏰ Time: 
 * 16.00 - 18.00
 ### 👥 Channel: 
@@ -38,6 +38,32 @@
 | [#61](https://github.com/bounswe/bounswe2024group10/issues/61) | Hüseyin Karataş | 26.04.2024 |
 
 
+# April 8, 2024
+### ⏰ Time: 12.00 - 13.20
+### 👥 Channel: Discord
+### ✏️ Note taker: Gülşen Sabak
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ⬛ Ömer Faruk Erzurumluoğlu
+    
+### 📝 Agenda:
+* Frontend team lead is Gülşen Sabak.
+* First meeting of database team.
+* Take the first step of database part of the project.
+* Do the distribution of tasks.
+
+### 💬 Discussion:
+* We had a template for ER diagram. Yusuf Kağan Çiçekdağ have done some part of it.
+* Selecting the application to draw ER diagram
+* With the help of the template we have created ER diagram, determined the entities and attributes
+* Writing SQL code for creating tables not for relations.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Rewise the entities and their attributes  | Every subteams' leaders | ASAP |
 
 
 
