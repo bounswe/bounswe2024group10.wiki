@@ -24,6 +24,8 @@
 
    | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
    | --- | --- | --- | --- | --- |
+   | Moderate a meeting for coding the database| 1 hour | 1 h 30 minutes | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+   | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback| 1 hour | 30 minutes | Project | N/A |
 </details>
 
 <details>
