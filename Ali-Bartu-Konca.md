@@ -25,6 +25,7 @@
  | --- | --- | --- | --- | --- |
  | Attended a meeting for coding the database | 1 hour | 1.30 hour | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
  | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+ | Added the notes for the 2nd database meeting | 20 mins  | 20 mins | Documentation | [#74](https://github.com/bounswe/bounswe2024group10/issues/74) | 
 </details>
 
 
