@@ -1,3 +1,32 @@
+# April 21, 2024
+### ⏰ Time: 
+* 21.30 - 22.45
+### 👥 Channel: 
+* Discord and Zoom
+### ✏️ Note taker: 
+* Ali Bartu Konca 
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Ömer Faruk Erzurumluoğlu
+    
+### 📝 Agenda:
+* Meet and discuss the overall status of the project.
+* Start coding the table scripts for the database.
+
+### 💬 Discussion:
+* We discussed how to properly commit, push, pull and clone.
+* We shared resources for learning mySQL to the attendee (Ali Bartu Konca) who doesn't take the relevant course.
+* We examined Gülşen Sabak's example code.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Code the relations of the entities [#69](https://github.com/bounswe/bounswe2024group10/issues/69)| Attendees | 24.04.2024 |
+| Discuss the format of the queries with the backend group | Attendees | 24.04.2024 |
+
+
 # April 19, 2024
 ### ⏰ Time: 
 * 16.00 - 18.00
