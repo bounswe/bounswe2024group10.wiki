@@ -17,7 +17,17 @@
   * [Mail](mailto:ali.konca@std.bogazici.edu.tr)
   * [LinkedIn](https://tr.linkedin.com/in/alibartukonca)
 
+
 ### Contributions
+<details>
+  <summary>Week 11</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Updated the [organization page](https://github.com/bounswe/bounswe2024group10/wiki/Organization) by adding each team's members | 10 mins | 10 mins | N/A |
+ | Added the notes for the 24/04 meeting | 20 mins | 20 mins | Documentation | N/A | 
+</details>
+
 <details>
   <summary>Week 10</summary>
 
