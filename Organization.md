@@ -1,18 +1,15 @@
-Development Team:
-* Nazlıcan Aka 
-* Mesut Melih Akpınar 
-* Yasin Atlı 
-* Yusuf Kağan Çiçekdağ 
-* Ömer Faruk Erzurumluoğlu 
-* Onur Kafkas 
-* Hüseyin Karataş
-* Ali Bartu Konca 
-* Gülşen Sabak 
-* Cem Sarpkaya
-* Oğuzhan Tuncer
+# Roles
+## Development Team:
 
-Communicator:
-* Onur Kafkas
+| Backend | Frontend-Web | Database | Frontend-Mobile |
+| - | - | - | - |
+| Onur Kafkas| Nazlıcan Aka | Gülşen Sabak | Yusuf Kağan Çiçekdağ |
+| Melih Akpınar | Yasin Atlı | Ömer Faruk Erzurumluoğlu | Hüseyin Karataş | 
+| Ömer Faruk Erzurumluoğlu | Hüseyin Karataş  | Ali Bartu Konca | Gülşen Sabak | 
+| Yusuf Kağan Çiçekdağ | | | | 
+
+## Communicator:
+### Onur Kafkas
 
 # Meeting Plan
 | Purpose | Channel | When | Who |
