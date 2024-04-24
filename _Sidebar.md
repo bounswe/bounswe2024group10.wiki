@@ -27,6 +27,7 @@
   <summary> 🎯 Meetings</summary>
 
 * [Meeting Plan](https://github.com/bounswe/bounswe2024group10/wiki/Organization#Meeting-Plan)
+* [Notes: 24/04/2024 (Database-Backend Meeting)](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) 
 * [Notes: 21/04/2024 (Database Meeting-2)](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024)
 * [Notes: 19/04/2024 (Frontend Meeting-1)](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024)
 * [Notes: 16/04/2024 (First Milestone Feedback)](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-1-Feedback-Meeting-(16.04.2024))
