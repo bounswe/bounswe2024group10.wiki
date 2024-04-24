@@ -16,6 +16,7 @@
 ### 📝 Agenda:
 * Meet and discuss the overall status of the project.
 * Discuss the expectations of the backend team from the database team.
+* Discuss how to implement searching.
 
 ### 💬 Discussion:
 * We discussed possible implementations of a filter system in the search bar.
