@@ -1,3 +1,35 @@
+# April 24, 2024
+### ⏰ Time: 
+* 22.00 - 22.40
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Ali Bartu Konca 
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yusuf Kağan Çiçekdağ
+* ✅ Onur Kafkas
+* ⬛ Melih Akpınar
+    
+### 📝 Agenda:
+* Meet and discuss the overall status of the project.
+* Discuss the expectations of the backend team from the database team.
+
+### 💬 Discussion:
+* We discussed possible implementations of a filter system in the search bar.
+* Yusuf Kağan Çiçekdağ informed the new member of the mobile team, Gülşen Sabak, on environment initialization for mobile implementation.
+* We discussed certain questions that should be clarified by the teaching staff.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Ask the assistant if we can add or remove requirements | Attendees | 25.04.2024 |
+| Ask the assistant if there are certain design choices that we should follow in the search bar implementation | Attendees | 25.04.2024 |
+
+
 # April 21, 2024
 ### ⏰ Time: 
 * 21.30 - 22.45
