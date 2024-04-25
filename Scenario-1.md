@@ -30,11 +30,15 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 * Kardelen posted a picture with an "Alert" tag.
 * The other photographer has seen the alert.
 
-### User Post
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/adb87dda-6c27-4565-acec-081847951311" width = 400 height = 600>
+### Login
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/e76bf488-608f-444b-81fb-2361c1d06c73)
 
-### Post in the Feed
-<img src = "https://github.com/bounswe/bounswe2024group10/assets/88450917/026c367a-2311-406a-b4e8-6f2c9683e78d" width = 400 height = 600>
+
+### User Post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/08ec9cb6-786f-4535-89d8-2e25bb95ac73)
+
+### Other User sees the alert
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/d6861099-8fe2-4562-aa85-1fe0cdce2aea)
 
 
 
