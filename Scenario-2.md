@@ -29,16 +29,17 @@ the available information on the cat on the app.
 * Another verified user put the animal's correct name.
 * Semih found information about the cat.
 
+### Login
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/c404e3dd-3a52-4e34-81af-b65e934b1162)
+
 ### User Post
-![image]()
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/2f9f43df-acf6-459c-9ab3-3a09549588ba)
 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/21d6fe6c-ab6e-4b2e-bdaa-fb6414c75a4f" width = 400 height = 600>
+### Setting the animal name 
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/b0e7297a-bd30-42b4-ba50-dc0aba4f22e7)
 
-### Setting the animal name and info
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/54359a10-722d-4124-b9db-49daeeb77f5b" width = 400 height = 600>
-
-### Animal's New search
-<img src = "https://github.com/bounswe/bounswe2024group10/assets/88450917/55b7e6c1-762b-4bb8-aefd-eec2b6a7ea9c" width = 400 height = 600>
+### Finding information about the animal
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/f08c5c81-dec6-460a-a46d-e664f9d9522c)
 
 ### Addressed Requirements:
 
