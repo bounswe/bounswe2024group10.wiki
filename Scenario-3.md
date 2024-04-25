@@ -26,15 +26,18 @@ experiences with that animal if she had any. She also searches for the
 * Ayşe searched for "Unknown" tagged posts.
 * Ayşe put the name of the unknown animals.
 
-### Unknown search
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ec964b83-cf8e-47a3-9a02-7afa6ad9108a" width = 400 height = 600>
+### Login
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/9c78460c-1a12-4ebd-957f-d4548b2ea2ea)
 
-### Unknown post
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/b34bd6ca-b393-4d5c-bd5d-22036d563a42" width = 400 height = 600>
+### Reading Comments
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/2e1b6423-d57f-44ca-a109-7ff17070652b)
+
+### Unknown search
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/58985352-8548-40e0-be58-2ad1c295b188)
 
 ### Set animal name 
 
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/d088d5eb-d274-45fe-93bb-75e50efc355b" width = 400 height = 600>
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/9e7c66e1-ac9e-49e9-bbad-f33567c0ae30)
 
 
 
