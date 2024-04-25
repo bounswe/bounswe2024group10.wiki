@@ -39,7 +39,7 @@ the available information on the cat on the app.
 ![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/b0e7297a-bd30-42b4-ba50-dc0aba4f22e7)
 
 ### Finding information about the animal
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/f08c5c81-dec6-460a-a46d-e664f9d9522c)
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6d468adc-f5f4-4961-9f57-f24a7596c630)
 
 ### Addressed Requirements:
 
