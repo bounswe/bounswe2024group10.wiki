@@ -24,12 +24,11 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
-
-| Coded my part of the entity relations and updated the ER diagram with Ömer Faruk Erzurumluoğlu | 1 hour | 1 hour 15 mins | Project | N/A|
-| Coded my part of the entity relations and updated the ER diagram with Ömer Faruk Erzurumluoğlu | 40 mins | 1 hour | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+| Created the Use Case diagram with Oğuzhan Tuncer | 1 hour | 1 hour 15 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Created the Class diagram | 1 hour 30 mins | 1 hour 30 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Coded my part of the entity relations and updated the ER diagram with Ömer Faruk Erzurumluoğlu | 40 mins | 1 hour | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
 | Changed the 1st, 2nd and 3rd scenerios mockups to web ones based on the feedback , also updated those mockups | 30 mins | 40 mins | Project | [#63](https://github.com/bounswe/bounswe2024group10/issues/63) |
- | Updated the [organization page](https://github.com/bounswe/bounswe2024group10/wiki/Organization) by adding each team's members | 10 mins | 10 mins | Documentation | N/A |
+ | Updated the [organization page](https://github.com/bounswe/bounswe2024group10/wiki/Organization) by adding each team's members role | 10 mins | 10 mins | Documentation | N/A |
  | Added the notes for the 24/04 meeting | 20 mins | 20 mins | Documentation | N/A | 
 </details>
 
