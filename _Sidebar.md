@@ -15,6 +15,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)
 
 ### 🔍 Research
+
 * [Git Research](https://github.com/bounswe/bounswe2024group10/wiki/Git-Research)
 * [Wikidata, Linked Data, SPARQL](https://github.com/bounswe/bounswe2024group10/wiki/Wikidata,-Linked-Data,-SPARQL)
 * [Web & Mobile Application Development](https://github.com/bounswe/bounswe2024group10/wiki/Web-&-Mobile-Application-Development)
