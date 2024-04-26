@@ -24,6 +24,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
+| Updated the requirements | 10 mins | 10 mins | Project | N/A |
 | Created the Use Case diagram with Oğuzhan Tuncer | 1 hour | 1 hour 15 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Created the Class diagram | 1 hour 30 mins | 1 hour 30 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Coded my part of the entity relations and updated the ER diagram with Ömer Faruk Erzurumluoğlu | 40 mins | 1 hour | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
