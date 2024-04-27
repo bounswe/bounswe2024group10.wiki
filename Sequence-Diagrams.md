@@ -53,18 +53,20 @@ sequenceDiagram
     actor User
     User->> Interface: <<Try to follow a user>>
     activate Interface
-    Interface ->>System: follow(user,user)
+    Interface ->>System: follow(user)
     activate System
-    System->>Database: insert_follow(user,user)
+    System->>Database: insert_follow(userID, userID)
     activate Database
     alt error
     Database --)System: failure
     System --)Interface: failure
-    Interface --)User: <<Display error message>>
+    Interface --)User: <<Display error while following message>>
     else successful
     Database --)System: success
     deactivate Database
     System --)Interface: success
+    actor NotifiedUser
+    Interface --)NotifiedUser: <<A user has started following you message>>
     deactivate System 
     Interface --)User: <<Display successful follow message>>
     deactivate Interface
@@ -77,9 +79,9 @@ sequenceDiagram
     actor User
     User->> Interface: <<Try to unfollow a user>>
     activate Interface
-    Interface ->>System: unfollow(user,user)
+    Interface ->>System: unfollow(user)
     activate System
-    System->>Database: insert_unfollow(user,user)
+    System->>Database: insert_unfollow(userID,userID)
     activate Database
     alt error
     Database --)System: failure
@@ -94,17 +96,129 @@ sequenceDiagram
     deactivate Interface
     end
 ```
+### 1.5. View Profile
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to view a profile>>
+    activate Interface
+    Interface ->>System: getProfile(user)
+    activate System
+    System->>Database: getProfile(userID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error message>>
+    else successful
+    Database --)System: <<Profile Data>>
+    deactivate Database
+    System --)Interface: <<Profile Data>>
+    deactivate System 
+    Interface --)User: <<Display profile>>
+    deactivate Interface
+    end
+```
 # 2. Post
+
+### 2.1. Create Post
 ```mermaid
 sequenceDiagram
     actor User
     User ->>Interface: <<Create post request>>
     activate Interface
-    Interface ->> System: createPost(picture,location,tags,date,animalName)
+    Interface ->> System: createPost(post)
     activate System
-    System ->> Database: addPost(post)
+    System ->> Database: addPost(postID,location,tags,animalName,pictureDate,postDate,userID)
     activate Database
     alt successful
-    
-
+    Database --)System: success
+    System --)Interface: success
+    alt post with alert tag
+    actor NotifiedUser
+    Interface --)NotifiedUser: <<A post with an alert tag has been created message>>
+    end
+    Interface --)User: <<Display successful post creation message>>
+    else error
+    Database --)System: failure
+    deactivate Database
+    System --)Interface: failure
+    deactivate System
+    Interface --)User: <<Display unsuccessful post creation message>>
+    deactivate Interface
+    end
 ```
+### 2.2. View Post
+```mermaid
+sequenceDiagram
+    actor User
+    User ->>Interface: <<View post request>>
+    activate Interface
+    Interface ->> System: getPost(post)
+    activate System
+    System ->> Database: getPost(postID)
+    activate Database
+    alt successful
+    Database --)System: <<Post Data>>
+    System --)Interface: <<Post Data>>
+    Interface --)User: <<Display the post>>
+    else error
+    Database --)System: failure
+    deactivate Database
+    System --)Interface: failure
+    deactivate System
+    Interface --)User: <<Display error message>>
+    deactivate Interface
+    end
+```
+### 2.3. Like Post
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to like a post>>
+    activate Interface
+    Interface ->>System: like(user,post)
+    activate System
+    System->>Database: insert_like(userID,postID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor owner
+    Interface --)owner: <<A user has liked your post message>>
+    deactivate System 
+    Interface --)User: <<Display successful like>>
+    deactivate Interface
+    end
+```
+### 2.4. Comment On Post
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to comment on a post>>
+    activate Interface
+    Interface ->>System: comment(post,comment)
+    activate System
+    System->>Database: insert_comment(userID,postID,comment)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor owner
+    Interface --)owner: <<A user has commented on your post message>>
+    deactivate System 
+    Interface --)User: <<Display successful comment>>
+    deactivate Interface
+    end
+```
+# 3. Search
