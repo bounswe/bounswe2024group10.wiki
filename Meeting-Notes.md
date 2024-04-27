@@ -60,7 +60,7 @@
 | Code the relations of the entities [#69](https://github.com/bounswe/bounswe2024group10/issues/69)| Attendees | 24.04.2024 |
 | Discuss the format of the queries with the backend group | Attendees | 24.04.2024 |
 
-# April 21, 2024
+# April 21, 2024 (Backend Team)
 ### ⏰ Time: 
 * 13:00 - 14:00
 ### 👥 Channel: 
