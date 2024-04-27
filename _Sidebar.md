@@ -6,9 +6,10 @@
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 * [Scenerios](https://github.com/bounswe/bounswe2024group10/wiki/Scenerios)
 * [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mockups)
-* [Use Case Diagram]()
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram)
 * [Class Diagram]()
 * [Sequence Diagram]()
+* [ER Diagram](https://github.com/bounswe/bounswe2024group10/wiki/ER-Diagram)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 * [Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)
 
