@@ -1,3 +1,4 @@
+
 # April 24, 2024
 ### ⏰ Time: 
 * 22.00 - 22.40
@@ -59,6 +60,37 @@
 | Code the relations of the entities [#69](https://github.com/bounswe/bounswe2024group10/issues/69)| Attendees | 24.04.2024 |
 | Discuss the format of the queries with the backend group | Attendees | 24.04.2024 |
 
+# April 21, 2024
+### ⏰ Time: 
+* 13:00 - 14:00
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Melih Akpınar
+### ✅ Participants:
+* ✅ Melih Akpınar
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yusuf Kağan Çiçekdağ
+* ✅ Onur Kafkas
+    
+### 📝 Agenda:
+* Initialize the project repository and set up initial push.
+* Discuss the division of tasks for implementing Java classes from the ER diagram.
+* Plan the implementation of user authentication features like registration and login.
+
+### 💬 Discussion:
+* Melih Akpınar will create the project repository and push it directly to `backend-main`.
+* We agreed to share the entities from the ER diagram and implement them as Java classes. Each member will work in separate branches and create pull requests to merge with `backend-main`.
+* We discussed the review process for pull requests to ensure code quality and consistency.
+* The implementation strategy for registration and login endpoints was planned.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| Create and push the project repository to `backend-main` | Melih Akpınar | ASAP |
+| Implement Java entity classes and open pull requests | All attendees | |
+| Implement registration and login endpoints | All attendees | |
 
 # April 19, 2024
 ### ⏰ Time: 
