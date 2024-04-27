@@ -1,3 +1,34 @@
+# April 2, 2024
+### ⏰ Time: 
+* 22.00 - 23.30
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Yasin ATLI
+### ✅ Participants:
+* ✅ Yasin ATLI
+* ✅ Gülşen Sabak
+* ✅ Yusuf Kağan Çiçekdağ
+
+    
+### 📝 Agenda:
+* 
+* 
+* 
+
+### 💬 Discussion:
+* 
+* 
+* 
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+|  | Gülşen Sabak| 27.04.2024 |
+| | Yasin ATLI | 27.04.2024 |
+| | Yusuf Kağan Çiçekdağ | 27.04.2024 |
+
 
 # April 24, 2024
 ### ⏰ Time: 
