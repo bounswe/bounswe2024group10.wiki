@@ -12,14 +12,16 @@
 
     
 ### 📝 Agenda:
-* 
-* 
-* 
+* Meet and discuss the overall status of the project.
+* First meeting of mobile team.
+* Take the first step of mobile part of the project.
+* Do the distribution of tasks.
 
 ### 💬 Discussion:
-* 
-* 
-* 
+* Created the mobile app.  
+* Created navigation mechanism.
+* Discussed the design of the pages.
+* Reviewed the web front-end codes to check the similarities between mobile and web development.
 
 ### 🛠️ Action Items: 
    
