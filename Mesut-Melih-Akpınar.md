@@ -19,6 +19,7 @@
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
 | Split the tasks and open issues for backend team. | 2h | 2h | Organization | [#81](../issues/81), [#82](../issues/82) |
+| Implement Animal entity class as an example for issue [#81](../issues/81). | 1h | 1h | Implementation | |
 | Create Whatsapp group and Discord server for the backend team. | 10m | 10m | Organization | |
 </details>
 
