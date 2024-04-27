@@ -92,7 +92,19 @@ sequenceDiagram
     deactivate System 
     Interface --)User: <<Display successful unfollow message>>
     deactivate Interface
-    
     end
 ```
 # 2. Post
+```mermaid
+sequenceDiagram
+    actor User
+    User ->>Interface: <<Create post request>>
+    activate Interface
+    Interface ->> System: createPost(picture,location,tags,date,animalName)
+    activate System
+    System ->> Database: addPost(post)
+    activate Database
+    alt successful
+    
+
+```
