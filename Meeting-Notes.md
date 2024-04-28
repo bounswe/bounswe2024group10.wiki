@@ -27,9 +27,9 @@
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-|  | Gülşen Sabak| 27.04.2024 |
-| | Yasin ATLI | 27.04.2024 |
-| | Yusuf Kağan Çiçekdağ | 27.04.2024 |
+| [#87](https://github.com/bounswe/bounswe2024group10/issues/87) | Gülşen Sabak| 27.04.2024 |
+| [#85](https://github.com/bounswe/bounswe2024group10/issues/85) | Yasin ATLI | 27.04.2024 |
+| [#86](https://github.com/bounswe/bounswe2024group10/issues/86) | Yusuf Kağan Çiçekdağ | 27.04.2024 |
 
 
 # April 24, 2024
