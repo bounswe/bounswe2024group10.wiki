@@ -222,3 +222,44 @@ sequenceDiagram
     end
 ```
 # 3. Search
+### 3.1. Search
+```mermaid
+sequenceDiagram
+    actor User
+    User ->>Interface: <<Type to search bar>>
+    activate Interface
+    Interface ->>System: query(input)
+    activate System
+    System ->>System:determineQuery(input)
+    alt user searches another user
+    System ->>Database: getProfile(userName)
+    activate Database    
+    alt error
+    Database --)System: error
+    System --)Interface: error
+    Interface --)User: <<Show error message>>
+    else successful
+    Database --)System: success
+    System --)Interface: success
+    Interface --)User: <<Show user profile>>
+    end
+    else user searches an animal
+    System ->>WikidataAPI: getAnimalData(animalName)
+    activate WikidataAPI
+    alt error
+    WikidataAPI --)System: <<error>>
+    System --)Interface: <<error>>
+    Interface --)User: <<Show error message>>
+    else success
+    WikidataAPI --)System: <<Animal data>>
+    deactivate WikidataAPI
+    System ->>Database: getPostsOnAnimal(animal)
+    Database --)System: <<Animal posts>>
+    deactivate Database
+    System --) Interface: <<Animal data and posts>>
+    deactivate System
+    Interface --) User: <<Show animal data and posts>>
+    deactivate Interface
+    end
+    end 
+```
