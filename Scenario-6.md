@@ -24,15 +24,29 @@
 * Almila puts captions to posts.
 * Almila bookmarks posts.
 
+
 ### Creating Profile
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/0b8a61af-6715-4427-89a4-af128ca57b45" width = 400 height = 600>
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/2d93d12d-9afb-48ba-a50d-bb4d03739be5)
 
 
-### Making comment
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/93975400-45d5-4470-9965-2c9838128774" width = 400 height = 600>
+### Making Comment
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/9aaeb8da-2410-4fab-988f-128a4afefa57)
 
 
 ### Bookmarks
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/5d4a4161-72ed-4ea9-9bd6-916006a48fc5)
+
+
+
+### Creating Profile for Mobil
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/0b8a61af-6715-4427-89a4-af128ca57b45" width = 400 height = 600>
+
+
+### Making comment for Mobil
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/102737673/93975400-45d5-4470-9965-2c9838128774" width = 400 height = 600>
+
+
+### Bookmarks for Mobil
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73f693ef-6568-44d1-98eb-21cc9439c35e" width = 400 height = 600>
 
 ### Addressed Requirements:
