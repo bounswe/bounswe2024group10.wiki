@@ -30,12 +30,27 @@ to post it and have those discussions he has read before.
 * Berk posted a picture.
 
 ### Animal search
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/a7176de4-5eeb-4198-8473-cb545df4a10e)
+
+
+### User Post
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/2ecf9185-53af-4595-819f-4488d9bee36f)
+
+
+
+
+
+
+
+
+
+### Animal search for Mobile
 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/ea23cb28-e252-4de8-8aa8-cc85d0d9cd93" width = 400 height = 600>
 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/63fa6715-044d-486c-a893-f3448bebc96d" width = 400 height = 600>
 
-### User Post
+### User Post for Mobile
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/3c965009-22c1-41cc-b233-da27a4a0ee82" width = 400 height = 600>
 
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/0e763bf5-429f-4750-86bd-d3b143d95fb1" width = 400 height = 600>
