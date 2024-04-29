@@ -41,6 +41,17 @@ photographer who is a fond of that bird and was in the vicinity, came to check t
 ![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/d6861099-8fe2-4562-aa85-1fe0cdce2aea)
 
 
+### Login For Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/7a0a08c4-9d5e-4e03-83fc-22348d4c6601)
+
+
+### User Post for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/84f630df-c8e3-472b-95a0-1d01c970deb9)
+
+
+### Other User sees the alert for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/e5211615-815f-466d-8de2-1595d92502be)
+
 
 
 ### Addressed Requirements:
