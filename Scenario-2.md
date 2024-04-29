@@ -41,6 +41,22 @@ the available information on the cat on the app.
 ### Finding information about the animal
 ![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6d468adc-f5f4-4961-9f57-f24a7596c630)
 
+
+### Login for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/98b4c6a7-0b44-4dfc-b875-13c94fef6444)
+
+
+### User Post for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/d198bede-3065-4a50-a1af-04330a48229e)
+
+
+### Setting the Animal Name for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/0d0d70cf-0dae-4f92-b153-b235e5f7b73d)
+
+### Finding Information About the Animal for Mobil
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/1747f812-7ce3-4ab6-bab1-febbee3f6820)
+
+
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account.
