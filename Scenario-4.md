@@ -28,12 +28,27 @@ just to look at cat pictures.
 * Cengiz bookmarks posts.
 
 ### Creating profile
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81f7184a-4a7b-44d9-b8cb-d2879f3484e6" width = 400 height = 600>
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/bc4c998f-65e1-4fad-8704-2dd37754798c)
 
 ### Making comment
-<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73a23c6d-c3aa-4be6-b75a-dfeed05692dc" width = 400 height = 600>
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/57dd2ef2-516f-4c8f-9094-842ef27df961)
 
 ### Bookmarks
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/3c057c04-451a-423a-a9fe-dd9c1d86986e)
+
+
+
+
+
+
+
+### Creating profile for Mobile
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/81f7184a-4a7b-44d9-b8cb-d2879f3484e6" width = 400 height = 600>
+
+### Making comment for Mobile
+<img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/73a23c6d-c3aa-4be6-b75a-dfeed05692dc" width = 400 height = 600>
+
+### Bookmarks for Mobile
 <img src = " https://github.com/bounswe/bounswe2024group10/assets/88450917/e557334b-5271-4bbf-9d20-95af52a1223d" width = 400 height = 600>
 
 
