@@ -41,6 +41,19 @@ experiences with that animal if she had any. She also searches for the
 
 
 
+### Login for Mobile
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/e80ab465-7067-4e7f-96db-32f1a0437038)
+
+### Reading Comments for Mobile
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/e7478234-bae2-4a0a-98ec-a4d2710655a5)
+
+### Unknown search for Mobile
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/7f15e8bd-7f5c-4065-a87c-7aed1b4f37a5)
+
+### Set animal name for Mobile
+![image](https://github.com/bounswe/bounswe2024group10/assets/102737673/28e273f3-2e17-4cd8-ac01-46b51cb57a64)
+
+
 ### Addressed Requirements:
 
 * 1.1.1.1. Users shall be able to open an account.
