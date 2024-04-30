@@ -63,7 +63,7 @@
 | Update Scenarios| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Design**  | | | | | | | | | | |
 | Prepare use case diagrams| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
-| Prepare class diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 
+| Prepare class diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  🟨 | ⬜ | ⬜ | 🟨 | 
 | Prepare sequence diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Implementation** | | | | | | | | | | |
 | Create the coding environment| ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
