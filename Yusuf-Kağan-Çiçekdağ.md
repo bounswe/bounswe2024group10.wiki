@@ -61,8 +61,8 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 7 meeting |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 11 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 7 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 11 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-11-2024) |
 
 * Week 5 (12.03.2024-18.03.2024)
 
@@ -80,13 +80,13 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 29 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 29 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-29-2024) |
 
 * Week 8 (02.04.2024-08.04.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | April 6 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [April 6 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-6-2024) |
 
 * Week 9 (09.04.2024-15.04.2024)
 
@@ -96,14 +96,14 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | first milestone feedback | April 16 meeting |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | first frontend | April 19 meeting |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | backend | April 21 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | first milestone feedback | [April 16 meeting]() |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | first frontend | [April 19 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | backend | [April 21 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024---backend-meeting) |
 
 * Week 11 (23.04.2024-29.04.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Database-backend | April 24 meeting |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Mobile | April 26 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Database-backend | [April 24 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Mobile | [April 26 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 
