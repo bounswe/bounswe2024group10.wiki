@@ -27,9 +27,9 @@
 | Updated the class diagram and uploaded it | 30 mins | 40 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Researched dockerization | 1 hour | 1 hour | Project | N/A |
 | Helped with backend | 1 hour 30 mins | 1 hour 30 mins | Project | N/A |
-| Helped with testing and debugging the search | 40 mins | 1 hour | Project | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Learned how to create SPARQL queries for Wikidata, coded the queries and helped implement them in the backend. | 6 hours | 5 hours 30 mins | Project | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Learned mermaid and created sequence diagrams | 2 hours 45 mins | 2 hours 15 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Helped with testing and debugging the search | 40 mins | 50 mins | Project | [#100](https://github.com/bounswe/bounswe2024group10/issues/100) |
+| Learned how to create SPARQL queries for Wikidata, coded the queries and helped implement them in the backend. | 6 hours | 5 hours 30 mins | Project | [#100](https://github.com/bounswe/bounswe2024group10/issues/100) |
+| Learned mermaid and created sequence diagrams | 2 hours 45 mins | 2 hours 20 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Updated the requirements | 10 mins | 10 mins | Project | N/A |
 | Created the Use Case diagram with Oğuzhan Tuncer | 1 hour | 1 hour 15 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Created the Class diagram | 1 hour 30 mins | 1 hour 30 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
