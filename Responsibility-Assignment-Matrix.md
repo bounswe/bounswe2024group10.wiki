@@ -73,6 +73,9 @@
 | SQL table scripts | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | SPARQL | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Backend Coding** | | | | | | | | | | |
+| Initializing Classes | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implementing endpoints | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Initializing Docker environment | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Account** | | | | | | | | | | |
 | Registration| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Login| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
@@ -87,13 +90,30 @@
 | Integrating Wikidata API| 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Frontend coding** | | | | | | | | | | |
-| Mobile| ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 
-| Web| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| **Mobile** | | | | | | | | | | |
+| Main screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Setting screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Search screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Home screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| MyProfile screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
+| Post screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
+| Login screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Sign-Up screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| GuestUser home screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Guest user search screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| **Web** | | | | | | | | | | |
+| Navbar implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Login page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Profile page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Post card component implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Post detail page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Search page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Endpoint connections | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
 | Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
-| Write the milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
+| Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 
 
