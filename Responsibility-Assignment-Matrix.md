@@ -77,8 +77,8 @@
 | Implementing endpoints | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Initializing Docker environment | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Account** | | | | | | | | | | |
-| Registration| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| Login| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Registration| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟧 | ⬜ | ⬜ | ⬜ | 
+| Login| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟧 | ⬜ | ⬜ | ⬜ | 
 | **Posts** | | | | | | | | | | | 
 | Posting a picture| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
 | Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |  
