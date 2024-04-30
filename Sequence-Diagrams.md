@@ -223,7 +223,33 @@ sequenceDiagram
     deactivate Interface
     end
 ```
-### 2.4. Comment On Post
+### 2.4. Dislike Post
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to dislike a post>>
+    activate Interface
+    Interface ->>System: dislike(user,post)
+    activate System
+    System->>Database: insert_dislike(userID,postID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor owner
+    Interface --)owner: <<A user has disliked your post message>>
+    deactivate System 
+    Interface --)User: <<Display successful dislike>>
+    deactivate Interface
+    end
+```
+
+### 2.5. Comment On Post
 ```mermaid
 sequenceDiagram
     actor User
@@ -248,7 +274,7 @@ sequenceDiagram
     deactivate Interface
     end
 ```
-### 2.5. Bookmark Post
+### 2.6. Bookmark Post
 ```mermaid
 sequenceDiagram
     actor User
