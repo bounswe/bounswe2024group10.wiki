@@ -109,6 +109,6 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Discussed the overall status of our project, especially in backend and database developments. Discussed how to implement searching | [April 24 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first mobile meeting. Did some initializations and started the project, distributed our tasks accordingly | [April 26 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 | Mobile Page Creation | 1 day | 2 days | Wrote MyProfile and Post pages | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
-| Mobile Search endpoint Connection | 3 hours | 3 hours | Connected search endpoint with the mobile application | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Android Network Error | 3 hours | 1 day | Solved the Android endpoint connection error | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
+| Mobile Search Endpoint Connection | 3 hours | 3 hours | Connected search endpoint with the mobile application | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
+| Solving Android Network Error | 3 hours | 1 day | Solved the Android endpoint connection error | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 
