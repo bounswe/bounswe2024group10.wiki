@@ -99,6 +99,8 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first milestone feedback meeting with our assigned TA, discussed our first milestone and took notes accordingly | [April 16 meeting]() |
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first frontend meeting, did some initializations, routings and created some basic pages | [April 19 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024) |
 | Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first backend meeting, decided on our implementation strategy and diagrams and review process for our codes | [April 21 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024---backend-meeting) |
+| React Native Initialization | 1 day | 1 day | Initialized and started a basic React Native Application on my computer. Gave some extra initialization instructions for the team | [#53](https://github.com/bounswe/bounswe2024group10/issues/53) |
+| Springboot Initialization | 1 day | 1 day | Initialized and started a basic Spring Boot Application on my computer. Gave some extra initialization instructions for the team | [#67](https://github.com/bounswe/bounswe2024group10/issues/67) |
 
 * Week 11 (23.04.2024-29.04.2024) 
 
