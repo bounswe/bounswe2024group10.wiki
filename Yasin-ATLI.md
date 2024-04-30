@@ -56,3 +56,29 @@
  | I created mobile mockups for all the scenarios .| 3 Hours | 4 Hours | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34) |
 | I created mobile mockups to better illustrate the requirements .| 2 Hours | 3 Hours | Documentation | [#34](https://github.com/bounswe/bounswe2024group10/issues/34)  |
 </details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Exams |
+| - |
+
+</details>
+
+
+<details>
+  <summary>Week 9</summary>
+
+| Ramadan Feast |
+| - |
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+ |  | 20 mins  | 20 mins | Documentation |  | 
+</details>
