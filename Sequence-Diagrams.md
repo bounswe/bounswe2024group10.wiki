@@ -96,7 +96,34 @@ sequenceDiagram
     deactivate Interface
     end
 ```
-### 1.5. View Profile
+### 1.5. Block User
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to block a user>>
+    activate Interface
+    Interface ->>System: block(user)
+    activate System
+    System->>Database: insert_block(userID, userID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error while following message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor NotifiedUser
+    Interface --)NotifiedUser: <<The user is blocked you message>>
+    deactivate System 
+    Interface --)User: <<Display The user successfully blocked message>>
+    deactivate Interface
+    
+    end
+```
+
+### 1.6. View Profile
 ```mermaid
 sequenceDiagram
     actor User
