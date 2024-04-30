@@ -57,7 +57,7 @@
 | Ask the elicitation questions | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
 | Modify the homepage | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 |
 | Create the Gannt chart | 🟥 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
-| Meeting for seperating the teams | | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 |    
+| Meeting for seperating the teams | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 |    
 | Meeting for milestone-1 feedback | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟦 | 
 | Requirement Review| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Update Scenarios| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
