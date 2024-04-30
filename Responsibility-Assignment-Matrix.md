@@ -18,10 +18,10 @@
 | 6th meeting | 🟦 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 |
 | 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | 
 | 8th meeting| 🟩 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
-| 9th meeting| 🟩 | 🟩 | ⬜ | 🟦 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 
+| 9th meeting| 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 
 | Database first meeting 1| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 1st milestone feedback meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟦 | 
-| Frontend meeting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
+| Frontend meeting| ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
 | Backend meeting| ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 
 | Database meeting 2| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Database-Backend meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟦 | 
@@ -45,7 +45,7 @@
 | Create favorite repository template | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | 
 | Create issue template | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
 | Create meeting note template | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Fix the favorite repository explanation according to its git features | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 |
+| Fix the favorite repository explanation according to its git features | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 |
 | Add necessary labels to issues | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | 🟨 | 🟨 |   
 | Issue template configuration | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Choose a domain for the project | ⬜ | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ |  
@@ -56,7 +56,7 @@
 | Prepare the responsibility assignment matrix | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Ask the elicitation questions | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
 | Modify the homepage | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 |
-| Create the Gannt chart | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
+| Create the Gannt chart | 🟥 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
 | Meeting for seperating the teams | | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 |    
 | Meeting for milestone-1 feedback | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟦 | 
 | Requirement Review| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
@@ -66,7 +66,7 @@
 | Prepare class diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  🟨 | ⬜ | ⬜ | 🟨 | 
 | Prepare sequence diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Implementation** | | | | | | | | | | |
-| Create the coding environment| ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
+| Create the coding environment| ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
 | **Code** | | | | | | | | | | |
 | **Database** | | | | | | | | | | |
 | ER Diagram| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 
@@ -104,14 +104,15 @@
 | Search result screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Web** | | | | | | | | | | |
 | Navbar implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Login page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
+| Login page implementation | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
+| Sign up page implementation | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Profile page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜| ⬜ | ⬜ | ⬜ | 
 | Post card component implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Post detail page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Search page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Endpoint connections | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
-| Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
 | Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
