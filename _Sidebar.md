@@ -9,7 +9,6 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)
-* [ER Diagram](https://github.com/bounswe/bounswe2024group10/wiki/ER-Diagram)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 * [Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)
 
