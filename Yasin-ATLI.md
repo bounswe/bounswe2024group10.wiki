@@ -108,6 +108,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
+ | Started learning react-native for mobile app development | 2 hours  | 2 hours | Research | N/A | 
  | Attended a meeting for coding the mobile| 1 hour | 1.30 hour | Project | [#93](https://github.com/bounswe/bounswe2024group10/issues/93) |
  | Created main page for the mobile app | 45 mins | 45 mins | Coding | [#91](https://github.com/bounswe/bounswe2024group10/issues/91) |
  | Created login and signup pages for the mobile app | 1 hour| 1 hour | Coding | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
