@@ -22,9 +22,10 @@
 <details>
   <summary>Week 11</summary>
 
- | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
- | --- | --- | --- | --- | --- |
-| Learned how to create SPARQL queries for Wikidata, coded the queries and implemented them in the backend. | 6 hours | 6 hours | Project | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
+| Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+| --- | --- | --- | --- | --- |
+| Helped with testing and debugging the search | 30 mins | 40 mins | Project | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
+| Learned how to create SPARQL queries for Wikidata, coded the queries and helped implement them in the backend. | 6 hours | 6 hours | Project | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Learned mermaid and created sequence diagrams | 2 hours | 2 hours | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Updated the requirements | 10 mins | 10 mins | Project | N/A |
 | Created the Use Case diagram with Oğuzhan Tuncer | 1 hour | 1 hour 15 mins | Project | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
