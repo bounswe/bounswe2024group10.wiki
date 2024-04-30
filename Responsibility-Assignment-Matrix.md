@@ -21,7 +21,7 @@
 | 9th meeting| 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 
 | Database first meeting 1| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 1st milestone feedback meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 🟦 | 
-| Frontend meeting| ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
+| Frontend meeting| ⬜ | ⬜ | 🟥 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
 | Backend meeting| ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 
 | Database meeting 2| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Database-Backend meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟦 | 
