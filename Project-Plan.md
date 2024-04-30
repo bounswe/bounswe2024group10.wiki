@@ -24,7 +24,7 @@
 ### Third Part of the Chart
 <img width="1194" alt="4-sağ" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/1fc45897-9125-4941-a39c-4952f383ad28">
 
-
+# The link to the file itself: [link](https://github.com/bounswe/bounswe2024group10/blob/main/352.pod)
 
 
 Prepared by: Ali Bartu Konca 2021400177, Nazlıcan Aka 2020400027
