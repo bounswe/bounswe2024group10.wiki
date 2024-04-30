@@ -27,7 +27,7 @@ Animal Trove is an application in which people can share animals they see all ar
 * [Scenario-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenario-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenario-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenario-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenario-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5), [Scenario 6](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-6)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
-* [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)
 * [Entity - Relationship Diagram](https://github.com/bounswe/bounswe2024group10/wiki/ER-Diagram)
