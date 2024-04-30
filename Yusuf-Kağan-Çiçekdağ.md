@@ -61,8 +61,8 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 7 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 11 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-11-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Discussed the progress of our domain researches, analyzed assignment description | [March 7 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-7-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Conducted our project's requirement specification, assigned teams for mockups and scenarios for the project | [March 11 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-11-2024) |
 
 * Week 5 (12.03.2024-18.03.2024)
 
@@ -80,13 +80,13 @@
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [March 29 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-29-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Made some coding plans for our project, created ER and class diagrams for the project, review the existing schemas | [March 29 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-29-2024) |
 
 * Week 8 (02.04.2024-08.04.2024)
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | [April 6 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-6-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Selected por frameworks and database, distributed our tasks for Mobile, Web, Database and Backend Developments | [April 6 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-6-2024) |
 
 * Week 9 (09.04.2024-15.04.2024)
 
@@ -96,14 +96,14 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | first milestone feedback | [April 16 meeting]() |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | first frontend | [April 19 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024) |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | backend | [April 21 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024---backend-meeting) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first milestone feedback meeting with our assigned TA, discussed our first milestone and took notes accordingly | [April 16 meeting]() |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first frontend meeting, did some initializations, routings and created some basic pages | [April 19 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first backend meeting, decided on our implementation strategy and diagrams and review process for our codes | [April 21 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024---backend-meeting) |
 
 * Week 11 (23.04.2024-29.04.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Database-backend | [April 24 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
-| Team Meeting (online) | ~ 45 minutes | 30 minutes | Mobile | [April 26 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Discussed the overall status of our project, especially in backend and database developments. Discussed how to implement searching | [April 24 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Had our first mobile meeting. Did some initializations and started the project, distributed our tasks accordingly | [April 26 meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 
