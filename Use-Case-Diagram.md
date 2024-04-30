@@ -3,4 +3,6 @@
 
 
 
-Prepared by: Ali Bartu Konca 2021400177
+Prepared by: 
+* Oğuzhan Tuncer 2020400201
+* Ali Bartu Konca 2021400177
