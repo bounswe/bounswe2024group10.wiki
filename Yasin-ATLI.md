@@ -65,6 +65,27 @@
 
 </details>
 
+<details>
+  <summary>Week 7</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+ |  | 20 mins  | 20 mins | Documentation |  | 
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+ |  | 20 mins  | 20 mins | Documentation |  | 
+</details>
+
+
 
 <details>
   <summary>Week 9</summary>
@@ -75,6 +96,17 @@
 
 <details>
   <summary>Week 10</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
+ |  | 20 mins  | 20 mins | Documentation |  | 
+</details>
+
+
+<details>
+  <summary>Week 11</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
