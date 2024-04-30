@@ -10,21 +10,21 @@
 
 ### Second Part of the Table
 
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/24701782-036e-4f1c-ac8e-bc2105883e3f)
+<img width="1017" alt="third-sol" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/6d4af45b-3625-4108-bdf2-9baa55666627">
+
 
 ### Second Part of the Chart
 
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/8b63ef41-c017-4153-9be4-46b5a4181b1b)
+<img width="1428" alt="third-sağ " src="https://github.com/bounswe/bounswe2024group10/assets/101402955/69f6fe90-9037-411b-953e-7618dafe4da9">
 
 ### Third Part of the Table
 
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/ec06bccb-1601-4177-bcc6-9bdd4ab6f872)
+<img width="1027" alt="4-sol" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/80888039-d4ac-4575-945a-4b62cf63b54c">
 
 ### Third Part of the Chart
+<img width="1194" alt="4-sağ" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/1fc45897-9125-4941-a39c-4952f383ad28">
 
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/3d97bf9a-b94d-4e33-993d-d808efd48759)
 
 
-# The link to the file itself: [link](https://github.com/bounswe/bounswe2024group10/blob/main/352.pod)
 
 Prepared by: Ali Bartu Konca 2021400177
