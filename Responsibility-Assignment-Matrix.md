@@ -17,12 +17,12 @@
 | 5th meeting | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | 🟩 |
 | 6th meeting | 🟦 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 |
 | 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | 
-| 8th meeting| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
-| 9th meeting| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 
+| 8th meeting| 🟩 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
+| 9th meeting| 🟩 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 
 | Database first meeting 1| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 1st milestone feedback meeting| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟦 | 
 | Frontend meeting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 
-| Backend meeting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 
+| Backend meeting| ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 
 | Database meeting 2| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Database-Backend meeting| 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟦 | 
 | Mobile meeting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 
@@ -70,12 +70,12 @@
 | **Code** | | | | | | | | | | |
 | **Database** | | | | | | | | | | |
 | ER Diagram| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 
-| SQL table scripts | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| SQL table scripts | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | SPARQL | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Backend Coding** | | | | | | | | | | |
 | **Account** | | | | | | | | | | |
-| Registeration| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| Login| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Registration| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Login| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | **Posts** | | | | | | | | | | | 
 | Posting a picture| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
 | Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |  
@@ -83,15 +83,15 @@
 | Adding date/location/animal name| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ |  
 | **Searching** | | | | | | | | | | |
 | **Semantic Searching** | | | | | | | | | | |
-| Searching an animal name| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Integrating Wikidata API| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Searching an animal name| 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Integrating Wikidata API| 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Frontend coding** | | | | | | | | | | |
 | Mobile| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 
 | Web| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
-| Dockerization| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
 | Write the milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
