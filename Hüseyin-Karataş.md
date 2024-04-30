@@ -26,8 +26,8 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Used backend's login and register endpoints on the web application and implemented authentication logic. | 1 Hours | 1 Hours | Development | [#](https://github.com/bounswe/bounswe2024group10/issues/52) |
- |Implemented search page on the web app using backend's search endpoint | 2 Hours | 2 Hours | Development | [#](https://github.com/bounswe/bounswe2024group10/issues/61) |
+ | Used backend's login and register endpoints on the web application and implemented authentication logic. | 1 Hours | 1 Hours | Development | [103](https://github.com/bounswe/bounswe2024group10/issues/103) |
+ |Implemented search page on the web app using backend's search endpoint | 2 Hours | 2 Hours | Development | [103](https://github.com/bounswe/bounswe2024group10/issues/103) |
  |Contributed to the search endpoint for the backend | 1 Hours | 1.5 Hours | Development | [123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 
 </details>
