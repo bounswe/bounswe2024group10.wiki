@@ -16,9 +16,9 @@
 | 4th meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 
 | 5th meeting | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | 🟩 |
 | 6th meeting | 🟦 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 |
-| 7th meeting | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 
-| 8th meeting| 🟩 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
-| 9th meeting| 🟩 | 🟩 | ⬜ | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 
+| 7th meeting | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 
+| 8th meeting| 🟩 | ⬜ | 🟩 | 🟦 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
+| 9th meeting| 🟩 | 🟩 | 🟩 | 🟦 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 
 | Database first meeting 1| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | 1st milestone feedback meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 🟦 | 
 | Frontend meeting| ⬜ | ⬜ | 🟥 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
