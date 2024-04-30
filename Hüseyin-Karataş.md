@@ -26,7 +26,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Led the set up process for the web development through ReactJS. | 2 Hours | 2 Hours | Development | [#](https://github.com/bounswe/bounswe2024group10/issues/52) |
+ | Used backend's login and register endpoints on the web application and implemented authentication logic. | 2 Hours | 2 Hours | Development | [#](https://github.com/bounswe/bounswe2024group10/issues/52) |
  |Edited navigation bar and created Profile and ProfileSettings pages| 2 Hours | 1.5 Hours | Development | [#](https://github.com/bounswe/bounswe2024group10/issues/61) |
 
 </details>
