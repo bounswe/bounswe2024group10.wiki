@@ -58,40 +58,25 @@
 | Contributions of myself | 20 minutes | ~ 30 minutes | Added my contributions for second week in my personal page. | None |
 
 * Week 4 (05.03.2024-11.03.2024)
-March 7 meeting
-March 11 meeting
-
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| these | will | be | filled | later |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 7 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 11 meeting |
 
 * Week 5 (12.03.2024-18.03.2024)
-(no meetings?)
-
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
-* Week 6 (19.03.2024-25.03.2024)
-(no meetings?)
-
+* Week 6 (19.03.2024-25.03.2024)   (no meetings?)
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
 | these | will | be | filled | later |
 
 * Week 7 (26.03.2024-01.04.2024)
-March 29 meeting
-
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| these | will | be | filled | later |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | March 29 meeting |
 
 * Week 8 (02.04.2024-08.04.2024)
-April 6 meeting
-
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| these | will | be | filled | later |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | --- | April 6 meeting |
 
 * Week 9 (09.04.2024-15.04.2024)
 
