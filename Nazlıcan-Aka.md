@@ -24,11 +24,12 @@
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
  | Create branch, push to the github, create pull request | 30 mins | 15 mins | GitHub | [97](https://github.com/bounswe/bounswe2024group10/issues/97) |
- | Adding new rows and updating project plan | 1.5 hours | 1 hour | Project | [114](https://github.com/bounswe/bounswe2024group10/issues/114) 
+ | Adding new rows and updating project plan | 2 hours | 1 hour | Project | [114](https://github.com/bounswe/bounswe2024group10/issues/114) 
  | Adding new rows to RAW, make arrangement, Update RAW | 1 hour | 30 mins | Project | [115](https://github.com/bounswe/bounswe2024group10/issues/115) |
  | Rent Digital Ocean | 15 mins | 15 mins | DevOps | N/A |
  | Help Web register page missing points to be done | 30 mins | 30 mins | Frontend | [103](https://github.com/bounswe/bounswe2024group10/issues/103) |
  | Adding weekly contributions | 30 mins | 30 mins | Wiki | N/A |
+ | Help Dockerization | 30 mins | 30 mins | DevOps | N/A |
 
 
 
