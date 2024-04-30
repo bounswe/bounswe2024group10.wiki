@@ -19,6 +19,58 @@
 
 ### Contributions
 <details>
+  <summary>Week 11</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Create branch, push to the github, create pull request | 30 mins | 15 mins | GitHub | [97](https://github.com/bounswe/bounswe2024group10/issues/97) |
+ | Adding new rows and updating project plan | 1.5 hours | 1 hour | Project | [114](https://github.com/bounswe/bounswe2024group10/issues/114) 
+ | Adding new rows to RAW, make arrangement, Update RAW | 1 hour | 30 mins | Project | [115](https://github.com/bounswe/bounswe2024group10/issues/115) |
+ | Rent Digital Ocean | 15 mins | 15 mins | DevOps | N/A |
+ | Help Web register page missing points to be done | 30 mins | 30 mins | Frontend | [103](https://github.com/bounswe/bounswe2024group10/issues/103) |
+ | Adding weekly contributions | 30 mins | 30 mins | Wiki | N/A |
+
+
+
+
+
+</details>
+<details>
+  <summary>Week 10</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | First Frontend meeting | 2 hours | 1.5 hours | Frontend | [58](https://github.com/bounswe/bounswe2024group10/issues/58) |
+ | Research about React, CSS | 3 hours | 2 hours | Frontend | [70](https://github.com/bounswe/bounswe2024group10/issues/70) |
+ | Write the Login and Sign Up pages | 5 hours | 3 hours | Frontend | [58](https://github.com/bounswe/bounswe2024group10/issues/58) |
+ 
+
+</details>
+<details>
+  <summary>Week 9</summary>
+
+ | **Ramadan Fest** |
+ 
+</details>
+<details>
+  <summary>Week 8</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Attended to task separation meeting  | 1 hour | 1 hour | Meeting | N/A |
+
+</details>
+<details>
+  <summary>Week 7</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Research about sequence diagrams, attending PS | 2 hour | 2 hours | research | N/A |
+ | Created Milestone - 2 | 15 mins | 15 mins | Project | [55](https://github.com/bounswe/bounswe2024group10/issues/55) |
+ 
+
+</details>
+<details>
   <summary>Week 6</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
