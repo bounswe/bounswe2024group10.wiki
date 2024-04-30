@@ -121,9 +121,9 @@
 | Milestone-2 Report| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 
 
-
-Nazlıcan Aka
-Ali Bartu Konca 
+Prepared by: 
+Nazlıcan Aka, 
+Ali Bartu Konca, 
 Gülşen Sabak
 
 
