@@ -70,9 +70,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
- | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
- |  | 20 mins  | 20 mins | Documentation |  | 
+ | Research on how to build a project | 2 hours| 2 hours | Research| N/A |
 </details>
 
 <details>
@@ -80,9 +78,9 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
+ | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/72) |
  | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
- |  | 20 mins  | 20 mins | Documentation |  | 
+ | Started learning react for web development | 2 hours  | 2 hours | Research | N/A | 
 </details>
 
 
@@ -99,9 +97,9 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
- | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
- |  | 20 mins  | 20 mins | Documentation |  | 
+ | Made a git research and documented it in the Git Research page | 1 hour | 1.30 hour | Project | [#57](https://github.com/bounswe/bounswe2024group10/issues/57) |
+ | Added missing requirenment | 45 mins | 30 mins | Project | [#56](https://github.com/bounswe/bounswe2024group10/issues/56) |
+ | Created Post page for the web | 1 hours | 1.30 hour | Coding | [#62](https://github.com/bounswe/bounswe2024group10/issues/69) | 
 </details>
 
 
@@ -110,7 +108,10 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Attended a meeting for coding the frontend| 1 hour | 1.30 hour | Project | [#72](https://github.com/bounswe/bounswe2024group10/issues/69) |
- | Attended a meeting with Kutay Altıntaş for Milestone 1 feedback | 45 mins | 30 mins | Project | N/A |
- |  | 20 mins  | 20 mins | Documentation |  | 
+ | Attended a meeting for coding the mobile| 1 hour | 1.30 hour | Project | [#93](https://github.com/bounswe/bounswe2024group10/issues/93) |
+ | Created main page for the mobile app | 45 mins | 45 mins | Coding | [#91](https://github.com/bounswe/bounswe2024group10/issues/91) |
+ | Created login and signup pages for the mobile app | 1 hour| 1 hour | Coding | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
+ | Fixed mobile branch incompatibility | 45 mins | 30 mins | Bug fix | [#92](https://github.com/bounswe/bounswe2024group10/issues/92) |
+ | Created additional sequence diagrams | 30 mins | 30 mins | Bug fix | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
+ 
 </details>
