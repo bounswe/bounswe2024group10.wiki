@@ -93,10 +93,17 @@
 Coincides with the Spring Break and Bayram, did not do anything that week.
 
 * Week 10 (16.04.2024-22.04.2024) (current week)
-first milestone feedback meeting
-first frontend meeting
-(upcoming) backend meeting
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
-| these | will | be | filled | later |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | first milestone feedback | April 16 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | first frontend | April 19 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | backend | April 21 meeting |
+
+* Week 11 (23.04.2024-29.04.2024) 
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Database-backend | April 24 meeting |
+| Team Meeting (online) | ~ 45 minutes | 30 minutes | Mobile | April 26 meeting |
+
