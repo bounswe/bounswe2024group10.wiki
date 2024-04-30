@@ -27,4 +27,4 @@
 
 
 
-Prepared by: Ali Bartu Konca 2021400177
+Prepared by: Ali Bartu Konca 2021400177, Nazlıcan Aka 2020400027
