@@ -248,6 +248,31 @@ sequenceDiagram
     deactivate Interface
     end
 ```
+### 2.5. Bookmark Post
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to bookmark a post>>
+    activate Interface
+    Interface ->>System: bookmark(user,post)
+    activate System
+    System->>Database: insert_bookmark(userID,postID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor owner
+    Interface --)owner: << The post bookmarked post message>>
+    deactivate System 
+    Interface --)User: <<Display successful bookmark>>
+    deactivate Interface
+    end
+```
 # 3. Search
 ### 3.1. Search
 ```mermaid
