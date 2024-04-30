@@ -343,3 +343,4 @@ sequenceDiagram
 ```
 
 Prepared by: Ali Bartu Konca 2021400177
+Prepared by: Yasin ATLI 2020400246
