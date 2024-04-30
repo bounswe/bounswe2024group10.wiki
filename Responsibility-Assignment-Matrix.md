@@ -66,7 +66,7 @@
 | Prepare class diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 
 | Prepare sequence diagrams| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Implementation** | | | | | | | | | | |
-| Create the coding environment| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
+| Create the coding environment| ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
 | **Code** | | | | | | | | | | |
 | **Database** | | | | | | | | | | |
 | ER Diagram| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 
