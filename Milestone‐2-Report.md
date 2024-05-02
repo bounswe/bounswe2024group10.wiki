@@ -42,9 +42,32 @@ For the deployment, we have a cloud computer we rented from DigitalOcean and the
 | Database-Backend | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 
-## 1.7. Lessons Learned
+## 1.7. Evaluation of Tools
+### 1.7.1. Diagrams
+For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
 
+However, for creating the use case diagram and the class diagram we used draw.io since it was easier to handle the many connections/relations between elements by drawing it by hand, moreover creating more complex connection based diagrams is easier if the creator can see the big picture while creating the diagram because they can avoid mistakes better. 
 
+### 1.7.2. Communication
+Our main communication channel was Whatsapp because everyone can immediately see a message, which helps in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task.
+
+### 1.7.3. Project Plan
+For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
+
+### 1.7.4. Backend Framework
+We used Java Spring for our backend framework, decision was almost unanimous, because most members were more experienced in Java's class structure rather than Python's. Also the team members who are knowledgable in Java Spring were able to teach the other backend subgroup members' the ropes effectively.
+
+### 1.7.5. Database
+For the database MySQL was chosen unanimously over PostgreSQL thanks to its ease of use. Moreover, most members were more familiar with MySQL making operating with it better for the group.
+
+### 1.7.6. Frontend
+...
+
+### 1.7.8. Cloud Computer
+We used DigitalOcean for our cloud computer. Thanks to DigitalOcean's 200$ gift card, we were able to rent a relatively good computer for running our application.
+
+### 1.7.9. Deployment
+...
 
 ## 1.8. Team Management
 We started having subgroup meetings rather than whole group meetings which has helped each subgroup to define and share the tasks and check the progress. Each subgroup opened a Whatsapp group chat to talk about their assignments and issues have been opened to let the others know which decisions have been made in that subgroup. However, general discussions were still held in the main Whatsapp group chat.
@@ -87,3 +110,6 @@ Another issue was learning how to code backend and frontend. Some members of the
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
   ### 2.10.2. Challenges Faced
+
+
+Created by: Ali Bartu Konca 2021400177
