@@ -20,6 +20,15 @@
 
 ### Contributions
 <details>
+  <summary>Week 12</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Created the executive summary of the Milestone-2 report. | 2 hours | 2 hours 15 mins | Project | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) | 
+
+</details>
+
+<details>
   <summary>Week 11</summary>
 
 | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
