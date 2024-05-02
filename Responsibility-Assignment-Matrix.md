@@ -7,7 +7,18 @@
 * Reviewer - 🟧 
 * No contribution - ⬜
 
-| | Ali Bartu Konca | Gülşen Sabak | Hüseyin Karataş | Melih Akpınar | Nazlıcan Aka | Onur Kafkas | Oğuzhan Tuncer | Ömer Faruk Erzurumluoğlu | Yasin Atlı | Yusuf Kağan Çiçekdağ |
+* ABK: Ali Bartu Konca
+* GS: Gülşen Sabak
+* HK: Hüseyin Karataş
+* MA: Melih Akpınar
+* NA: Nazlıcan Aka
+* OK: Onur Kafkas
+* OT: Oğuzhan Tuncer
+* ÖFE: Ömer Faruz Erzurumluoğlu
+* YA: Yasin Atlı
+* YKÇ: Yusuf Kağan Çiçekdağ
+
+| | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 |- | -| -|- |- |-|- |- |- |-| - |
  | **Meetings** | | | | | | | | | | |
 | 1st meeting | 🟩 | 🟩 | 🟩 | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
