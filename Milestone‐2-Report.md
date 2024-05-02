@@ -42,4 +42,48 @@ For the deployment, we have a cloud computer we rented from DigitalOcean and the
 | Database-Backend | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 
-## 1.7.
+## 1.7. Lessons Learned
+
+
+
+## 1.8. Team Management
+We started having subgroup meetings rather than whole group meetings which has helped each subgroup to define and share the tasks and check the progress. Each subgroup opened a Whatsapp group chat to talk about their assignments and issues have been opened to let the others know which decisions have been made in that subgroup. However, general discussions were still held in the main Whatsapp group chat.
+
+Some groups also met face to face when the implementation began, thus the more knowledgable members were able to jump start the process easier, since the less knowledgable members were able to watch the coding process first-hand.
+
+## 1.9. Challenges
+Unfortunately, after the first milestone the whole team was exhausted, causing the team to start doing the tasks later than we should have. Also we weren't able to organize effectively at the start of the implementation stage. However, we were able to begin the implementation quickly after some face to face sessions. 
+
+Another issue was learning how to code backend and frontend. Some members of the group were experienced beforehand, however the other members had to learn the basics after the teams have been assigned. However, these members were able to learn their parts effectively by watching other members or by other sources such as documents and/or videos.
+
+# 2. Member Contributions
+## 2.1. Nazlıcan Aka
+  ### 2.1.1. Efforts
+  ### 2.1.2. Challenges Faced
+## 2.2. Melih Akpınar
+  ### 2.2.1. Efforts
+  ### 2.2.2. Challenges Faced
+## 2.3. Yasin Atlı
+  ### 2.3.1. Efforts
+  ### 2.3.2. Challenges Faced
+## 2.4. Yusuf Kağan Çiçekdağ
+  ### 2.4.1. Efforts
+  ### 2.4.2. Challenges Faced
+## 2.5. Ömer Faruk Erzurumluoğlu
+  ### 2.5.1. Efforts
+  ### 2.5.2. Challenges Faced
+## 2.6. Onur Kafkas
+  ### 2.6.1. Efforts
+  ### 2.6.2. Challenges Faced
+## 2.7. Hüseyin Karataş
+  ### 2.7.1. Efforts
+  ### 2.7.2. Challenges Faced
+## 2.8. Ali Bartu Konca
+  ### 2.8.1. Efforts
+  ### 2.8.2. Challenges Faced
+## 2.9. Gülşen Sabak
+  ### 2.9.1. Efforts
+  ### 2.9.2. Challenges Faced
+## 2.10. Oğuzhan Tuncer
+  ### 2.10.1. Efforts
+  ### 2.10.2. Challenges Faced
