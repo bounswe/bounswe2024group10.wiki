@@ -112,4 +112,4 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.10.2. Challenges Faced
 
 
-Created by: Ali Bartu Konca 2021400177
+Prepared by: Ali Bartu Konca 2021400177
