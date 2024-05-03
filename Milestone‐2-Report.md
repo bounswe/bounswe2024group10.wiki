@@ -304,6 +304,8 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Review pull request | [#90](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+reviewed-by%3A%40me) |
 | Adding build and install instructions to README file with Yusuf Kağan Çiçekdağ and Hüseyin Karataş | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
 | Wrote my contributions to the Milestone 2 Report | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) |
+| Adding database meeting note | [#71](https://github.com/bounswe/bounswe2024group10/issues/71) |
+| Reviewing database meeting note | [#74](https://github.com/bounswe/bounswe2024group10/issues/74) |
 
 
   ### 2.9.2. Challenges Faced
