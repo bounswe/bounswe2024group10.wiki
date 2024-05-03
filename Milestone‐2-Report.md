@@ -95,10 +95,14 @@ Another issue was learning how to code backend and frontend. Some members of the
 | - | - | - |
 | Creation of MyProfile and Post pages for mobile application | - | - |
 | Review of some pull requests | - | - |
-| Solving the "Axios network error", connecting mobile frontend to our backend | - | - |
-| Implementation of "Search" function for mobile application | - | - |
-| - | - | - |
+| Solving the "Axios network error", connecting mobile frontend to our backend with Gülşen Sabak | - | - |
+| Implementation of "Search" function for mobile application with Gülşen Sabak | - | - |
+| ER diagram?? | - | - |
+| Opening pull request? | - | - |
+| Opening branch? | - | - |
   ### 2.4.2. Challenges Faced
+Due to my curiosity about mobile and backend, I took part in both teams, however as we have started the implementation stage later than expected and the mobile application issues took more time than I have expected, I was not able to actively participate in the backend team and took an active role in the mobile team instead. Also, learning the main logic of React Native was arduous for me, as I took a false approach at first. Later, I got used to React Native. Thanks to Yasin Atlı, Gülşen Sabak and Hüseyin Karataş, I was able to adapt to mobile team and the main logic of doing frontend easier.
+Another big issue of mine was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and after fixing an https request with an http one, it eventually worked.
 ## 2.5. Ömer Faruk Erzurumluoğlu
   ### 2.5.1. Efforts
   ### 2.5.2. Challenges Faced
