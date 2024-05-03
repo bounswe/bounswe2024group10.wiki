@@ -160,8 +160,15 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 
   ### 2.5.2. Challenges Faced
 ## 2.6. Onur Kafkas
-  ### 2.6.1. Efforts
-  ### 2.6.2. Challenges Faced
+  ### 2.6.1 Efforts
+  | Task Name                                       | Related Issue |
+| ---------------------------------------------- | ------------- |
+| Participated in meetings with the backend team regarding task distribution. | |
+| Decided which like/unlike method should be implemented. | |
+| Configured Spring Boot. | [#68](../issues/68) |
+| Initialized Animal and User classes. | [#81](../issues/81) |
+  ### 2.2.2. Challenges Faced
+
 ## 2.7. Hüseyin Karataş
   ### 2.7.1. Efforts
   ### 2.7.2. Challenges Faced
