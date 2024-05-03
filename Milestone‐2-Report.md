@@ -73,9 +73,6 @@ Also, we used react-native for our mobile application. React Native is a powerfu
 ### 1.7.8. Cloud Computer
 We used DigitalOcean for our cloud computer. Thanks to DigitalOcean's 200$ gift card, we were able to rent a relatively good computer for running our application.
 
-### 1.7.9. Deployment
-...
-
 ## 1.8. Team Management
 We started having subgroup meetings rather than whole group meetings which has helped each subgroup to define and share the tasks and check the progress. Each subgroup opened a Whatsapp group chat to talk about their assignments and issues have been opened to let the others know which decisions have been made in that subgroup. However, general discussions were still held in the main Whatsapp group chat.
 
