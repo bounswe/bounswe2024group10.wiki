@@ -175,6 +175,23 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 My biggest challenge was figuring out how Docker works. I learnt how to create a dockerfile and which information goes where. I also found out I had to write a docker-compose file as well. As I faced errors, I had to change lots of stuff within these files. Communicating with friends was also an issue. We met up in the campus eventually, and helped each other out.
 ## 2.7. Hüseyin Karataş
   ### 2.7.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+| Reviewed some issues and renamed them properly. | — | #28 |
+| Contributed to the login and signup logic in the mobile app. | [[Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)| [[#76](https://github.com/bounswe/bounswe2024group10/issues/76)](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Opened some pull requests | [[PR #80](https://github.com/bounswe/bounswe2024group10/pull/80)](https://github.com/bounswe/bounswe2024group10/pull/80), [[PR #90](https://github.com/bounswe/bounswe2024group10/pull/90)](https://github.com/bounswe/bounswe2024group10/pull/90), [[PR #112](https://github.com/bounswe/bounswe2024group10/pull/112)](https://github.com/bounswe/bounswe2024group10/pull/112) | N/A |
+
+| Created some issues | [#132], [#53], [#55] | N/A |
+
+| Initialized the react web application. |   |  #52  |
+
+| Created the profile  page and profile settings page for the web application | [[Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90)](https://github.com/bounswe/bounswe2024group10/pull/90) | [[#](https://github.com/bounswe/bounswe2024group10/issues/91)](https://github.com/bounswe/bounswe2024group10/issues/91)61 |
+
+| Connected Login and Signup Screens in web app to the backend endpoints | Issue | [[#](https://github.com/bounswe/bounswe2024group10/issues/85)](https://github.com/bounswe/bounswe2024group10/issues/85)103 |
+
+| Added instructions for running the applications into the [[readme.md](http://readme.md/)](http://readme.md) file |  | Issue 127 |
+
+| Contributed to the searching logic in the mobile app. | [[Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)| [[#](https://github.com/bounswe/bounswe2024group10/issues/76)](https://github.com/bounswe/bounswe2024group10/issues/76)123 |
   ### 2.7.2. Challenges Faced
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
