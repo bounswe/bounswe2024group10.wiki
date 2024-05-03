@@ -106,7 +106,8 @@ Another issue was learning how to code backend and frontend. Some members of the
 | Created the initial version of the ER diagram | - | - |
 | Opening some pull requests | [Pull Request 1](https://github.com/bounswe/bounswe2024group10/pull/96), [Pull Request 2](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
 | Doing contributions to the main-mobile branch | [Branch initialization-Part 1](https://github.com/bounswe/bounswe2024group10/commit/f254480050df5894280222b2c294c1ea0ba00980), [Branch initialization-Part 2](https://github.com/bounswe/bounswe2024group10/commit/810332eb2d87611e183a7d11e644f2103d575540), [Branch initialization-Part 3](https://github.com/bounswe/bounswe2024group10/commit/bc255917774147357a59a5d880754d807cd02ac4), [Search Function Fix](https://github.com/bounswe/bounswe2024group10/commit/c485927177b5e16c0f6cb91bc8e6145410bf5488) | N/A |
-| Opening branch? | - | - |
+| Opened mobile-main branch | [mobile-main branch](https://github.com/bounswe/bounswe2024group10/tree/mobile-main) | N/A |
+| Fixed a typo at database-main branch | [Branch Activity](https://github.com/bounswe/bounswe2024group10/activity?ref=database-main) | N/A |
   ### 2.4.2. Challenges Faced
 Due to my curiosity about mobile and backend, I took part in both teams, however as we have started the implementation stage later than expected and the mobile application issues took more time than I have expected, I was not able to actively participate in the backend team and took an active role in the mobile team instead. Also, learning the main logic of React Native was arduous for me, as I took a false approach at first. Later, I got used to React Native. Thanks to Yasin Atlı, Gülşen Sabak and Hüseyin Karataş, I was able to adapt to mobile team and the main logic of doing frontend easier.
 
