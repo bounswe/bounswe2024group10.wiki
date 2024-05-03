@@ -127,6 +127,10 @@ One challenge I encountered during the development process was related to the CO
 | Created the Post Details page for the web application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/80) | [#62](https://github.com/bounswe/bounswe2024group10/issues/62) |
 
   ### 2.3.2. Challenges Faced
+  Programming for mobile and frontend, which I had never done before, brought along a plethora of challenges for me. To overcome these challenges, I had to delve deep into research. Despite the difficulties, this experience has been valuable for me.
+
+   I resolved the inconsistency issue in the branches by learning and utilizing GitHub's revert feature, bringing our branch back to its intended state. Additionally, I fixed the userGestureHandler error in our mobile application by importing the react-native gesture handler library and making necessary adjustments in the application file. This error had been a significant source of distraction for us, and finding the solution relieved not only myself but also my fellow team members. When connecting our mobile application to the backend, we encountered a CORS error, which we resolved by connecting it to the API URL specific to mobile, thus addressing the CORS issue.
+
 ## 2.4. Yusuf Kağan Çiçekdağ
   ### 2.4.1. Efforts
 | Task Name | Link | Related Issue |
