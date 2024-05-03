@@ -154,6 +154,10 @@ Due to my curiosity about mobile and backend, I took part in both teams, however
 Another big issue of mine was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and also after fixing an https request with an http one, it eventually worked.
 ## 2.5. Ömer Faruk Erzurumluoğlu
   ### 2.5.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+| Write the ER Diagram | [ER Diagram](https://lucid.app/lucidchart/559c5d84-72e2-4d6e-97c8-a68ab0a7af72/edit?invitationId=inv_9f643780-4452-4007-b33e-8c694b832640&page=0_0#) | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+
   ### 2.5.2. Challenges Faced
 ## 2.6. Onur Kafkas
   ### 2.6.1. Efforts
