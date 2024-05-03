@@ -219,7 +219,25 @@ Beginning the implementation stage was difficult for me since I don't have any e
   ### 2.9.2. Challenges Faced
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+Attended and moderated the web meeting. Initialized and planned the project. Created some subtasks and assigned them to web development team with the help of Hüseyin Karataş.| |[#58](../issues/58), [#59](../issues/59), [#61](../issues/61), [#62](../issues/62) |
+Implemented the PostCard component. Even though it was not required for this milestone it is a key component in our project and will be used frequently. |[#75](../pull/75) |[#59](../issues/81) |
+Revised the LoginSignUp page with Nazlıcan Aka since we need more fields in the signup part. Also added styling to improve the user interface. | |[#103](../issues/103) |
+Tested the api/users/login and api/users/register and reported the bugs to the back-end team. This way we were able to debug our code in a fast manner. | |[#102](../issues/102) |
+Researched the annotation for the CORS policy. This way we solve the CORS issue in our server. |[#118](../pull/118) | | 
+Wrote the dockerfile for the web and deployed it. Also helped the deployment of the the backend to the digitalocean. | | [#132](../issues/132)|
+
+
+
+
   ### 2.10.2. Challenges Faced
+I faced with the CORS policy issue in our server. So I had to do a research for the annotation to be used in the back-end server. Also testing and debugging the endpoints were challenging and took my time. Additionally the dockerfile and the deployment process was very hard since I have no prior experience on them. I believe that deployment was very hard and took a lot of time to learn and solve the problems we faced with .
+
+
+
+
+
 
 
 Prepared by: Ali Bartu Konca 2021400177
