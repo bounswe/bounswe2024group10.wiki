@@ -216,7 +216,35 @@ Beginning the implementation stage was difficult for me since I don't have any e
 
 ## 2.9. Gülşen Sabak
   ### 2.9.1. Efforts
+| Task Name                                       | Related Issue |
+| ---------------------------------------------- | ------------- |
+| Create communication channels for database team| |
+| Create communication channels for mobile team | |
+| Added missing web and mobile mockups to scenarios | |
+| Update ER diagram | |
+| Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | | 
+| Created the fields in the database with Ali Bartu Konca and Ömer Faruk Erzurumluoğlu. | | 
+| Basic research to understand how to connect wikidata | | 
+| Learning the basics of React Native | [#88](https://github.com/bounswe/bounswe2024group10/issues/88) |
+| Creating Setting screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
+| Creating Search screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
+| Creating Home screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
+| Creating Guest User home screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
+| Creating Guest User Search screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
+| Creating Triple screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
+| Implemented "Search" function for mobile application with Yusuf Kağan Çiçekdağ and Hüseyin Karataş, connected it with our backend search endpoint | |
+| Solving errors in mobile pages with Yasin Atlı | [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
+| Solved the "Android network error" with Yusuf Kağan Çiçekdağ | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
+| Adding responsibilities to RAM with Nazlıcan Aka | [#115](https://github.com/bounswe/bounswe2024group10/issues/115)| 
+| Updating the project plan with Nazlıcan Aka | [#114](https://github.com/bounswe/bounswe2024group10/issues/114) |
+| Opened pull request | |
+| Adding build and install instructions to README file with Yusuf Kağan Çiçekdağ and Hüseyin Karataş | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
+| Wrote my contributions to the Milestone 2 Report | |
+
+
   ### 2.9.2. Challenges Faced
+* Since I love doing something in MySQL, I was the lead of database part. However, in our mobile part, team needs help so I also worked for mobile part. My biggest challenge in that milestone was learning and installing react native. Since I dont have any experience about mobile, I had to learn react native. Also, I have limited time since we have a lot of homeworks and exams in that week. However, after learning, ctreating the pages was not that hard for me. However, we get a lot of errors in our mobile pages after we linked them. With the help of my team mates, we have solved it. (Good team work I think :)
+) In addition, due to the limited storage size in my computer, the installation part was like a nightmare. I have handled it with the help of my team mates.
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
 | Task Name | Link | Related Issue |
