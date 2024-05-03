@@ -16,7 +16,11 @@ As of now, we are at implementation stage. The register and login functionalitie
 For the deployment, we have a cloud computer we rented from DigitalOcean and the necessary docker files. Our team responsible for deployment are working hard on finishing it up.
 
 ## 1.3. Code and Release Tag
-...
+For our initial release, version v.1.0.0, we have implemented significant features and provided essential documentation to facilitate development and usage:
+
+This release marks the completion of key functionalities essential for user registration, authentication, and basic search capabilities.
+
+We created v.1.0.0 as a Github release which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/v1.0.0).
 
 ## 1.4. Instruction for Building and Deploying the App
 ...
