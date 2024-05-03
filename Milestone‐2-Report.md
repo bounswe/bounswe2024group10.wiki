@@ -108,6 +108,14 @@ Another issue was learning how to code backend and frontend. Some members of the
 One challenge I encountered during the development process was related to the CORS policy of Spring, particularly when interfacing with the frontend. We Postman was getting responses successfully butbfrontend consistently encountered errors upon sending requests. This made harder to address the problem. Eventually, we identified that the CORS policy was restricting requests from the frontend, causing the errors. Adjusting the CORS configuration in Spring solved this problem.
 ## 2.3. Yasin Atlı
   ### 2.3.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+| Created Login and Signup pages for mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
+| Reviewed some pull requests | [PR #109](https://github.com/bounswe/bounswe2024group10/pull/109), [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96) | N/A |
+| Solved the branch incompatibility problem  | N/A | [#92](https://github.com/bounswe/bounswe2024group10/issues/92) |
+| Created additional sequence diagrams | | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Opened some pull requests | [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96), [PR #124](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
+
   ### 2.3.2. Challenges Faced
 ## 2.4. Yusuf Kağan Çiçekdağ
   ### 2.4.1. Efforts
