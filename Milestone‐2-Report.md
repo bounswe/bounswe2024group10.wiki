@@ -119,7 +119,7 @@ One challenge I encountered during the development process was related to the CO
 | Reviewed some pull requests | [PR #105](https://github.com/bounswe/bounswe2024group10/pull/105), [PR #106](https://github.com/bounswe/bounswe2024group10/pull/106), [PR #121](https://github.com/bounswe/bounswe2024group10/pull/121) | N/A |
 | Solved the "Android network error" with Gülşen Sabak | N/A | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 | Implemented "Search" function for mobile application with Gülşen Sabak and Hüseyin Karataş, connected it with our backend search endpoint | N/A | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Created the initial version of the ER diagram | - | - |
+| Created the initial version of the ER diagram | [March 29 Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-29-2024) | N/A |
 | Opened some pull requests | [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96), [PR #124](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
 | Did contributions to the main-mobile branch | [Branch initialization-Part 1](https://github.com/bounswe/bounswe2024group10/commit/f254480050df5894280222b2c294c1ea0ba00980), [Branch initialization-Part 2](https://github.com/bounswe/bounswe2024group10/commit/810332eb2d87611e183a7d11e644f2103d575540), [Branch initialization-Part 3](https://github.com/bounswe/bounswe2024group10/commit/bc255917774147357a59a5d880754d807cd02ac4), [Search Function Fix](https://github.com/bounswe/bounswe2024group10/commit/c485927177b5e16c0f6cb91bc8e6145410bf5488) | N/A |
 | Opened mobile-main branch | [mobile-main branch](https://github.com/bounswe/bounswe2024group10/tree/mobile-main) | N/A |
