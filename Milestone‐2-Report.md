@@ -167,6 +167,11 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 | Decided which like/unlike method should be implemented. | |
 | Configured Spring Boot. | [#68](../issues/68) |
 | Initialized Animal and User classes. | [#81](../issues/81) |
+| Dockerized the backend of the project | [#98](../issues/98) |
+| Wrote the Dockerfile | [#98](../issues/98) |
+| Wrote the docker-compose file. | [#98](../issues/98) |
+| Added required dependencies to the pom.xml file | |
+
   ### 2.2.2. Challenges Faced
 
 ## 2.7. Hüseyin Karataş
