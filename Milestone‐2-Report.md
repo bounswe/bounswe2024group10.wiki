@@ -286,7 +286,7 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Added missing web and mobile mockups to scenarios | [#63](https://github.com/bounswe/bounswe2024group10/issues/63) |
 | Update ER diagram | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
 | Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | [#73](https://github.com/bounswe/bounswe2024group10/issues/73) | 
-| Created the fields in the database with Ali Bartu Konca and Ömer Faruk Erzurumluoğlu. | | 
+| Created the fields in the database with Ali Bartu Konca and Ömer Faruk Erzurumluoğlu. | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) | 
 | Basic research to understand how to connect wikidata | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) | 
 | Learning the basics of React Native | [#88](https://github.com/bounswe/bounswe2024group10/issues/88) |
 | Creating Setting screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
