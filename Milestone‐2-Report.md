@@ -93,6 +93,8 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.4.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
+| Fixed the Mobile App Initialization Issue | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67) | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
+| Initialized Spring Boot and React Native (Expo) on my computer, helped other teammates for the initialization steps | N/A | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67), [#53 (React Native)](https://github.com/bounswe/bounswe2024group10/issues/53) |
 | Creation of MyProfile and Post pages for mobile application | N/A | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
 | Review of some pull requests | - | - |
 | Solving the "Android network error" with Gülşen Sabak | N/A | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
