@@ -220,11 +220,11 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | ---------------------------------------------- | ------------- |
 | Create communication channels for database team| |
 | Create communication channels for mobile team | |
-| Added missing web and mobile mockups to scenarios | |
-| Update ER diagram | |
-| Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | | 
+| Added missing web and mobile mockups to scenarios | [#63](https://github.com/bounswe/bounswe2024group10/issues/63) |
+| Update ER diagram | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
+| Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | [#73](https://github.com/bounswe/bounswe2024group10/issues/73) | 
 | Created the fields in the database with Ali Bartu Konca and Ömer Faruk Erzurumluoğlu. | | 
-| Basic research to understand how to connect wikidata | | 
+| Basic research to understand how to connect wikidata | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) | 
 | Learning the basics of React Native | [#88](https://github.com/bounswe/bounswe2024group10/issues/88) |
 | Creating Setting screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
 | Creating Search screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
@@ -245,6 +245,7 @@ Beginning the implementation stage was difficult for me since I don't have any e
   ### 2.9.2. Challenges Faced
 * Since I love doing something in MySQL, I was the lead of database part. However, in our mobile part, team needs help so I also worked for mobile part. My biggest challenge in that milestone was learning and installing react native. Since I dont have any experience about mobile, I had to learn react native. Also, I have limited time since we have a lot of homeworks and exams in that week. However, after learning, ctreating the pages was not that hard for me. However, we get a lot of errors in our mobile pages after we linked them. With the help of my team mates, we have solved it. (Good team work I think :)
 ) In addition, due to the limited storage size in my computer, the installation part was like a nightmare. I have handled it with the help of my team mates.
+
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
 | Task Name | Link | Related Issue |
