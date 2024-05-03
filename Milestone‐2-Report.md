@@ -125,6 +125,7 @@ One challenge I encountered during the development process was related to the CO
 | Opened mobile-main branch | [mobile-main branch](https://github.com/bounswe/bounswe2024group10/tree/mobile-main) | N/A |
 | Fixed a typo at database-main branch | [Branch Activity](https://github.com/bounswe/bounswe2024group10/activity?ref=database-main) | N/A |
 | Helped Gülşen Sabak and Hüseyin Karataş for writing the README file | [README file](https://github.com/bounswe/bounswe2024group10/blob/main/README.md) | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
+| Wrote my contributions to the Milestone 2 Report | [Milestone 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐2-Report) | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) |
   ### 2.4.2. Challenges Faced
 Due to my curiosity about mobile and backend, I took part in both teams, however as we have started the implementation stage later than expected and the mobile application issues took more time than I have expected, I was not able to actively participate in the backend team and took an active role in the mobile team instead. Also, learning the main logic of React Native was arduous for me, as I took a false approach at first. Later, I got used to React Native. Thanks to Yasin Atlı, Gülşen Sabak and Hüseyin Karataş, I was able to adapt to mobile team and the main logic of doing frontend easier.
 
