@@ -105,6 +105,7 @@ Another issue was learning how to code backend and frontend. Some members of the
 | Fix CORS policy bug. | |
 | Set up Digital Ocean droplet and add people's public SSH keys | |
   ### 2.2.2. Challenges Faced
+One challenge I encountered during the development process was related to the CORS policy of Spring, particularly when interfacing with the frontend. We Postman was getting responses successfully butbfrontend consistently encountered errors upon sending requests. This made harder to address the problem. Eventually, we identified that the CORS policy was restricting requests from the frontend, causing the errors. Adjusting the CORS configuration in Spring solved this problem.
 ## 2.3. Yasin Atlı
   ### 2.3.1. Efforts
   ### 2.3.2. Challenges Faced
