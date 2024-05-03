@@ -185,16 +185,15 @@ My biggest challenge was figuring out how Docker works. I learnt how to create a
   ### 2.7.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
-| Reviewed some issues and renamed them properly. | #28 |
-| Contributed to the login and signup logic in the mobile app. | 76|
+| Reviewed some issues and renamed them properly. | [#28](../issues/28) |
+| Contributed to the login and signup logic in the mobile app. | [#76](../issues/76)|
 | Opened some pull requests | ??? |
-| Created some issues | [#132], [#53], [#55] |
-| Initialized the react web application. | #52|
-| Created the profile  page and profile settings page for the web application | 61 |
-| Connected Login and Signup Screens in web app to the backend endpoints |  103 |
-| Added instructions for running the applications into the [[readme.md file](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%902-Report/_edit#)](#)|127|
-
-| Contributed to the searching logic in the mobile app. |123 |
+| Created some issues | [#132](../issues/132), [#53](../issues/53), [#55](../issues/55) |
+| Initialized the react web application. | [#52](../issues/52)|
+| Created the profile  page and profile settings page for the web application | [#61](../issues/61) |
+| Connected Login and Signup Screens in web app to the backend endpoints | [#103](../issues/103) |
+| Added instructions for running the applications into the [readme.md file](https://github.com/bounswe/bounswe2024group10)|N/A|
+| Contributed to the searching logic in the mobile app. |[#123](../issues/123) |
   ### 2.7.2. Challenges Faced
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
