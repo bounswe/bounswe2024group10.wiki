@@ -183,8 +183,8 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 My biggest challenge was figuring out how Docker works. I learnt how to create a dockerfile and which information goes where. I also found out I had to write a docker-compose file as well. As I faced errors, I had to change lots of stuff within these files. Communicating with friends was also an issue. We met up in the campus eventually, and helped each other out.
 ## 2.7. Hüseyin Karataş
   ### 2.7.1. Efforts
-| Task Name | Link | Related Issue |
-| - | - | - |
+| Task Name | Related Issue / PR |
+| - | - |
 | Reviewed some issues and renamed them properly. | [#28](../issues/28) |
 | Contributed to the login and signup logic in the mobile app. | [#76](../issues/76)|
 | Opened some pull requests | [#131](https://github.com/bounswe/bounswe2024group10/pull/131) |
@@ -192,7 +192,7 @@ My biggest challenge was figuring out how Docker works. I learnt how to create a
 | Initialized the react web application. | [#52](../issues/52)|
 | Created the profile  page and profile settings page for the web application | [#61](../issues/61) |
 | Connected Login and Signup Screens in web app to the backend endpoints | [#103](../issues/103) |
-| Added instructions for running the applications into the [readme.md file](https://github.com/bounswe/bounswe2024group10)|N/A|
+| Added instructions for running the applications into the [readme.md file](https://github.com/bounswe/bounswe2024group10)|[#127](../issues/127)|
 | Contributed to the searching logic in the mobile app. |[#123](../issues/123) |
   ### 2.7.2. Challenges Faced
 ## 2.8. Ali Bartu Konca
