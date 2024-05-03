@@ -93,10 +93,10 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.4.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
-| Creation of MyProfile and Post pages for mobile application | - | - |
+| Creation of MyProfile and Post pages for mobile application | N/A | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
 | Review of some pull requests | - | - |
-| Solving the "Axios network error", connecting mobile frontend to our backend with Gülşen Sabak | - | - |
-| Implementation of "Search" function for mobile application with Gülşen Sabak | - | - |
+| Solving the "Android network error", connecting mobile frontend to our backend with Gülşen Sabak | N/A | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
+| Implementation of "Search" function for mobile application with Gülşen Sabak and Hüseyin Karataş, connected it with our backend search endpoint | - | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Created the initial version of the ER diagram | - | - |
 | Opening some pull requests | [Pull Request 1](https://github.com/bounswe/bounswe2024group10/pull/96), [Pull Request 2](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
 | Doing contributions to the main-mobile branch | [Branch initialization-Part 1](https://github.com/bounswe/bounswe2024group10/commit/f254480050df5894280222b2c294c1ea0ba00980), [Branch initialization-Part 2](https://github.com/bounswe/bounswe2024group10/commit/810332eb2d87611e183a7d11e644f2103d575540), [Branch initialization-Part 3](https://github.com/bounswe/bounswe2024group10/commit/bc255917774147357a59a5d880754d807cd02ac4), [Search Function Fix](https://github.com/bounswe/bounswe2024group10/commit/c485927177b5e16c0f6cb91bc8e6145410bf5488) | - |
