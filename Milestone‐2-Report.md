@@ -174,7 +174,7 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 | Created necessary files for a spring project. | [#68](../issues/68) |
 | Installed spring boot. | [#67](../issues/67) |
 
-  ### 2.2.2. Challenges Faced
+  ### 2.6.2. Challenges Faced
 My biggest challenge was figuring out how Docker works. I learnt how to create a dockerfile and which information goes where. I also found out I had to write a docker-compose file as well. As I faced errors, I had to change lots of stuff within these files. Communicating with friends was also an issue. We met up in the campus eventually, and helped each other out.
 ## 2.7. Hüseyin Karataş
   ### 2.7.1. Efforts
