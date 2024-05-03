@@ -95,8 +95,8 @@ Another issue was learning how to code backend and frontend. Some members of the
 | - | - | - |
 | Fixed the Mobile App Initialization Issue | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67) | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
 | Initialized Spring Boot and React Native (Expo) on my computer, helped other teammates for the initialization steps | N/A | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67), [#53 (React Native)](https://github.com/bounswe/bounswe2024group10/issues/53) |
-| Creation of MyProfile and Post pages for mobile application | N/A | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
-| Review of some pull requests | - | - |
+| Creation of MyProfile and Post pages for mobile application | N/A | [#86](https://github.com/bounswe/bounswe2024group10/issues/86), [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/112) |
+| Review of some pull requests | [PR 1](https://github.com/bounswe/bounswe2024group10/pull/105), [PR 2](https://github.com/bounswe/bounswe2024group10/pull/106), [PR 3](https://github.com/bounswe/bounswe2024group10/pull/121) | - |
 | Solving the "Android network error" with Gülşen Sabak | N/A | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 | Implementation of "Search" function for mobile application with Gülşen Sabak and Hüseyin Karataş, connected it with our backend search endpoint | N/A | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Created the initial version of the ER diagram | - | - |
