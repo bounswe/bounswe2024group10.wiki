@@ -319,7 +319,7 @@ Implemented the PostCard component. Even though it was not required for this mil
 Revised the LoginSignUp page with Nazlıcan Aka since we need more fields in the signup part. Also added styling to improve the user interface. | |[#103](../issues/103) |
 Tested the api/users/login and api/users/register and reported the bugs to the back-end team. This way we were able to debug our code in a fast manner. | |[#102](../issues/102) |
 Researched the annotation for the CORS policy. This way we solve the CORS issue in our server. |[#118](../pull/118) | | 
-Wrote the dockerfile for the web and work on the deployment. Also helped the deployment of the the backend to the digitalocean. | | [#132](../issues/132)|
+Wrote the dockerfile for the web and work on the deployment. Also worked on the deployment of the the backend to the digitalocean. | | [#132](../issues/132)|
 
 
 
