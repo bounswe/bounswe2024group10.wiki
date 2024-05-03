@@ -195,6 +195,7 @@ My biggest challenge was figuring out how Docker works. I learnt how to create a
 | Added instructions for running the applications into the [readme.md file](https://github.com/bounswe/bounswe2024group10)|[#127](../issues/127)|
 | Contributed to the searching logic in the mobile app. |[#123](../issues/123) |
   ### 2.7.2. Challenges Faced
+Version Control and Collaboration: Managing code changes and collaborating with my team was challenging since I have not worked on such team in which every team member edits the same repository. Some Conflicts and unexpected git errors have occured during development process.
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
 | Task Name | Link | Related Issue |
