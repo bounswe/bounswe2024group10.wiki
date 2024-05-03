@@ -89,6 +89,21 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.1.2. Challenges Faced
 ## 2.2. Melih Akpınar
   ### 2.2.1. Efforts
+| Task Name                                       | Related Issue |
+| ---------------------------------------------- | ------------- |
+| Create communication channels for backend team. | |
+| Create Spring Boot project and initialize backend. | [#68](../issues/68) |
+| Make Spring Boot configurations. | [#68](../issues/68) |
+| Implement a mock Animal entity class as an example for issue [#81](../issues/81) to show my teammates how it's done. | [#81](../issues/81) |
+| Split tasks and open issues for backend team   | [#81](../issues/81), [#82](../issues/82) |
+| Design backend structure. | |
+| Implement register and log in services. | [#81](../issues/81), [#82](../issues/82) |
+| Implement register and log in controllers. | [#81](../issues/81), [#82](../issues/82) |
+| Implement SearchController. | [#123](../issues/123) |
+| Implement SearchService. | [#123](../issues/123) |
+| Fix login endpoint bug detected by @OguzTNCR. | [#102](../issues/102) |
+| Fix CORS policy bug. | |
+| Set up Digital Ocean droplet and add people's public SSH keys | |
   ### 2.2.2. Challenges Faced
 ## 2.3. Yasin Atlı
   ### 2.3.1. Efforts
