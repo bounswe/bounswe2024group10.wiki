@@ -295,7 +295,7 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Creating Guest User home screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
 | Creating Guest User Search screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
 | Creating Triple screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-| Implemented "Search" function for mobile application with Yusuf Kağan Çiçekdağ and Hüseyin Karataş, connected it with our backend search endpoint | |
+| Implemented "Search" function for mobile application with Yusuf Kağan Çiçekdağ and Hüseyin Karataş, connected it with our backend search endpoint | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Solving errors in mobile pages with Yasin Atlı | [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
 | Solved the "Android network error" with Yusuf Kağan Çiçekdağ | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 | Adding responsibilities to RAM with Nazlıcan Aka | [#115](https://github.com/bounswe/bounswe2024group10/issues/115)| 
