@@ -238,9 +238,10 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Solved the "Android network error" with Yusuf Kağan Çiçekdağ | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 | Adding responsibilities to RAM with Nazlıcan Aka | [#115](https://github.com/bounswe/bounswe2024group10/issues/115)| 
 | Updating the project plan with Nazlıcan Aka | [#114](https://github.com/bounswe/bounswe2024group10/issues/114) |
-| Opened pull request | [#109](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+author%3Agulsensabak)|
+| Opened pull request | [#109](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+author%3Agulsensabak) |
+| Review pull request | [#90](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+reviewed-by%3A%40me) |
 | Adding build and install instructions to README file with Yusuf Kağan Çiçekdağ and Hüseyin Karataş | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
-| Wrote my contributions to the Milestone 2 Report | |
+| Wrote my contributions to the Milestone 2 Report | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) |
 
 
   ### 2.9.2. Challenges Faced
