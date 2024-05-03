@@ -91,6 +91,12 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.3.2. Challenges Faced
 ## 2.4. Yusuf Kağan Çiçekdağ
   ### 2.4.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+| - | - | - |
+| - | - | - |
+| - | - | - |
+| - | - | - |
   ### 2.4.2. Challenges Faced
 ## 2.5. Ömer Faruk Erzurumluoğlu
   ### 2.5.1. Efforts
