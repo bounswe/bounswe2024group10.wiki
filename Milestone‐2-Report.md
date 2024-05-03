@@ -86,7 +86,15 @@ Another issue was learning how to code backend and frontend. Some members of the
 # 2. Member Contributions
 ## 2.1. Nazlıcan Aka
   ### 2.1.1. Efforts
+| Task Name                                       | Related Issue |
+| ---------------------------------------------- | ------------- |
+| I have created Milestone - 2 to link our issues, and make easy to keep track of issues milestone to milestone.[here is the Milestone-2](https://github.com/bounswe/bounswe2024group10/milestone/2) | [related issue #55](https://github.com/bounswe/bounswe2024group10/issues/55) |
+| I have added the first meeting note for the Frontend team. I have took notes during the meeting. | [here is the wiki page for frontend meeting 1](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-19-2024) |
+| I have created login and sign up pages for the web application. I have used React for the first time. Also, I have created new branch and push my code in there, then create a pull request. After merging main-web and login and sign-up pages, with Oğuzhan Tuncer and me took a look at my code and make changes and use the last version in the web application. Because we won' t use the login and sign up branch anymore, I have deleted the branch according to lead of Mesut Melih Akpınar| [here is the issue #58](https://github.com/bounswe/bounswe2024group10/issues/58) |
+| Gülşen Sabak and me updated the previous RAM, we make sections and add new rows to cover all issues and tasks. Also, we made changes according to feedbacks coming from our teammates| [here is the issue and conversations #115](https://github.com/bounswe/bounswe2024group10/issues/115), [RAM](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix) |
+| After creating RAM, Gülşen Sabak and me created project plan using Project Libre. We have updated the plan, make necessary connections and assign dates and durations. Also, we have assign people to tasks. | [here is the issue #114](https://github.com/bounswe/bounswe2024group10/issues/114), [the pod file, it can be opened using Project Libre 352_2.pod](https://github.com/bounswe/bounswe2024group10/blob/main/352_2.pod), [here is the screenshots of Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)|
   ### 2.1.2. Challenges Faced
+I wanted to learn about frontend, but I have no experience about any language or technology used in frontend. Therefore, I have leant about some basics needs for creating frontend, [here is the issue #70](https://github.com/bounswe/bounswe2024group10/issues/70). In addition to frontend, I did not have much knowledge about git and gitHub. So, I have gotten help from my teammates, Melih Akpınar halp me, [here is the issue #97](https://github.com/bounswe/bounswe2024group10/issues/97).
 ## 2.2. Melih Akpınar
   ### 2.2.1. Efforts
 | Task Name                                       | Related Issue |
