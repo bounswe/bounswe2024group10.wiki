@@ -103,7 +103,24 @@ Another issue was learning how to code backend and frontend. Some members of the
   ### 2.7.2. Challenges Faced
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
+| Task Name | Link | Related Issue |
+| - | - | - |
+| Created the sequence diagrams with the contributions of Yasin Atlı | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Helped Oğuzhan Tuncer create the use case diagram | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Created the class diagram | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Wrote the executive summary part of the report | [Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%902-Report) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/128) |
+| Coded some of the relations in the database | [Database](https://github.com/bounswe/bounswe2024group10/blob/main/src/backend/animaltroove/DBSQL/DB.sql) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/69) |
+| Created the fields in the database with Gülşen Sabak and Ömer Faruk Erzurumluoğlu | [Database](https://github.com/bounswe/bounswe2024group10/blob/main/src/backend/animaltroove/DBSQL/DB.sql) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/50) |
+| I added the web mockups for the scenerios based on the feedback | [S-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [S-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [S-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/63) |
+| Written the SPARQL queries for the search function and helped Melih Akpınar implement them | [Search Service](https://github.com/bounswe/bounswe2024group10/blob/backend-main/src/backend/animaltroove/src/main/java/com/bounswe2024group10/animaltroove/service/SearchService.java) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/100) |
+| Reviewed and modified Melih Akpınar's pull request for the search endpoint | [Pull Request](https://github.com/bounswe/bounswe2024group10/pull/116) | N/A |
+| Opened a branch for some changes for the search functionality | [Branch](https://github.com/bounswe/bounswe2024group10/tree/bartukonca-search-1) | N/A |
+| Opened a pull request for updating the query with Hüseyin Karataş | [Pull Request](https://github.com/bounswe/bounswe2024group10/pull/121) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/123) |
   ### 2.8.2. Challenges Faced
+Beginning the implementation stage was difficult for me since I don't have any experience in these fields, so I decided to enter the database subgroup because it seemed the easiest to learn and implement. However, I also didn't take the course on databases as well, which caused me to lag behind a bit. Moreover, following my team was also difficult when making certain implementation decisions because I had no idea about the pros and cons of each decision. But thankfully my team was understanding and they shared resources for learning these topics, and coding together face to face also helped me follow the process and ask questions and understand greatly.
+
+
+
 ## 2.9. Gülşen Sabak
   ### 2.9.1. Efforts
   ### 2.9.2. Challenges Faced
