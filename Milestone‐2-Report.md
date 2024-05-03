@@ -110,12 +110,17 @@ One challenge I encountered during the development process was related to the CO
   ### 2.3.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
+|  Chechked uniqueness of attributes and corrected them. |   |   |
+| Added some missing requirements |  |   |
+| Did a git research and documented it |  [Git Reasearch]( https://github.com/bounswe/bounswe2024group10/wiki/Git-Research )   |  [#57](https://github.com/bounswe/bounswe2024group10/issues/57) |
 | Reviewed some pull requests | [PR #109](https://github.com/bounswe/bounswe2024group10/pull/109), [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96) | N/A |
 | Solved the branch incompatibility problem  | N/A | [#92](https://github.com/bounswe/bounswe2024group10/issues/92) |
 | Created additional sequence diagrams | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)| [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Opened some pull requests | [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96), [PR #124](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
 | Created Login and Signup pages for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
 | Created the Main page for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/91) |
+| Fixed UserGestureHandler error on mobile app. |  |   |
+| Fixed Unique key error on mobile app. |  |   |
 | Created the Post Details page for the web application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/80) | [#62](https://github.com/bounswe/bounswe2024group10/issues/62) |
 
   ### 2.3.2. Challenges Faced
