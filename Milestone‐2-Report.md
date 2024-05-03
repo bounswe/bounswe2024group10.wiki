@@ -119,8 +119,8 @@ One challenge I encountered during the development process was related to the CO
 | Opened some pull requests | [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96), [PR #124](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
 | Created Login and Signup pages for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
 | Created the Main page for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/91) |
-| Fixed UserGestureHandler error on mobile app. |  |   |
-| Fixed Unique key error on mobile app. |  |   |
+| Fixed UserGestureHandler error on mobile app. |  |  [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
+| Fixed Unique key error on mobile app. |  | [#107](https://github.com/bounswe/bounswe2024group10/issues/107)  |
 | Created the Post Details page for the web application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/80) | [#62](https://github.com/bounswe/bounswe2024group10/issues/62) |
 
   ### 2.3.2. Challenges Faced
