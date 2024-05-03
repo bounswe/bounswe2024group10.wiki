@@ -92,6 +92,7 @@ Another issue was learning how to code backend and frontend. Some members of the
 ## 2.4. Yusuf Kağan Çiçekdağ
   ### 2.4.1. Efforts
 | Task Name | Link | Related Issue |
+| - | - | - |
 | Creation of MyProfile and Post pages for mobile application | - | - |
 | Review of some pull requests | - | - |
 | Solving the "Axios network error", connecting mobile frontend to our backend | - | - |
