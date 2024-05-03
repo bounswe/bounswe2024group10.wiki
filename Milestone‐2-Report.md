@@ -187,7 +187,7 @@ My biggest challenge was figuring out how Docker works. I learnt how to create a
 | - | - | - |
 | Reviewed some issues and renamed them properly. | [#28](../issues/28) |
 | Contributed to the login and signup logic in the mobile app. | [#76](../issues/76)|
-| Opened some pull requests | ??? |
+| Opened some pull requests | [#131](https://github.com/bounswe/bounswe2024group10/pull/131) |
 | Created some issues | [#132](../issues/132), [#53](../issues/53), [#55](../issues/55) |
 | Initialized the react web application. | [#52](../issues/52)|
 | Created the profile  page and profile settings page for the web application | [#61](../issues/61) |
