@@ -170,7 +170,10 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 | Dockerized the backend of the project | [#98](../issues/98) |
 | Wrote the Dockerfile | [#98](../issues/98) |
 | Wrote the docker-compose file. | [#98](../issues/98) |
-| Added required dependencies to the pom.xml file | |
+| Added required dependencies to the pom.xml file | [#98](../issues/98) |
+| Created necessary files for a spring project. | [#68](../issues/68) |
+| Installed spring boot. | [#67](../issues/67) |
+| 
 
   ### 2.2.2. Challenges Faced
 
