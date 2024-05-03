@@ -110,7 +110,6 @@ One challenge I encountered during the development process was related to the CO
   ### 2.3.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
-
 | Reviewed some pull requests | [PR #109](https://github.com/bounswe/bounswe2024group10/pull/109), [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96) | N/A |
 | Solved the branch incompatibility problem  | N/A | [#92](https://github.com/bounswe/bounswe2024group10/issues/92) |
 | Created additional sequence diagrams | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)| [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
