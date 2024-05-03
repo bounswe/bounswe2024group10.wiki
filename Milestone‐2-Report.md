@@ -223,9 +223,16 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
   ### 2.5.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
-| Write the ER Diagram | [ER Diagram](https://lucid.app/lucidchart/559c5d84-72e2-4d6e-97c8-a68ab0a7af72/edit?invitationId=inv_9f643780-4452-4007-b33e-8c694b832640&page=0_0#) | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+| Write the ER Diagram | [ER Diagram](https://lucid.app/lucidchart/559c5d84-72e2-4d6e-97c8-a68ab0a7af72/edit?invitationId=inv_9f643780-4452-4007-b33e-8c694b832640&page=0_0#) | [#69](https://github.com/bounswe/bounswe2024group10/issues/69), [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
+| Write the code for initializing the database | [Branch](https://github.com/bounswe/bounswe2024group10/tree/database-main) | [#73](https://github.com/bounswe/bounswe2024group10/issues/73) |
+| Write the classes | [#106](https://github.com/bounswe/bounswe2024group10/pull/106) | [#81](https://github.com/bounswe/bounswe2024group10/issues/81) |
+| Write classes for query portability | [#106](https://github.com/bounswe/bounswe2024group10/pull/106) | [#81](https://github.com/bounswe/bounswe2024group10/issues/81) |
+| Docker and Deploy | None | [#98](https://github.com/bounswe/bounswe2024group10/issues/98) |
+| Find and Changed Some Requirements | None | None |
 
   ### 2.5.2. Challenges Faced
+While writing the classes for database implementation, I realized we did our whole ER diagram and SQL wrong. Since the ER diagram is required for progress of the database and backend, I sit through and fixed the ER diagram, rewrite the SQL code and wrote all of the classes in nearly 24 hours. It was a though process but since I was able to done it in time, we were able to progress in backend. I nearly had no idea about how to write the dockerfile and docker-compose.yml. Someone in our group wrote the Spring part of the dockerfile but we needed to connect it to a database. I was sure that the answers were given by the ChatGPT was right but after a lot of hours and some hysterics, I realized it gave me wrong answers. I looked at some examples and were able correct it. After that I tried to deploy but I could not. Since I did not speak with the forend, I did not know about npm run and threw away many hours. Some of colleagues were able to fix the issues though.
+   
 ## 2.6. Onur Kafkas
   ### 2.6.1 Efforts
   | Task Name                                       | Related Issue |
