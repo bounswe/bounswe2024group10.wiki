@@ -1,3 +1,36 @@
+# May 11, 2024 - Backend Meeting
+### ⏰ Time: 
+* 10:00 - 10:30
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Melih Akpınar
+### ✅ Participants:
+* ✅ Melih Akpınar
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yusuf Kağan Çiçekdağ
+* ✅ Onur Kafkas
+### 📝 Agenda:
+* Distribute the tasks.
+
+### 💬 Discussion:
+* Melih will push password encryption and authorization update today. (Done)
+* We separated the tasks by their entities.
+* Melih will implement endpoints about posts.
+* Omer Faruk will implement endpoints about comments.
+* Onur will implement endpoints about likes/dislikes.
+* Yusuf Kagan will implement endpoints about bookmarks.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [#134](https://github.com/bounswe/bounswe2024group10/issues/134) | Melih | 13.05.2024 |
+| [#135](https://github.com/bounswe/bounswe2024group10/issues/135) | Omer Faruk | 13.05.2024 |
+| [#136](https://github.com/bounswe/bounswe2024group10/issues/136) | Onur | 13.05.2024 |
+| [#137](https://github.com/bounswe/bounswe2024group10/issues/137) | Yusuf Kagan | 13.05.2024 |
+
+
 # April 26, 2024
 ### ⏰ Time: 
 * 22.00 - 23.30
