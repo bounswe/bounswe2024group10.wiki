@@ -13,6 +13,12 @@
 
 ## Contributions
 <details>
+<summary>Week 13</summary>
+
+| Task | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- |
+</details>
+<details>
 <summary>Week 12</summary>
 
 | Task | Actual Duration | Type of Work | Issues |
