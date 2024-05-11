@@ -15,8 +15,12 @@
 <details>
 <summary>Week 13</summary>
 
-| Task | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- |
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| Lead Backend Meeting 2 and take notes. | | 1h | Organization | |
+| Distribute tasks between backend people and open issues | | 1h | Organization | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
+| Implement password encryption and authentication token. | | 4h | Implementation | |
+| Implement endpoints related to in-app posts. | 6h | | Implementation | [#134](../issues/134) |
 </details>
 <details>
 <summary>Week 12</summary>
@@ -24,7 +28,7 @@
 | Task | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- |
 | Set up the Digital Ocean droplet and add people's public SSH keys. | 1h | Organization | [#81](../issues/81), [#82](../issues/82) |
-| Implement SearchController. |2h | Implementation | [#123](../issues/123) |
+| Implement SearchController. | 2h | Implementation | [#123](../issues/123) |
 | Implement SearchService. | 1h | Implementation | [#123](../issues/123) |
 | Fix the login endpoint bug detected by @OguzTNCR. | 1h | Implementation | [#102](../issues/102) |
 | Open issue for back-end dockerization. | 30m | Organization | [#98](../issues/98) |
@@ -60,26 +64,26 @@
 <details>
 <summary>Week 7</summary>
 
-| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| Start leading backend team and organize the first meeting to design the structure of the backend. | 2h | 2h | Research and documentation | |
-| Initialize backend. | 5h | 5h | Implementation | [#51](../issues/51) |
+| Task | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- |
+| Start leading backend team and organize the first meeting to design the structure of the backend. | 2h | Research and documentation | |
+| Initialize backend. | 5h | Implementation | [#51](../issues/51) |
 </details>
 
 <details>
 <summary>Week 5</summary>
 
-| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| Wrote some non-functional requirements  | 2h | 3h | Research and documentation | |
+| Task | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- |
+| Wrote some non-functional requirements  | 3h | Research and documentation | |
 </details>
 
 <details>
 <summary>Week 3</summary>
 
-| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| Research about Wikidata API | < 4h | <  4h | Research and documentation | [#26](../issues/26) |
+| Task | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- |
+| Research about Wikidata API | <  4h | Research and documentation | [#26](../issues/26) |
 </details>
 
 <details>
