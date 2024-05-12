@@ -30,6 +30,35 @@
 | [#136](https://github.com/bounswe/bounswe2024group10/issues/136) | Onur | 13.05.2024 |
 | [#137](https://github.com/bounswe/bounswe2024group10/issues/137) | Yusuf Kagan | 13.05.2024 |
 
+# May 9, 2024 - Frontend Meeting
+### ⏰ Time: 
+* 22:00-23:00
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Nazlıcan Aka
+### ✅ Participants:
+* ✅ Nazlıcan Aka
+* ✅ Hüseyin Karataş
+* ✅ Oğuzhan Tuncer
+* ✅ Yasin Atlı
+### 📝 Agenda:
+* Specify milestone-3 tasks.
+* Select a next face-to-face meeting time
+
+### 💬 Discussion:
+* Create post screen page.
+* Feed page and home pages should be connected to backend.
+* To do comment, like, dislike, and bookmark features wait backend.
+* The page a user sees other users' s page should be done.
+* Do the password control in register page.
+* Face-to-face meeting on 12/05/2024, at 8 pm.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+* Will be assigned at the face-to-face meeting.
 
 # April 26, 2024
 ### ⏰ Time: 
