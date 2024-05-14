@@ -24,7 +24,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
- | Debugged the search with Oğuzhan Tuncer | 2 hours | 1.30 hours | Project | N/A | 
+ | Debugged the search with Oğuzhan Tuncer | 2 hours | 1.15 hours | Project | N/A | 
  | Improved/Added more functions the search | 4 hours | 4.30 hours | Project | [#133](https://github.com/bounswe/bounswe2024group10/issues/133) | 
 
 </details>
