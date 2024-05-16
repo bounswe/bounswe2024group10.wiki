@@ -104,3 +104,5 @@
 * User browses the feed
 * User bookmarks some posts to see the posts later
 * User likes some posts that s/he doesn’t like.
+
+prepared by: Gülşen Sabak
