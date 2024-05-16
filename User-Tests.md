@@ -1,4 +1,5 @@
-### USER TEST
+## USER TESTS
+### USER TEST 1
 #### User’s status: Register
 
 #### User’s actions:
@@ -67,3 +68,39 @@
 * User faces an pop up since s/he cannot bookmark a post because of his/her status
 
 
+### USER TEST 5
+
+#### User’s status: Register
+
+#### User’s actions:
+* User logs in
+* User browses the feed
+* User comments some posts
+* User likes some posts that s/he likes.
+* User wants to search
+* User wants to reach the information about "cheetah"
+	* User can see the information about "cheetah"
+* User comments a post
+* User creates his/her own post 
+* User enters other users' profile
+	* User follows that users
+* User wants to delete his/her comment on a post
+    * User can delete his/her comment
+
+
+### USER TEST 6
+
+#### User’s status: Wants to register
+
+#### User’s actions:
+* User tries to login
+	* User cannot enter because of not registered
+	* User wants to be registered
+* User signs up
+* User can login
+* User wants to search about another user
+* User searches about the user "@user4857"
+* User wants to follow "@user4857"
+* User browses the feed
+* User bookmarks some posts to see the posts later
+* User likes some posts that s/he doesn’t like.
