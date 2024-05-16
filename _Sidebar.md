@@ -13,6 +13,7 @@
 * [RAM](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix)
 * [Project Plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan)
 * [User Tests](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests)
+* [Integration Tests](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Tests)
 
 ### 🔍 Research
 
