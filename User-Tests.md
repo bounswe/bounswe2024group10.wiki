@@ -1,0 +1,50 @@
+### USER TEST
+#### User’s status: Register
+
+#### User’s actions:
+* User tries to login
+	* User cannot enter because of wrong password
+* User can log in 
+* User browses the feed
+* User comments some posts
+* User likes some posts that s/he likes.
+* User wants to search
+* User searches about the family of “dog”
+	* User can see the other members of the family of the dogs
+* User wants to comment to other users’ posts
+* User creates his/her own post 
+* User enters other users' profile
+	* User follows that users
+	
+
+
+### USER TEST 2
+#### User’s status: Want to register
+
+#### User’s actions:
+* User tries to login
+	* User cannot enter because of not registered
+	* User wants to be registered
+* User signs up
+* User can login
+* User wants to search
+* User searches about the family of cat: “Felidae”
+* User wants to comment to other users’ posts
+* User wants to create his/her own post 
+* User bookmarks some posts to see the posts later
+* User dislikes some posts that s/he doesn’t like.
+
+
+
+### USER TEST 3
+#### User’s status: Guest User
+
+#### User’s actions:
+* User just want to see the content of the other users (not comment, not like, not dislike)
+* User enters the app
+* User continues as guest user from sign up page
+* User wants to search about “cats”
+* User makes search and find information about cats.
+
+
+
