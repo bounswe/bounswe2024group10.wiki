@@ -45,6 +45,25 @@
 * User continues as guest user from sign up page
 * User wants to search about “cats”
 * User makes search and find information about cats.
+* User tries to like a post
+* User faces an pop up since s/he cannot like a post because of his/her status
 
+
+### USER TEST 4
+#### User’s status: Guest User
+
+#### User’s actions:
+* User wonders the app
+* User enters the app
+* User continues as guest user from sign up page
+* User wants to search about “cats”
+* User makes search and find information about cats.
+* User goes to feed page
+* User wants to comment a post
+* User faces an pop up since s/he cannot comment a post because of his/her status
+* User tries to dislike a post
+* User faces an pop up since s/he cannot dislike a post because of his/her status
+* User tries to bookmark 
+* User faces an pop up since s/he cannot bookmark a post because of his/her status
 
 
