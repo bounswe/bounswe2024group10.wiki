@@ -194,3 +194,5 @@
 | 2 | User fills username and password info | username: gulsensabak , password: 1234 | Sign-in| Cannot sign-in. wrong password or username | Fail|
 
 ##### Post-Conditions:
+
+prepared by: Gülşen Sabak
