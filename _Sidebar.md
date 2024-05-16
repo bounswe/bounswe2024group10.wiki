@@ -71,5 +71,5 @@
 * [Personal Page Template](https://github.com/bounswe/bounswe2024group10/wiki/Personal-Page-Template)
 * [Favorite Repository Template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template)
 * [User Test Template](https://github.com/bounswe/bounswe2024group10/wiki/User-Test-Template)
-* [ıntegration Test Template](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Test-Template)
+* [Integration Test Template](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Test-Template)
 </details>
