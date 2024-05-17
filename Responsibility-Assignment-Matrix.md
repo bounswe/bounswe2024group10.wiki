@@ -88,13 +88,15 @@
 | SQL table scripts | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | SPARQL | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Backend** | | | | | | | | | | |
-| Initializing Classes | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
+| Initializing project | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Backend API Design | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implementing DB models | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
 | Register / Login API | ⬜ | ⬜ | 🟨 | 🟥 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | 
 | Post Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Feed API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Like / Dislike API | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| User Post Interactions API (Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 
-| Comment Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Like / Dislike API | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| User Post Interactions API (Bookmark, Unbookmark, Comment) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 
+| Delivering frontend team's requests | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Searching** | | | | | | | | | | |
 | Getting posts from an animal name| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Searching a user | 🟥 | ⬜ |  ⬜ |  ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
@@ -102,7 +104,6 @@
 | Searching an animal name| 🟥 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Searching a family name| 🟥 | ⬜ |  ⬜ |  ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
 | Integrating Wikidata API| 🟨 | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Frontend** | | | | | | | | | | |
 | **Mobile** | | | | | | | | | | |
 | Main screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
