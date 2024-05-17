@@ -88,22 +88,14 @@
 | SQL table scripts | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | SPARQL | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Backend Coding** | | | | | | | | | | |
-| Initializing Classes | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
-| Implementing endpoints | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | 
-| Initializing Docker environment | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Initializing Classes | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
+| Initializing Docker environment | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Register / Login API | ⬜ | ⬜ | 🟨 | 🟥 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | 
 | Feed API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Like / Dislike API | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | User Post Interactions API (Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Comment Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | Post Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| **Account** | | | | | | | | | | |
-| Registration| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟧 | 🟨 | ⬜ | ⬜ | 
-| Login| ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟧 | ⬜ | ⬜ | ⬜ | 
-| **Posts** | | | | | | | | | | | 
-| Posting a picture| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
-| Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |  
-| Liking/Disliking| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | 
-| Adding date/location/animal name| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ |  
 | **Searching** | | | | | | | | | | |
 | Getting posts from an animal name| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Searching a user | 🟥 | ⬜ |  ⬜ |  ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
