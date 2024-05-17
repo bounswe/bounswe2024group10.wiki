@@ -233,6 +233,10 @@ While writing the classes for database implementation, I realized we did our who
   [#172](https://github.com/bounswe/bounswe2024group10/issues/172)
 
 
+  ### 2.6.2 Top 3 pull requests
+  [#152](https://github.com/bounswe/bounswe2024group10/pull/152)
+  [#163](https://github.com/bounswe/bounswe2024group10/pull/163)
+  [#175](https://github.com/bounswe/bounswe2024group10/pull/175)
 
 
   ### 2.6.2. Challenges Faced
