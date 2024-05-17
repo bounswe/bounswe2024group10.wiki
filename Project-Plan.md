@@ -19,10 +19,12 @@
 
 ### Third Part of the Table
 
-<img width="1027" alt="4-sol" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/80888039-d4ac-4575-945a-4b62cf63b54c">
+<img width="1033" alt="Screenshot 2024-05-17 at 20 42 38" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/14bc2ad3-3633-414a-9142-7a220b81704f">
+
 
 ### Third Part of the Chart
-<img width="1194" alt="4-sağ" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/1fc45897-9125-4941-a39c-4952f383ad28">
+
+<img width="1177" alt="Screenshot 2024-05-17 at 20 44 03" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/39e27f39-752e-4a7c-a808-28c79c3c4b94">
 
 # The link to the file itself: [link](https://github.com/bounswe/bounswe2024group10/blob/main/352_2.pod)
 
