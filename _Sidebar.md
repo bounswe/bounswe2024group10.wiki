@@ -2,7 +2,7 @@
 
 * [1st Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%901-Report)
 * [2nd Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%902-Report)
-* [3rd Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%903Report)
+* [3rd Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%903-Report)
 * [Organization](https://github.com/bounswe/bounswe2024group10/wiki/Organization)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
