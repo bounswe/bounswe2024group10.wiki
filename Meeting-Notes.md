@@ -60,6 +60,37 @@
 | --- | --- | --- |
 * Will be assigned at the face-to-face meeting.
 
+# May 9, 2024 - Milestone-2 Feedback Meeting
+### ⏰ Time: 
+* 22:00-23:00
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Nazlıcan Aka
+### ✅ Participants:
+* ✅ Ali Bartu Konca
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+### 📝 Agenda:
+* Specify to do list for the final milestone
+* Review the second milestone
+
+### 💬 Discussion:
+* Every Group should do own meetings and specify their needs.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+* Every Group will do their own meetings.
+
 # April 26, 2024
 ### ⏰ Time: 
 * 22.00 - 23.30
