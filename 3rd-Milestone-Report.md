@@ -70,7 +70,9 @@ By default, started web application will be running on localhost:3000 and the sp
 # Running the application online
 Use that url to access the application: 165.22.95.135:3000
 
-## 1.5. Deliverables
+## 1.5. Documented API Functionalities
+
+## 1.6. Deliverables
 
 | Name | Status | Link |
 | - | - | - |
@@ -80,7 +82,7 @@ Use that url to access the application: 165.22.95.135:3000
 | RAM | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix) |
 | Project Plan | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan) |
 
-## 1.6. Application Meetings
+## 1.7. Application Meetings
 
 | Name | Link |
 | - | - |
@@ -91,39 +93,39 @@ Use that url to access the application: 165.22.95.135:3000
 | Database-Backend | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 
-## 1.7. Evaluation of Tools
-### 1.7.1. Diagrams
+## 1.8. Evaluation of Tools
+### 1.8.1. Diagrams
 For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
 
 However, for creating the use case diagram and the class diagram we used draw.io since it was easier to handle the many connections/relations between elements by drawing it by hand, moreover creating more complex connection based diagrams is easier if the creator can see the big picture while creating the diagram because they can avoid mistakes better. 
 
-### 1.7.2. Communication
+### 1.8.2. Communication
 Our main communication channel was Whatsapp because everyone can immediately see a message, which helps in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task.
 
-### 1.7.3. Project Plan
+### 1.8.3. Project Plan
 For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
 
-### 1.7.4. Backend Framework
+### 1.8.4. Backend Framework
 We used Java Spring for our backend framework, decision was almost unanimous, because most members were more experienced in Java's class structure rather than Python's. Also the team members who are knowledgable in Java Spring were able to teach the other backend subgroup members' the ropes effectively.
 
-### 1.7.5. Database
+### 1.8.5. Database
 For the database MySQL was chosen unanimously over PostgreSQL thanks to its ease of use. Moreover, most members were more familiar with MySQL making operating with it better for the group.
 
-### 1.7.6. Frontend
+### 1.8.6. Frontend
 We used React for developing our web application's frontend. Our main reason for using React is its user-friendly developing environment 
 .Moreover, React is supported by a large community, providing developers with extensive documentation, guides, and helpful resources. Additionally, numerous third-party libraries and tools further facilitate the development of React projects. Finally, React's JSX syntax offers an HTML-like structure, enhancing code readability and comprehensibility. This boosted our productivity and ensured consistent coding practices throughout the project.
 
 Also, we used react-native for our mobile application. React Native is a powerful framework for building cross-platform mobile applications, supported by a vast community and major industry players, resulting in a dynamic ecosystem and regularly updated libraries. Its component-based architecture allows for the modular development of mobile apps, ensuring reusability of components for cleaner and more maintainable code. This feauters of react-native have helped us a lot during the coding part of our mobile application.
 
-### 1.7.8. Cloud Computer
+### 1.8.8. Cloud Computer
 We used DigitalOcean for our cloud computer. Thanks to DigitalOcean's 200$ gift card, we were able to rent a relatively good computer for running our application.
 
-## 1.8. Team Management
+## 1.9. Team Management
 We started having subgroup meetings rather than whole group meetings which has helped each subgroup to define and share the tasks and check the progress. Each subgroup opened a Whatsapp group chat to talk about their assignments and issues have been opened to let the others know which decisions have been made in that subgroup. However, general discussions were still held in the main Whatsapp group chat.
 
 Some groups also met face to face when the implementation began, thus the more knowledgable members were able to jump start the process easier, since the less knowledgable members were able to watch the coding process first-hand.
 
-## 1.9. Challenges
+## 1.10. Challenges
 Unfortunately, after the first milestone the whole team was exhausted, causing the team to start doing the tasks later than we should have. Also we weren't able to organize effectively at the start of the implementation stage. However, we were able to begin the implementation quickly after some face to face sessions. 
 
 Another issue was learning how to code backend and frontend. Some members of the group were experienced beforehand, however the other members had to learn the basics after the teams have been assigned. However, these members were able to learn their parts effectively by watching other members or by other sources such as documents and/or videos.
