@@ -142,12 +142,14 @@
 | Post detail page implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Search page implementation | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Endpoint connections | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| like, dislike, bookmark, unbookmark, unlike, undislike| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| post creation page| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| post model page| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| bookmark page| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| API connection| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| comment create | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| User Post Interactions API (Like, Dislike, Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| User Post Interactions Frontend (Like, Dislike, Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Post Creation Page | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Post Model Page | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Post Operations API | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Frontend API Connection| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Comment Operations Frontend | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Comment Operations API | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
 | Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
 | Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
