@@ -234,9 +234,9 @@ While writing the classes for database implementation, I realized we did our who
 
 
   ### 2.6.2 Top 3 pull requests
-  * [#152](https://github.com/bounswe/bounswe2024group10/pull/152)
-  * [#163](https://github.com/bounswe/bounswe2024group10/pull/163)
-  * [#175](https://github.com/bounswe/bounswe2024group10/pull/175)
+  * [#152](https://github.com/bounswe/bounswe2024group10/pull/152) - Controller, request, response, service implementation for like.
+  * [#163](https://github.com/bounswe/bounswe2024group10/pull/163) - Like/dislike fix
+  * [#175](https://github.com/bounswe/bounswe2024group10/pull/175) - Fix post/username issue
 
 
   ### 2.6.3 Contributions
