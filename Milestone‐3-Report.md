@@ -227,19 +227,13 @@ Another big issue of mine was connecting the mobile frontend to the backend serv
 While writing the classes for database implementation, I realized we did our whole ER diagram and SQL wrong. Since the ER diagram is required for progress of the database and backend, I sit through and fixed the ER diagram, rewrite the SQL code and wrote all of the classes in nearly 24 hours. It was a though process but since I was able to done it in time, we were able to progress in backend. I nearly had no idea about how to write the dockerfile and docker-compose.yml. Someone in our group wrote the Spring part of the dockerfile but we needed to connect it to a database. I was sure that the answers were given by the ChatGPT was right but after a lot of hours and some hysterics, I realized it gave me wrong answers. I looked at some examples and were able correct it. After that I tried to deploy but I could not. Since I did not speak with the forend, I did not know about npm run and threw away many hours. Some of colleagues were able to fix the issues though.
    
 ## 2.6. Onur Kafkas
-  ### 2.6.1 Efforts
-  | Task Name                                       | Related Issue |
-| ---------------------------------------------- | ------------- |
-| Participated in meetings with the backend team regarding task distribution. | |
-| Decided which like/unlike method should be implemented. | |
-| Configured Spring Boot. | [#68](../issues/68) |
-| Initialized Animal and User classes. | [#81](../issues/81) |
-| Dockerized the backend of the project | [#98](../issues/98) |
-| Wrote the Dockerfile | [#98](../issues/98) |
-| Wrote the docker-compose file. | [#98](../issues/98) |
-| Added required dependencies to the pom.xml file | [#98](../issues/98) |
-| Created necessary files for a spring project. | [#68](../issues/68) |
-| Installed spring boot. | [#67](../issues/67) |
+  ### 2.6.1 Top 3 most important issues
+  [#136](https://github.com/bounswe/bounswe2024group10/issues/136)
+  [#153](https://github.com/bounswe/bounswe2024group10/issues/153)
+  [#172](https://github.com/bounswe/bounswe2024group10/issues/172)
+
+
+
 
   ### 2.6.2. Challenges Faced
 My biggest challenge was figuring out how Docker works. I learnt how to create a dockerfile and which information goes where. I also found out I had to write a docker-compose file as well. As I faced errors, I had to change lots of stuff within these files. Communicating with friends was also an issue. We met up in the campus eventually, and helped each other out.
