@@ -292,7 +292,7 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Review pull request | [#168](https://github.com/bounswe/bounswe2024group10/pull/168) |
 | Wrote my contributions to the Milestone 3 Report | [#194](https://github.com/bounswe/bounswe2024group10/issues/194) |
 
-### Challanges Faced:
+### Challenges Faced:
 In that milestone, I have faced some little challenges. Actually, since I have practiced creating a Screen too much, I have not be challenged in that part. However, at the begining writing service response is a little bit confusing for me. After, I understand the specific logic behind it, I understand how to write them. In addition, writing integration tests is a little bit hard for me, since I was not sure about how to write them. I have searched it in the internet. Also, I have checked previous years integration tests. After these ones, I got how to write them, and I have created tests. 
 
 ### Github Links for issues, pull requests and wiki documentation:
@@ -305,6 +305,8 @@ Also, in general, I have commited and pushed the changes to side branches not di
   * I think, all type of tests are important for that milestone. I wrote all of th euser tests for milestone. [#151](https://github.com/bounswe/bounswe2024group10/issues/151)
   * Tests are important for that milestone. I wrote all of the integration tests for milestone. [#170](https://github.com/bounswe/bounswe2024group10/issues/170)
   * I think, writing service response constants are important. Without them we cannot implement the mobile correctly. [#167](https://github.com/bounswe/bounswe2024group10/issues/167)  
+
+* Wiki documentation:
 
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
