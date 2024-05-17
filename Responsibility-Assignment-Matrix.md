@@ -87,15 +87,14 @@
 | ER Diagram| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 
 | SQL table scripts | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | SPARQL | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| **Backend Coding** | | | | | | | | | | |
+| **Backend** | | | | | | | | | | |
 | Initializing Classes | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 
-| Initializing Docker environment | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
 | Register / Login API | ⬜ | ⬜ | 🟨 | 🟥 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | 
+| Post Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Feed API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Like / Dislike API | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| User Post Interactions API (Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| User Post Interactions API (Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 
 | Comment Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
-| Post Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Searching** | | | | | | | | | | |
 | Getting posts from an animal name| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Searching a user | 🟥 | ⬜ |  ⬜ |  ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
@@ -104,7 +103,7 @@
 | Searching a family name| 🟥 | ⬜ |  ⬜ |  ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
 | Integrating Wikidata API| 🟨 | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Commenting| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| **Frontend coding** | | | | | | | | | | |
+| **Frontend** | | | | | | | | | | |
 | **Mobile** | | | | | | | | | | |
 | Main screen | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Setting screen | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -125,7 +124,7 @@
 | user profile screen| ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | myprofile screen| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | API connection| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| APK| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| APK | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | comment create | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Web** | | | | | | | | | | |
 | Navbar implementation | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
