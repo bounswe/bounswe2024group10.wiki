@@ -20,6 +20,15 @@
 
 ### Contributions
 <details>
+
+<summary>Week 14</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Posts have semantic value, search uses this to find posts | 2 hours | 2.15 hours | Project | [#197](https://github.com/bounswe/bounswe2024group10/issues/197) | 
+ | Worked on finding related animals when a species is searched, added finding posts and users | 4.30 hours | 5 hours | Project | [#161](https://github.com/bounswe/bounswe2024group10/issues/161) | 
+ | Improved/Added more functions the search | 4 hours | 4.30 hours | Project | [#133](https://github.com/bounswe/bounswe2024group10/issues/133) | 
+
   <summary>Week 13</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
