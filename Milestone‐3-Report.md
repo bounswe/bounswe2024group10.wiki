@@ -101,6 +101,8 @@ Use that url to access the application: 165.22.95.135:3000
 
 ## 1.9. Evaluation of Tools
 ### 1.9.1 Diagrams
+For ER diagram we used lucas.app for generating the ER diagram. We tried to use its SQL generation by diagram feature but it did not work as we assumed. Since we tried to use this feature, our database implementation was flawed. Then, we fixed our ER diagram on lucas.app and wrote the SQL code by hand.
+  
 For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
 
 However, for creating the use case diagram and the class diagram we used draw.io since it was easier to handle the many connections/relations between elements by drawing it by hand, moreover creating more complex connection based diagrams is easier if the creator can see the big picture while creating the diagram because they can avoid mistakes better. 
