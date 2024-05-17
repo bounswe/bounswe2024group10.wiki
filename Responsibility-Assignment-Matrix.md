@@ -145,8 +145,9 @@
 | Integration tests | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Unit tests | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
-| Dockerization| ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
-| Prepare Deployment Environment| ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Prepare Dockerfiles | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Containerization | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| DigitalOcean Set-up | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
 | Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
