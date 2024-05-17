@@ -239,8 +239,14 @@ While writing the classes for database implementation, I realized we did our who
   [#175](https://github.com/bounswe/bounswe2024group10/pull/175)
 
 
-  ### 2.6.2. Challenges Faced
-My biggest challenge was figuring out how Docker works. I learnt how to create a dockerfile and which information goes where. I also found out I had to write a docker-compose file as well. As I faced errors, I had to change lots of stuff within these files. Communicating with friends was also an issue. We met up in the campus eventually, and helped each other out.
+  ### 2.6.3. Personal contributions
+  I implemented the like and dislike functions by myself for the backend. I coded all their required spring files (controller, service, request, 
+  response, repository). I also coded all the same files for their unlike and undislike versions. I fixed an issue related to post creation. I altered 
+  its parameters and general related functionality.
+
+  
+
+
 ## 2.7. Hüseyin Karataş
   ### 2.7.1. Efforts
 | Task Name | Related Issue / PR |
