@@ -288,10 +288,10 @@ Beginning the implementation stage was difficult for me since I don't have any e
 | Review pull request | [#168](https://github.com/bounswe/bounswe2024group10/pull/168) |
 | Wrote my contributions to the Milestone 3 Report | [#194](https://github.com/bounswe/bounswe2024group10/issues/194) |
 
-##### Challanges Faced:
+### Challanges Faced:
 In that milestone, I have faced some little challenges. Actually, since I have practiced creating a Screen too much, I have not be challenged in that part. However, at the begining writing service response is a little bit confusing for me. After, I understand the specific logic behind it, I understand how to write them. In addition, writing integration tests is a little bit hard for me, since I was not sure about how to write them. I have searched it in the internet. Also, I have checked previous years integration tests. After these ones, I got how to write them, and I have created tests. 
 
-##### Github Links for issues, pull requests adn wiki documentation:
+### Github Links for issues, pull requests and wiki documentation:
 * I have created Screens in mobile part. I just pushed the code for Screens. I didn't create pull request for all of them. Also, at the begining of the milestones, I was working on database part. Because of that, I don't have too much pull requests.
 Also, in general, I have commited and pushed the changes to side branches not directly main. Because of that, my contribution may seem little, but in actual it is not. Also, I have reviewed some pull requests.
   * These are the link for my pull requests. [#158](https://github.com/bounswe/bounswe2024group10/pull/158) and [#109](https://github.com/bounswe/bounswe2024group10/pull/109)
