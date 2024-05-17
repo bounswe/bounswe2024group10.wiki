@@ -96,6 +96,8 @@ Use that url to access the application: 165.22.95.135:3000
 | Database-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-21-2024) |
 | Database-Backend | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
+| Frontend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---frontend-meeting) |
+| Backend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) 
 
 ## 1.9. Evaluation of Tools
 ### 1.9.1 Diagrams
