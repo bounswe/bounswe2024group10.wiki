@@ -273,38 +273,34 @@ Beginning the implementation stage was difficult for me since I don't have any e
 
 ## 2.9. Gülşen Sabak
   ### 2.9.1. Efforts
-| Task Name                                       | Related Issue |
-| ---------------------------------------------- | ------------- |
-| Create communication channels for database team| |
-| Create communication channels for mobile team | |
-| Added missing web and mobile mockups to scenarios | [#63](https://github.com/bounswe/bounswe2024group10/issues/63) |
-| Update ER diagram | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) |
-| Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | [#73](https://github.com/bounswe/bounswe2024group10/issues/73) | 
-| Created the fields in the database with Ali Bartu Konca and Ömer Faruk Erzurumluoğlu. | [#50](https://github.com/bounswe/bounswe2024group10/issues/50) | 
-| Basic research to understand how to connect wikidata | [#66](https://github.com/bounswe/bounswe2024group10/issues/66) | 
-| Learning the basics of React Native | [#88](https://github.com/bounswe/bounswe2024group10/issues/88) |
-| Creating Setting screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-| Creating Search screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-| Creating Home screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-| Creating Guest User home screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
-| Creating Guest User Search screen in mobile | [#94](https://github.com/bounswe/bounswe2024group10/issues/94) |
-| Creating Triple screen in mobile | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-| Implemented "Search" function for mobile application with Yusuf Kağan Çiçekdağ and Hüseyin Karataş, connected it with our backend search endpoint | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Solving errors in mobile pages with Yasin Atlı | [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
-| Solved the "Android network error" with Yusuf Kağan Çiçekdağ | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
-| Adding responsibilities to RAM with Nazlıcan Aka | [#115](https://github.com/bounswe/bounswe2024group10/issues/115)| 
-| Updating the project plan with Nazlıcan Aka | [#114](https://github.com/bounswe/bounswe2024group10/issues/114) |
-| Opened pull request | [#109](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+author%3Agulsensabak) |
-| Review pull request | [#90](https://github.com/bounswe/bounswe2024group10/pulls?q=is%3Apr+is%3Aclosed+reviewed-by%3A%40me) |
-| Adding build and install instructions to README file with Yusuf Kağan Çiçekdağ and Hüseyin Karataş | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
-| Wrote my contributions to the Milestone 2 Report | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) |
-| Adding database meeting note | [#71](https://github.com/bounswe/bounswe2024group10/issues/71) |
-| Reviewing database meeting note | [#74](https://github.com/bounswe/bounswe2024group10/issues/74) |
+| Task Name | Related issue |
+| --- | --- |
+| Nazlıcan Aka and me updated the previous Project Plan via using Project Libre. We assign dates and durations. | [#149](https://github.com/bounswe/bounswe2024group10/issues/149) |
+| Nazlıcan Aka and me updated the previous RAM, we add new rows to cover all tasks. | [#150](https://github.com/bounswe/bounswe2024group10/issues/150)  |
+| I have created the user test template to fit user tests in a scale. | [#156](https://github.com/bounswe/bounswe2024group10/issues/156) |
+| I have wrote all user tests. | [#151](https://github.com/bounswe/bounswe2024group10/issues/151) | 
+| I have created the integration test template to fit integration tests in a scale.. | [#177](https://github.com/bounswe/bounswe2024group10/issues/177) |
+| I have wrote all integration tests. | [#170](https://github.com/bounswe/bounswe2024group10/issues/170) |
+| I have created User Profile Screen for mobile. | [#157](https://github.com/bounswe/bounswe2024group10/issues/157)  |
+| Yasin Atlı and me have created service response constants for mobile. | [#167](https://github.com/bounswe/bounswe2024group10/issues/167)  |
+| I have helped Nazlıcan Aka for Milestone 3 updates | [#141](https://github.com/bounswe/bounswe2024group10/issues/141)  |
+| Opened pull request | [#158](https://github.com/bounswe/bounswe2024group10/pull/158) |
+| Review pull request | [#168](https://github.com/bounswe/bounswe2024group10/pull/168) |
+| Wrote my contributions to the Milestone 3 Report | [#194](https://github.com/bounswe/bounswe2024group10/issues/194) |
 
+##### Challanges Faced:
+In that milestone, I have faced some little challenges. Actually, since I have practiced creating a Screen too much, I have not be challenged in that part. However, at the begining writing service response is a little bit confusing for me. After, I understand the specific logic behind it, I understand how to write them. In addition, writing integration tests is a little bit hard for me, since I was not sure about how to write them. I have searched it in the internet. Also, I have checked previous years integration tests. After these ones, I got how to write them, and I have created tests. 
 
-  ### 2.9.2. Challenges Faced
-* Since I love doing something in MySQL, I was the lead of database part. However, in our mobile part, team needs help so I also worked for mobile part. My biggest challenge in that milestone was learning and installing react native. Since I dont have any experience about mobile, I had to learn react native. Also, I have limited time since we have a lot of homeworks and exams in that week. However, after learning, ctreating the pages was not that hard for me. However, we get a lot of errors in our mobile pages after we linked them. With the help of my team mates, we have solved it. (Good team work I think :)
-) In addition, due to the limited storage size in my computer, the installation part was like a nightmare. I have handled it with the help of my team mates.
+##### Github Links for issues, pull requests adn wiki documentation:
+* I have created Screens in mobile part. I just pushed the code for Screens. I didn't create pull request for all of them. Also, at the begining of the milestones, I was working on database part. Because of that, I don't have too much pull requests.
+Also, in general, I have commited and pushed the changes to side branches not directly main. Because of that, my contribution may seem little, but in actual it is not. Also, I have reviewed some pull requests.
+  * These are the link for my pull requests. [#158](https://github.com/bounswe/bounswe2024group10/pull/158) and [#109](https://github.com/bounswe/bounswe2024group10/pull/109)
+  * These are the link for pull requests that are reviewed by me. [#168](https://github.com/bounswe/bounswe2024group10/pull/168) and [#90](https://github.com/bounswe/bounswe2024group10/pull/90)
+
+* I think the 3 most important issues are these ones: 
+  * I think, all type of tests are important for that milestone. I wrote all of th euser tests for milestone. [#151](https://github.com/bounswe/bounswe2024group10/issues/151)
+  * Tests are important for that milestone. I wrote all of the integration tests for milestone. [#170](https://github.com/bounswe/bounswe2024group10/issues/170)
+  * I think, writing service response constants are important. Without them we cannot implement the mobile correctly. [#167](https://github.com/bounswe/bounswe2024group10/issues/167)  
 
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
