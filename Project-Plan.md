@@ -26,7 +26,7 @@
 
 <img width="1177" alt="Screenshot 2024-05-17 at 20 44 03" src="https://github.com/bounswe/bounswe2024group10/assets/101402955/39e27f39-752e-4a7c-a808-28c79c3c4b94">
 
-# The link to the file itself: [link](https://github.com/bounswe/bounswe2024group10/blob/main/352_2.pod)
+# The link to the file itself: [link](https://github.com/bounswe/bounswe2024group10/blob/main/352_3.pod)
 
 
 Prepared by: Ali Bartu Konca 2021400177, Nazlıcan Aka 2020400027
