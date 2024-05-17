@@ -30,8 +30,8 @@ Animal Trove is an application in which people can share animals they see all ar
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)
-* [User Tests]()
-* [Integration Tests]()
+* [User Tests](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests)
+* [Integration Tests](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Tests)
 
 
 
