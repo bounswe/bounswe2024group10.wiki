@@ -79,8 +79,6 @@
 	* User can see the information about "cheetah"
 * User comments on a post
 * User creates his/her own post 
-* User enters other users' profiles
-	* User follows those users
 * User wants to delete his/her comment on a post
     * User can delete his/her comment
 
@@ -95,8 +93,6 @@
 	* User wants to register
 * User signs up
 * User can login
-* User wants to search another user
-* User searches the user "@user4857"
 * User browses the feed
 * User bookmarks some posts to see the posts later
 * User dislikes some posts that s/he doesn’t like.
