@@ -228,21 +228,33 @@ While writing the classes for database implementation, I realized we did our who
    
 ## 2.6. Onur Kafkas
   ### 2.6.1 Top 3 most important issues
-  [#136](https://github.com/bounswe/bounswe2024group10/issues/136)
-  [#153](https://github.com/bounswe/bounswe2024group10/issues/153)
-  [#172](https://github.com/bounswe/bounswe2024group10/issues/172)
+  * [#136](https://github.com/bounswe/bounswe2024group10/issues/136) - Like/dislike endpoints
+  * [#153](https://github.com/bounswe/bounswe2024group10/issues/153) - Dislike adaptation
+  * [#172](https://github.com/bounswe/bounswe2024group10/issues/172) - Post class constructor bug
 
 
   ### 2.6.2 Top 3 pull requests
-  [#152](https://github.com/bounswe/bounswe2024group10/pull/152)
-  [#163](https://github.com/bounswe/bounswe2024group10/pull/163)
-  [#175](https://github.com/bounswe/bounswe2024group10/pull/175)
+  * [#152](https://github.com/bounswe/bounswe2024group10/pull/152)
+  * [#163](https://github.com/bounswe/bounswe2024group10/pull/163)
+  * [#175](https://github.com/bounswe/bounswe2024group10/pull/175)
 
 
-  ### 2.6.3. Personal contributions
+  ### 2.6.3 Contributions
   I implemented the like and dislike functions by myself for the backend. I coded all their required spring files (controller, service, request, 
   response, repository). I also coded all the same files for their unlike and undislike versions. I fixed an issue related to post creation. I altered 
   its parameters and general related functionality.
+
+  I also helped with a few postman tests related to post creation. I co-analyzed bugs that my teammates had found. We encountered an issue related to the 
+  post endpoint that made us reconsider the database. The team decided to change the endpoint code and keep the database as is.
+
+  ### 2.6.4 Challenges faced
+  The number of files required only for a single (like) functionality is very high when using Spring-boot. The connection between all these files and 
+  configuring all function parameters to be compatible with each other when importing other files were not easy to keep track of. Although the request 
+  and response files were pretty straightforward, the controller and especially the service were a bit more complicated. The functions within them 
+  required more care as I received build errors several times during the process, at the end of which I finally got the errorless docker build.
+
+
+  
 
   
 
