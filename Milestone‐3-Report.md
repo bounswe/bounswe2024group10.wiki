@@ -81,6 +81,9 @@ Use that url to access the application: 165.22.95.135:3000
 
 ## 1.5. App Functionalities
 You can find app functionalities with screenshots [here](https://github.com/bounswe/bounswe2024group10/wiki/App-Functionalities)
+## 1.6 Apk of the mobile Application
+
+[APK link of the mobile App ](https://expo.dev//accounts/yasin.atli/projects/MySecondReaction/builds/9d63c239-c508-408d-8da1-2b475a779244)
 
 ## 1.Y. API Documentation
 
