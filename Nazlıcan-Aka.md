@@ -19,6 +19,39 @@
 
 ### Contributions
 <details>
+  <summary>Week 14</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Create the post page | 1 hour | 1 hour | frontend/web | [#142](https://github.com/bounswe/bounswe2024group10/issues/142) |
+ | Milestone 3 is created | 15 min | 20 min | wiki | [#141](https://github.com/bounswe/bounswe2024group10/issues/141) |
+ | Make additions to RAM | 30 min | 30 min | RAM | [#196](https://github.com/bounswe/bounswe2024group10/issues/196), [#150](https://github.com/bounswe/bounswe2024group10/issues/150) |
+ | Update Project Plan | 1 hour | 1 hour | Plan | [149](https://github.com/bounswe/bounswe2024group10/issues/149) |
+
+
+ 
+
+</details>
+<details>
+  <summary>Week 13</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Milestone 2 review meeting | 30 min | 30 min | meeting | [#139](https://github.com/bounswe/bounswe2024group10/issues/139) |
+ | frontend 2 meeting | 30 min | 30 min | meeting | [#140](https://github.com/bounswe/bounswe2024group10/issues/140) |
+ 
+
+</details>
+<details>
+  <summary>Week 12</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Milestone 2 report is delivered  |
+ 
+
+</details>
+<details>
   <summary>Week 11</summary>
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
@@ -30,10 +63,6 @@
  | Help Web register page missing points to be done | 30 mins | 30 mins | Frontend | [103](https://github.com/bounswe/bounswe2024group10/issues/103) |
  | Adding weekly contributions | 30 mins | 30 mins | Wiki | N/A |
  | Help Dockerization | 30 mins | 30 mins | DevOps | N/A |
-
-
-
-
 
 </details>
 <details>
