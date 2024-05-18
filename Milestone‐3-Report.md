@@ -1,7 +1,21 @@
 # 1. Executive Summary
 ## 1.1. Project Summary
+The domain of our project, Animal Troove, is animals. In our app, people can create an account to share pictures of their pets, rare animals they encounter, or an animal  that they saw and want to learn what it is. In these posts users can add a location and what is more is that they can also add the name of the animal to the post, which will be used to store the post semantically using Wikidata API.
+
+By using Wikidata API and utilizing semantic search, we can fetch interesting data about the animals, such as their diel cycle, speed, conservation status etc or find animals in a specific family. Moreover, when searching an animal, the posts containing animals that are in the same family also show up, enriching the learning experience.
 
 ## 1.2. Project Status
+After the 2nd milestone, we changed the structure of the subteams. Since there was no need for a database team, we only had web frontend, mobile frontend and a backend group.
+
+Unfortunately we weren't able to deploy the application for the 2nd milestone, but our team worked hard on it and managed to deploy the application which runs on a computer we rented from DigitalOcean.
+
+Since the milestone, we have made improvements on the search such as being able see other animals and the posts in the same family as the main animal that is searched, and being able to search families and getting animals in that family.
+
+We have also added post creation to our application as well. Registered users can now create a post by adding an animal name, which will be used to store the post semantically, location and a caption. Moreover registered users can comment, like and dislike the post, and all users will be able to see the comments on a post and the amount of likes and dislikes. And all users can see these posts in their home page.
+
+Login and register functionalities were working before the 2nd milestone but we have also improved login by enforcing a strong password and keeping the password in hashed form for better security.
+
+Registered users can also see their home page, which displays their posts.
 
 ## 1.Y. Functionalities of the Application
 
