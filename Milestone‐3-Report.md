@@ -276,23 +276,24 @@ Related to the submission of all the project deliverables for the project of the
 - I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.  
 
 ## 2.4. Yusuf Kağan Çiçekdağ
-  ### 2.4.1. Efforts
-| Task Name | Link | Related Issue |
-| - | - | - |
-| Fixed the Mobile App Initialization Issue | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67) | [#54](https://github.com/bounswe/bounswe2024group10/issues/54) |
-| Initialized Spring Boot and React Native (Expo) on my computer, helped other teammates for the initialization steps | N/A | [#67 (Spring Boot)](https://github.com/bounswe/bounswe2024group10/issues/67), [#53 (React Native)](https://github.com/bounswe/bounswe2024group10/issues/53) |
-| Created MyProfile and Post pages for mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/112) | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
-| Reviewed some pull requests | [PR #105](https://github.com/bounswe/bounswe2024group10/pull/105), [PR #106](https://github.com/bounswe/bounswe2024group10/pull/106), [PR #121](https://github.com/bounswe/bounswe2024group10/pull/121) | N/A |
-| Solved the "Android network error" with Gülşen Sabak | N/A | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
-| Implemented "Search" function for mobile application with Gülşen Sabak and Hüseyin Karataş, connected it with our backend search endpoint | [Corresponding contribution](https://github.com/bounswe/bounswe2024group10/commit/c485927177b5e16c0f6cb91bc8e6145410bf5488) | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
-| Created the initial version of the ER diagram | [March 29 Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#march-29-2024) | N/A |
-| Opened some pull requests | [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96), [PR #124](https://github.com/bounswe/bounswe2024group10/pull/124) | N/A |
-| Initialized main-mobile branch | [Branch initialization-Part 1](https://github.com/bounswe/bounswe2024group10/commit/f254480050df5894280222b2c294c1ea0ba00980), [Branch initialization-Part 2](https://github.com/bounswe/bounswe2024group10/commit/810332eb2d87611e183a7d11e644f2103d575540), [Branch initialization-Part 3](https://github.com/bounswe/bounswe2024group10/commit/bc255917774147357a59a5d880754d807cd02ac4) | N/A |
-| Opened mobile-main branch | [mobile-main branch](https://github.com/bounswe/bounswe2024group10/tree/mobile-main) | N/A |
-| Fixed a typo at database-main branch | [Branch Activity](https://github.com/bounswe/bounswe2024group10/activity?ref=database-main) | N/A |
-| Helped Gülşen Sabak and Hüseyin Karataş for writing the README file | [README file](https://github.com/bounswe/bounswe2024group10/blob/main/README.md) | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
-| Wrote my contributions to the Milestone 2 Report | [Milestone 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐2-Report) | [#128](https://github.com/bounswe/bounswe2024group10/issues/128) |
-  ### 2.4.2. Challenges Faced
+
+### 3 Most Important Issues
+[#???1](https://github.com/bounswe/bounswe2024group10/issues/???1) (Explanation 1)
+[#???2](https://github.com/bounswe/bounswe2024group10/issues/???2) (Explanation 2)
+[#???3](https://github.com/bounswe/bounswe2024group10/issues/???3) (Explanation 3)
+
+### 3 Most Important PRs
+[#???4](https://github.com/bounswe/bounswe2024group10/pull/???4) (Explanation 4)
+[#???5](https://github.com/bounswe/bounswe2024group10/pull/???5) (Explanation 5)
+[#???6](https://github.com/bounswe/bounswe2024group10/pull/???6) (Explanation 6)
+
+### Wiki Documentation
+[Nazlıcan Aka wiki](https://github.com/bounswe/bounswe2024group10/wiki/-----)
+
+### 2.4.1. Contributions After Milestone 2
+bla bla bla
+
+### 2.4.2. Challenges Faced
 Due to my curiosity about mobile and backend, I took part in both teams, however as we have started the implementation stage later than expected and the mobile application issues took more time than I have expected, I was not able to actively participate in the backend team and took an active role in the mobile team instead. Also, learning the main logic of React Native was arduous for me, as I took a false approach at first. Later, I got used to React Native. Thanks to Yasin Atlı, Gülşen Sabak and Hüseyin Karataş, I was able to adapt to mobile team and the main logic of doing frontend easier.
 
 Another big issue of mine was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and also after fixing an https request with an http one, it eventually worked.
