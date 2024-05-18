@@ -23,7 +23,7 @@ You can find our final release tag [here](https://github.com/bounswe/bounswe2024
 ### Installing project
 To install the project: go to the desired location in your machine and run ' git clone https://github.com/bounswe/bounswe2024group10.git'. Alternatively, one can download the code zip folder.
 
-## Project Structure
+### Project Structure
 After going to the root level of the project, you can access the src folder there. src folder contains backend,frontend and mobile codes.
 #### Running Frontend 
 Go to web/animaltrove folder.
@@ -44,7 +44,7 @@ run 'mvn spring-boot:run'
 Then you can access the backend api on localhost:8080
 
 
-## Environment Variables
+### Environment Variables
 You need to set up these necessary environment variables to run the application. Go to the root of your project and create .env file to keep environment variables. Fill the .env file with these variable.
 #### Spring Boot Settings
 ```
@@ -66,17 +66,17 @@ baseUrl: http://localhost:8080
 baseUrl: http://10.0.2.2:8080
 ```
 
-## docker-compose usage
+### docker-compose usage
 Docker compose file helps us to build and run the Spring Boot project, React project and the MySQL database through volume and image composition. To run the application, multiple images for the apps should be composed into the docker-compose and run there.
 
-### Building and running docker containers
+#### Building and running docker containers
 ```
 docker-compose up --build
 ```
 
 By default, started web application will be running on localhost:3000 and the spring application will be running of localhost:8080.
 
-## Running the application online
+### Running the application online
 Use that url to access the application: 165.22.95.135:3000
 
 ## 1.5. App Functionalities
