@@ -109,7 +109,7 @@ You can find app functionalities with screenshots [here](https://github.com/boun
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 | Frontend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---frontend-meeting) |
 | Backend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) |
-| Mobile-2 | |
+| Mobile-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-12-2024---mobile-meeting-2) |
 
 ## 1.9. Evaluation of Tools
 ### 1.9.1. Communication
