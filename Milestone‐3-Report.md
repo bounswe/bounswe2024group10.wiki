@@ -116,7 +116,8 @@ You can find our documented API [here](https://github.com/bounswe/bounswe2024gro
 
 ## 1.10. Evaluation of Tools
 ### 1.10.1. Communication
-Our main communication channel was Whatsapp because everyone can immediately see a message, which helps in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task.
+Our main communication channel was still Whatsapp as it was in the 2nd milestone, since everyone can immediately see the messages in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task. Issues helped us immensely to track down the tasks that were being forgotten. 
+
 
 ### 1.10.2. Project Plan
 For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
