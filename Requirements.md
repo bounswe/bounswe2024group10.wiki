@@ -69,7 +69,7 @@ Animal sightings.
        * 1.1.2.6.1. Users shall be able to see which users have commented on a post. (Done)
        * 1.1.2.6.2. Users shall be able to see the comments. (Done)
        * 1.1.2.6.3. Registered users shall be able to report comments. (Not Done)
-    * 1.1.2.7. Registered users shall be able to delete their comment on a post. (Not Done)
+    * 1.1.2.7. Registered users shall be able to delete their comment on a post. (Backend Done)
     * 1.1.2.8. Registered users shall be able to bookmark posts.(Done)
        * 1.1.2.8.1. User shall not be able to see which users have bookmarked a post. (Done)
     * 1.1.2.9. Registered users shall be able to unbookmark posts. (Done)
