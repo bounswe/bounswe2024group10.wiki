@@ -30,7 +30,7 @@
 * User searches about the family of cat: “Felidae”
 * User wants to comment on other users’ posts
 * User wants to create his/her own post 
-* User bookmarks some posts to see the posts later
+* User bookmarks some posts
 * User dislikes some posts that s/he doesn’t like.
 
 
@@ -42,8 +42,8 @@
 * User just want to see the content of the other users (not comment, not like, not dislike)
 * User enters the app
 * User continues as guest user from sign up page
-* User wants to search about “cats”
-* User makes search and find information about cat breeds.
+* User wants to search about “Picidae”
+* User makes search and find information about woodpeckers.
 * User tries to like a post
 * User faces a pop up since s/he cannot like a post because of his/her status
 
