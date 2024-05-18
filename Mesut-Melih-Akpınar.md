@@ -20,7 +20,10 @@
 | Lead Backend Meeting 2 and take notes. | | 1h | Organization | |
 | Distribute tasks between backend people and open issues | | 1h | Organization | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
 | Implement password encryption and authentication token. | | 4h | Implementation | |
-| Implement endpoints related to in-app posts. | 6h | | Implementation | [#134](../issues/134) |
+| Implement endpoints related to in-app posts. | | 6h | Implementation | [#134](../issues/134) |
+| Implement endpoints related to post-user interactions. | | 6h | Implementation | |
+| Fixed and resolved conflicts between the codes written by backend team. | | 8h | Implementation | |
+| Deployment to DigitalOcean | | 1h | Implementation | |
 </details>
 <details>
 <summary>Week 12</summary>
