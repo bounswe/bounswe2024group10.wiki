@@ -205,7 +205,7 @@ I wanted to learn about frontend, but I have no experience about any language or
 | Set up Digital Ocean droplet and add people's public SSH keys |                                   |
 | Lead Backend Meeting 2 and take notes.             |                                                   |
 | Distribute user-post interaction tasks between backend people and open issues | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
-| Fix dockerization.                                 | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137), [#144](../issues/144) |
+| Fix dockerization.                                 | [#144](../issues/144) |
 | Implement endpoints related to in-app posts.       | [#134](../issues/134), [#159](../issues/159), [#160](../issues/160)                             |
 | Implement feed API. | |
 | Implement endpoints related to post-user interactions. | [#162](../issues/162), [#169](../issues/169), [#182](../issues/182)                              |
