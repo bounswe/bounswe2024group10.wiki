@@ -1,6 +1,6 @@
 # 1. Executive Summary
 ## 1.1. Project Summary
-The domain of our project, Animal Troove, is animals. In our app, people can create an account to share pictures of their pets, rare animals they encounter, or an animal  that they saw and want to learn what it is. In these posts users can add a location and what is more is that they can also add the name of the animal to the post, which will be used to store the post semantically using Wikidata API.
+The domain of our project, Animal Troove, is animals. In our app, people can create an account to share pictures of their pets, rare animals they encounter, or an animal  that they saw and want to learn what it is, furthermore users can also engage in fun convsersations in the comments of the posts. When posting, users can add a location and the name of the animal to the post, which will be used to store the post semantically using Wikidata API.
 
 By using Wikidata API and utilizing semantic search, we can fetch interesting data about the animals, such as their diel cycle, speed, conservation status etc or find animals in a specific family. Moreover, when searching an animal, the posts containing animals that are in the same family also show up, enriching the learning experience.
 
