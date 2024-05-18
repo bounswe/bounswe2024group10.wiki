@@ -116,3 +116,42 @@
  | Created additional sequence diagrams | 30 mins | 30 mins | Bug fix | [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
  
 </details>
+
+
+<details>
+  <summary>Week 12</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Milestone 2 report is delivered  |
+ 
+
+</details>
+<details>
+  <summary>Week 13</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Milestone 2 review meeting | 30 min | 30 min | meeting | [#139](https://github.com/bounswe/bounswe2024group10/issues/139) |
+ | frontend 2 meeting | 30 min | 30 min | meeting | [#140](https://github.com/bounswe/bounswe2024group10/issues/140) |
+ 
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+ | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
+ | --- | --- | --- | --- | --- |
+ | Create the post page | 1 hour | 2 hours | mobile development | [#147](https://github.com/bounswe/bounswe2024group10/issues/147) |
+ | Redesigned the search page | 15 mins | 30 mins | mobile development | [#165](https://github.com/bounswe/bounswe2024group10/issues/165) |
+ | Redesigned the homepage | 30 mins | 30 mins | mobile development | N/A|
+ | Documented meeting notes for Mobile-2 meeting | 30 mins | 30 mins | Documentation | [#171](https://github.com/bounswe/bounswe2024group10/issues/171) |
+ | Attendent the mobile-2 meeting | 1 hour | 1 hour | Meeting | N/A |
+ | Created mobile apk | 30 mins | 30mins | mobile development | [#155](https://github.com/bounswe/bounswe2024group10/issues/155) |
+ | Connected backend API with the mobile app | 2 hours | 3 hours | mobile development | [#167](https://github.com/bounswe/bounswe2024group10/issues/167) |
+
+
+ 
+
+</details>
