@@ -128,6 +128,76 @@ Use that url to access the application: 165.22.95.135:3000
 
 ## 1.5. Documented API Functionalities
 
+# API Documentation for RegisteredUserController
+
+## Base URL
+All API requests are made to:
+```
+/api/users
+```
+
+## Endpoints
+
+### POST /register
+
+This endpoint is used to register a new user.
+
+#### Request
+
+The request body must include a JSON object with the following properties:
+
+- `userName` (string): The username of the user.
+- `email` (string): The email of the user.
+- `password` (string): The password of the user.
+- `name` (string): The name of the user.
+- `birthday` (date): The birthday of the user.
+- `bio` (string): The bio of the user.
+- `profilePicture` (byte array): The profile picture of the user.
+
+#### Response
+
+The response body returns a JSON object with the following properties:
+
+- `success` (boolean): Indicates if the registration was successful.
+- `message` (string): A message describing the result of the operation.
+
+### POST /login
+
+This endpoint is used to login a user.
+
+#### Request
+
+The request body must include a JSON object with the following properties:
+
+- `userName` (string): The username of the user.
+- `password` (string): The password of the user.
+
+#### Response
+
+The response body returns a JSON object with the following properties:
+
+- `success` (boolean): Indicates if the login was successful.
+- `message` (string): A message describing the result of the operation.
+- `token` (string): The JWT token for the authenticated session.
+
+### POST /details
+
+This endpoint is used to get the details of a user.
+
+#### Request
+
+The request body must include a JSON object with the following properties:
+
+- `username` (string): The username of the user.
+
+#### Response
+
+The response body returns a JSON object with the following properties:
+
+- `success` (boolean): Indicates if the operation was successful.
+- `message` (string): A message describing the result of the operation.
+- `user` (object): The user object with all the details of the user.
+
 ## 1.6. Status of the Requirements
 
 ## 1.7. Deliverables
