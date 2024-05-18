@@ -19,6 +19,7 @@ Registered users can also see their home page, which displays their posts.
 
 ## 1.3. Code and Release Tag
 You can find our final release tag [here](https://github.com/bounswe/bounswe2024group10/releases/tag/Group10-Practice-App-Releasev0.2)
+
 You can find our code [here](https://github.com/bounswe/bounswe2024group10)
 ## 1.4. Instruction for Building and Deploying the App
 ### Installing project
