@@ -87,7 +87,7 @@ You can find app functionalities with screenshots [here](https://github.com/boun
 
 ## 1.Y. API Documentation
 
-## 1.6. Deliverables
+## 1.7. Deliverables
 
 | Name | Status | Link |
 | - | - | - |
@@ -97,7 +97,7 @@ You can find app functionalities with screenshots [here](https://github.com/boun
 | User Tests | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests) |
 | Integration Tests | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Tests) |
 
-## 1.7. Application Meetings
+## 1.8. Application Meetings
 
 | Name | Link |
 | - | - |
@@ -108,43 +108,44 @@ You can find app functionalities with screenshots [here](https://github.com/boun
 | Database-Backend | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-24-2024) |
 | Mobile-1 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#april-26-2024) |
 | Frontend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---frontend-meeting) |
-| Backend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) 
+| Backend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) |
+| Mobile-2 | |
 
-## 1.8. Evaluation of Tools
-### 1.8.1. Communication
+## 1.9. Evaluation of Tools
+### 1.9.1. Communication
 Our main communication channel was Whatsapp because everyone can immediately see a message, which helps in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task.
 
-### 1.8.2. Project Plan
+### 1.9.2. Project Plan
 For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
 
-### 1.8.3. Backend Framework
+### 1.9.3. Backend Framework
 We used Java Spring for our backend framework, decision was almost unanimous, because most members were more experienced in Java's class structure rather than Python's. Also the team members who are knowledgable in Java Spring were able to teach the other backend subgroup members' the ropes effectively.
 
-### 1.8.4. Database
+### 1.9.4. Database
 For the database MySQL was chosen unanimously over PostgreSQL thanks to its ease of use. Moreover, most members were more familiar with MySQL making operating with it better for the group.
 
-### 1.8.5. Frontend
+### 1.9.5. Frontend
 We used React for developing our web application's frontend. Our main reason for using React is its user-friendly developing environment 
 .Moreover, React is supported by a large community, providing developers with extensive documentation, guides, and helpful resources. Additionally, numerous third-party libraries and tools further facilitate the development of React projects. Finally, React's JSX syntax offers an HTML-like structure, enhancing code readability and comprehensibility. This boosted our productivity and ensured consistent coding practices throughout the project.
 
 Also, we used react-native for our mobile application. React Native is a powerful framework for building cross-platform mobile applications, supported by a vast community and major industry players, resulting in a dynamic ecosystem and regularly updated libraries. Its component-based architecture allows for the modular development of mobile apps, ensuring reusability of components for cleaner and more maintainable code. This feauters of react-native have helped us a lot during the coding part of our mobile application.
 
-### 1.8.6. Cloud Computer
+### 1.9.6. Cloud Computer
 We used DigitalOcean for our cloud computer. Thanks to DigitalOcean's 200$ gift card, we were able to rent a relatively good computer for running our application.
 
-## 1.9. Team Management
+## 1.10. Team Management
 Almost as soon as our teams were assigned, we have created our Whatsapp group in order to provide a fast and efficient communiacation inside our group. At the first stages of our project, we started having online Discord meetings where everyone available in the team would come and discuss our tasks and progress. Then, at the start of implementation stage, we divided our group into 4 subgropus, which are dealing with web frontend, mobile frontend, backend and database; where people can take part in one or more groups as well. Also the groups were not entirely seperate, some people were working in two groups, some of them work in one but support others, or at least help providing necessary communication between groups in order to make our progress in a parallel and compatible manner. During the implementation stage, some people from our database team started to take part in other groups, as these groups require more humanpower and we had more than enough people assigned to the databse team. In parallel of these subgroup creations, we also created Whatsapp groups for these subgroups as well, for providing more domain-specific, fast and efficient communication. Some groups also were able to meet face to face during the implementation stage, thus the more knowledgable members were able to jump start the process easier, since the less knowledgable members were able to watch the coding process first-hand.
 
 Apart from these ways of communication, we were also active inside our GitHub repository as well. From the start of our project, we created and assigned issues for each other and discussed topics such as the current situation, up-to-dateness, how well and clear does the issue look, etc. under issue comments; while also providing support for some tasks (like installations, bug fixes, etc.) and gave practical solutions to each other. At first, we were not so active on our GitHub but after the first milestone, we realized that utilzing GitHub as a communication tool as well provides better trackability of our tasks and progress, as well as obtaining task-specific information in a faster and more detailed manner.
 
-## 1.10. Challenges
+## 1.11. Challenges
 From the start of our project till the end, we had some challenges. One of our first chalenges was the meeting scheduling and participation. As some people are working at somewhere where others can also have various other tasks, it was a bit difficult to find some time where everyone is available for a meeting. Also, as many people in our group live far away from the university, face-to-face meeting was almost impossible. As a solution, we had Discord meetings and tried to choose times so that a lot of group members would be available at that time.
 
 A second challenge which we have faced was learning how to do the implementation. Some of our group members were experienced in software-related tasks like frontend, backend, etc. while some others does know much about these topics. As a result, the initial steps were usually done by those experienced ones while others learned about their domains by available resources on the Internet and also codes which were written by others inside the group. During this process, these experienced people guide others to provide a better understanding of what they are doing, and it was indeed quite helpful for them.
 
 One of the biggest problems during the implementation was the time management of our tasks. As many people are busy with their tasks and responsibilities both inside and outside the school, it was hard to motivate ourselves for starting the implementation stage. As a result, things went on to the last minute and accordingly we were not able to fulfill all of our aimed objectives and some of them were missing. 
 
-## 1.11 Lessons Learned
+## 1.12 Lessons Learned
 After the 1st milestone we started communicating on issues more and we realized that issues were really effective at documenting what each person and subgroup was doing. Since there were different Whatsapp groups for subgroups we couldn't follow what the other teams were up to, but with issues we could manage to be in the loop for the main tasks.
 
 # 2. Member Contributions
@@ -195,20 +196,7 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
 
 ## 2.3. Yasin Atlı
   ### 2.3.1. Efforts
-| Task Name | Link | Related Issue |
-| - | - | - |
-| Chechked uniqueness of attributes and corrected them. |   |  [#60](https://github.com/bounswe/bounswe2024group10/issues/60)  |
-| Added some missing requirements |  | [#56](https://github.com/bounswe/bounswe2024group10/issues/56)  |
-| Did a git research and documented it |  [Git Reasearch]( https://github.com/bounswe/bounswe2024group10/wiki/Git-Research )   |  [#57](https://github.com/bounswe/bounswe2024group10/issues/57) |
-| Reviewed some pull requests | [PR #109](https://github.com/bounswe/bounswe2024group10/pull/109), [PR #96](https://github.com/bounswe/bounswe2024group10/pull/96) | N/A |
-| Solved the branch incompatibility problem  | N/A | [#92](https://github.com/bounswe/bounswe2024group10/issues/92) |
-| Created additional sequence diagrams | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)| [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
-| Opened some pull requests | [PR #80](https://github.com/bounswe/bounswe2024group10/pull/80), [PR #90](https://github.com/bounswe/bounswe2024group10/pull/90), [PR #112](https://github.com/bounswe/bounswe2024group10/pull/112) | N/A |
-| Created Login and Signup pages for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/85) |
-| Created the Main page for the mobile application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/90) | [#85](https://github.com/bounswe/bounswe2024group10/issues/91) |
-| Fixed UserGestureHandler error on mobile app. |  |  [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
-| Fixed Unique key error on mobile app. |  | [#107](https://github.com/bounswe/bounswe2024group10/issues/107)  |
-| Created the Post Details page for the web application | [Corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/80) | [#62](https://github.com/bounswe/bounswe2024group10/issues/62) |
+
 
   ### 2.3.2. Challenges Faced
   Programming for mobile and frontend, which I had never done before, brought along a plethora of challenges for me. To overcome these challenges, I had to delve deep into research. Despite the difficulties, this experience has been valuable for me.
