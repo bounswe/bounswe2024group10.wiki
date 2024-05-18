@@ -225,15 +225,22 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
 
 ## 2.3. Yasin Atlı
   ### 2.3.1 Top 3 most important issues
-  * [#147](https://github.com/bounswe/bounswe2024group10/issues/147) - 
-  * [#165](https://github.com/bounswe/bounswe2024group10/issues/165) - 
-  * [#167](https://github.com/bounswe/bounswe2024group10/issues/167) - 
+  * [#147](https://github.com/bounswe/bounswe2024group10/issues/147) - CreatePostScreen created for the mobile app
+  * [#165](https://github.com/bounswe/bounswe2024group10/issues/165) - Search page redesigned to improve search service
+  * [#167](https://github.com/bounswe/bounswe2024group10/issues/167) - Service response created for the mobile-backend connection
 
 
-  ### 2.3.2 Top 3 pull requests
+  ### 2.3.2 Top pull requests
   * [#168](https://github.com/bounswe/bounswe2024group10/pull/168) 
+  * [#158](https://github.com/bounswe/bounswe2024group10/pull/158)-- I have reviewed and resolved important conflicts
 
   ### 2.3.3 Contributions
+     I was actively involved in creating the APK file for the app, ensuring it was properly configured for both development and production environments. 
+  also redesigned the Search Page, implementing the necessary logic to handle search queries and dynamically update results. For the Create Post Page, I 
+  designed the UI and integrated the backend API to allow users to create new posts, including uploading images as base64-encoded strings. Additionally, 
+  I played a key role in redesigning our Home Page to improve user experience and performance, making it more intuitive and responsive. Specifically, I 
+  integrated the feed service on the Home Page, allowing users to view their feed posts more smoothly and efficiently. These efforts collectively 
+  enhanced the overall functionality and user experience of our app, ensuring it met the desired specifications and performance standards.
   
 
   ### 2.3.4 Challenges faced
@@ -247,6 +254,8 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
    handled, and managing the larger payload sizes that came with base64 data. Overall, these challenges necessitated a thorough understanding of both 
    frontend and backend integration, as well as robust error handling and user feedback mechanisms to create a seamless and responsive user experience.
   
+   ### Wiki Documentation
+   [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
 
 ## Honor Code Statements
 
