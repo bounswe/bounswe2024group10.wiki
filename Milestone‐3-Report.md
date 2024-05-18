@@ -236,6 +236,13 @@ I wanted to learn about frontend, but I have no experience about any language or
 | Deployment to DigitalOcean                         |                                                   |
   ### 2.2.2. Challenges Faced
 One challenge I encountered during the development process was related to the CORS policy of Spring, particularly when interfacing with the frontend. We Postman was getting responses successfully butbfrontend consistently encountered errors upon sending requests. This made harder to address the problem. Eventually, we identified that the CORS policy was restricting requests from the frontend, causing the errors. Adjusting the CORS configuration in Spring solved this problem.
+
+At the start of the 3rd milestone, everyone was excited, but as time went on, some people became less active. This meant that important tasks were left undone or not done well, which could have made our project fall behind. As the leader of the backend team, I stepped in and take on extra work to keep the project moving forward. This included writing key parts of the code, fixing errors, and sorting out problems in our work. While this was tough and sometimes frustrating, it taught me important lessons.
+
+I learned the importance of staying strong and flexible when facing problems. By taking charge and staying positive, I was able to keep the project on track. This experience also showed me how important good communication and leadership are. By talking regularly with my teammates, setting clear goals, and offering help, I was able to create a more cooperative and productive team.
+
+In the end, overcoming these challenges helped me grow as a leader and ensured the project was completed successfully. It reminded me that hard work and teamwork are essential for success.
+
 ## 2.3. Yasin Atlı
   ### 2.3.1. Efforts
 | Task Name | Link | Related Issue |
