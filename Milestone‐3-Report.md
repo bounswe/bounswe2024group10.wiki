@@ -53,19 +53,14 @@ baseUrl: http://10.0.2.2:8080
 ```
 
 ## docker-compose usage
-Docker compose file helps us to build and run the backend, frontend and the mysql database through volume and image composition. To run the application, multiple images for the apps should be composed into the docker-compose and run there.
+Docker compose file helps us to build and run the Spring Boot project, React project and the MySQL database through volume and image composition. To run the application, multiple images for the apps should be composed into the docker-compose and run there.
 
-### Building the docker images: 
+### Building and running docker containers
 ```
-docker-compose build --no-cache
-```
-
-### Running docker containers
-```
-docker-compose up
+docker-compose up --build
 ```
 
-By default, started web application will be running on localhost:3000 and the spring application will be running of localhost:8080 if no other port will specified in the application.properties file.
+By default, started web application will be running on localhost:3000 and the spring application will be running of localhost:8080.
 
 # Running the application online
 Use that url to access the application: 165.22.95.135:3000
