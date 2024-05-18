@@ -195,13 +195,32 @@ I learned the importance of staying strong and flexible when facing problems. By
 In the end, overcoming these challenges helped me grow as a leader and ensured the project was completed successfully. It reminded me that hard work and teamwork are essential for success.
 
 ## 2.3. Yasin Atlı
-  ### 2.3.1. Efforts
+  ### 2.3.1 Top 3 most important issues
+  * [#147](https://github.com/bounswe/bounswe2024group10/issues/147) - 
+  * [#165](https://github.com/bounswe/bounswe2024group10/issues/165) - 
+  * [#167](https://github.com/bounswe/bounswe2024group10/issues/167) - 
 
 
-  ### 2.3.2. Challenges Faced
-  Programming for mobile and frontend, which I had never done before, brought along a plethora of challenges for me. To overcome these challenges, I had to delve deep into research. Despite the difficulties, this experience has been valuable for me.
+  ### 2.3.2 Top 3 pull requests
+  * [#168](https://github.com/bounswe/bounswe2024group10/pull/168) 
 
-   I resolved the inconsistency issue in the branches by learning and utilizing GitHub's revert feature, bringing our branch back to its intended state. Additionally, I fixed the userGestureHandler error in our mobile application by importing the react-native gesture handler library and making necessary adjustments in the application file. This error had been a significant source of distraction for us, and finding the solution relieved not only myself but also my fellow team members. When connecting our mobile application to the backend, we encountered a CORS error, which we resolved by connecting it to the API URL specific to mobile, thus addressing the CORS issue.
+  ### 2.3.3 Contributions
+  
+
+  ### 2.3.4 Challenges faced
+  
+
+## Honor Code Statements
+
+### Yasin ATLI
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Gülşen Sabak, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.  
 
 ## 2.4. Yusuf Kağan Çiçekdağ
   ### 2.4.1. Efforts
