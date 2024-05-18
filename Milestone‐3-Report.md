@@ -361,4 +361,3 @@ Wrote the dockerfile for the web and work on the deployment. Also worked on the 
 I faced with the CORS policy issue in our server. So I had to do a research for the annotation to be used in the back-end server. Also testing and debugging the endpoints were challenging and took my time. Additionally the dockerfile and the deployment process was very hard since I have no prior experience on them. I believe that deployment was very hard and took a lot of time to learn and solve the problems we faced with .
 
 
-Prepared by: Ali Bartu Konca 2021400177
