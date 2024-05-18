@@ -208,6 +208,15 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
   
 
   ### 2.3.4 Challenges faced
+       In developing our React Native mobile app, we encountered several challenges while integrating API requests, particularly with adapting the search 
+   service results and connecting the create post service to the appropriate endpoints. Firstly, handling the dynamic nature of search results required 
+   careful state management to ensure that the UI accurately reflected real-time data changes without causing performance issues. This involved 
+   optimizing our use of hooks and ensuring that asynchronous operations were efficiently managed. Additionally, configuring the create post service 
+   presented its own set of difficulties, such as ensuring secure and reliable data transmission to the server, handling potential network errors 
+   gracefully, and validating user input to prevent any faulty data from being sent. Moreover, integrating base64-encoded images into the create post 
+   service added an extra layer of complexity. We faced challenges in encoding images correctly, ensuring the resulting base64 string was efficiently 
+   handled, and managing the larger payload sizes that came with base64 data. Overall, these challenges necessitated a thorough understanding of both 
+   frontend and backend integration, as well as robust error handling and user feedback mechanisms to create a seamless and responsive user experience.
   
 
 ## Honor Code Statements
