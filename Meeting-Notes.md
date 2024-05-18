@@ -1,3 +1,34 @@
+# May 12, 2024
+### ⏰ Time: 
+* 14.00 - 15.00
+### 👥 Channel: 
+* Discord
+### ✏️ Note taker: 
+* Yasin ATLI
+### ✅ Participants:
+* ✅ Yasin ATLI
+* ✅ Gülşen Sabak
+* ✅ Yusuf Kağan Çiçekdağ
+
+    
+### 📝 Agenda:
+* Meet and discuss the overall status of the project.
+* Second meeting of mobile team.
+* Do the distribution of tasks.
+
+### 💬 Discussion:
+* Discussed the status of the mobile app.  
+* Discussed the design of the pages.
+* Reviewed the web front-end codes to check the similarities between mobile and web development.
+* Discussed the necessary pages to implement.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [#157](https://github.com/bounswe/bounswe2024group10/issues/157) | Gülşen Sabak| 16.05.2024 |
+| [#147](https://github.com/bounswe/bounswe2024group10/issues/147) | Yasin ATLI | 16.05.2024 |
+
 # May 11, 2024 - Backend Meeting
 ### ⏰ Time: 
 * 10:00 - 10:30
