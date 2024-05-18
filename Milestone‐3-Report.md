@@ -371,22 +371,23 @@ While writing the classes for database implementation, I realized we did our who
 | Contributed to the searching logic in the mobile app. |[#123](../issues/123) |
   ### 2.7.2. Challenges Faced
 Version Control and Collaboration: Managing code changes and collaborating with my team was challenging since I have not worked on such team in which every team member edits the same repository. Some Conflicts and unexpected git errors have occured during development process.
+
+
+
+
+
+
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
-| Task Name | Link | Related Issue |
-| - | - | - |
-| Created the sequence diagrams with the contributions of Yasin Atlı | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
-| Helped Oğuzhan Tuncer create the use case diagram | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
-| Created the class diagram | [Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/76) |
-| Wrote the executive summary part of the report | [Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%902-Report) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/128) |
-| Coded some of the relations, these relations are mentioned in the comments of the issue, in the database | [Database](https://github.com/bounswe/bounswe2024group10/blob/main/src/backend/animaltroove/DBSQL/DB.sql) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/69) |
-| Created the fields in the database with Gülşen Sabak and Ömer Faruk Erzurumluoğlu | [Database](https://github.com/bounswe/bounswe2024group10/blob/main/src/backend/animaltroove/DBSQL/DB.sql) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/50) |
-| Written the SPARQL queries for the search function and helped Melih Akpınar implement them | [Search Service](https://github.com/bounswe/bounswe2024group10/blob/backend-main/src/backend/animaltroove/src/main/java/com/bounswe2024group10/animaltroove/service/SearchService.java) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/100) |
-| Reviewed and modified Melih Akpınar's pull request for the search endpoint | [Pull Request](https://github.com/bounswe/bounswe2024group10/pull/116) | N/A |
-| Opened a branch for some changes for the search functionality | [Branch](https://github.com/bounswe/bounswe2024group10/tree/bartukonca-search-1) | N/A |
-| Opened a pull request for updating the query with Hüseyin Karataş | [Pull Request](https://github.com/bounswe/bounswe2024group10/pull/121) | [Related Issue](https://github.com/bounswe/bounswe2024group10/issues/123) |
+For this milestone I have implemented semantic value for the posts, which is the family of the animal name in the post, to be able to find the related posts when searching for an animal you can see the [pull request](https://github.com/bounswe/bounswe2024group10/pull/195) and the related [issue](https://github.com/bounswe/bounswe2024group10/issues/197).
+
+I have also added more queries to the search to find animals more effectively, added a functionality to be able to find animals from a family, added a functionality to be able to see related animals and related posts to the searched animal, added the functionality to be able to search for users. You can see the related [issue](https://github.com/bounswe/bounswe2024group10/issues/161) and the [pull request](https://github.com/bounswe/bounswe2024group10/pull/178)
+
+I have also written the summary and the status of the project for the report, [tagged](https://github.com/bounswe/bounswe2024group10/releases/tag/Group10-Practice-App-Releasev0.2) the final release of the project, tested and screenshotted the [app functionalities](https://github.com/bounswe/bounswe2024group10/wiki/App-Functionalities), updated the [final status of the requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements), researched and written the yaml file for the [documented API functionalities](https://github.com/bounswe/bounswe2024group10/blob/main/openapi.yaml) of the app with the initial written documentation from Ömer Faruk Erzurumluoğlu.
+| Written the  | |
   ### 2.8.2. Challenges Faced
 Beginning the implementation stage was difficult for me since I don't have any experience in these fields, so I decided to enter the database subgroup because it seemed the easiest to learn and implement. However, I also didn't take the course on databases as well, which caused me to lag behind a bit. Moreover, following my team was also difficult when making certain implementation decisions because I had no idea about the pros and cons of each decision. But thankfully my team was understanding and they shared resources for learning these topics, and coding together face to face also helped me follow the process and ask questions and understand greatly.
+
 
 
 
