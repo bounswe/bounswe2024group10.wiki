@@ -235,7 +235,7 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
   * [#158](https://github.com/bounswe/bounswe2024group10/pull/158)-- I have reviewed and resolved important conflicts
 
   ### 2.3.3 Contributions
-     I was actively involved in creating the APK file for the app, ensuring it was properly configured for both development and production environments. 
+  I was actively involved in creating the APK file for the app, ensuring it was properly configured for both development and production environments. 
   also redesigned the Search Page, implementing the necessary logic to handle search queries and dynamically update results. For the Create Post Page, I 
   designed the UI and integrated the backend API to allow users to create new posts, including uploading images as base64-encoded strings. Additionally, 
   I played a key role in redesigning our Home Page to improve user experience and performance, making it more intuitive and responsive. Specifically, I 
@@ -244,7 +244,7 @@ In the end, overcoming these challenges helped me grow as a leader and ensured t
   
 
   ### 2.3.4 Challenges faced
-       In developing our React Native mobile app, we encountered several challenges while integrating API requests, particularly with adapting the search 
+   In developing our React Native mobile app, we encountered several challenges while integrating API requests, particularly with adapting the search 
    service results and connecting the create post service to the appropriate endpoints. Firstly, handling the dynamic nature of search results required 
    careful state management to ensure that the UI accurately reflected real-time data changes without causing performance issues. This involved 
    optimizing our use of hooks and ensuring that asynchronous operations were efficiently managed. Additionally, configuring the create post service 
