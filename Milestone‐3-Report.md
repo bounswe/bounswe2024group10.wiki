@@ -193,16 +193,10 @@ I wanted to learn about frontend, but I have no experience about any language or
 | Distribute user-post interaction tasks between backend people and open issues | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
 | Fix dockerization.                                 | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137), [#144](../issues/144) |
 | Implement endpoints related to in-app posts.       | [#134](../issues/134), [#159](../issues/159), [#160](../issues/160)                             |
-| Implement endpoints related to post-user interactions. | [#182](../issues/182)                              |
+| Implement endpoints related to post-user interactions. | [#162](../issues/162), [#169](../issues/169), [#182](../issues/182)                              |
 | Fixed and resolved conflicts between the codes written by backend team. |                   |
-| Deliver all the front-end team's requests before the project presentation. |                   |
+| Deliver all the front-end team's requests before the project presentation. | [#176](../issues/176), [#179](../issues/179), [#180](../issues/180) |
 | Deployment to DigitalOcean                         |                                                   |
-| Implement get comments                             | [#180](../issues/180)                             |
-| Implement comment getter functions                 | [#179](../issues/179)                             |
-| Add search by animalName                           | [#176](../issues/176)                             |
-| Implement comments                                 | [#169](../issues/169)                             |
-| Implement bookmark                                 | [#162](../issues/162)                             |
-| Fix docker files                                   | [#144](../issues/144)                             |
   ### 2.2.2. Challenges Faced
 One challenge I encountered during the development process was related to the CORS policy of Spring, particularly when interfacing with the frontend. We Postman was getting responses successfully butbfrontend consistently encountered errors upon sending requests. This made harder to address the problem. Eventually, we identified that the CORS policy was restricting requests from the frontend, causing the errors. Adjusting the CORS configuration in Spring solved this problem.
 ## 2.3. Yasin Atlı
