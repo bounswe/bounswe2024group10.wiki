@@ -1,4 +1,4 @@
-# May 12, 2024
+# May 12, 2024 - Mobile Meeting-2
 ### ⏰ Time: 
 * 14.00 - 15.00
 ### 👥 Channel: 
