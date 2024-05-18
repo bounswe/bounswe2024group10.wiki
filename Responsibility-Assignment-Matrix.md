@@ -14,7 +14,7 @@
 * NA: Nazlıcan Aka
 * OK: Onur Kafkas
 * OT: Oğuzhan Tuncer
-* ÖFE: Ömer Faruz Erzurumluoğlu
+* ÖFE: Ömer Faruk Erzurumluoğlu
 * YA: Yasin Atlı
 * YKÇ: Yusuf Kağan Çiçekdağ
 
