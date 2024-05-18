@@ -175,21 +175,34 @@ One of the biggest problems during the implementation was the time management of
 I wanted to learn about frontend, but I have no experience about any language or technology used in frontend. Therefore, I have leant about some basics needs for creating frontend, [here is the issue #70](https://github.com/bounswe/bounswe2024group10/issues/70). In addition to frontend, I did not have much knowledge about git and gitHub. So, I have gotten help from my teammates, Melih Akpınar halp me, [here is the issue #97](https://github.com/bounswe/bounswe2024group10/issues/97).
 ## 2.2. Melih Akpınar
   ### 2.2.1. Efforts
-| Task Name                                       | Related Issue |
-| ---------------------------------------------- | ------------- |
-| Create communication channels for backend team. | |
-| Create Spring Boot project and initialize backend. | [#68](../issues/68) |
-| Make Spring Boot configurations. | [#68](../issues/68) |
+| Task                                               | Related                                     |
+| -------------------------------------------------- | ------------------------------------------------- |
+| Create communication channels for backend team.    |                                                   |
+| Create Spring Boot project and initialize backend. | [#68](../issues/68)                               |
+| Make Spring Boot configurations.                   | [#68](../issues/68)                               |
 | Implement a mock Animal entity class as an example for issue [#81](../issues/81) to show my teammates how it's done. | [#81](../issues/81) |
-| Split tasks and open issues for backend team   | [#81](../issues/81), [#82](../issues/82) |
-| Design backend structure. | |
-| Implement register and log in services. | [#81](../issues/81), [#82](../issues/82) |
-| Implement register and log in controllers. | [#81](../issues/81), [#82](../issues/82) |
-| Implement SearchController. | [#123](../issues/123) |
-| Implement SearchService. | [#123](../issues/123) |
-| Fix login endpoint bug detected by @OguzTNCR. | [#102](../issues/102) |
-| Fix CORS policy bug. | |
-| Set up Digital Ocean droplet and add people's public SSH keys | |
+| Split tasks and open issues for backend team       | [#81](../issues/81), [#82](../issues/82)          |
+| Design backend structure.                          |                                                   |
+| Implement register / login API.                    | [#81](../issues/81), [#82](../issues/82)          |
+| Implement the very first version of the search API. | [#123](../issues/123)                             |
+| Fix login endpoint bug detected by @OguzTNCR.      | [#102](../issues/102)                             |
+| Implement password encryption and authentication token. |                                   |
+| Fix CORS policy bug.                               |                                                   |
+| Set up Digital Ocean droplet and add people's public SSH keys |                                   |
+| Lead Backend Meeting 2 and take notes.             |                                                   |
+| Distribute user-post interaction tasks between backend people and open issues | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
+| Fix dockerization.                                 | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137), [#144](../issues/144) |
+| Implement endpoints related to in-app posts.       | [#134](../issues/134), [#159](../issues/159), [#160](../issues/160)                             |
+| Implement endpoints related to post-user interactions. | [#182](../issues/182)                              |
+| Fixed and resolved conflicts between the codes written by backend team. |                   |
+| Deliver all the front-end team's requests before the project presentation. |                   |
+| Deployment to DigitalOcean                         |                                                   |
+| Implement get comments                             | [#180](../issues/180)                             |
+| Implement comment getter functions                 | [#179](../issues/179)                             |
+| Add search by animalName                           | [#176](../issues/176)                             |
+| Implement comments                                 | [#169](../issues/169)                             |
+| Implement bookmark                                 | [#162](../issues/162)                             |
+| Fix docker files                                   | [#144](../issues/144)                             |
   ### 2.2.2. Challenges Faced
 One challenge I encountered during the development process was related to the CORS policy of Spring, particularly when interfacing with the frontend. We Postman was getting responses successfully butbfrontend consistently encountered errors upon sending requests. This made harder to address the problem. Eventually, we identified that the CORS policy was restricting requests from the frontend, causing the errors. Adjusting the CORS configuration in Spring solved this problem.
 ## 2.3. Yasin Atlı
