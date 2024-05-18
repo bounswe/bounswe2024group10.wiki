@@ -193,6 +193,7 @@ I wanted to learn about frontend, but I have no experience about any language or
 | Distribute user-post interaction tasks between backend people and open issues | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137) |
 | Fix dockerization.                                 | [#134](../issues/134), [#135](../issues/135), [#136](../issues/136), [#137](../issues/137), [#144](../issues/144) |
 | Implement endpoints related to in-app posts.       | [#134](../issues/134), [#159](../issues/159), [#160](../issues/160)                             |
+| Implement feed API. | |
 | Implement endpoints related to post-user interactions. | [#162](../issues/162), [#169](../issues/169), [#182](../issues/182)                              |
 | Fixed and resolved conflicts between the codes written by backend team. |                   |
 | Deliver all the front-end team's requests before the project presentation. | [#176](../issues/176), [#179](../issues/179), [#180](../issues/180) |
