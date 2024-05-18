@@ -148,7 +148,9 @@ A second challenge which we have faced was learning how to do the implementation
 One of the biggest problems during the implementation was the time management of our tasks. As many people are busy with their tasks and responsibilities both inside and outside the school, it was hard to motivate ourselves for starting the implementation stage. As a result, things went on to the last minute and accordingly we were not able to fulfill all of our aimed objectives and some of them were missing. 
 
 ## 1.13. Lessons Learned
-After the 1st milestone we started communicating on issues more and we realized that issues were really effective at documenting what each person and subgroup was doing. Since there were different Whatsapp groups for subgroups we couldn't follow what the other teams were up to, but with issues we could manage to be in the loop for the main tasks.
+After the 1st milestone we started communicating on issues more and we realized that issues were really effective at documenting what each person and subgroup was doing. Since there were different Whatsapp groups for subgroups we couldn't follow what the other teams were up to, but with the help of issues we could manage to be in the loop for the main tasks of each group.
+
+Coding face to face was also quite effective. Right before the deadline we met in the Computer Engineering Department's student lounge and coded there with most of the team members present. The less knowledgeble members were able to watch or ask questions and understand the implementation much better.
 
 # 2. Member Contributions
 ## 2.9. Nazlıcan Aka
