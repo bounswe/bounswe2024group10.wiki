@@ -278,17 +278,17 @@ Related to the submission of all the project deliverables for the project of the
 ## 2.4. Yusuf Kağan Çiçekdağ
 
 ### 3 Most Important Issues
-[#???1](https://github.com/bounswe/bounswe2024group10/issues/???1) (Explanation 1)
-[#???2](https://github.com/bounswe/bounswe2024group10/issues/???2) (Explanation 2)
-[#???3](https://github.com/bounswe/bounswe2024group10/issues/???3) (Explanation 3)
+* [#???1](https://github.com/bounswe/bounswe2024group10/issues/???1) -Explanation 1
+* [#???2](https://github.com/bounswe/bounswe2024group10/issues/???2) -Explanation 2
+* [#???3](https://github.com/bounswe/bounswe2024group10/issues/???3) -Explanation 3
 
 ### 3 Most Important PRs
-[#???4](https://github.com/bounswe/bounswe2024group10/pull/???4) (Explanation 4)
-[#???5](https://github.com/bounswe/bounswe2024group10/pull/???5) (Explanation 5)
-[#???6](https://github.com/bounswe/bounswe2024group10/pull/???6) (Explanation 6)
+[#???4](https://github.com/bounswe/bounswe2024group10/pull/???4) -Explanation 4
+[#???5](https://github.com/bounswe/bounswe2024group10/pull/???5) -Explanation 5
+[#???6](https://github.com/bounswe/bounswe2024group10/pull/???6) -Explanation 6
 
 ### Wiki Documentation
-[Nazlıcan Aka wiki](https://github.com/bounswe/bounswe2024group10/wiki/-----)
+[Yusuf Kağan Çiçekdağ Wiki Page](https://github.com/bounswe/bounswe2024group10/wiki/-----)
 
 ### 2.4.1. Contributions After Milestone 2
 bla bla bla
