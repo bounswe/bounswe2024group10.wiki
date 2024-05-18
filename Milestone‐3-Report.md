@@ -17,55 +17,8 @@ Login and register functionalities were working before the 2nd milestone but we 
 
 Registered users can also see their home page, which displays their posts.
 
-## 1.Y. Functionalities of the Application
-
-### Users can create an account by giving a username, e-mail, name and surname and password.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/25a84ab9-6257-44ab-849b-dca40aa8bc59)
-### E-mail is checked if it is available.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/66d0bc2b-b157-4852-a0bf-e9971a5fb78b)
-### E-mail has to be in valid form
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6af93d90-9473-4cb9-bfd3-6a43898c784b)
-### Username is checked if it is available.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/52127f14-1d06-4df4-91d2-0a934957987f)
-### Password must be secure enough
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/64a2f20a-f571-42ed-a01e-fb6bfa537575)
-### Users can log in with their credentials.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/d0344f56-d9d7-4552-8594-35fd3955da89)
-### Users must enter the correct values
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/9d268922-be9e-4795-87e9-abe18d5e1d03)
-### Registered Users can create posts by entering a picture, caption, animal name and a location.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/8e36b5fa-5117-470f-ae15-cdf958bcfee5)
-### Registered Users can (un)like a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/3b7efdc7-392f-491f-99b4-14ed95e4ea81)
-### Guest Users can not like a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/858cfc14-8a67-445c-91f0-51afb8db6612)
-### Registered Users can (un)dislike a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1d151f7f-fa5c-413d-af38-1098cfc65dca)
-### Guest Users can not dislike a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/874877ea-ae2c-4120-9852-a4961321aea0)
-### Registered Users can (un)bookmark a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/e123184f-e232-412e-a309-475ce48f151f)
-### Guest Users can not bookmark a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/7004cd31-2e27-4490-a8a9-b016715ea17e)
-
-
-### Registered Users can comment on a post
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/4f79de0b-b71d-4caf-996c-2fdd6ffd59fe)
-### Guest Users can not comment on a post 
-(Unfortunately the pop-up message says that they have commented succesfully, however they can not)
-### All Users can see the comments on a post.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/c6087877-bc92-4262-99a3-f00f60ff7064)
-### All users can search species on the search bar
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1a72ba43-963a-4cb1-8c2b-0c351f193a51)
-### All users can search families on the search bar
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6dc83a54-d3b5-4861-8f9f-578ffc24563f)
-### All users can see the feed
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/17f5139b-b54e-4c6f-b147-d2bf41a7fb4c)
-### Registered users can see their own page.
-![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/a6df22f2-408d-4349-be7a-06d9a7f1ebb0)
-
 ## 1.3. Code and Release Tag
-
+You can find our final release tag [here](https://github.com/bounswe/bounswe2024group10/releases/tag/Group10-Practice-App-Releasev0.2)
 ## 1.4. Instruction for Building and Deploying the App
 ## Installing project
 To install the project: go to the desired location in your machine and run ' git clone https://github.com/bounswe/bounswe2024group10.git'. Alternatively, one can download the code zip folder.
@@ -123,96 +76,65 @@ docker-compose up --build
 
 By default, started web application will be running on localhost:3000 and the spring application will be running of localhost:8080.
 
-# Running the application online
+## Running the application online
 Use that url to access the application: 165.22.95.135:3000
 
-## 1.5. Documented API Functionalities
+## 1.5. App Functionalities
 
-# API Documentation for RegisteredUserController
+### Users can create an account by giving a username, e-mail, name and surname and password.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/25a84ab9-6257-44ab-849b-dca40aa8bc59)
+### E-mail is checked if it is available.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/66d0bc2b-b157-4852-a0bf-e9971a5fb78b)
+### E-mail has to be in valid form
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6af93d90-9473-4cb9-bfd3-6a43898c784b)
+### Username is checked if it is available.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/52127f14-1d06-4df4-91d2-0a934957987f)
+### Password must be secure enough
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/64a2f20a-f571-42ed-a01e-fb6bfa537575)
+### Users can log in with their credentials.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/d0344f56-d9d7-4552-8594-35fd3955da89)
+### Users must enter the correct values
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/9d268922-be9e-4795-87e9-abe18d5e1d03)
+### Registered Users can create posts by entering a picture, caption, animal name and a location.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/8e36b5fa-5117-470f-ae15-cdf958bcfee5)
+### Registered Users can (un)like a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/3b7efdc7-392f-491f-99b4-14ed95e4ea81)
+### Guest Users can not like a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/858cfc14-8a67-445c-91f0-51afb8db6612)
+### Registered Users can (un)dislike a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1d151f7f-fa5c-413d-af38-1098cfc65dca)
+### Guest Users can not dislike a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/874877ea-ae2c-4120-9852-a4961321aea0)
+### Registered Users can (un)bookmark a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/e123184f-e232-412e-a309-475ce48f151f)
+### Guest Users can not bookmark a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/7004cd31-2e27-4490-a8a9-b016715ea17e)
+### Registered Users can comment on a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/4f79de0b-b71d-4caf-996c-2fdd6ffd59fe)
+### Guest Users can not comment on a post 
+(Unfortunately the pop-up message says that they have commented succesfully, however they can not)
+### All Users can see the comments on a post.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/c6087877-bc92-4262-99a3-f00f60ff7064)
+### All users can search species on the search bar
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1a72ba43-963a-4cb1-8c2b-0c351f193a51)
+### All users can search families on the search bar
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6dc83a54-d3b5-4861-8f9f-578ffc24563f)
+### All users can see the feed
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/17f5139b-b54e-4c6f-b147-d2bf41a7fb4c)
+### Registered users can see their own page.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/a6df22f2-408d-4349-be7a-06d9a7f1ebb0)
 
-## Base URL
-All API requests are made to:
-```
-/api/users
-```
-
-## Endpoints
-
-### POST /register
-
-This endpoint is used to register a new user.
-
-#### Request
-
-The request body must include a JSON object with the following properties:
-
-- `userName` (string): The username of the user.
-- `email` (string): The email of the user.
-- `password` (string): The password of the user.
-- `name` (string): The name of the user.
-- `birthday` (date): The birthday of the user.
-- `bio` (string): The bio of the user.
-- `profilePicture` (byte array): The profile picture of the user.
-
-#### Response
-
-The response body returns a JSON object with the following properties:
-
-- `success` (boolean): Indicates if the registration was successful.
-- `message` (string): A message describing the result of the operation.
-
-### POST /login
-
-This endpoint is used to login a user.
-
-#### Request
-
-The request body must include a JSON object with the following properties:
-
-- `userName` (string): The username of the user.
-- `password` (string): The password of the user.
-
-#### Response
-
-The response body returns a JSON object with the following properties:
-
-- `success` (boolean): Indicates if the login was successful.
-- `message` (string): A message describing the result of the operation.
-- `token` (string): The JWT token for the authenticated session.
-
-### POST /details
-
-This endpoint is used to get the details of a user.
-
-#### Request
-
-The request body must include a JSON object with the following properties:
-
-- `username` (string): The username of the user.
-
-#### Response
-
-The response body returns a JSON object with the following properties:
-
-- `success` (boolean): Indicates if the operation was successful.
-- `message` (string): A message describing the result of the operation.
-- `user` (object): The user object with all the details of the user.
-
-## 1.6. Status of the Requirements
-
-## 1.7. Deliverables
+## 1.6. Deliverables
 
 | Name | Status | Link |
 | - | - | - |
-| Use Case Diagram | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram) |
-| Sequence Diagram | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams) |
-| Class Diagram | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram) |
+| Final Status of the Requirements | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Requirements) |
 | RAM | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix) |
 | Project Plan | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan) |
 | User Tests | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests) |
 | Integration Tests | Delivered | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Tests) |
 
-## 1.8. Application Meetings
+## 1.7. Application Meetings
 
 | Name | Link |
 | - | - |
@@ -225,33 +147,26 @@ The response body returns a JSON object with the following properties:
 | Frontend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---frontend-meeting) |
 | Backend-2 | [Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) 
 
-## 1.9. Evaluation of Tools
-### 1.9.1 Diagrams
-For ER diagram we used lucas.app for generating the ER diagram. We tried to use its SQL generation by diagram feature but it did not work as we assumed. Since we tried to use this feature, our database implementation was flawed. Then, we fixed our ER diagram on lucas.app and wrote the SQL code by hand. At the near end we polished some of our mistakes.
-  
-For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
-
-However, for creating the use case diagram and the class diagram we used draw.io since it was easier to handle the many connections/relations between elements by drawing it by hand, moreover creating more complex connection based diagrams is easier if the creator can see the big picture while creating the diagram because they can avoid mistakes better. 
-
-### 1.9.2. Communication
+## 1.8. Evaluation of Tools
+### 1.8.1. Communication
 Our main communication channel was Whatsapp because everyone can immediately see a message, which helps in urgent scenerios. We also used independent subgroup Whatsapp channels to communicate subgroup related things. Moreover, by listening to the feedback, we started using issues more actively, using them for discussion spaces helped us focus on topics clearly and follow the progress of each task.
 
-### 1.9.3. Project Plan
+### 1.8.2. Project Plan
 For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
 
-### 1.9.4. Backend Framework
+### 1.8.3. Backend Framework
 We used Java Spring for our backend framework, decision was almost unanimous, because most members were more experienced in Java's class structure rather than Python's. Also the team members who are knowledgable in Java Spring were able to teach the other backend subgroup members' the ropes effectively.
 
-### 1.9.5. Database
+### 1.8.4. Database
 For the database MySQL was chosen unanimously over PostgreSQL thanks to its ease of use. Moreover, most members were more familiar with MySQL making operating with it better for the group.
 
-### 1.9.6. Frontend
+### 1.8.5. Frontend
 We used React for developing our web application's frontend. Our main reason for using React is its user-friendly developing environment 
 .Moreover, React is supported by a large community, providing developers with extensive documentation, guides, and helpful resources. Additionally, numerous third-party libraries and tools further facilitate the development of React projects. Finally, React's JSX syntax offers an HTML-like structure, enhancing code readability and comprehensibility. This boosted our productivity and ensured consistent coding practices throughout the project.
 
 Also, we used react-native for our mobile application. React Native is a powerful framework for building cross-platform mobile applications, supported by a vast community and major industry players, resulting in a dynamic ecosystem and regularly updated libraries. Its component-based architecture allows for the modular development of mobile apps, ensuring reusability of components for cleaner and more maintainable code. This feauters of react-native have helped us a lot during the coding part of our mobile application.
 
-### 1.9.7. Cloud Computer
+### 1.8.6. Cloud Computer
 We used DigitalOcean for our cloud computer. Thanks to DigitalOcean's 200$ gift card, we were able to rent a relatively good computer for running our application.
 
 ## 1.10. Team Management
