@@ -3,6 +3,31 @@
 
 ## 1.2. Project Status
 
+## 1.Y. Functionalities of the Application
+
+*Users can create an account by giving a username, e-mail, name and surname and password. Username and e-mail are checked if they are already taken and the password is checked if it is secure enough.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/25a84ab9-6257-44ab-849b-dca40aa8bc59)
+*Users can log in with their credentials.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/d0344f56-d9d7-4552-8594-35fd3955da89)
+* Registered Users can create posts by entering a picture, caption, animal name and a location.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/8e36b5fa-5117-470f-ae15-cdf958bcfee5)
+* Registered Users can like a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/3b7efdc7-392f-491f-99b4-14ed95e4ea81)
+* Registered Users can dislike a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1d151f7f-fa5c-413d-af38-1098cfc65dca)
+* Registered Users can comment on a post
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/4f79de0b-b71d-4caf-996c-2fdd6ffd59fe)
+* All Users can see the comments on a post.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/c6087877-bc92-4262-99a3-f00f60ff7064)
+* All users can search species on the search bar
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/1a72ba43-963a-4cb1-8c2b-0c351f193a51)
+* All users can search families on the search bar
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/6dc83a54-d3b5-4861-8f9f-578ffc24563f)
+* All users can see the feed
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/17f5139b-b54e-4c6f-b147-d2bf41a7fb4c)
+* Registered users can see their own page.
+![resim](https://github.com/bounswe/bounswe2024group10/assets/123084352/a6df22f2-408d-4349-be7a-06d9a7f1ebb0)
+
 ## 1.3. Code and Release Tag
 
 ## 1.4. Instruction for Building and Deploying the App
