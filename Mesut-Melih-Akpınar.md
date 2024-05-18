@@ -23,6 +23,7 @@
 | Implement endpoints related to in-app posts. | | 6h | Implementation | [#134](../issues/134) |
 | Implement endpoints related to post-user interactions. | | 6h | Implementation | |
 | Fixed and resolved conflicts between the codes written by backend team. | | 8h | Implementation | |
+| Deliver aall the front-end team's requests before the project presentation. | | 12h | Implementation | |
 | Deployment to DigitalOcean | | 1h | Implementation | |
 </details>
 <details>
