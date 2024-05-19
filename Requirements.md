@@ -80,7 +80,7 @@ Animal sightings.
     * 1.1.2.14. Registered users shall be able to delete their posts.(Not Done)
 
 
- * 1.1.3. Search (Rarely some search results may be irrelevant; some searched terms may need be written case sensitively)
+ * 1.1.3. Search (Rarely some search results may be irrelevant; some searched terms may need be written case sensitively; some family searches may return results that contain the searched keyword for example when "cat" is searched two results show up "house cat" and "saber-toothed cat", in this case one of the results must be re-entered to clarify the searched term. (The message that says user should clarify the search term is sent from the backend but not processed))
     * 1.1.3.1. System shall implement semantic search. (Done)
         * 1.1.3.1.1. Users shall be able to look for information about a particular animal. (Done)
             * 1.1.3.1.1.1. System shall recommend similar types of animals if the initial animal is not found. (Partially Done(System shows similar animals regardless if the initial animal is found (Rarely no other animal is shown)))
