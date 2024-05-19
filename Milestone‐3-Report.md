@@ -391,6 +391,7 @@ Version Control and Collaboration: Managing code changes and collaborating with 
 
 
 ## 2.8. Ali Bartu Konca
+### [Personal Page](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
   ### 2.8.1. Efforts
 For this milestone I have implemented semantic value for the posts, which we find from the name of the animal (the family of the animal), to be able to find the related posts when searching for an animal you can see the [pull request](https://github.com/bounswe/bounswe2024group10/pull/195) and the related [issue](https://github.com/bounswe/bounswe2024group10/issues/197).
 
