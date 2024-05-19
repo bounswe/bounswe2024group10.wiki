@@ -333,6 +333,9 @@ Related to the submission of all the project deliverables for the project of the
   ### 2.5.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
+| Writing Mock Data | None | [#148](https://github.com/bounswe/bounswe2024group10/issues/148) |
+| Writing Comment Endpoints | [The Branch](https://github.com/bounswe/bounswe2024group10/tree/backend-comment) | [#135](https://github.com/bounswe/bounswe2024group10/issues/135)
+| Writing The API Documentation | [API Documentation](https://github.com/bounswe/bounswe2024group10/wiki/API-Documentation) | [#194](https://github.com/bounswe/bounswe2024group10/issues/194)
 | Write the ER Diagram | [ER Diagram](https://lucid.app/lucidchart/559c5d84-72e2-4d6e-97c8-a68ab0a7af72/edit?invitationId=inv_9f643780-4452-4007-b33e-8c694b832640&page=0_0#) | [#69](https://github.com/bounswe/bounswe2024group10/issues/69), [#76](https://github.com/bounswe/bounswe2024group10/issues/76) |
 | Write the code for initializing the database | [Branch](https://github.com/bounswe/bounswe2024group10/tree/database-main) | [#73](https://github.com/bounswe/bounswe2024group10/issues/73) |
 | Write the classes | [#106](https://github.com/bounswe/bounswe2024group10/pull/106) | [#81](https://github.com/bounswe/bounswe2024group10/issues/81) |
