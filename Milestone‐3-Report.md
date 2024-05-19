@@ -662,7 +662,7 @@ Additionally, I created a detailed post modal that opens upon clicking a post ca
 
 I updated the design of the post cards to enhance visual appeal and usability, and implemented the feature for fetching a user’s posts on their profile page. Furthermore, I ensured secure user sessions by keeping the authToken in local storage, improving user authentication persistence.
   
-### 2.11.4 Top 3 most important issues
+### 2.11.4 Top 3 issues
  * [#181](https://github.com/bounswe/bounswe2024group10/issues/181) - Post Detail Modal
  * [#145](https://github.com/bounswe/bounswe2024group10/issues/145) - Comment actions for post detail
  * [#197](https://github.com/bounswe/bounswe2024group10/issues/197) - Showing semantically related posts on the search page.
