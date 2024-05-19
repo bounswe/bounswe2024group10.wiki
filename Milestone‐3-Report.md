@@ -290,14 +290,14 @@ Related to the submission of all the project deliverables for the project of the
 ## 2.4. Yusuf Kağan Çiçekdağ
 
 ### 3 Most Important Issues
-* [#125](https://github.com/bounswe/bounswe2024group10/issues/???2) -Solving the "Android Network Error"
-* [#126](https://github.com/bounswe/bounswe2024group10/issues/???3) -Implementing Search Functionality on Mobile
-* [#137](https://github.com/bounswe/bounswe2024group10/issues/???1) -Creating Bookmark Endpoint
+* [#125](https://github.com/bounswe/bounswe2024group10/issues/???2) - Solving the "Android Network Error"
+* [#126](https://github.com/bounswe/bounswe2024group10/issues/???3) - Implementing Search Functionality on Mobile
+* [#137](https://github.com/bounswe/bounswe2024group10/issues/???1) - Creating Bookmark Endpoint
 
 ### 3 Most Important PRs
-* [#96](https://github.com/bounswe/bounswe2024group10/pull/96) -Explanation 4
-* [#124](https://github.com/bounswe/bounswe2024group10/pull/124) -Explanation 5
-* [#146](https://github.com/bounswe/bounswe2024group10/pull/146) -Explanation 6
+* [#96](https://github.com/bounswe/bounswe2024group10/pull/96) - Creating MyProfile and Post pages
+* [#124](https://github.com/bounswe/bounswe2024group10/pull/124) - Adding a new version of codes for mobile
+* [#146](https://github.com/bounswe/bounswe2024group10/pull/146) - Bookmark Endpoint Implementation
 
 ### Wiki Documentation
 [Yusuf Kağan Çiçekdağ Wiki Page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
