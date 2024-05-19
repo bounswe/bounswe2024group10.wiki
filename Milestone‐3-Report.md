@@ -640,7 +640,43 @@ I faced numerous unexpected errors in the endpoints such as methods of the endpo
 
   
 
+## 2.11. Melih Akpınar
+  ### 2.11.1. Efforts
+| Task                                               | Related                                     |
+| -------------------------------------------------- | ------------------------------------------------- |
+| Leaded the post creation page for the web app. Connected input form with backend.    |                                    [#197](../issues/197)                |
+| Edited search page as to include different searching category buttons (family or semantic) | [#165](../issues/165)                               |
+| Created post detail modal which gets opened when clicking a post card.                   | [#181](../issues/181)                               |
+| Created commenting logic on post modal and connected to backend. |  [#145](../issues/145) |
+| Updated the postcard design |   |
+| Fetching user's post on profile page       | | 
+| Kept authToken on the local storage.       | | 
+  ### 2.11.2. Challenges Faced
+  As project got complicated, team collaboration and branch management got also difficult to handle. With multiple team members working on different features simultaneously, merge conflicts became a frequent issue. Resolving these conflicts required significant time and effort, often delaying the development process.
+  On the other hand, image handling on the post creation page was a challenge. First of all, since users can pick a photo from their device, we had to render the data of the selected image on the page, not having an external image URL. The other side of this challenge was about sending the image data to the backend as base64, which increased the payload size and required conversions before sending the data.
   
+### 2.11.3 Top 3 most important issues
+ * [#181](https://github.com/bounswe/bounswe2024group10/issues/181) - Post Detail Modal
+ * [#145](https://github.com/bounswe/bounswe2024group10/issues/145) - Comment actions for post detail
+ * [#197](https://github.com/bounswe/bounswe2024group10/issues/197) - Showing semantically related posts on the search page.
+
+
+  ### 2.11.4 Top 3 pull requests
+ * [#183](https://github.com/bounswe/bounswe2024group10/pull/183) - Post detail modal
+ * [#186](https://github.com/bounswe/bounswe2024group10/pull/186) - Post creation action.
+ * [#189](https://github.com/bounswe/bounswe2024group10/pull/189) - User post's fetching on profile page.
+
+## Honor Code Statements
+
+### Hüseyin Karataş
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Mesut Melih Akpınar, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
 
 
