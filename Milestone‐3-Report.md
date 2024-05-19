@@ -346,6 +346,14 @@ Related to the submission of all the project deliverables for the project of the
 
   ### 2.5.2. Challenges Faced
 While writing the classes for database implementation, I realized we did our whole ER diagram and SQL wrong. Since the ER diagram is required for progress of the database and backend, I sit through and fixed the ER diagram, rewrite the SQL code and wrote all of the classes in nearly 24 hours. It was a though process but since I was able to done it in time, we were able to progress in backend. I nearly had no idea about how to write the dockerfile and docker-compose.yml. Someone in our group wrote the Spring part of the dockerfile but we needed to connect it to a database. I was sure that the answers were given by the ChatGPT was right but after a lot of hours and some hysterics, I realized it gave me wrong answers. I looked at some examples and were able correct it. After that I tried to deploy but I could not. Since I did not speak with the forend, I did not know about npm run and threw away many hours. Some of colleagues were able to fix the issues though.
+
+After the second milestone I hurt my leg and it reduced my productivity a lot. Because of my pain, I was mostly at home while my other teammates were meeting face-to-face. This caused  a lot of communication issues. I could not attend to the review, I made a mock up data which my team did not wanted, I wrote unit tests for the wrong classes and many more. After all this mess, I downloaded InteeliJ to help me and realized I would not have lost many hours coding if I downloaded it sooner.
+
+### 2.5.2 Top 3 most important issues
+* [#135](https://github.com/bounswe/bounswe2024group10/issues/135) - Comment endpoints
+* [#81](https://github.com/bounswe/bounswe2024group10/issues/81) - Writing the model classes
+* [#73](https://github.com/bounswe/bounswe2024group10/issues/73) - Writing the SQL tables
+   
    
 ## 2.6. Onur Kafkas
   ### 2.6.1 Top 3 most important issues
