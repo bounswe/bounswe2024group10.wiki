@@ -63,7 +63,7 @@
 | Fix the favorite repository explanation according to its git features | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 |
 | Add necessary labels to issues | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | 🟨 | 🟨 |   
 | Issue template configuration | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Choose a domain for the project | ⬜ | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ |  
+| Choose a domain for the project | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ |  
 | Identify a list of questions that should be clarified by the customer | 🟨 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 
 | Write the requirements | 🟥 | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 
 | Write the scenarios | 🟥 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
@@ -150,7 +150,7 @@
 | **Reports** | | | | | | | | | | |
 | Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Milestone-3 Report| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Milestone-3 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 
 
 Prepared by: 
