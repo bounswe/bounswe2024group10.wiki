@@ -31,16 +31,16 @@
 | 8th meeting| 🟩 | ⬜ | 🟩 | 🟦 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 
 | 9th meeting| 🟩 | 🟩 | 🟩 | 🟦 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 
 | Database first meeting 1| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| 1st milestone feedback meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 🟦 | 
+| 1st milestone feedback meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 🟩 | 🟩 | 🟦 | 
 | Frontend meeting| ⬜ | ⬜ | 🟥 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | 
 | Backend meeting| ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 
 | Database meeting 2| 🟩 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Database-Backend meeting| 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟦 | 
 | Mobile meeting| ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 🟦 | 
-| Review meeting| ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
+| Review meeting| ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 
 | Mobile meeting 2| ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
 | Web meeting 2| ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Backend meeting 2| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
+| Backend meeting 2| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | 
 | **Research** | | | | | | | | | | |
 | Research on Git | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |  
 | Research about Wikidata | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
@@ -72,8 +72,8 @@
 | Ask the elicitation questions | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
 | Modify the homepage | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 |
 | Create the Gannt chart | 🟥 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |   
-| Meeting for seperating the teams | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 |    
-| Meeting for milestone-1 feedback | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟦 | 
+| Meeting for seperating the teams | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |    
+| Meeting for milestone-1 feedback | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟦 | 
 | Requirement Review| 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Update Scenarios| 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Design**  | | | | | | | | | | |
@@ -142,15 +142,15 @@
 | **Tests** |  |  |  | |  | |  |  |  | | 
 | User tests | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Integration tests | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Unit tests | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Unit tests | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
 | Prepare Dockerfiles | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
 | Containerization | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
-| DigitalOcean Set-up | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| DigitalOcean Set-up | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
 | Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Milestone-3 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Milestone-3 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 
 
 Prepared by: 
