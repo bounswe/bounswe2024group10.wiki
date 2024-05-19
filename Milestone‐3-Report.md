@@ -673,10 +673,12 @@ I updated the design of the post cards to enhance visual appeal and usability, a
  * [#186](https://github.com/bounswe/bounswe2024group10/pull/186) - Post creation action.
  * [#189](https://github.com/bounswe/bounswe2024group10/pull/189) - User post's fetching on profile page.
 
-## Honor Code Statements
+
+
+
+# 3. Honour Code Statements
 
 ### Hüseyin Karataş
-
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Mesut Melih Akpınar, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
@@ -686,8 +688,6 @@ Related to the submission of all the project deliverables for the project of the
 - I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
 
-
-# 3. Honour Code Statements
 ## Ali Bartu Konca
 * Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Ali Bartu Konca, declare that:
 
