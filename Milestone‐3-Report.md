@@ -392,14 +392,161 @@ Version Control and Collaboration: Managing code changes and collaborating with 
 
 ## 2.8. Ali Bartu Konca
   ### 2.8.1. Efforts
-For this milestone I have implemented semantic value for the posts, which is the family of the animal name in the post, to be able to find the related posts when searching for an animal you can see the [pull request](https://github.com/bounswe/bounswe2024group10/pull/195) and the related [issue](https://github.com/bounswe/bounswe2024group10/issues/197).
+For this milestone I have implemented semantic value for the posts, which we find from the name of the animal (the family of the animal), to be able to find the related posts when searching for an animal you can see the [pull request](https://github.com/bounswe/bounswe2024group10/pull/195) and the related [issue](https://github.com/bounswe/bounswe2024group10/issues/197).
 
 I have also added more queries to the search to find animals more effectively, added a functionality to be able to find animals from a family, added a functionality to be able to see related animals and related posts to the searched animal, added the functionality to be able to search for users. You can see the related [issue](https://github.com/bounswe/bounswe2024group10/issues/161) and the [pull request](https://github.com/bounswe/bounswe2024group10/pull/178)
 
 I have also written the summary and the status of the project for the report, [tagged](https://github.com/bounswe/bounswe2024group10/releases/tag/Group10-Practice-App-Releasev0.2) the final release of the project, tested and screenshotted the [app functionalities](https://github.com/bounswe/bounswe2024group10/wiki/App-Functionalities), updated the [final status of the requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements), researched and written the yaml file for the [documented API functionalities](https://github.com/bounswe/bounswe2024group10/blob/main/openapi.yaml) of the app with the initial written documentation from Ömer Faruk Erzurumluoğlu.
-| Written the  | |
+
+I have also presented our application in the demo and coordinated the team in general.
+
+Most of my work was for the search functionality of the app. At first it could only search species with one query and return info, which is fetched from Wikidata, on that species, now we can search a species, we send multiple alternative queries to find the animal, and get other species or posts which contain an animal in the family of the initially searched species. We can also search for families to get info on species in that family.
+
+#### Searcing for species
+
+**Request:**
+
+```json
+{
+  "searchTerm": "s@jaguar"
+}
+```
+
+**Response:** (There are more results, I cut them off to be able to show them the main part on screen) 
+```json
+{
+    "animalInfoSearch": [
+        {
+            "name": "Panthera onca",
+            "cycle": null,
+            "pregnancy": "99^^http://www.w3.org/2001/XMLSchema#decimal",
+            "lifeExpectancy": null,
+            "heartRate": null,
+            "speed": null,
+            "numberOfBirths": "2",
+            "pic": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20%28Panthera%20onca%20palustris%29%20female%20Piquiri%20River.JPG",
+            "wingSpan": null,
+            "conservationStatus": "Near Threatened",
+            "mainLabel": "jaguar",
+            "code": 0
+        },
+        {
+            "name": "Panthera leo",
+            "cycle": "crepuscular",
+            "pregnancy": "108^^http://www.w3.org/2001/XMLSchema#decimal",
+            "lifeExpectancy": null,
+            "heartRate": null,
+            "speed": null,
+            "numberOfBirths": "2.5",
+            "pic": "http://commons.wikimedia.org/wiki/Special:FilePath/Okonjima%20Lioness.jpg",
+            "wingSpan": null,
+            "conservationStatus": "Vulnerable",
+            "mainLabel": "lion",
+            "code": 140
+        }
+    ],
+    "users": [],
+    "posts": [
+        {
+            "postID": 1,
+            "username": "bartu",
+            "animalName": "lion",
+            "media": "...",
+            "caption": null,
+            "photoDate": null,
+            "postDate": "2024-05-17T17:27:00.022+00:00",
+            "location": null
+        }
+    ],
+    "userShouldClarify": false
+}
+```
+#### Searching for family
+
+**Request:**
+```json
+{
+    "searchTerm":"f@Picidae"
+}
+```
+
+**Response:** 
+```json
+{
+    "animalInfoSearch": [
+        {
+            "name": null,
+            "cycle": null,
+            "pregnancy": null,
+            "lifeExpectancy": null,
+            "heartRate": null,
+            "speed": null,
+            "numberOfBirths": null,
+            "pic": "http://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Flicker.jpg",
+            "wingSpan": null,
+            "conservationStatus": null,
+            "mainLabel": "Northern Flicker",
+            "code": 16819
+        },
+        {
+            "name": null,
+            "cycle": null,
+            "pregnancy": null,
+            "lifeExpectancy": null,
+            "heartRate": null,
+            "speed": null,
+            "numberOfBirths": null,
+            "pic": "http://commons.wikimedia.org/wiki/Special:FilePath/Jynx%20torquilla%20%2834536504885%29.jpg",
+            "wingSpan": null,
+            "conservationStatus": null,
+            "mainLabel": "Eurasian Wryneck",
+            "code": 25678
+        }
+    ],
+    "users": [],
+    "posts": [],
+    "userShouldClarify": false
+}
+```
+#### Searching for users
+
+**Request:** 
+```json
+{
+           "searchTerm":"u@bar"
+}
+```
+**Response:** 
+```json
+{
+    "animalInfoSearch": [],
+    "users": [
+        {
+            "name": "name",
+            "birthday": null,
+            "userName": "bartu",
+            "bio": null,
+            "email": "bartukonca@hotmail.com",
+            "password": "$2a$10$BmFynVGeM.18Wj4RoNdRbexjXK8L5MLyAmbQ2m5iBQUQoGxmvPCxy",
+            "profilePicture": null
+        }
+    ],
+    "posts": [],
+    "userShouldClarify": false
+}
+```
+
+Unfortunately I wasn't able to run any automated unit tests.
+
+
   ### 2.8.2. Challenges Faced
-Beginning the implementation stage was difficult for me since I don't have any experience in these fields, so I decided to enter the database subgroup because it seemed the easiest to learn and implement. However, I also didn't take the course on databases as well, which caused me to lag behind a bit. Moreover, following my team was also difficult when making certain implementation decisions because I had no idea about the pros and cons of each decision. But thankfully my team was understanding and they shared resources for learning these topics, and coding together face to face also helped me follow the process and ask questions and understand greatly.
+  The implementation stage has been the most difficult for me since I wasn't familiar with anything, however as I started working on more backend related tasks, I was able to follow the discussions more. 
+
+  Creating the right queries in Wikidata was also difficult because of how animals are stored in Wikidata. Most of them are stored as taxonomical rankings, which is easy to find. But "well known" animals have their own instances and types which made it really difficult to find the correct entities. But I was (mostly) able to overcome this problem by sending multiple alternative queries.
+
+  Testing my code was also a problem at the start because I couldn't manage to downlad Maven to my computer so I couldn't run the application. I had to ask for help from Oğuzhan Tuncer for testing, which took longer than it should have because we were texting the results. However, I was finally able to install Maven to my computer and my teammates helped me a lot in understanding how running an application and testing the endpoints on Postman work.
+
+  When I started working on searching for users, I didn't fully understand how the rest of the backend worked, such as the repositories, but Melih Akpınar was able to implement the method to find users by name, which I examined to create the method for finding posts by families when a species is searched. 
 
 
 
