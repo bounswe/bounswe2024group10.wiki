@@ -654,14 +654,21 @@ I faced numerous unexpected errors in the endpoints such as methods of the endpo
   ### 2.11.2. Challenges Faced
   As project got complicated, team collaboration and branch management got also difficult to handle. With multiple team members working on different features simultaneously, merge conflicts became a frequent issue. Resolving these conflicts required significant time and effort, often delaying the development process.
   On the other hand, image handling on the post creation page was a challenge. First of all, since users can pick a photo from their device, we had to render the data of the selected image on the page, not having an external image URL. The other side of this challenge was about sending the image data to the backend as base64, which increased the payload size and required conversions before sending the data.
+
+### 2.11.3 Contributions
+As a key member of the web application development team, I led the development of the post creation page, ensuring seamless integration between the input form and the backend (#197). This involved rendering user-selected images on the page and efficiently handling base64 image data transmission. I also enhanced the search functionality by adding buttons for different search categories, such as family or semantic searches (#165).
+
+Additionally, I created a detailed post modal that opens upon clicking a post card, providing users with an in-depth view of each post (#181). To facilitate user interaction, I developed the commenting logic within the post modal and connected it to the backend, enabling real-time comment posting and retrieval (#145).
+
+I updated the design of the post cards to enhance visual appeal and usability, and implemented the feature for fetching a user’s posts on their profile page. Furthermore, I ensured secure user sessions by keeping the authToken in local storage, improving user authentication persistence.
   
-### 2.11.3 Top 3 most important issues
+### 2.11.4 Top 3 most important issues
  * [#181](https://github.com/bounswe/bounswe2024group10/issues/181) - Post Detail Modal
  * [#145](https://github.com/bounswe/bounswe2024group10/issues/145) - Comment actions for post detail
  * [#197](https://github.com/bounswe/bounswe2024group10/issues/197) - Showing semantically related posts on the search page.
 
 
-  ### 2.11.4 Top 3 pull requests
+  ### 2.11.5 Top 3 pull requests
  * [#183](https://github.com/bounswe/bounswe2024group10/pull/183) - Post detail modal
  * [#186](https://github.com/bounswe/bounswe2024group10/pull/186) - Post creation action.
  * [#189](https://github.com/bounswe/bounswe2024group10/pull/189) - User post's fetching on profile page.
