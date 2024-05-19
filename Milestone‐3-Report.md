@@ -595,18 +595,11 @@ Also, in general, I have commited and pushed the changes to side branches not di
   * I think, writing service response constants are important. Without them we cannot implement the mobile correctly. [#167](https://github.com/bounswe/bounswe2024group10/issues/167)  
 
 * Wiki documentation:
+[Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak)
 
-## Honor Code Statements
 
-### Gülşen Sabak
 
-Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Gülşen Sabak, declare that:
 
-- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
-
-- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
-
-- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
 ## 2.10. Oğuzhan Tuncer
   ### 2.10.1. Efforts
@@ -637,5 +630,13 @@ I faced with the CORS policy issue in our server. So I had to do a research for 
 
 * I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
+## Gülşen Sabak
 
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Gülşen Sabak, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
 
