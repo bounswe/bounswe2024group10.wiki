@@ -111,27 +111,26 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 | Mobile Page Creation | 1 day | 2 days | Wrote MyProfile and Post pages | [#86](https://github.com/bounswe/bounswe2024group10/issues/86) |
 | Mobile Search Endpoint Connection | 3 hours | 3 hours | Connected search endpoint with the mobile application | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Solving Android Network Error | 3 hours | 1 day | Solved the Android endpoint connection error | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
+| Build & Install Instructions | ~ 1 hour | ~ 1 hour | Added Build & Install Instructions to README with Gülşen Sabak and Hüseyin Karataş | [Corresponding Issue](https://github.com/bounswe/bounswe2024group10/issues/127) |
+
 
 * Week 12 (30.04.2024-06.05.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
+| Writing Milestone 2 Report | ~ 2 hours | ~ 2 hours | Wrote my own contributions to the Milestone 2 Report, filled in RAM accordingly | [Corresponding Issue](https://github.com/bounswe/bounswe2024group10/issues/128) |
+| Personal Wikipage Editing | ~ 3 hours | ~ 3 hours | Updated my own Wikipage | N/A |
 
 * Week 13 (07.05.2024-13.05.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
+| Milestone 2 Feedback Meeting | ~ 1 hour | ~ 1 hour | Reviewed the second milestone, specified our to-do list for the final milestone | [Meeting Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---milestone-2-feedback-meeting) |
+| Backend Meeting 2 | 40 minutes | 30 minutes | Distributed our tasks, got some brief information about them | [Meeting Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting) |
+| Mobile Meeting 2 | 50 minutes | ~ 1 hour | Discussed the overall status of the project, distributed our tasks | [Meeting Link](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-12-2024---mobile-meeting-2) |
 
 * Week 14 (14.05.2024-19.05.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
+| Bookmark Endpoint Implementation & Pull Request | 1 day | 1 day | Implemented the Bookmark endpoint, opened a pull request for my code | [Corresponding Issue](https://github.com/bounswe/bounswe2024group10/issues/137), [Corresponding PR](https://github.com/bounswe/bounswe2024group10/pull/146) |
+| Mobile Page Editing | ~ 2 hours | ~ 2 hours | Edited some pages at the Mobile frontend | N/A |
+| Milestone 3 Report Editing | ~ 3 hours | ~ 5 hours | Wrote parts [1.11](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐3-Report#111-team-management) and  [1.12](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐3-Report#112-challenges) at the  Milestone 3 Report, as well as my own contributions and RAM accordingly. | [Corresponding Issue](https://github.com/bounswe/bounswe2024group10/issues/194) |
+| Personal Wikipage Editing | ~ 3 hours | ~ 3 hours | Updated my own Wikipage | N/A |
