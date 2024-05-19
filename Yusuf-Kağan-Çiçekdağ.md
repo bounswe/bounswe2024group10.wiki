@@ -92,7 +92,7 @@
 
 Coincides with the Spring Break and Bayram, did not do anything that week.
 
-* Week 10 (16.04.2024-22.04.2024) (current week)
+* Week 10 (16.04.2024-22.04.2024) 
 
 | Task | Estimated Duration | Actual Duration | Type of Work | Issues |
 | --- | --- | --- | --- | --- |
@@ -112,3 +112,26 @@ Coincides with the Spring Break and Bayram, did not do anything that week.
 | Mobile Search Endpoint Connection | 3 hours | 3 hours | Connected search endpoint with the mobile application | [#123](https://github.com/bounswe/bounswe2024group10/issues/123) |
 | Solving Android Network Error | 3 hours | 1 day | Solved the Android endpoint connection error | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 
+* Week 12 (30.04.2024-06.05.2024) 
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+
+* Week 13 (07.05.2024-13.05.2024) 
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+
+* Week 14 (14.05.2024-19.05.2024) 
+
+| Task | Estimated Duration | Actual Duration | Type of Work | Issues |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
