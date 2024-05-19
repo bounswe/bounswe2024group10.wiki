@@ -333,6 +333,7 @@ Related to the submission of all the project deliverables for the project of the
   ### 2.5.1. Efforts
 | Task Name | Link | Related Issue |
 | - | - | - |
+| Prepairing Unit Tests(failed) | None | None |
 | Writing Mock Data | None | [#148](https://github.com/bounswe/bounswe2024group10/issues/148) |
 | Writing Comment Endpoints | [The Branch](https://github.com/bounswe/bounswe2024group10/tree/backend-comment) | [#135](https://github.com/bounswe/bounswe2024group10/issues/135)
 | Writing The API Documentation | [API Documentation](https://github.com/bounswe/bounswe2024group10/wiki/API-Documentation) | [#194](https://github.com/bounswe/bounswe2024group10/issues/194)
