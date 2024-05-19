@@ -295,9 +295,9 @@ Related to the submission of all the project deliverables for the project of the
 * [#137](https://github.com/bounswe/bounswe2024group10/issues/???1) -Creating Bookmark Endpoint
 
 ### 3 Most Important PRs
-[#???4](https://github.com/bounswe/bounswe2024group10/pull/???4) -Explanation 4
-[#???5](https://github.com/bounswe/bounswe2024group10/pull/???5) -Explanation 5
-[#???6](https://github.com/bounswe/bounswe2024group10/pull/???6) -Explanation 6
+* [#96](https://github.com/bounswe/bounswe2024group10/pull/96) -Explanation 4
+* [#124](https://github.com/bounswe/bounswe2024group10/pull/124) -Explanation 5
+* [#146](https://github.com/bounswe/bounswe2024group10/pull/146) -Explanation 6
 
 ### Wiki Documentation
 [Yusuf Kağan Çiçekdağ Wiki Page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
