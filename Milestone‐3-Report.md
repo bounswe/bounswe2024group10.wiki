@@ -302,13 +302,17 @@ Related to the submission of all the project deliverables for the project of the
 ### Wiki Documentation
 [Yusuf Kağan Çiçekdağ Wiki Page](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
 
+### Implemented API Functions
+I have implemented the Bookmark API Endpoint, which has the functionalities below:
+* A user can send a request to bookmark/unbookmark a post.
+* The corresponding service would return a corresponsing response for the incoming request.
+* Depending on the returned response, a specific post post can either be bookmarked or unbookmarked.
+
 ### 2.4.1. Contributions After Milestone 2
 After Milestone 2, I have joined some team meetings, which are [Second Milestone Feedback Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-9-2024---milestone-2-feedback-meeting), [Second Mobile Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-12-2024---mobile-meeting-2) and [Second Backend Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#may-11-2024---backend-meeting), and discussed many things depending on the purpose of the meeting. I also edited some features inside some Mobile pages, including MyProfile page, Triple Page, and Settings Page. Also, I have implemented the Bookmark endpoint at the backend and added my contribution by the [corresponding pull request](https://github.com/bounswe/bounswe2024group10/pull/146). However, there was an error in my code, and fortunately, Melih Akpınar was able to solve it and did the corrected contribution. Apart from these, I have helped creating the Milestone 3 Report by writing parts [1.11](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐3-Report#111-team-management) and [1.12](https://github.com/bounswe/bounswe2024group10/wiki/Milestone‐3-Report#112-challenges), while editing my parts on the report, edited my parts at RAM and my own WikiPage as well.
 
 ### 2.4.2. Challenges Faced
-Due to my curiosity about mobile and backend, I took part in both teams, however as we have started the implementation stage later than expected and the mobile application issues took more time than I have expected, I was not able to actively participate in the backend team and took an active role in the mobile team instead. Also, learning the main logic of React Native was arduous for me, as I took a false approach at first. Later, I got used to React Native. Thanks to Yasin Atlı, Gülşen Sabak and Hüseyin Karataş, I was able to adapt to mobile team and the main logic of doing frontend easier.
-
-Another big issue of mine was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and also after fixing an https request with an http one, it eventually worked.
+One of my biggest issues during the implementation was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and also after fixing an https request with an http one, it eventually worked.
 
 Also one of the issues I have faced was re-running the backend server after implementing the Bookmark endpoint. WHen I wrote the necessary codes and tried to run the backend server, it gave some weird-looking errors. At first, I tried to solve them myself but unfortunately it did not work out as expected. Thankfully, Melih Akpınar was eventually able to fix my errors and added the Bookmark endpoint implementation to our backend server.
 
