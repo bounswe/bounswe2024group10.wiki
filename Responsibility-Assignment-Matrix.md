@@ -95,7 +95,7 @@
 | Post Operations API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Feed API | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Like / Dislike API | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| User Post Interactions API (Bookmark, Unbookmark, Comment) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | 🟨 | 
+| User Post Interactions API (Bookmark, Unbookmark, Comment) | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | 🟨 | 
 | Delivering frontend team's requests | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Searching** | | | | | | | | | | |
 | Getting posts from an animal name| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -135,8 +135,8 @@
 | Post detail page implementation | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Search page implementation | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Endpoint connections | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
-| User - Post interactions (Like, Dislike, Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Post Creation | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| User - Post interactions (Like, Dislike, Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
+| Post Creation | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Post Model | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
 | Comment Operations | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Tests** |  |  |  | |  | |  |  |  | | 
@@ -144,9 +144,9 @@
 | Integration tests | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Unit tests | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | **Dockerization and Deployment** | | | | | | | | | | |
-| Prepare Dockerfiles | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 
+| Prepare Dockerfiles | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟥 | 🟨 | 🟨 | ⬜ | ⬜ | 
 | Containerization | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 
-| DigitalOcean Set-up | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
+| DigitalOcean Set-up | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 
 | **Reports** | | | | | | | | | | |
 | Milestone-1 report| 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |      
 | Milestone-2 Report| 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
