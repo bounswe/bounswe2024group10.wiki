@@ -610,21 +610,37 @@ Also, in general, I have commited and pushed the changes to side branches not di
 
 
 ## 2.10. Oğuzhan Tuncer
-  ### 2.10.1. Efforts
-| Task Name | Link | Related Issue |
-| - | - | - |
-Attended and moderated the web meeting. Initialized and planned the project. Created some subtasks and assigned them to web development team with the help of Hüseyin Karataş.| |[#58](../issues/58), [#59](../issues/59), [#61](../issues/61), [#62](../issues/62) |
-Implemented the PostCard component. Even though it was not required for this milestone it is a key component in our project and will be used frequently. |[#75](../pull/75) |[#59](../issues/81) |
-Revised the LoginSignUp page with Nazlıcan Aka since we need more fields in the signup part. Also added styling to improve the user interface. | |[#103](../issues/103) |
-Tested the api/users/login and api/users/register and reported the bugs to the back-end team. This way we were able to debug our code in a fast manner. | |[#102](../issues/102) |
-Researched the annotation for the CORS policy. This way we solve the CORS issue in our server. |[#118](../pull/118) | | 
-Wrote the dockerfile for the web and work on the deployment. Also worked on the deployment of the the backend to the digitalocean. | | [#132](../issues/132)|
+  ### 2.10.1 Top 3 most important issues
+  * [#174](https://github.com/bounswe/bounswe2024group10/issues/174) - Connection of posts/getFeed endpoint and rendering the postCard components accordingly in the home page.
+  * [#143](https://github.com/bounswe/bounswe2024group10/issues/143) - Connection of the endpoints related to like, dislike and bookmark.
+  * [#132](https://github.com/bounswe/bounswe2024group10/issues/132) - Web app deployment.
 
 
+  ### 2.10.2 Top 3 pull requests
+  * [#166](https://github.com/bounswe/bounswe2024group10/pull/166) - Post card actions
+  * [#185](https://github.com/bounswe/bounswe2024group10/pull/185) - Feed, getUserPostInteractions actions
+  * [#187](https://github.com/bounswe/bounswe2024group10/pull/187) - User authentication bug fix.
 
 
-  ### 2.10.2. Challenges Faced
-I faced with the CORS policy issue in our server. So I had to do a research for the annotation to be used in the back-end server. Also testing and debugging the endpoints were challenging and took my time. Additionally the dockerfile and the deployment process was very hard since I have no prior experience on them. I believe that deployment was very hard and took a lot of time to learn and solve the problems we faced with .
+  ### 2.10.3 Contributions
+ 
+I tested the posts/create endpoint and created a few posts to populate our app's feed. I realized that we couldn't store the base64 encoded media in our database, so I researched solutions and decided to use the @Lob annotation. Then tested and connected the posts/getFeed endpoint to get the feed and render it in the home page.
+ 
+For the postCard actions i connected the users/like, users/unlike, users/dislike, users/undislike, users/bookmark, users/unbookmark endpoints to activate the related buttons. In the posts/getFeed some of the fields like likeCount and dislikeCount were missing. I've also connected the users/getLikeCount and users/getDislikeCount endpoints to display the counts, and the users/getUserPostInteractions endpoint to show whether the authenticated user has performed any of the actions.
+
+I realized that the axios library ignores the request body for the get endpoints. Therefore i changed some of  the endpoints' method from get to post.
+
+In the users/getUserPostInteractions endpoint, there was a bug where the bookmarked and liked fields were interchanged. I found and corrected it with the help of Hüseyin Karataş.
+
+I helped Mesut Melih Akpınar with the docker file of the web app and deployment to the digitalocean.
+
+  ### 2.10.4 Challenges faced
+I faced numerous unexpected errors in the endpoints such as methods of the endpoints, interchanged fields etc. Debugging them required attention even though they were very small bugs. 
+
+
+  
+
+  
 
 
 
@@ -651,6 +667,16 @@ Related to the submission of all the project deliverables for the project of the
 ## Ömer Faruk Erzurumluoğlu
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Ömer Faruk Erzurumluoğlu, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+### Oğuzhan Tuncer
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Oğuzhan Tuncer, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
