@@ -310,6 +310,9 @@ Due to my curiosity about mobile and backend, I took part in both teams, however
 
 Another big issue of mine was connecting the mobile frontend to the backend server, which the team has spend lots of time onto. In the web application, sending request directly to the localhost (127.0.0.1) was working well, but it surprisingly did not work when it came to the mobile application. Later I have learned that we should have used 10.0.2.2 rather than 127.0.0.1 and also after fixing an https request with an http one, it eventually worked.
 
+Also one of the issues I have faced was re-running the backend server after implementing the Bookmark endpoint. WHen I wrote the necessary codes and tried to run the backend server, it gave some weird-looking errors. At first, I tried to solve them myself but unfortunately it did not work out as expected. Thankfully, Melih Akpınar was eventually able to fix my errors and added the Bookmark endpoint implementation to our backend server.
+
+
 ## Honor Code Statements
 
 ### Yusuf Kağan Çiçekdağ
