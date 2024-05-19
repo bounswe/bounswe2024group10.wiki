@@ -25,6 +25,7 @@
 
  | Task | Estimated Duration | Actual Duration | Type of Task | Issue |
  | --- | --- | --- | --- | --- |
+ | Written some parts of the 3rd milestone report | 2 hours | 3 hours | Project | N/A | 
  | Posts have semantic value, search uses this to find posts | 2 hours | 2.15 hours | Project | [#197](https://github.com/bounswe/bounswe2024group10/issues/197) | 
  | Worked on finding related animals when a species is searched, added finding posts and users | 4.30 hours | 5 hours | Project | [#161](https://github.com/bounswe/bounswe2024group10/issues/161) | 
  | Improved/Added more functions the search | 4 hours | 4.30 hours | Project | [#133](https://github.com/bounswe/bounswe2024group10/issues/133) | 
