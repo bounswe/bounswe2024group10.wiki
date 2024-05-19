@@ -229,6 +229,18 @@ I learned the importance of staying strong and flexible when facing problems. By
 
 In the end, overcoming these challenges helped me grow as a leader and ensured the project was completed successfully. It reminded me that hard work and teamwork are essential for success.
 
+## Honor Code Statements
+
+### Mesut Melih Akpınar
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Mesut Melih Akpınar, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
 ## 2.3. Yasin Atlı
   ### 2.3.1 Top 3 most important issues
   * [#147](https://github.com/bounswe/bounswe2024group10/issues/147) - CreatePostScreen created for the mobile app
