@@ -137,7 +137,6 @@
 | Endpoint connections | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | User - Post interactions (Like, Dislike, Bookmark, Unbookmark, Unlike, Undislike) | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Post Creation | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
-| Post Model | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  
 | Comment Operations | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | **Tests** |  |  |  | |  | |  |  |  | | 
 | User tests | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
