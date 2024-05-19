@@ -640,7 +640,7 @@ I faced numerous unexpected errors in the endpoints such as methods of the endpo
 
   
 
-## 2.11. Melih Akpınar
+## 2.11. Hüseyin Karataş
   ### 2.11.1. Efforts
 | Task                                               | Related                                     |
 | -------------------------------------------------- | ------------------------------------------------- |
