@@ -71,7 +71,7 @@
 | Creation of Personal Wikipage Template | ~1 hour | ~90 minutes | Action Item | [#17](https://github.com/bounswe/bounswe2024group10/issues/17) |
 
 * Week 6 (19.03.2024-25.03.2024)
-nothing here unfortunately :(
+* no specific tasks or contributions done this week unfortunately :(
 
 * Week 7 (26.03.2024-01.04.2024)
 
