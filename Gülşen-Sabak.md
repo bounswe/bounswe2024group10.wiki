@@ -28,7 +28,7 @@
    | Write user tests | 1 hour | 1 h 30 minutes | Project | [#151](https://github.com/bounswe/bounswe2024group10/issues/151) |
    | Write integration test template | 30 min | 40 minutes | Project | [#177](https://github.com/bounswe/bounswe2024group10/issues/177) |
    | Write user tests template | 25 min | 30 min | Project | [#156](https://github.com/bounswe/bounswe2024group10/issues/156) |
-   | Service response constants creation for mobile | 1h 30 min | 45 min | [#167](https://github.com/bounswe/bounswe2024group10/issues/167)
+   | Service response constants creation for mobile | 1h 30 min | 45 min | Project | [#167](https://github.com/bounswe/bounswe2024group10/issues/167)
 </details>
 
 <details>
@@ -46,8 +46,8 @@
    | --- | --- | --- | --- | --- |
    | Update Project plan | 40 minutes | 1 h | Project | [#114](https://github.com/bounswe/bounswe2024group10/issues/114) |
    | Adding responsisbilities to RAM | 1 hour | 30 minutes | Project | [#115](https://github.com/bounswe/bounswe2024group10/issues/115) |
-   | Adding build and install instructions to README | 30 minutes | 35 minutes | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
-   | Solving the android network error |40 minutes | 1h | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
+   | Adding build and install instructions to README | 30 minutes | 35 minutes | Project | [#127](https://github.com/bounswe/bounswe2024group10/issues/127) |
+   | Solving the android network error |40 minutes | 1h | Project | [#125](https://github.com/bounswe/bounswe2024group10/issues/125) |
 
 </details>
 
@@ -60,9 +60,9 @@
    | Changed the 4th, 5th and 6th scenerios mockups to web ones based on the feedback , also updated those mockups| 1 hour | ~40 minutes | Project | [#63](https://github.com/bounswe/bounswe2024group10/issues/63) |
    | Solving errors in mobile pages | 1 hour | 1h 30 minutes | Project | [#107](https://github.com/bounswe/bounswe2024group10/issues/107) |
    | Learning the basics of React Native | 3 hour | 4 hour | Project | [#88](https://github.com/bounswe/bounswe2024group10/issues/88) |
-   | Design settings, search, homepage for mobile | 5 hour | 4 h 30 minutes | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
-   | Review database meeting notes | 15 minutes | ~13 minutes |[#74](https://github.com/bounswe/bounswe2024group10/issues/74) | 
-   | Start SQL code for database | 40 minutes | 1 h | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
+   | Design settings, search, homepage for mobile | 5 hour | 4 h 30 minutes | Project | [#87](https://github.com/bounswe/bounswe2024group10/issues/87) |
+   | Review database meeting notes | 15 minutes | ~13 minutes | Project | [#74](https://github.com/bounswe/bounswe2024group10/issues/74) | 
+   | Start SQL code for database | 40 minutes | 1 h | Project | [#69](https://github.com/bounswe/bounswe2024group10/issues/69) |
 
 </details>
 
