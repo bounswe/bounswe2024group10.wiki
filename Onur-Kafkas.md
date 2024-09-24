@@ -1,5 +1,5 @@
 ## Personal Info
-* Senior year computer engineering student. I did an Erasmus last year at Munich Technical University and speak a bit of German. 
+* Senior year computer engineering student. I did an Erasmus two years ago at Munich Technical University and speak a bit of German. 
 * I have most of my work experience with Java (especially Spring Boot) and Javascript. 
 * Currently working part-time at turna.com
 * I play basketball and pool, am a huge metalhead, and play the electric guitar.
