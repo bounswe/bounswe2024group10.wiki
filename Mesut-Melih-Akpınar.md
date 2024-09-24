@@ -1,5 +1,5 @@
 ## Personal Info
-* Third-year Computer Engineering student at Bogazici University.
+* Fourth-year Computer Engineering student at Bogazici University.
 * If you want we can discuss about tech industry, carnivore diet, finance and Turkish rap music.
 * Helped 100+ people to prepare resume for big-tech companies. If you're hunting a job or crafting a resume feel free to reach me out.
 * 130th place out of 9000+ teams in Google Hash Code, silver medal in National Olympiad in Informatics, and I am currently teaching algorithms and advanced data structures at inzva.
