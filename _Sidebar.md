@@ -1,4 +1,7 @@
 ## 💻 Project
+
+[Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
+
 <details>
   <summary> 🎯 Meetings</summary>
 </details>
