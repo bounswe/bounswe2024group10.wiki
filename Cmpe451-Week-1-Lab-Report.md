@@ -1,6 +1,6 @@
 ## Description of the Lab
-The aim of this lab is to regroup our team assigned at previous semester's Cmpe352 lecture, meet with new members of our team (if exists), archive the old Cmpe352 resources (codes, pages, etc.), organize our new Wiki page for Cmpe451; while documenting our Lab notes and create a lab report about our assignments and actions taken as a team
-
+The aim of this lab is to regroup our team assigned at previous semester's Cmpe352 lecture, meet with new members of our team (if exists), archive the old Cmpe352 resources (codes, pages, etc.) and organize our new Wiki page for Cmpe451. Also we are required to document what we have done during the lab and create a lab report about these assignments and what we have done.
+ 
 
 ## Tasks done inside the lab
 
