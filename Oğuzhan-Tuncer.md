@@ -1,5 +1,5 @@
 ## Personal Information
-* Fourth year Computer Engineering student at Boğaziçi University.
+* Fifth year Computer Engineering student at Boğaziçi University.
 * I like tackling challenges and learning.
 
 ### Skills
