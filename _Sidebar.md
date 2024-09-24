@@ -77,7 +77,7 @@
 * [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu--Archive)
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka--Archive)
 * [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI--Archive)
-* [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas--Archive)
+* [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas)
  </details>
 <details>
 
