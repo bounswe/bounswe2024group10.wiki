@@ -2,13 +2,13 @@
 The aim of this lab is to regroup our team assigned at previous semester's Cmpe352 lecture, meet with new members of our team (if exists), archive the old Cmpe352 resources (codes, pages, etc.), find the topic for our project, organize our new Wiki page for Cmpe451. Also we are required to document what we have done during the lab and create a lab report about these assignments.
  
 
-## Tasks done inside the lab
+## Tasks done during the lab
 * Our first task was to meet with our new team members (if exists) and introduce ourselves to each other. As our team has no new members, we did not do anything about this task.
 
 * Our second task was to organize the repository. In a more detailed sense, we needed to create a new "/archive" folder and move all our Cmpe352 related documents under this folder. This task was done by Mesut Melih Akpınar, Oğuzhan Tuncer and Onur Kafkas.
 
 * Our third task was to organize our repo's Wiki page. In a more detailed sense, we need to establish a communication plan, create personal pages, and establish a general plan for our project. 
-* * About our communication plan, Onur Kafkas was kept as our team communicator, we decided to keep using our old Whatsapp group from Cmpe352, and our weekly meetings were schedued to Thursday 20.00 on our Discord group channel. 
+* * About our communication plan, Onur Kafkas was kept as our team communicator, we decided to keep using our old Whatsapp group from Cmpe352, and our weekly meetings were scheduled to Thursday 20.00 on our Discord group channel. 
 * * About personal pages, links to our archived personal pages were set and as one of our previous members (Ali Bartu Konca) is currently not in the team, we changed our home page accordingly. 
 * * About our general plan, -blablabla-. 
 These tasks were done by Gülşen Sabak, Nazlıcan Aka and Yasin Atlı.
@@ -23,7 +23,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 
 * We talked with one of our TAs, learned which project we are assigned to (Project 1), and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
 
-* As a team, we discussed some ideas for the main theme of our project. We decided to choose our topic as a "finance website", decided on some possible features of the website (eg. being able to see the up-to-date values of assets mentioned in the topics, being able to filter the news inside our forum according to their relationships with financial assets, allowing users to shair their own asset portfolios), and asked our TA about his opinion. 
+* As a team, we discussed some ideas for the main theme of our project. We decided to choose our domain as a "finance", decided on some possible features of the website (eg. being able to see the up-to-date values of assets mentioned in the topics, being able to filter the news inside our forum according to their relationships with financial assets, allowing users to share their own asset portfolios), and asked our TA about his opinion. 
 
 
 ## Personal Contributions
@@ -38,7 +38,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
 | Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | [Communication Plan & General Plan](https://github.com/bounswe/bounswe2024group10/issues/204), [Updating Wiki pages](https://github.com/bounswe/bounswe2024group10/issues/200) [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202)| 
-| Oğuzhan Tuncer | - | - | 
+| Oğuzhan Tuncer | Closed old issues from CMPE352. Contributed to the discussion for the domain. Created related issues for the team member. | - | 
 
 Date: 24.09.2024
 
