@@ -4,6 +4,9 @@
 
 <details>
   <summary> 🎯 Meetings</summary>
+
+* [24.09.2024 - Meeting 1](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024)
+
 </details>
 
 <details>
