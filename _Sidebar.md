@@ -68,15 +68,15 @@
 <details>
   <summary> 👤 Personal Pages </summary>
 
-* [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar--Archive)
+* [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
-* [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ--Archive)
-* [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer--Archive)
+* [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
+* [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer)
 * [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak--Archive)
-* [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/Hüseyin-Karataş--Archive)
-* [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu--Archive)
+* [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/Hüseyin-Karataş)
+* [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu)
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka--Archive)
-* [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI--Archive)
+* [Yasin ATLI](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
 * [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas)
  </details>
 <details>
