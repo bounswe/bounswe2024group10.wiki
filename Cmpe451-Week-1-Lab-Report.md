@@ -11,6 +11,7 @@ The aim of this lab is to regroup our team assigned at previous semester's Cmpe3
 * * About our communication plan, Onur Kafkas was kept as our team communicator, we decided to keep using our old Whatsapp group from Cmpe352, and our weekly meetings were schedued to Thursday 20.00 on our Discord group channel. 
 * * About personal pages, links to our archived personal pages were set and as one of our previous members (Ali Bartu Konca) is currently not in the team, we changed our home page accordingly. 
 * * /general plan/. 
+
 These tasks were done by Gülşen Sabak, Nazlıcan Aka and Yasin Atlı.
 
 * Our fourth task was to document meeting notes from the lab, noting each member's contributions. This task was done by Ömer Faruk Erzurumluoğlu.
