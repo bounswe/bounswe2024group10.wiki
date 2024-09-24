@@ -2,7 +2,7 @@
 * Hüseyin Karataş
 
 ### Personal Info
-* My third year at Boğaziçi University.
+* My fourth year at Boğaziçi University.
 * I have been working on frontend technologies and do work part time.
 * I'm interested in music. I have been playing some intstruments since my childhood.
 
