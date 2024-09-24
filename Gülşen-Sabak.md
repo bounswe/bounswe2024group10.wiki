@@ -2,7 +2,7 @@
 * Gülşen Sabak
 
 ### Personal Info
-* Hi, my name is Gülşen. I am a 3rd year computer engineering student at Boğaziçi University. I am interested in neural networks and artifical intelligence. 
+* Hi, my name is Gülşen. I am a 4th year computer engineering student at Boğaziçi University. I am interested in neural networks and artifical intelligence. 
 
 ### Skills
 * Python
