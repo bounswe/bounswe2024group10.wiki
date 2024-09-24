@@ -1,3 +1,5 @@
+<details>
+<summary> Archive</summary>
 ### 💻 Project
 
 * [1st Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%901-Report)
@@ -77,4 +79,5 @@
 * [Favorite Repository Template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template)
 * [User Test Template](https://github.com/bounswe/bounswe2024group10/wiki/User-Test-Template)
 * [Integration Test Template](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Test-Template)
+</details>
 </details>
