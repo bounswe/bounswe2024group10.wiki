@@ -1,6 +1,6 @@
-## Project
+## 💻 Project
 <details>
-<summary> Personal Pages</summary>
+<summary> 👤 Personal Pages</summary>
 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
 * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
@@ -14,11 +14,22 @@
 
 </details>
 
+<details>
+<summary> 📝 Templates </summary>
 
+* [Meeting Note Template](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note-%23)
+* [Title Template](https://github.com/bounswe/bounswe2024group10/wiki/Title-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2024group10/wiki/Issue-Template)
+* [Personal Page Template](https://github.com/bounswe/bounswe2024group10/wiki/Personal-Page-Template)
+* [Favorite Repository Template](https://github.com/bounswe/bounswe2024group10/wiki/Favourite-Repository-Template)
+* [User Test Template](https://github.com/bounswe/bounswe2024group10/wiki/User-Test-Template)
+* [Integration Test Template](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Test-Template)
+
+</details>
 
 ## Archive
 <details>
-<summary> Archive</summary>
+<summary> Animal Trove Project </summary>
 ### 💻 Project
 
 * [1st Milestone Report](https://github.com/bounswe/bounswe2024group10/wiki/Milestone%E2%80%901-Report)
