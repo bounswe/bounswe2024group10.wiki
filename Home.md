@@ -3,7 +3,8 @@
 You can find necessary information about our group and goals. At the right part, you can find our personal pages, meeting plans and other project-related documents.
 
 # Our Team
-![](https://drive.usercontent.google.com/download?id=1P4tUmZa-seWOQXgvEWMwBW0kaPj8Y36Z)
+![download](https://github.com/user-attachments/assets/39c8be4c-0c2c-4736-9dad-06342745fc0b)
+
  
 **More detailed info can be accessed on our members' personal pages listed below.**
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
