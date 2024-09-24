@@ -3,23 +3,23 @@ The aim of this lab is to regroup our team assigned at previous semester's Cmpe3
  
 
 ## Tasks done inside the lab
-1-) Our first task was to meet with our new team members (if exists) and introduce ourselves to each other. As our team has no new members, we are not required to do anything about this task
+* Our first task was to meet with our new team members (if exists) and introduce ourselves to each other. As our team has no new members, we are not required to do anything about this task
 
-2-) Our second task was to organize the repository. In a more detailed sense, we need to create a new /archive folder and move all our Cmpe352 related documents under this folder. This task was done by Mesut Melih Akpınar, Oğuzhan Tuncer and Onur Kafkas.
+* Our second task was to organize the repository. In a more detailed sense, we need to create a new /archive folder and move all our Cmpe352 related documents under this folder. This task was done by Mesut Melih Akpınar, Oğuzhan Tuncer and Onur Kafkas.
 
-3-) Our third task was to organize our repo's Wiki page. In a more detailed sense, we need to establish a communication plan, create personal pages, and establish a general plan for our project. /communication plan/. About personal pages, links to our archived personal pages were set. /general plan/. These tasks were done by Gülşen Sabak, Nazlıcan Aka and Yasin Atlı.
+* Our third task was to organize our repo's Wiki page. In a more detailed sense, we need to establish a communication plan, create personal pages, and establish a general plan for our project. /communication plan/. About personal pages, links to our archived personal pages were set. /general plan/. These tasks were done by Gülşen Sabak, Nazlıcan Aka and Yasin Atlı.
 
-4-) Our fourth task was to document meeting notes from the lab, noting each member's contributions. This task was done by Ömer Faruk Erzurumluoğlu.
+* Our fourth task was to document meeting notes from the lab, noting each member's contributions. This task was done by Ömer Faruk Erzurumluoğlu.
 
-5-) Our fifth task was to create a group lab report, reporting our completed tasks and explicitly stating each member's contributions during our assignment. This was done by Yusuf Kağan Çiçekdağ.
+* Our fifth task was to create a group lab report, reporting our completed tasks and explicitly stating each member's contributions during our assignment. This was done by Yusuf Kağan Çiçekdağ.
 
-Apart from these pre-assigned tasks explicitly stated in the lecture's Discord channel, we also have done some other tasks related to our project. These tasks include
+Apart from these pre-assigned tasks explicitly stated in the lecture's Discord channel, we also have done some other tasks related to our project, which are explained as follows:
 
-1-) Writing a meeting note (as one can also consider labs as a meeting), take notes about our lab meeting according to our "meeting note template" which was created during our Cmpe352 project (currently archived)
+* We wrote our meeting notes for the lab (as one can also consider labs as a meeting), wrote down important points about our lab meeting according to our "meeting note template" which was created during our Cmpe352 project (currently archived)
 
-2-) We talked with one of our TAs, learned which project we are assigned to, and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
+* We talked with one of our TAs, learned which project we are assigned to, and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
 
-3-) As a team, we discussed some ideas for the main theme of our project. 
+* As a team, we discussed some ideas for the main theme of our project. 
 
 
 ## Personal Contributions
