@@ -10,21 +10,20 @@ The aim of this lab is to regroup our team assigned at previous semester's Cmpe3
 * Our third task was to organize our repo's Wiki page. In a more detailed sense, we need to establish a communication plan, create personal pages, and establish a general plan for our project. 
 * * About our communication plan, Onur Kafkas was kept as our team communicator, we decided to keep using our old Whatsapp group from Cmpe352, and our weekly meetings were schedued to Thursday 20.00 on our Discord group channel. 
 * * About personal pages, links to our archived personal pages were set and as one of our previous members (Ali Bartu Konca) is currently not in the team, we changed our home page accordingly. 
-* * /general plan/. 
-
+* * About our general plan, -blablabla-. 
 These tasks were done by Gülşen Sabak, Nazlıcan Aka and Yasin Atlı.
 
 * Our fourth task was to document meeting notes from the lab, noting each member's contributions. This task was done by Ömer Faruk Erzurumluoğlu.
 
 * Our fifth task was to create a group lab report, reporting our completed tasks and explicitly stating each member's contributions during our assignment. This was done by Yusuf Kağan Çiçekdağ.
 
-Apart from these pre-assigned tasks explicitly stated in the lecture's Discord channel, we also have done some other tasks related to our project, which are explained as follows:
+Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord channel, we also have done some other tasks regarding our project, stated as follows:
 
 * We wrote our meeting notes for the lab (as one can also consider labs as a meeting), wrote down important points about our lab meeting according to our "meeting note template" which was created during our Cmpe352 project (currently archived)
 
-* We talked with one of our TAs, learned which project we are assigned to, and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
+* We talked with one of our TAs, learned which project we are assigned to (Project 1), and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
 
-* As a team, we discussed some ideas for the main theme of our project. 
+* As a team, we discussed some ideas for the main theme of our project. We decided to choose our topic as a "finance website", decided on some possible features of the website (eg. being able to see the up-to-date values of assets mentioned in the topics, being able to filter the news inside our forum according to their relationships with financial assets, allowing users to shair their own asset portfolios), and asked our TA about his opinion. 
 
 
 ## Personal Contributions
