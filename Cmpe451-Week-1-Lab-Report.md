@@ -33,7 +33,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Nazlıcan Aka | - | - | 
 | Mesut Melih Akpınar | - | - |  
 | Yasin Atlı | - | - | 
-| Yusuf Kağan Çiçekdağ | Wrote the lab report, opened an issue for writing down our meeting notes | [Lab Report](), [Related Issue]() | 
+| Yusuf Kağan Çiçekdağ | Wrote the lab report, opened an issue for writing down our meeting notes | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Related Issue]() | 
 | Ömer Faruk Erzurumluoğlu | - | - | 
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
