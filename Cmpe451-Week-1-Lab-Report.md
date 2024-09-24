@@ -3,6 +3,11 @@ The aim of this lab is to regroup our team assigned at previous semester's Cmpe3
  
 
 ## Tasks done inside the lab
+1-) Our first task was to meet with our new team members (if exists) and introduce ourselves to each other. As our team has no new members, we are not required to do anything about this task
+
+2-) Our second task was to organize the repository. In a more detailed sense, we need to create a new /archive folder and move all our Cmpe352 related documents under this folder. This task was done my Mesut Melih Akpınar, Oğuzhan Tuncer and Onur Kafkas.
+
+3-) Our third task was to organize our repo's Wiki page. In a more detailed sense, 
 
 
 ## Personal Contributions
