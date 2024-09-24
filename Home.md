@@ -13,25 +13,14 @@ You can find necessary information about our group and goals. At the right part,
 * [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI)
 * [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Kağan-Çiçekdağ)
 * [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazlıcan-Aka) 
-* [Ali Bartu Konca](https://github.com/bounswe/bounswe2024group10/wiki/Ali-Bartu-Konca)
 * [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu)
 * [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F)
 
-# Our Project
-![](https://drive.usercontent.google.com/download?id=1ffmqwvph3Z4nXij6SElahwPEXjl-lG5Q)
 
-Animal Trove is an application in which people can share animals they see all around the world. It is a perfect platform for the animal lovers and zoology community since exciting and rare animals can be shared with location info.
 
-### You can access the project-related documents below.
-* [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/mockups)
-* [Scenario-1](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-1), [Scenario-2](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-2), [Scenario-3](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-3), [Scenario-4](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-4), [Scenario-5](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-5), [Scenario 6](https://github.com/bounswe/bounswe2024group10/wiki/Scenario-6)
-* [Elicitation Questions](https://github.com/bounswe/bounswe2024group10/wiki/Elicitation-Questions)
-* [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
-* [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Use-Case-Diagram)
-* [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Class-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Sequence-Diagrams)
-* [User Tests](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests)
-* [Integration Tests](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Tests)
+
+
+
 
 
 
