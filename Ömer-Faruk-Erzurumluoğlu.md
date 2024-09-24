@@ -6,7 +6,7 @@
 
 ## Skills
 * Mathematics
-* Java, C++, STM32, HLS
+* Java, C++, STM32, HLS, Verilog
 
 ## Hobbies
 * Cooking
