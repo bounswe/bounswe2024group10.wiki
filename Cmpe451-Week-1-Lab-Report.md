@@ -34,7 +34,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Mesut Melih Akpınar | - | - |  
 | Yasin Atlı | - | - | 
 | Yusuf Kağan Çiçekdağ | Wrote the lab report, opened an issue for writing down our meeting notes | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Lab Report Issue](https://github.com/bounswe/bounswe2024group10/issues/201) | 
-| Ömer Faruk Erzurumluoğlu | - | - | 
+| Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help | - | 
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
 | Gülşen Sabak | - | - | 
