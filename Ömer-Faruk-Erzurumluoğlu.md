@@ -1,5 +1,5 @@
 ## Personal Info
-* Third year computer engineering & mathematics double major student.
+* Fourth year computer engineering & mathematics double major student.
 * I have attended many national & international math olympiads such as International Mathematics Olympiad(IMO) & National Mathematics Olympiad(UMO) in my secondary & high school years. I graduated from Beşiktaş Science & Art Center as a STEM student which I have attended Inter-High School Unmanned Aerial Vehicles Competition (Teknofest) 2 times in that duration. 
 * I am currently active on Istanbul Olympiad Team as an instructor.
 * I am currently working under Doğan Ulus. 
