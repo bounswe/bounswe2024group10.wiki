@@ -8,6 +8,7 @@ The aim of this lab is to regroup our team assigned at previous semester's Cmpe3
 ## Personal Contributions
 
 | Member| Contributions | Related Links | 
+| - | - | - | 
 | Nazlıcan Aka | - | - | 
 | Mesut Melih Akpınar | - | - |  
 | Yasin Atlı | - | - | 
