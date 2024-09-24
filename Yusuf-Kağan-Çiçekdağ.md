@@ -1,0 +1,28 @@
+### Personal Info
+  * Hello, I am Yusuf Kağan Çiçekdağ. I am a third year computer engineering student with a double major in mathematics. 
+  * I am deeply interested in maths, and during my secondary education and high school, I joined various national & international olympiads and got many degrees. The most prestigious one (indeed the most prestigious math competition in the world) of them was [IMO](https://www.imo-official.org) (International Math Olympiad) where each country has a team of (at most) 6 people representing their country (individually). [I](https://www.imo-official.org/participant_r.aspx?id=30289) had joined this competition twice, and got 1 silver 1 bronze medal there. Some other math olympiad competitions I have participated include [Balkan Math Olympiad](https://bmos.ukmt.org.uk/home/balkan.shtml), [National Math Olympiad](https://bilimolimpiyatlari.tubitak.gov.tr/tr/ulusal-bilim-olimpiyatlari), [AIMO](https://www.aimo.world) (Asian International Math Olympiad), and many others.
+  * I am currently conducting research in NETLAB about molecular communication (under [H.Birkan Yılmaz](https://www.cmpe.boun.edu.tr/people/birkan.yilmaz))
+  * Some other (academic) topics of my interest include 
+  *  * Computer Engineering/Science: Machine learning/Deep learning, Cyber security and networks.
+  *  * Maths: Algebra, Geometry, Number Theory, (to some extent) Analysis
+### Skills
+  * Analythical thinking
+  * Creativity
+  * (as programming languages & libraries) Python, Java, C/C++, (to some extent) PyTorch
+### Hobbies
+  * Playing [chess](https://lichess.org) (and sometimes [go](https://online-go.com))
+  * Playing computer games (guess what my nickname is :) )
+  * Listening to [v](https://en.wikipedia.org/wiki/Rock_music)[a](https://en.wikipedia.org/wiki/1990s_in_music)[r](https://en.wikipedia.org/wiki/City_pop)[i](https://en.wikipedia.org/wiki/T.A.T.u.)[o](https://en.wikipedia.org/wiki/Incidental_music)[u](https://en.wikipedia.org/wiki/Psychedelic_music)[s](https://en.wikipedia.org/wiki/Turkish_hip_hop) [t](https://en.wikipedia.org/wiki/1980s_in_music)[y](https://en.wikipedia.org/wiki/Alternative_rock)[p](https://en.wikipedia.org/wiki/2000s_in_music)[e](https://en.wikipedia.org/wiki/Rock_music_in_Russia)[s](https://en.wikipedia.org/wiki/Anime_song) [o](https://en.wikipedia.org/wiki/Anatolian_rock)[f](https://en.wikipedia.org/wiki/Electronic_music) [music](https://www.youtube.com/watch?v=dQw4w9WgXcQ) (when combined with walking, it is way more enjoyable)
+  * Watching anime ([my favourite one](https://www.turkanime.co/anime/steins-gate))
+  * Doing some sports like:
+  *  * football (as goalkeeper or defense)
+  *  * billards (if I can find someone else to play with)
+  *  * cycling
+  *  * waterpolo, etc.
+  * Travelling to interesting places 
+  *  * Can be inside a city, [c](https://en.wikipedia.org/wiki/Thailand)[o](https://en.wikipedia.org/wiki/Taiwan)[u](https://en.wikipedia.org/wiki/Batumi)[n](https://en.wikipedia.org/wiki/Italy)[t](https://en.wikipedia.org/wiki/Turkey)[r](https://en.wikipedia.org/wiki/Istanbul)[y](https://en.wikipedia.org/wiki/İzmir) or a [planet](https://en.wikipedia.org/wiki/Earth), it doesn't matter :)
+  *  * Probably better in case I walk, rather than using mechanic transportation vehicles
+### Contact
+  * Mail -> yusuf.cicekdag@std.bogazici.edu.tr
+  * [LinkedIn](https://www.linkedin.com/in/yusuf-kağan-çiçekdağ-2aa282225)
+  * [GitHub](https://github.com/Pqrq)
