@@ -33,11 +33,11 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Nazlıcan Aka | - | - | 
 | Mesut Melih Akpınar | - | - |  
 | Yasin Atlı | - | - | 
-| Yusuf Kağan Çiçekdağ | Wrote the lab report, opened an issue for writing down our meeting notes | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Lab Report Issue](https://github.com/bounswe/bounswe2024group10/issues/201) | 
-| Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help | [Meeting Notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202) | 
+| Yusuf Kağan Çiçekdağ | Wrote the lab report, opened an issue for writing down our meeting notes, discussed about the project topic | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Lab Report Issue](https://github.com/bounswe/bounswe2024group10/issues/201), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203) | 
+| Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help, discussed about the project topic | [Meeting Notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203) | 
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
-| Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | (https://github.com/bounswe/bounswe2024group10/issues/204) (https://github.com/bounswe/bounswe2024group10/issues/200) (https://github.com/bounswe/bounswe2024group10/issues/203) (https://github.com/bounswe/bounswe2024group10/issues/202)| 
+| Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | (https://github.com/bounswe/bounswe2024group10/issues/204) (https://github.com/bounswe/bounswe2024group10/issues/200) [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203) (https://github.com/bounswe/bounswe2024group10/issues/202)| 
 | Oğuzhan Tuncer | - | - | 
 
 Date: 24.09.2024
