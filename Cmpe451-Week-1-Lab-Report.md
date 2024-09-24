@@ -17,7 +17,9 @@ Apart from these pre-assigned tasks explicitly stated in the lecture's Discord c
 
 1-) Writing a meeting note (as one can also consider labs as a meeting), take notes about our lab meeting according to our "meeting note template" which was created during our Cmpe352 project (currently archived)
 
-2-) Asking our TAs about 
+2-) We talked with one of our TAs, learned which project we are assigned to, and our TA explained some important aspects which should be considered during the project implementation stage (eg. general description of our project, standardization considerations, etc.).
+
+3-) As a team, we discussed some ideas for the main theme of our project. 
 
 
 ## Personal Contributions
