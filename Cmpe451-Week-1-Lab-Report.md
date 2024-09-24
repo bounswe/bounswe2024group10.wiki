@@ -38,7 +38,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
 | Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | [Communication Plan & General Plan](https://github.com/bounswe/bounswe2024group10/issues/204), [Updating Wiki pages](https://github.com/bounswe/bounswe2024group10/issues/200) [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202)| 
-| Oğuzhan Tuncer | Closed old issues from CMPE352. Contributed to the discussion for the domain. Created related issues for the team members. | [Update Wiki] (https://github.com/bounswe/bounswe2024group10/issues/200), [Archive old files] (https://github.com/bounswe/bounswe2024group10/issues/199) | 
+| Oğuzhan Tuncer | Closed old issues from CMPE352. Contributed to the discussion for the domain. Created related issues for the team members. | [Update Wiki](https://github.com/bounswe/bounswe2024group10/issues/200), [Archive old files](https://github.com/bounswe/bounswe2024group10/issues/199) | 
 
 Date: 24.09.2024
 
