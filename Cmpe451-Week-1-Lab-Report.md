@@ -37,7 +37,7 @@ Apart from these pre-assigned tasks explicitly stated in our Cmpe451 Discord cha
 | Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help | [Meeting Notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202) | 
 | Onur Kafkas | - | - | 
 | Hüseyin Karataş | - | - | 
-| Gülşen Sabak | - | - | 
+| Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | (https://github.com/bounswe/bounswe2024group10/issues/204) (https://github.com/bounswe/bounswe2024group10/issues/200) (https://github.com/bounswe/bounswe2024group10/issues/203) (https://github.com/bounswe/bounswe2024group10/issues/202)| 
 | Oğuzhan Tuncer | - | - | 
 
 Date: 24.09.2024
