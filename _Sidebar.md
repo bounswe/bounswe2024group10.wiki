@@ -7,6 +7,11 @@
 </details>
 
 <details>
+  <summary> Lab Reports</summary>
+</details>
+
+
+<details>
 <summary> 👤 Personal Pages</summary>
 
 * [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akpınar)
