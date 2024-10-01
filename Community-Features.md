@@ -22,8 +22,8 @@
 - Often follow economic news and trends for knowledge and potential investments.
 
 # Common Attributes:
-- All users are involved in financial markets, either as investors, traders, or enthusiasts.
-- Most users rely on up-to-date financial asset values to make informed decisions.
-- Users seek out and participate in meaningful discussions about market trends, financial news, and investment strategies.
-- Filtering news based on financial assets is important for staying informed.
-- Many users are keen to share or analyze their portfolios, whether for feedback, transparency, or tracking performance.
+- Users are able to involve in financial markets, either as investors, traders, or enthusiasts. (user feature değil mi bu)
+- Our site provides up-to-date financial asset values to make informed decisions. (okey gibi)
+- Users are able to seek out and participate in meaningful discussions about market trends, financial news, and investment strategies. (user feature değil mi bu)
+- Our site provides a news filtering mechanism based on financial assets, which is important for customers in order to stay informed. (okey gibi)
+- Users are able to share or analyze their portfolios, whether for feedback, transparency, or tracking performance. (user feature değil mi bu)
