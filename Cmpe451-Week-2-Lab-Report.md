@@ -28,7 +28,7 @@ The aim of this lab is to determine the project's community's characteristics an
 | Onur Kafkas | Start listing user requirements, determine user abilities and write them down, assign mock scenario to teammate. | [User requirements](https://github.com/bounswe/bounswe2024group10/issues/221), [Sharable content of the forum](https://github.com/bounswe/bounswe2024group10/issues/216) | 
 | Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |[Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report), [Mock Scenario Issue](https://github.com/bounswe/bounswe2024group10/issues/211), [Content Structure of the app](#) | 
 | Gülşen Sabak | Start to write user requirements, Document meeting notes, Determine what user can do, Write mock scenario for next week, Create milestone | [User requirements](https://github.com/bounswe/bounswe2024group10/issues/221) [Meeting Notes](https://github.com/bounswe/bounswe2024group10/issues/219) [Sharable content of the forum](https://github.com/bounswe/bounswe2024group10/issues/216) [Mock Scenario](https://github.com/bounswe/bounswe2024group10/issues/208) [Milestone](https://github.com/bounswe/bounswe2024group10/issues/214) | 
-| Oğuzhan Tuncer | -- | -- | 
+| Oğuzhan Tuncer | Opened and assigned issues about mockups. Discussed and documented our target audience and their common attributes. Discussed the features of our posts with the team.| [Mockup](https://github.com/bounswe/bounswe2024group10/issues/210), [Target Audience Discussion](https://github.com/bounswe/bounswe2024group10/issues/215) | 
 
 Date: 01.10.2024
 
