@@ -28,5 +28,5 @@
 - Users are able to seek out and participate in meaningful discussions about market trends, financial news, investment strategies and so on. 
 - Our site provides a news filtering mechanism based on financial assets, which is important for customers in order to stay informed.
 - Users are able to share or analyze their portfolios, whether for feedback, transparency, or tracking performance.
-- Our site provides related contents to users by looking at the these users' assets.
+- Our site provides related contents to users according to the these users' assets.
 
