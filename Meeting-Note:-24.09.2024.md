@@ -1,3 +1,46 @@
+# Nov 01, 2024 - Second Meeting
+### ⏰ Time: 
+* 15.00 - 17.00
+### 👥 Channel: 
+* Face to Face
+### ✏️ Note taker: 
+* Gülşen Sabak
+### ✅ Participants:
+* ✅ Hüseyin Karataş
+* ✅ Gülşen Sabak
+* ✅ Yusuf Kağan Çiçekdağ
+* ✅ Mesut Melih Akpınar
+* ✅ Oğuzhan Tuncer
+* ✅ Onur Kafkas
+* ✅ Ömer Faruk Erzurumluoğlu
+
+    
+### 📝 Agenda:
+Mock scenarios are assigned to the group members
+Document the second lab report
+Create wikipage about the attributes of the target audience
+Create wikipage about what user can do
+
+
+### 💬 Discussion:
+* Discussed the details of the forum. 
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [#214](https://github.com/bounswe/bounswe2024group10/issues/214) | Gülşen Sabak | 01.10.2024 |
+| [#215](https://github.com/bounswe/bounswe2024group10/issues/215) | Mesut Melih Akpınar, Oğuzhan Tuncer, Yusuf Kağan Çiçekdağ | 01.10.2024 |
+| [#216](https://github.com/bounswe/bounswe2024group10/issues/216) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 01.10.2024 |
+| [#217](https://github.com/bounswe/bounswe2024group10/issues/217) | Hüseyin Karataş | 01.10.2024 |
+| [#218](https://github.com/bounswe/bounswe2024group10/issues/218) | Yusuf Kağan Çiçekdağ | 01.10.2024 |
+
+
+
+
+
+
+
 # Sep 24, 2024 - First Meeting
 ### ⏰ Time: 
 * 15.00 - 17.00
