@@ -32,4 +32,4 @@ The aim of this lab is to determine the project's community's characteristics an
 
 Date: 01.10.2024
 
-Written by: Hüseyin Karataş, 2021400240
+Written by: Hüseyin Karataş, 2020400021
