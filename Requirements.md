@@ -1,64 +1,60 @@
 # Software Requirements
 
----
-
-## 1. Introduction
-
 This document outlines the functional and non-functional requirements for the Stock Forum project as part of the CMPE451: Software Engineering course. The project aims to develop an interactive forum where users can discuss financial assets, view real-time asset values, filter news based on assets, and share their own financial portfolios.
 
 ---
 
-## 2. Functional Requirements
+## 1. Functional Requirements
 
-### 2.1 User Registration and Authentication
+### 1.1 User Registration and Authentication
 
 - The system **shall** allow users to register with a unique username and password.
 - The system **shall** authenticate users upon login.
 - The system **should** support password recovery through email verification.
 
-### 2.2 Forum Topics and Discussions
+### 1.2 Forum Topics and Discussions
 
 - The system **shall** allow users to create new topics related to financial assets.
 - The system **shall** enable users to post, edit, and delete their own comments.
 - The system **should** allow users to like or dislike posts and comments.
 
-### 2.3 Financial Asset Integration
+### 1.3 Financial Asset Integration
 
 - The system **shall** display the current values of financial assets mentioned in the topics.
 - The system **should** update financial asset values in real-time or at regular intervals.
 - The system **shall** retrieve financial data from reliable third-party APIs.
 
-### 2.4 News Filtering
+### 1.4 News Filtering
 
 - The system **shall** allow users to filter forum news based on associated financial assets.
 - The system **should** enable users to set up personalized news feeds for selected assets.
 - The system **shall** categorize news articles by asset type and relevance.
 
-### 2.5 Portfolio Sharing
+### 1.5 Portfolio Sharing
 
 - The system **shall** allow users to create and share their own financial portfolios.
 - The system **should** enable users to set privacy levels for their portfolios (public, friends-only, private).
 - The system **shall** display portfolio performance metrics and analytics.
 
-### 2.6 Search and Navigation
+### 1.6 Search and Navigation
 
 - The system **shall** provide a search function to find topics, users, and assets.
 - The system **should** offer advanced search filters (e.g., date range, asset type).
 - The system **shall** allow easy navigation between different sections of the forum.
 
-### 2.7 Notifications
+### 1.7 Notifications
 
 - The system **shall** notify users about replies to their posts and comments.
 - The system **should** send alerts for significant changes in selected financial assets.
 - The system **should** allow users to customize their notification preferences.
 
-### 2.8 User Profile Management
+### 1.8 User Profile Management
 
 - The system **shall** allow users to view and edit their profile information.
 - The system **should** enable users to upload a profile picture.
 - The system **shall** display a user's activity history and contributions.
 
-### 2.9 Moderation Tools
+### 1.9 Moderation Tools
 
 - The system **shall** provide administrators and moderators with tools to manage content.
 - The system **should** allow reporting and flagging of inappropriate content by users.
@@ -66,31 +62,31 @@ This document outlines the functional and non-functional requirements for the St
 
 ---
 
-## 3. Non-Functional Requirements
+## 2. Non-Functional Requirements
 
-### 3.1 Performance
+### 2.1 Performance
 
 - The system **shall** load pages within 2 seconds under normal network conditions.
 - The system **should** handle up to 1,000 concurrent users without performance degradation.
 
-### 3.2 Security
+### 2.2 Security
 
 - The system **shall** encrypt user passwords and sensitive data.
 - The system **should** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
 - The system **shall** comply with relevant data protection regulations.
 
-### 3.3 Usability
+### 2.3 Usability
 
 - The system **shall** have an intuitive and user-friendly interface.
 - The system **should** be accessible on various devices (desktop, tablet, mobile).
 - The system **should** follow UI/UX best practices for navigation and layout.
 
-### 3.4 Scalability
+### 2.4 Scalability
 
 - The system **should** be designed to accommodate future growth in user base and functionality.
 - The system **shall** use scalable technologies and architectures.
 
-### 3.5 Reliability and Availability
+### 2.5 Reliability and Availability
 
 - The system **shall** have an uptime of 99.5% excluding scheduled maintenance.
 - The system **should** implement data backup and recovery mechanisms.
