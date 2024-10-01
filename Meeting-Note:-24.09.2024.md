@@ -24,7 +24,9 @@
 
 ### 💬 Discussion:
 * Discussed the details of the forum. 
-* Discussed user requirements
+* Discussed user requirements.
+* Discussed the sharable content.
+* Discussed the community features, attributes of target audience, user types
 
 ### 🛠️ Action Items: 
    
