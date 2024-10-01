@@ -21,7 +21,7 @@ The aim of this lab is to determine the project's community's characteristics an
 | Member| Contributions | Related Links | 
 | - | - | - | 
 | Nazlıcan Aka | Was Absent | N/A |   
-| Mesut Melih Akpınar | -- | -- |   
+| Mesut Melih Akpınar | Created requirements wikipage and documented generic requirements like authorization, and some domain-specific requirements. Documented the common attributes of our target audience and determined the user-types. | [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements) [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features) [Issue #215](https://github.com/bounswe/bounswe2024group10/issues/215)|  
 | Yasin Atlı | Was Absent | N/A | 
 | Yusuf Kağan Çiçekdağ | Opened a mockup issue, commented on an issue related to its current status, edited community features, initialized our major milestones and some other milestones | [Mockup Issue](), [Commented Issue](), [Community Features](), [Community Features Issue](), [Milestone initialization issue](), [Major Milestone 1](), [Major Milstone 2](), [Final Milestone](), [Milestone - 01 October](), [Milestone - 08 October]() | 
 | Ömer Faruk Erzurumluoğlu | -- | -- | 
