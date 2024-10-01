@@ -1,7 +1,7 @@
 ## 💻 Project
 
-[Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
-[Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
+* [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 <details>
   <summary> 🎯 Meetings</summary>
 
