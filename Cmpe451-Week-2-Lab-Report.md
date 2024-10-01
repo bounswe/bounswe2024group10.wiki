@@ -5,7 +5,7 @@ The aim of this lab is to determine the project's community's characteristics an
 ## Tasks done during the lab
 * Our first task was to assign issues for mock scenarios which will be completed in following week.
 
-* Our second task was to determining the characteristics of the application's community. Also discussed the reasons why the determined community types might want to use our platform. Explanation of user characteristics are placed into the wiki page. 
+* Our second task was to determining the characteristics of the application's community. Also discussed the reasons why the determined community types might want to use our platform. Explanation of user characteristics are placed into the wiki page named [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features). 
 
 * Our third task was to determining the kind of content a user can upload into our platform. Details of post characteristics are placed into the wiki page.
 
