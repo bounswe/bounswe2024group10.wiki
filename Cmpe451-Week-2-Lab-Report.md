@@ -16,9 +16,6 @@ The aim of this lab is to determine the project's community's characteristics an
 * Our fifth task was to create a group lab report, reporting our completed tasks and explicitly stating each member's contributions during our assignment. This was done by Hüseyin Karataş.
 
 
-* As a team, we discussed some ideas for the main theme of our project. We decided to choose our domain as a "finance", decided on some possible features of the website (eg. being able to see the up-to-date values of assets mentioned in the topics, being able to filter the news inside our forum according to their relationships with financial assets, allowing users to share their own asset portfolios), and asked our TA about his opinion.
-
-
 ## Personal Contributions
 
 | Member| Contributions | Related Links | 
@@ -30,7 +27,7 @@ The aim of this lab is to determine the project's community's characteristics an
 | Yusuf Kağan Çiçekdağ | Wrote the lab report, opened some issue for writing down our meeting notes, deciding on a general plan and revising the lab report; discussed about the project topic | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Lab Report Issue](https://github.com/bounswe/bounswe2024group10/issues/201), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [General Plan Issue](https://github.com/bounswe/bounswe2024group10/issues/206), [Lab Report Revision Issue](https://github.com/bounswe/bounswe2024group10/issues/205) | 
 | Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help, discussed about the project topic | [Meeting Notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203) | 
 | Onur Kafkas | Archived files from previous term, wrote meeting notes together with teammates and discussed about the domain. | [Archive old folders](https://github.com/bounswe/bounswe2024group10/issues/199),  [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202) | 
-| Hüseyin Karataş | Was absent during the lab | N/A | 
+| Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |  | 
 | Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | [Communication Plan & General Plan](https://github.com/bounswe/bounswe2024group10/issues/204), [Updating Wiki pages](https://github.com/bounswe/bounswe2024group10/issues/200) [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202)| 
 | Oğuzhan Tuncer | Closed old issues from CMPE352. Contributed to the discussion for the domain. Created related issues for the team members. | [Update Wiki](https://github.com/bounswe/bounswe2024group10/issues/200), [Archive old folders](https://github.com/bounswe/bounswe2024group10/issues/199) | 
 
