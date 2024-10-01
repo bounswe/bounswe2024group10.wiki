@@ -23,7 +23,7 @@ The aim of this lab is to determine the project's community's characteristics an
 | Nazlıcan Aka | Was Absent | N/A |   
 | Mesut Melih Akpınar | -- | -- |   
 | Yasin Atlı | Was Absent | N/A | 
-| Yusuf Kağan Çiçekdağ | Opened a mockup issue, commented on an issue related to its current status, edited community features, initialized our major milestones | -- | 
+| Yusuf Kağan Çiçekdağ | Opened a mockup issue, commented on an issue related to its current status, edited community features, initialized our major milestones and some other milestones | [Mockup Issue](), [Commented Issue](), [Community Features](), [Community Features Issue](), [Milestone initialization issue](), [Major Milestone 1](), [Major Milstone 2](), [Final Milestone](), [Milestone - 01 October](), [Milestone - 08 October]() | 
 | Ömer Faruk Erzurumluoğlu | -- | -- | 
 | Onur Kafkas | Start listing user requirements, determine user abilities and write them down, assign mock scenario to teammate. | -- | 
 | Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |[Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report), [Mock Scenario Issue](https://github.com/bounswe/bounswe2024group10/issues/211), [Content Structure of the app](#) | 
