@@ -1,4 +1,4 @@
-# Nov 01, 2024 - Second Meeting
+# Oct 01, 2024 - Second Meeting
 ### ⏰ Time: 
 * 15.00 - 17.00
 ### 👥 Channel: 
@@ -16,10 +16,10 @@
 
     
 ### 📝 Agenda:
-Mock scenarios are assigned to the group members
-Document the second lab report
-Create wikipage about the attributes of the target audience
-Create wikipage about what user can do
+* Mock scenarios are assigned to the group members
+* Document the second lab report
+* Create wikipage about the attributes of the target audience
+* Create wikipage about what user can do
 
 
 ### 💬 Discussion:
