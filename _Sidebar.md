@@ -2,6 +2,7 @@
 
 * [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
+* [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
 <details>
   <summary> 🎯 Meetings</summary>
 
