@@ -25,7 +25,7 @@ The aim of this lab is to determine the project's community's characteristics an
 | Yasin Atlı | Was Absent | N/A | 
 | Yusuf Kağan Çiçekdağ | -- | -- | 
 | Ömer Faruk Erzurumluoğlu | -- | -- | 
-| Onur Kafkas | -- | -- | 
+| Onur Kafkas | Start listing user requirements, determine user abilities and write them down, assign mock scenario to teammate. | -- | 
 | Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |[Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report), [Mock Scenario Issue](https://github.com/bounswe/bounswe2024group10/issues/211), [Content Structure of the app](#) | 
 | Gülşen Sabak | Start to write user requirements, Document meeting notes, Determine what user can do, Write mock scenario for next week, Create milestone | [User requirements](https://github.com/bounswe/bounswe2024group10/issues/221) [Meeting Notes](https://github.com/bounswe/bounswe2024group10/issues/219) [Sharable content of the forum](https://github.com/bounswe/bounswe2024group10/issues/216) [Mock Scenario](https://github.com/bounswe/bounswe2024group10/issues/208) [Milestone](https://github.com/bounswe/bounswe2024group10/issues/214) | 
 | Oğuzhan Tuncer | -- | -- | 
