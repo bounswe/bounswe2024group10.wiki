@@ -13,6 +13,8 @@
   <summary> Lab Reports</summary>
 
 * [Lab 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report)
+
+* [Lab 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report)
 </details>
 
 
