@@ -20,16 +20,15 @@ The aim of this lab is to determine the project's community's characteristics an
 
 | Member| Contributions | Related Links | 
 | - | - | - | 
-| Nazlıcan Aka | Revising lab report. Being part of the creating archive for CMPE 352, Animal Trove Project, creating new wiki page such as personal pages and templates, changing transforming home page from Animal Trove to new project. Joining the first meeting. During the meeting help to discuss about our new project topic, and date of our weekly meetings.  | [Update wiki pages issue](https://github.com/bounswe/bounswe2024group10/issues/200), [Communication Plan issue](https://github.com/bounswe/bounswe2024group10/issues/204), [new home page](https://github.com/bounswe/bounswe2024group10/wiki), [Upcoming project discussion issue](https://github.com/bounswe/bounswe2024group10/issues/203), [Revising lab report](https://github.com/bounswe/bounswe2024group10/issues/205)|   
-| Mesut Melih Akpınar | Came up with the project domain idea. Archived the files from the last term. | [Update wiki pages issue](https://github.com/bounswe/bounswe2024group10/issues/200), [Communication Plan issue](https://github.com/bounswe/bounswe2024group10/issues/204), [new home page](https://github.com/bounswe/bounswe2024group10/wiki), [Upcoming project discussion issue](https://github.com/bounswe/bounswe2024group10/issues/203) |  
-| Mesut Melih Akpınar | Came up with the project domain idea. Archived the files from the last term. | - |  
-| Yasin Atlı | Updated our team members in home page and some of the wiki pages. Updated some of the Team members page and related sidebars. Discussed about project topic | [Updating Wiki pages](https://github.com/bounswe/bounswe2024group10/issues/200),  [Communication Plan & General Plan](https://github.com/bounswe/bounswe2024group10/issues/204),  [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203)| 
-| Yusuf Kağan Çiçekdağ | Wrote the lab report, opened some issue for writing down our meeting notes, deciding on a general plan and revising the lab report; discussed about the project topic | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Lab Report Issue](https://github.com/bounswe/bounswe2024group10/issues/201), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [General Plan Issue](https://github.com/bounswe/bounswe2024group10/issues/206), [Lab Report Revision Issue](https://github.com/bounswe/bounswe2024group10/issues/205) | 
-| Ömer Faruk Erzurumluoğlu | Took the meeting notes, updated the personal wikis, communicated with TA about our plans of our project, general help, discussed about the project topic | [Meeting Notes](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202), [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203) | 
-| Onur Kafkas | Archived files from previous term, wrote meeting notes together with teammates and discussed about the domain. | [Archive old folders](https://github.com/bounswe/bounswe2024group10/issues/199),  [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202) | 
-| Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |[Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report), [Mock Scenario Issue](https://github.com/bounswe/bounswe2024group10/issues/211), [Content Structure of the app](#)  | 
-| Gülşen Sabak | Creating communication plan, updating wiki pages, creating personal pages for teammates, write meeting note to the wikipage, discussed about project topic | [Communication Plan & General Plan](https://github.com/bounswe/bounswe2024group10/issues/204), [Updating Wiki pages](https://github.com/bounswe/bounswe2024group10/issues/200) [Project Topic Issue](https://github.com/bounswe/bounswe2024group10/issues/203), [Meeting Note Issue](https://github.com/bounswe/bounswe2024group10/issues/202)| 
-| Oğuzhan Tuncer | Closed old issues from CMPE352. Contributed to the discussion for the domain. Created related issues for the team members. | [Update Wiki](https://github.com/bounswe/bounswe2024group10/issues/200), [Archive old folders](https://github.com/bounswe/bounswe2024group10/issues/199) | 
+| Nazlıcan Aka | Was Absent | N/A |   
+| Mesut Melih Akpınar | -- | -- |   
+| Yasin Atlı | Was Absent | N/A | 
+| Yusuf Kağan Çiçekdağ | -- | -- | 
+| Ömer Faruk Erzurumluoğlu | -- | -- | 
+| Onur Kafkas | -- | -- | 
+| Hüseyin Karataş | Created Lab Report, Assigned mock scenario issue to a group member, contributed to post structure of a user can upload. |[Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report), [Mock Scenario Issue](https://github.com/bounswe/bounswe2024group10/issues/211), [Content Structure of the app](#) | 
+| Gülşen Sabak | -- | -- | 
+| Oğuzhan Tuncer | -- | -- | 
 
 Date: 01.10.2024
 
