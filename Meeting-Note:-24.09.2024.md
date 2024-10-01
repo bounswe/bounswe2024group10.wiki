@@ -34,7 +34,13 @@ Create wikipage about what user can do
 | [#216](https://github.com/bounswe/bounswe2024group10/issues/216) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 01.10.2024 |
 | [#217](https://github.com/bounswe/bounswe2024group10/issues/217) | Hüseyin Karataş | 01.10.2024 |
 | [#218](https://github.com/bounswe/bounswe2024group10/issues/218) | Yusuf Kağan Çiçekdağ | 01.10.2024 |
-
+| [#207](https://github.com/bounswe/bounswe2024group10/issues/207) | Hüseyin Karataş | 08.10.2024 |
+| [#208](https://github.com/bounswe/bounswe2024group10/issues/208) | Gülşen Sabak | 08.10.2024 |
+| [#209](https://github.com/bounswe/bounswe2024group10/issues/209) | Mesut Melih Akpınar | 08.10.2024 |
+| [#210](https://github.com/bounswe/bounswe2024group10/issues/210) | Onur Kafkas | 08.10.2024 |
+| [#211](https://github.com/bounswe/bounswe2024group10/issues/211) | Yusuf Kağan Çiçekdağ | 08.10.2024 |
+| [#213](https://github.com/bounswe/bounswe2024group10/issues/213) | Oğuzhan Tuncer | 08.10.2024 |
+| [#220](https://github.com/bounswe/bounswe2024group10/issues/220) | Ömer Faruk Erzurumluoğlu | 08.10.2024 |
 
 
 
