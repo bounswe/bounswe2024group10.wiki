@@ -24,6 +24,7 @@
 
 ### 💬 Discussion:
 * Discussed the details of the forum. 
+* Discussed user requirements
 
 ### 🛠️ Action Items: 
    
@@ -42,6 +43,8 @@
 | [#213](https://github.com/bounswe/bounswe2024group10/issues/213) | Oğuzhan Tuncer | 08.10.2024 |
 | [#220](https://github.com/bounswe/bounswe2024group10/issues/220) | Ömer Faruk Erzurumluoğlu | 08.10.2024 |
 | [#221](https://github.com/bounswe/bounswe2024group10/issues/221) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 08.10.2024 |
+| [#222](https://github.com/bounswe/bounswe2024group10/issues/222) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 01.10.2024 |
+
 
 
 
