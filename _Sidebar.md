@@ -7,7 +7,7 @@
   <summary> 🎯 Meetings</summary>
 
 * [24.09.2024 - Meeting 1](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Note:-24.09.2024)
-* [01.10.2024 - Meeting 2](https://github.com/bounswe/bounswe2024group10/wiki/New-Meeting-Notes)
+* [01.10.2024 - Meeting 2](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-01-2024---second-meeting)
 
 </details>
 
