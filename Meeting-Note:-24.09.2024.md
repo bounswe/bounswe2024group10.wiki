@@ -41,6 +41,7 @@ Create wikipage about what user can do
 | [#211](https://github.com/bounswe/bounswe2024group10/issues/211) | Yusuf Kağan Çiçekdağ | 08.10.2024 |
 | [#213](https://github.com/bounswe/bounswe2024group10/issues/213) | Oğuzhan Tuncer | 08.10.2024 |
 | [#220](https://github.com/bounswe/bounswe2024group10/issues/220) | Ömer Faruk Erzurumluoğlu | 08.10.2024 |
+| [#221](https://github.com/bounswe/bounswe2024group10/issues/221) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 08.10.2024 |
 
 
 
