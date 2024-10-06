@@ -100,7 +100,7 @@ This document outlines the functional and non-functional requirements for the St
 
 ---
 
-## 2. Non-Functional Requirements
+##  🛠️ 2. Non-Functional Requirements
 
 ### 2.1 Performance
 
