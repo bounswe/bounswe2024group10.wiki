@@ -4,12 +4,11 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
 
-<details>
-  <summary> 🎯 Meetings</summary>
-* [06.10.2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-06-2024---third-meeting)
-* [01.10.2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-01-2024---second-meeting)
-* [24.09.2024](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#sep-24-2024---first-meeting)
-</details>
+## 🎯 Meetings
+
+- [06.10.2024 -- Third Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-06-2024---third-meeting)
+- [01.10.2024 -- Second Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-01-2024---second-meeting)
+- [24.09.2024 -- First Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#sep-24-2024---first-meeting)
 
 <details>
   <summary> Lab Reports</summary>
