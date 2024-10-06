@@ -3,6 +3,7 @@
 This document outlines the functional and non-functional requirements for the Stock Forum project as part of the CMPE451: Software Engineering course. The project aims to develop an interactive forum where users can discuss financial assets, view real-time asset values, filter news based on assets, and share their own financial portfolios.
 
 ---
+# Glosssary
 
 ## 1. Functional Requirements
 
