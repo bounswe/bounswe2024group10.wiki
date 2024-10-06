@@ -92,11 +92,11 @@ This document outlines the functional and non-functional requirements for the St
 - 1.9.2 The system **should** enable users to upload a profile picture.
 - 1.9.3 The system **shall** display a user's activity history and contributions.
 
-### 1.9 Moderation Tools
+### 1.10 Moderation Tools
 
-- The system **shall** provide administrators and moderators with tools to manage content.
-- The system **should** allow reporting and flagging of inappropriate content by users.
-- The system **shall** log moderation actions for accountability.
+- 1.10.1 The system **shall** provide administrators and moderators with tools to manage content.
+- 1.10.2 The system **should** allow reporting and flagging of inappropriate content by users.
+- 1.10.3 The system **shall** log moderation actions for accountability.
 
 ---
 
