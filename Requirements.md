@@ -5,6 +5,25 @@ This document outlines the functional and non-functional requirements for the St
 ---
 # 📕 Glosssary
 
+* **User:** A standard user with basic access to create posts, comments, and portfolios.
+* **Superuser:** A user with elevated permissions, such as creating and editing news posts.
+* **Subforum Moderator:** A user assigned to manage a subforum with permissions to delete posts, comments, and set forum rules.
+* **Admin:** A high-level user with access to create and delete subforums and ban users.
+* **Post:** A user-generated content piece, such as an opinion or question, that can be commented on by others.
+* **Subforum:** A dedicated area within the forum for specific topics, such as "Bitcoin" or "Borsa Istanbul," created and managed by admins.
+* **Tag:** A keyword or term associated with a post for easier search and categorization.
+* **Financial Asset:** An economic resource represented by topics, such as stocks or cryptocurrencies.
+* **Portfolio:** A user-created collection of financial assets they wish to monitor or share.
+* **Personalized News Feed:** A custom feed of news articles that matches user-selected financial assets.
+* **Privacy Levels:** Settings determining the visibility of a user's portfolio, including public, friends-only, and private options.
+* **Advanced Search Filters:** Tools to narrow down search results by criteria such as date range or asset type.
+* **Content Management:** Tools enabling admins and moderators to monitor, flag, and remove inappropriate content.
+* **Concurrent Users:** The number of users the system can support simultaneously without affecting performance.
+* **Encryption:** Techniques to secure user passwords and sensitive data from unauthorized access.
+* **Scalable Technologies:** Frameworks and architecture designed to handle growth in users and features over time.
+* **Uptime:** The percentage of time the system is operational, excluding maintenance periods.
+* **Backup and Recovery:** Mechanisms for preserving data and restoring it in case of data loss.
+
 ## 1. Functional Requirements
 
 ### 1.1 User Registration and Authentication
