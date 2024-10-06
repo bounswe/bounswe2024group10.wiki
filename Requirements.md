@@ -28,15 +28,23 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 1.1 User Registration and Authentication
 
-- The system **shall** allow users to register with a unique username and password.
-- The system **shall** authenticate users upon login.
-- The system **should** support password recovery through email verification.
+- 1.1.1 The system shall allow users to register with a unique username and password. 
+- 1.1.2 The system shall authenticate users upon login. 
+- 1.1.3 The system should support password recovery through email verification.
+- 1.1.4 The system shall allow users to log out.
 
 ### 1.2 Forum Topics and Discussions
 
-- The system **shall** allow users to create new topics related to financial assets.
-- The system **shall** enable users to post, edit, and delete their own comments.
-- The system **should** allow users to like or dislike posts and comments.
+- 1.2.1 The system shall allow users to create new topics related to financial assets. 
+- 1.2.2 The system shall enable users to like, unlike, dislike, and undislike posts and comments.
+- 1.2.3 The system shall allow users to share posts. 
+- 1.2.4 The system shall allow users to delete their own posts and comments.
+- 1.2.5 The system shall allow users to edit their own posts and comments.
+- 1.2.6 The system shall allow users to add a title, description, and public tags to a post. 
+- 1.2.7 The system shall enable users to upload images to posts.
+- 1.2.8 The system shall allow users to comment under posts and reply to comments. 
+- 1.2.9 The system shall allow users to create posts to share opinions, questions, etc. 
+- 1.2.10 The system shall enable users to chat privately with each other.
 
 ### 1.3 Financial Asset Integration
 
