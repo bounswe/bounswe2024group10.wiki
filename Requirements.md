@@ -24,7 +24,7 @@ This document outlines the functional and non-functional requirements for the St
 * **Uptime:** The percentage of time the system is operational, excluding maintenance periods.
 * **Backup and Recovery:** Mechanisms for preserving data and restoring it in case of data loss.
 
-## 1. Functional Requirements
+##  🙎🏻‍♂️  👩🏻‍💼  1. Functional Requirements
 
 ### 1.1 User Registration and Authentication
 
