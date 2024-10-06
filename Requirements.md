@@ -46,41 +46,51 @@ This document outlines the functional and non-functional requirements for the St
 - 1.2.9 The system shall allow users to create posts to share opinions, questions, etc. 
 - 1.2.10 The system shall enable users to chat privately with each other.
 
-### 1.3 Financial Asset Integration
+### 1.3 Subforum Management
+- 1.3.1 The system shall allow admins to create subforums (e.g., Bitcoin, Borsa Istanbul). 
+- 1.3.2 The system shall allow admins to delete subforums. 
+- 1.3.3 The system shall allow superusers to create news-posts (posts that share official news). 
+- 1.3.4 The system shall allow superusers to edit news-posts. 
+- 1.3.5 The system shall allow subforum moderators to delete posts and comments made by other users. 
+- 1.3.6 The system shall allow subforum moderators to write and edit a list of FAQ and rules for each subforum. 
+- 1.3.7 The system shall allow admins to ban users.
 
-- The system **shall** display the current values of financial assets mentioned in the topics.
-- The system **should** update financial asset values in real-time or at regular intervals.
-- The system **shall** retrieve financial data from reliable third-party APIs.
 
-### 1.4 News Filtering
+### 1.4 Financial Asset Integration
 
-- The system **shall** allow users to filter forum news based on associated financial assets.
-- The system **should** enable users to set up personalized news feeds for selected assets.
-- The system **shall** categorize news articles by asset type and relevance.
+- 1.4.1 The system **shall** display the current values of financial assets mentioned in the topics.
+- 1.4.2 The system **should** update financial asset values in real-time or at regular intervals.
+- 1.4.3 The system **shall** retrieve financial data from reliable third-party APIs.
 
-### 1.5 Portfolio Sharing
+### 1.5 News Filtering
 
-- The system **shall** allow users to create and share their own financial portfolios.
-- The system **should** enable users to set privacy levels for their portfolios (public, friends-only, private).
-- The system **shall** display portfolio performance metrics and analytics.
+- 1.5.1 The system **shall** allow users to filter forum news based on associated financial assets.
+- 1.5.2 The system **should** enable users to set up personalized news feeds for selected assets.
+- 1.5.3 The system **shall** categorize news articles by asset type and relevance.
 
-### 1.6 Search and Navigation
+### 1.6 Portfolio Sharing
 
-- The system **shall** provide a search function to find topics, users, and assets.
-- The system **should** offer advanced search filters (e.g., date range, asset type).
-- The system **shall** allow easy navigation between different sections of the forum.
+- 1.6.1 The system **shall** allow users to create and share their own financial portfolios.
+- 1.6.2 The system **should** enable users to set privacy levels for their portfolios (public, friends-only, private).
+- 1.6.3 The system **shall** display portfolio performance metrics and analytics.
 
-### 1.7 Notifications
+### 1.7 Search and Navigation
 
-- The system **shall** notify users about replies to their posts and comments.
-- The system **should** send alerts for significant changes in selected financial assets.
-- The system **should** allow users to customize their notification preferences.
+- 1.7.1 The system **shall** provide a search function to find topics, users, and assets.
+- 1.7.2 The system **should** offer advanced search filters (e.g., date range, asset type).
+- 1.7.3 The system **shall** allow easy navigation between different sections of the forum.
 
-### 1.8 User Profile Management
+### 1.8 Notifications
 
-- The system **shall** allow users to view and edit their profile information.
-- The system **should** enable users to upload a profile picture.
-- The system **shall** display a user's activity history and contributions.
+- 1.8.1 The system **shall** notify users about replies to their posts and comments.
+- 1.8.2 The system **should** send alerts for significant changes in selected financial assets.
+- 1.8.3 The system **should** allow users to customize their notification preferences.
+
+### 1.9 User Profile Management
+
+- 1.9.1 The system **shall** allow users to view and edit their profile information.
+- 1.9.2 The system **should** enable users to upload a profile picture.
+- 1.9.3 The system **shall** display a user's activity history and contributions.
 
 ### 1.9 Moderation Tools
 
