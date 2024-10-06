@@ -1,3 +1,38 @@
+# Oct 06, 2024 - Third Meeting
+### ⏰ Time: 
+* 22.00 - 22.30
+
+### 👥 Channel: 
+* Discord
+
+### ✏️ Note taker: 
+* Gülşen Sabak
+### ✅ Participants:
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Mesut Melih Akpınar
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+
+    
+### 📝 Agenda:
+* Draft notes were reviewed
+
+### 💬 Discussion:
+* Discussions were held about the feature based on moderation section and it was decided to redesign it.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [#230](https://github.com/bounswe/bounswe2024group10/issues/230) | Ömer Faruk Erzurumluoğlu | 09.10.2024 |
+| [#231](https://github.com/bounswe/bounswe2024group10/issues/231) | Hüseyin Karataş, Oğuzhan Tuncer | 12.10.2024 |
+
+
+
+
+
+
 # Oct 01, 2024 - Second Meeting
 ### ⏰ Time: 
 * 15.00 - 17.00
