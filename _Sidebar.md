@@ -3,6 +3,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
+
 <details>
   <summary> 🎯 Meetings</summary>
 * [06.10.2024 - Meeting 3](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-06-2024---third-meeting)
