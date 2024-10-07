@@ -29,7 +29,7 @@ This document outlines the functional and non-functional requirements for the St
 ### 1.1 User Registration and Authentication
 
 - 1.1.1 The system **shall** allow users to register with a unique username and password. 
-- 1.1.2 The system **shall**authenticate users upon login. 
+- 1.1.2 The system **shall** authenticate users upon login. 
 - 1.1.3 The system **should** support password recovery through email verification.
 - 1.1.4 The system **shall** allow users to log out.
 
