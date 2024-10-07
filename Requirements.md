@@ -28,51 +28,53 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 1.1 User Registration and Authentication
 
-- 1.1.1 The system **shall** allow users to register with a unique username and password. 
-- 1.1.2 The system **shall** authenticate users upon login. 
+- 1.1.1 The system **shall** allow users to register with a unique username and a password. (properties of password?)
+- 1.1.2 The system **shall** authenticate users upon login. (how?)
 - 1.1.3 The system **should** support password recovery through email verification.
-- 1.1.4 The system **shall** allow users to log out.
+- 1.1.4 The system **shall** allow users to log out. (shall we also add login?)
 
 ### 1.2 Forum Topics and Discussions
 
 - 1.2.1 The system **shall** allow users to create new topics related to financial assets. 
-- 1.2.2 The system **shall** enable users to like, unlike, dislike, and undislike posts and comments.
-- 1.2.3 The system **shall** allow users to share posts. 
-- 1.2.4 The system **shall** allow users to delete their own posts and comments.
-- 1.2.5 The system **shall** allow users to edit their own posts and comments.
-- 1.2.6 The system **shall** allow users to add a title, description, and public tags to a post. 
-- 1.2.7 The system **shall** enable users to upload images to posts.
-- 1.2.8 The system **shall** allow users to comment under posts and reply to comments. 
-- 1.2.9 The system **shall** allow users to create posts to share opinions, questions, etc. 
-- 1.2.10 The system **shall** enable users to chat privately with each other.
+- 1.2.2 The system **shall** enable users to like, unlike, dislike, and undislike posts.
+- 1.2.3 The system **shall** enable users to write comments under posts.
+- 1.2.4 The system **shall** allow users to share posts. 
+- 1.2.5 The system **shall** allow users to delete their own posts and comments. (do we really need this?)
+- 1.2.6 The system **shall** allow users to edit their own posts and comments. (do we really need this?)
+- 1.2.7 The system **shall** allow users to add a title, description, and public tags while creating a post. 
+- 1.2.8 The system **shall** enable users to upload images while creating a post.
+- 1.2.9 The system **shall** allow users to comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
+- 1.2.10 The system **shall** allow users to create posts to share opinions, questions, etc. 
+- 1.2.11 The system **shall** enable users to chat privately with each other.
 
 ### 1.3 Subforum Management
 - 1.3.1 The system **shall** allow admins to create subforums (e.g., Bitcoin, Borsa Istanbul). 
-- 1.3.2 The system **shall** allow admins to delete subforums. 
+- 1.3.2 The system **shall** allow admins to delete subforums. (do we really need this?)
 - 1.3.3 The system **shall** allow superusers to create news-posts (posts that share official news). 
-- 1.3.4 The system **shall** allow superusers to edit news-posts. 
+- 1.3.4 The system **shall** allow superusers to edit (their?) news-posts. 
 - 1.3.5 The system **shall** allow subforum moderators to delete posts and comments made by other users. 
-- 1.3.6 The system **shall** allow subforum moderators to write and edit a list of FAQ and rules for each subforum. 
-- 1.3.7 The system **shall** allow admins to ban users.
+- 1.3.6 The system **shall** allow subforum moderators to write and edit a list of FAQ and rules for each subforum. (does it need explanation?)
+- 1.3.7 The system **shall** allow admins to ban users. (does it need explanation?)
 
 
 ### 1.4 Financial Asset Integration
 
 - 1.4.1 The system **shall** display the current values of financial assets mentioned in the topics.
-- 1.4.2 The system **should** update financial asset values in real-time or at regular intervals.
-- 1.4.3 The system **shall** retrieve financial data from reliable third-party APIs.
+- 1.4.2 The system **shall** retrieve financial data from reliable third-party APIs.
+- 1.4.3 The system **should** update financial asset values in real-time or at regular intervals.
 
 ### 1.5 News Filtering
 
-- 1.5.1 The system **shall** allow users to filter forum news based on associated financial assets.
-- 1.5.2 The system **should** enable users to set up personalized news feeds for selected assets.
-- 1.5.3 The system **shall** categorize news articles by asset type and relevance.
+- 1.5.1 The system **shall** categorize news articles by asset type and relevance.
+- 1.5.2 The system **shall** allow users to filter forum news based on desired financial assets.
+- 1.5.3 The system **should** enable users to set up personalized news feeds for selected assets.
+
 
 ### 1.6 Portfolio Sharing
 
 - 1.6.1 The system **shall** allow users to create and share their own financial portfolios.
-- 1.6.2 The system **should** enable users to set privacy levels for their portfolios (public, friends-only, private).
-- 1.6.3 The system **shall** display portfolio performance metrics and analytics.
+- 1.6.2 The system **should** enable users to set privacy levels for their portfolios (public, friends-only, private). (do we really need this?)
+- 1.6.3 The system **shall** display portfolio performance metrics and analytics. (what does this mean?)
 
 ### 1.7 Search and Navigation
 
@@ -94,8 +96,8 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 1.10 Moderation Tools
 
-- 1.10.1 The system **shall** provide administrators and moderators with tools to manage content.
-- 1.10.2 The system **should** allow reporting and flagging of inappropriate content by users.
+- 1.10.1 The system **shall** provide administrators and moderators required tools to manage content.
+- 1.10.2 The system **should** allow reporting and flagging of users sharing inappropriate content.
 - 1.10.3 The system **shall** log moderation actions for accountability.
 
 ---
@@ -104,8 +106,8 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.1 Performance
 
-- 2.1.1 The system **shall** load pages within 2 seconds under normal network conditions.
-- 2.1.2 The system **should** handle up to 1,000 concurrent users without performance degradation.
+- 2.1.1 The system **shall** load pages within 2 seconds under normal network conditions. (is this okey?)
+- 2.1.2 The system **should** handle up to 1,000 concurrent users without performance degradation. (can we really do this?)
 
 ### 2.2 Security
 
@@ -121,7 +123,7 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.4 Scalability
 
-- 2.4.1 The system **should** be designed to accommodate future growth in user base and functionality.
+- 2.4.1 The system **should** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
 - 2.4.2 The system **shall** use scalable technologies and architectures.
 
 ### 2.5 Reliability and Availability
