@@ -1,4 +1,4 @@
-# Oct 06, 2024 - Third Meeting
+# Oct 06, 2024 - Fourth Meeting
 ### ⏰ Time: 
 * 22.00 - 22.30
 
@@ -29,6 +29,40 @@
 | [#231](https://github.com/bounswe/bounswe2024group10/issues/231) | Hüseyin Karataş, Oğuzhan Tuncer | 12.10.2024 |
 
 
+
+
+# Oct 04, 2024 - Third Meeting
+### ⏰ Time: 
+* 22.00 - 22.30
+
+### 👥 Channel: 
+* Discord
+
+### ✏️ Note taker: 
+* Yusuf Kağan Çiçekdağ
+### ✅ Participants:
+* ✅ Onur Kafkas
+* ✅ Yasin Atlı
+* ✅ Nazlıcan Aka
+* ✅ Hüseyin Karataş
+* ✅ Gülşen Sabak
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yusuf Kağan Çiçekdağ
+
+    
+### 📝 Agenda:
+* We decided on a strategy for the upcoming days
+
+### 💬 Discussion:
+* We discussed the current status of our project
+* We discussed how should we write our requirements according to our community features & user features
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| []() |  |  |
+| []() |  |  |
 
 
 
