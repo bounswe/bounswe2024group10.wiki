@@ -61,8 +61,8 @@
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| []() |  |  |
-| []() |  |  |
+| [#224](https://github.com/bounswe/bounswe2024group10/issues/224) | Nazlıcan Aka | 08.10.2024 |
+| [#228](https://github.com/bounswe/bounswe2024group10/issues/228) | Yasin Atlı | 08.10.2024 |
 
 
 
