@@ -25,7 +25,8 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 | Nazlıcan Aka | Was not absent | N/A |   
 | Mesut Melih Akpınar | Was not absent | N/A |  
 | Yasin Atlı | Was not absent | N/A |  
-| Yusuf Kağan Çiçekdağ | Was not absent | [#234](https://github.com/bounswe/bounswe2024group10/issues/234), [#235](https://github.com/bounswe/bounswe2024group10/issues/235), [#236](https://github.com/bounswe/bounswe2024group10/issues/236), [#239](https://github.com/bounswe/bounswe2024group10/issues/239), [#240](https://github.com/bounswe/bounswe2024group10/issues/240) |  
+| Yusuf Kağan Çiçekdağ | Created issues about user & system requirements, database diagram creation, SpringBoot project initialization, writing a description for Customer Presentation 1 Milestone. Also writing this lab's report
+   | [Issue about user & system requirements](https://github.com/bounswe/bounswe2024group10/issues/234), [Issue about database diagram creation](https://github.com/bounswe/bounswe2024group10/issues/235), [Lab report issue](https://github.com/bounswe/bounswe2024group10/issues/236), [Issue about SpringBoot project initialization](https://github.com/bounswe/bounswe2024group10/issues/239), [Issue about Customer Presentation 1 Milestone](https://github.com/bounswe/bounswe2024group10/issues/240) |  
 | Ömer Faruk Erzurumluoğlu | Was not absent | N/A |  
 | Onur Kafkas | Was not absent | N/A |  
 | Hüseyin Karataş | Was not absent | N/A |  
