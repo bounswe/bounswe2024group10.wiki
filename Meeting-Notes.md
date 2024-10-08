@@ -32,6 +32,22 @@
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
+| [#241](https://github.com/bounswe/bounswe2024group10/issues/241) | Yusuf Kağan Çiçekdağ, Gülşen Sabak, Hüseyin Karataş | |
+| [#240](https://github.com/bounswe/bounswe2024group10/issues/240) | Yusuf Kağan Çiçekdağ | |
+| [#239](https://github.com/bounswe/bounswe2024group10/issues/239) | Mesut Melih Akpınar | |
+| [#238](https://github.com/bounswe/bounswe2024group10/issues/238) | Nazlıcan Aka | |
+| [#237](https://github.com/bounswe/bounswe2024group10/issues/237) | Oğuzhan Tuncer, Hüseyin Karataş, Onur Kafkas | |
+| [#236](https://github.com/bounswe/bounswe2024group10/issues/236) | Yusuf Kağan Çiçekdağ | |
+| [#235](https://github.com/bounswe/bounswe2024group10/issues/235) | Ömer Faruk Erzurumluoğlu | |
+| [#234](https://github.com/bounswe/bounswe2024group10/issues/234) | Gülşen Sabak, Yasin Atlı | |
+| [#233](https://github.com/bounswe/bounswe2024group10/issues/233) | Ömer Faruk Erzurumluoğlu | |
+| [#207](https://github.com/bounswe/bounswe2024group10/issues/207) | Hüseyin Karataş | 11.10.2024 |
+| [#208](https://github.com/bounswe/bounswe2024group10/issues/208) | Gülşen Sabak | 11.10.2024 |
+| [#209](https://github.com/bounswe/bounswe2024group10/issues/209) | Mesut Melih Akpınar | 11.10.2024 |
+| [#210](https://github.com/bounswe/bounswe2024group10/issues/210) | Onur Kafkas | 11.10.2024 |
+| [#211](https://github.com/bounswe/bounswe2024group10/issues/211) | Yusuf Kağan Çiçekdağ | 11.10.2024 |
+| [#213](https://github.com/bounswe/bounswe2024group10/issues/213) | Oğuzhan Tuncer | 11.10.2024 |
+
 
 # Oct 06, 2024 - Fourth Meeting
 ### ⏰ Time: 
