@@ -29,7 +29,7 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 | Ömer Faruk Erzurumluoğlu | Was not absent | N/A |  
 | Onur Kafkas | Was not absent | N/A |  
 | Hüseyin Karataş | Created Issue for docker set up, Edited *Draft of Forum* file's 'features based on moderation' part, Created User Scenario 1, Opened a mobile team set up meeting issue. | N/A |  
-| Gülşen Sabak | Was not absent | N/A |   
+| Gülşen Sabak | Some of our requirements should be user requirements rather than system requirements. Yasin and me have corrected and updated the requirements. Also, we added new requirements about our project. We have been determined for specific project components. I have placed on Mobile part. We have decided the first meeting of mobile. | [#234](https://github.com/bounswe/bounswe2024group10/issues/234), [#241](https://github.com/bounswe/bounswe2024group10/issues/241), [#208](https://github.com/bounswe/bounswe2024group10/issues/208)|   
 | Oğuzhan Tuncer | Was not absent | N/A |  
 
 Date: 08.10.2024
