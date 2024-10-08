@@ -15,7 +15,7 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 
 * Our third task was to create a plan for the upcoming weeks, particularly for our 1st Customer Presentation which will be held at 22.10.2024 (two weeks after this lab). We talked with our TA and learned what basics should be completed until the 1st Customer Presentation. Accordingly, we made an overview plan and will assign necessary issues in our next weekly meeting (which will (probably) be held in Saturday).
 
-* Our final task was to write the lab report, explaining what we have done during the lab. This task was done by Yusuf Kağan Çiçekdağ.
+* Our final task was to write the lab report, explaining what we have done during the lab. We have done this during the lab.
 
 
 ## Personal Contributions
