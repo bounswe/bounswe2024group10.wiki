@@ -22,16 +22,8 @@
 # Features Based on Moderation
 * There are 5 types of users with various power over system: guests, users, admins.
 * Guests are the ones who did not register to the system.
-* Every superuser is a user.
-* Every SM is a superuser.
-* Every admin is a SM of all subforums.
 * User has authority about to post, like, dislike, comment, etc. The user has the rights for their interactions but has no rights for others'.
-* Superuser can publish posts with "news", "tutorial", etc. tags and they will have the right for their post.
-* Superuser can make new subforums and it gets to be the SM for the subforums they made.
-* SM can hide posts, comments of their subforum.
-* SM can ban users from their subforum.
-* SM can edit the rules of their subforum.
-* Admins can ban forums, ban users, make new forums.
+* Admins can ban forums, ban users, make new forums, interfere with the other users' posts.
 
 # Features Based on Posts
 * Posts will have open and hidden tags. The tags made by the user are open and the tags made by the algorithm are hidden tags.
