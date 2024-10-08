@@ -7,7 +7,7 @@ This document outlines the functional and non-functional requirements for the St
 * **Registered User:** A standard user with basic access to create posts, comments, and portfolios.
 * **Guest User:** A standard user with basic access to view posts, comments, and portfolios.
 * **Admin:** A high-level user with access to create and delete subforums and ban users.
-* **Post:** A user-generated content piece, such as an opinion or question, that can be commented on by others.
+* **Post:** A user-generated content piece, such as an opinion or question, that can include photo,description, time,date,and also can be commented by other registered users.
 * **Subforum:** A dedicated area within the forum for specific topics, such as "Bitcoin" or "Borsa Istanbul," created and managed by admins.
 * **Tag:** A keyword or term associated with a post for easier search and categorization.
 * **Financial Asset:** An economic resource represented by topics, such as stocks or cryptocurrencies.
@@ -62,8 +62,7 @@ This document outlines the functional and non-functional requirements for the St
     * 1.1.2.7. Registered users **shall be able to** delete their comment on a post.
     * 1.1.2.8. Users **shall be able to** find information about the financial assets in the post.
     * 1.1.2.10. Guest users **shall be able to** post charts of financial assets.
-    * 1.1.2.11. Registered users **shall be able to** delete their posts.(Not Done)
-
+    * 1.1.2.11. Registered users **shall be able to** delete their posts.
 
  * 1.1.3. Search 
       * 1.1.3.1. Users **shall be able to** search forums based on their name. 
@@ -73,11 +72,11 @@ This document outlines the functional and non-functional requirements for the St
 * 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
 * 1.1.4.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
 * 1.1.4.3 Registered users **shall be able to** write comments under posts.
-* 1.1.4.4 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
-* 1.1.4.5 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
+* 1.1.4.4 Registered users **shall be able to** delete their own posts and comments. 
+* 1.1.4.5 Registered users **shall be able to** edit their own posts and comments. 
 * 1.1.4.6 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
 * 1.1.4.7 Registered users **shall be able to** upload images while creating a post.
-* 1.1.4.8 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
+* 1.1.4.8 Registered users **shall be able to** comment under posts and reply to comments. 
 * 1.1.4.9 Registered users **shall be able to** create posts to share opinions, questions, etc. 
 
 #### 1.1.5 Subforum Management
@@ -109,7 +108,7 @@ This document outlines the functional and non-functional requirements for the St
 #### 1.2.2 Search and Navigation
 * 1.2.2.1 The system **shall be able to** provide a search function to find topics, users, and assets.
 * 1.2.2.2 The system **should be able to** offer advanced search filters (e.g., date range, asset type).
-* 1.2.2.3 The system **shall be able to** allow easy navigation between different sections of the forum.
+
 
 
 
@@ -119,27 +118,28 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.1 Performance
 
-* 2.1.1 The system **shall be able to** load pages within 6 seconds under normal network conditions. 
-* 2.1.2 The system **should be able to** handle up to 100 concurrent users without performance degradation.
+* 2.1.1 The system **shall ** load pages within 6 seconds under normal network conditions. 
+* 2.1.2 The system **should ** handle up to 100 concurrent users without performance degradation.
 
 ### 2.2 Security
 
-* 2.2.1 The system **shall be able to** encrypt user passwords and sensitive data.
-* 2.2.2 The system **should be able to** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
-* 2.2.3 The system **shall be able to** comply with relevant data protection regulations.
+* 2.2.1 The system **shall ** encrypt user passwords and sensitive data.
+* 2.2.2 The system **should ** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
+* 2.2.3 The system **shall ** comply with relevant data protection regulations.
 
 ### 2.3 Usability
 
-* 2.3.1 The system **shall be able to** have an intuitive and user-friendly interface.
-* 2.3.2 The system **should be able to** be accessible on various devices (desktop, tablet, mobile).
-* 2.3.3 The system **should be able to** follow UI/UX best practices for navigation and layout.
+* 2.3.1 The system **shall ** have an intuitive and user-friendly interface.
+* 2.3.2 The system **should** be accessible on various devices (desktop, tablet, mobile).
+* 2.3.3 The system **should** follow UI/UX best practices for navigation and layout.
+* 2.3.4 The system **shall ** allow easy navigation between different sections of the forum.
 
 ### 2.4 Scalability
 
-* 2.4.1 The system **should be able to** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
-* 2.4.2 The system **shall be able to** use scalable technologies and architectures.
+* 2.4.1 The system **should** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
+* 2.4.2 The system **shall** use scalable technologies and architectures.
 
 ### 2.5 Reliability and Availability
 
-* 2.5.1 The system **shall be able to** have an uptime of 99.5% excluding scheduled maintenance.
-* 2.5.2 The system **should be able to** implement data backup and recovery mechanisms.
+* 2.5.1 The system **shall ** have an uptime of 99.5% excluding scheduled maintenance.
+* 2.5.2 The system **should ** implement data backup and recovery mechanisms.
