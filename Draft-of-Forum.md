@@ -20,7 +20,7 @@
 * Every post will have open and hidden tags.
 
 # Features Based on Moderation
-* There are 5 types of users with various power over system: guests, users, superusers, subforum-moderators(SM), admins.
+* There are 5 types of users with various power over system: guests, users, admins.
 * Guests are the ones who did not register to the system.
 * Every superuser is a user.
 * Every SM is a superuser.
