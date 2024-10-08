@@ -1,3 +1,21 @@
+# Oct 08, 2024 - Fifth Meeting
+### ⏰ Time: 
+* 15.00 - 17.00
+### 👥 Channel: 
+* Face to Face
+### ✏️ Note taker: 
+### ✅ Participants:
+    
+### 📝 Agenda:
+
+
+### 💬 Discussion:
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+
 # Oct 06, 2024 - Fourth Meeting
 ### ⏰ Time: 
 * 22.00 - 22.30
@@ -27,9 +45,6 @@
 | --- | --- | --- |
 | [#230](https://github.com/bounswe/bounswe2024group10/issues/230) | Ömer Faruk Erzurumluoğlu | 09.10.2024 |
 | [#231](https://github.com/bounswe/bounswe2024group10/issues/231) | Hüseyin Karataş, Oğuzhan Tuncer | 12.10.2024 |
-
-
-
 
 # Oct 04, 2024 - Third Meeting
 ### ⏰ Time: 
@@ -63,9 +78,6 @@
 | --- | --- | --- |
 | [#224](https://github.com/bounswe/bounswe2024group10/issues/224) | Nazlıcan Aka | 08.10.2024 |
 | [#228](https://github.com/bounswe/bounswe2024group10/issues/228) | Yasin Atlı | 08.10.2024 |
-
-
-
 
 # Oct 01, 2024 - Second Meeting
 ### ⏰ Time: 
@@ -115,12 +127,6 @@
 | [#220](https://github.com/bounswe/bounswe2024group10/issues/220) | Ömer Faruk Erzurumluoğlu | 08.10.2024 |
 | [#221](https://github.com/bounswe/bounswe2024group10/issues/221) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 08.10.2024 |
 | [#222](https://github.com/bounswe/bounswe2024group10/issues/222) | Ömer Faruk Erzurumluoğlu, Gülşen Sabak, Onur Kafkas | 01.10.2024 |
-
-
-
-
-
-
 
 # Sep 24, 2024 - First Meeting
 ### ⏰ Time: 
