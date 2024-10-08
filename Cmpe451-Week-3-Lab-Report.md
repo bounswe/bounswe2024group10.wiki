@@ -6,6 +6,7 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 * Our first task was to discuss our current situation about the project. These discussions include reviewing and editing our requirements, getting help from our TA about how should we fix our requirements. We have already created a ["Requirements" document](https://github.com/bounswe/bounswe2024group10/wiki/Requirements), so we do not need to create a "Requirements" document.
 
 * Our second task was to distribute our group member's main coding tasks. These tasks include (web) frontend, backend, and mobile. Task distribution is given as follows:
+
 | Coding area | Responsible members |
 | - | - | 
 | (Web) Frontend | [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka), [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI), [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer) | 
