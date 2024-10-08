@@ -4,12 +4,29 @@
 ### 👥 Channel: 
 * Face to Face
 ### ✏️ Note taker: 
+* ✅ Mesut Melih Akpınar
 ### ✅ Participants:
+* ✅ Hüseyin Karataş
+* ✅ Yasin Atlı
+* ✅ Gülşen Sabak
+* ✅ Yusuf Kağan Çiçekdağ
+* ✅ Mesut Melih Akpınar
+* ✅ Nazlıcan Aka
+* ✅ Oğuzhan Tuncer
+* ✅ Onur Kafkas
+* ✅ Ömer Faruk Erzurumluoğlu
     
 ### 📝 Agenda:
-
+* Finalized tasks for the first customer presentation
+* Discussed the issues created and planned for upcoming tasks
 
 ### 💬 Discussion:
+* We reviewed and edited the previously written requirements.
+* Lab report has been written and shared among the team.
+* Teams have been determined for specific project components:
+    - Backend: Mesut Melih Akpınar, Nazlıcan Aka, Ömer Faruk Erzurumluoğlu
+    - Web: Onur Kafkas, Yasin Atlı, Oğuzhan Tuncer
+    - Mobile: Hüseyin Karataş, Gülşen Sabak, Yusuf Kağan Çiçekdağ
 
 ### 🛠️ Action Items: 
    
