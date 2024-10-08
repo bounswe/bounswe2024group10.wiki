@@ -5,7 +5,7 @@
 * [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
 
 ## 🎯 Meetings
-
+- [08.10.2024 -- Fifth Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-08-2024---fifth-meeting)
 - [06.10.2024 -- Fourth Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-06-2024---fourth-meeting)
 - [04.10.2024 -- Third Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-04-2024---third-meeting)
 - [01.10.2024 -- Second Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-01-2024---second-meeting)
