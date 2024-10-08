@@ -61,8 +61,8 @@ This document outlines the functional and non-functional requirements for the St
 
 #### 1.1.3 Subforum Management
 - 1.1.3.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
-- 1.1.3.2 Admin users **shall be able to ** delete subforums. 
-- 1.1.3.3 Admin users **shall be able to ** ban users.
+- 1.1.3.2 Admin users **shall be able to** delete subforums. 
+- 1.1.3.3 Admin users **shall be able to** ban users.
 
 
 #### 1.1.5 News Filtering
@@ -89,16 +89,6 @@ This document outlines the functional and non-functional requirements for the St
 - 1.2.2.1 The system **shall be able to** provide a search function to find topics, users, and assets.
 - 1.2.2.2 The system **should be able to** offer advanced search filters (e.g., date range, asset type).
 - 1.2.2.3 The system **shall be able to** allow easy navigation between different sections of the forum.
-
-
-
-
-
-
-
-
-
-
 
 
 
