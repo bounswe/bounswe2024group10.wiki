@@ -50,10 +50,7 @@ This document outlines the functional and non-functional requirements for the St
 
 
 * 1.1.2. Posts 
-    * 1.1.2.1. Registered users **shall be able to** post pictures.
-        * 1.1.2.1.1. Registered users **shall be able to** put texts to posts.
-        * 1.1.2.1.3. Registered users **shall be able to** add a date and time to the post.
-    
+    * 1.1.2.1. Registered users **shall be able to** post forum posts.
     * 1.1.2.2. Registered users **shall be able to** like posts.
        * 1.1.2.2.1. Users **shall be able to** see how many users have liked a post. 
     * 1.1.2.3. Registered users **shall be able to** unlike a post. 
