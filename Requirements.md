@@ -4,10 +4,8 @@ This document outlines the functional and non-functional requirements for the St
 
 ---
 # 📕 Glosssary
-
-* **User:** A standard user with basic access to create posts, comments, and portfolios.
-* **Superuser:** A user with elevated permissions, such as creating and editing news posts.
-* **Subforum Moderator:** A user assigned to manage a subforum with permissions to delete posts, comments, and set forum rules.
+* **Registered User:** A standard user with basic access to create posts, comments, and portfolios.
+* **Guest User:** A standard user with basic access to view posts, comments, and portfolios.
 * **Admin:** A high-level user with access to create and delete subforums and ban users.
 * **Post:** A user-generated content piece, such as an opinion or question, that can be commented on by others.
 * **Subforum:** A dedicated area within the forum for specific topics, such as "Bitcoin" or "Borsa Istanbul," created and managed by admins.
@@ -28,11 +26,13 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 1.1 User Requirements
 #### 1.1.1 User Registration and Authentication
-
-- 1.1.1.1 The user **shall be able to ** allow users to register with a unique username and a password. (properties of password?)
-- 1.1.1.2 The user **shall be able to ** authenticate users upon login. (how?)
-- 1.1.1.3 The user **should be able to ** support password recovery through email verification.
-- 1.1.1.4 The user **shall be able to ** allow users to log out. (shall we also add login?)    
+- 1.1.1.1 Registered user **shall be able to** log out from the forum.    
+- 1.1.1.2 Registered user **shall be able to** log in to the forum. 
+- 1.1.1.3 Guest user **shall be able to** register to the forum.    
+- 1.1.1.4 Guest user **shall be able to** view the content of the forum. 
+- 1.1.1.1 User **shall be able to** allow users to register with a unique username and a password. (properties of password?)
+- 1.1.1.2 The user **shall be able to** authenticate users upon login. (how?)
+- 1.1.1.3 The user **should be able to** support password recovery through email verification.
 
 
 #### 1.1.2 Forum Topics and Discussions
