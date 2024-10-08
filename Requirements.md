@@ -66,37 +66,36 @@ This document outlines the functional and non-functional requirements for the St
 
 
  * 1.1.3. Search 
-        * 1.1.3.1.1. Users shall be able to search forums based on their name. 
-        * 1.1.3.1.2. Users should be able to search post and forums by their related tags.   
+      * 1.1.3.1. Users shall be able to search forums based on their name. 
+      * 1.1.3.2. Users should be able to search post and forums by their related tags.   
 
 #### 1.1.4 Forum Topics and Discussions
-- 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
-- 1.1.4.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
-- 1.1.4.3 Registered users **shall be able to** write comments under posts.
-- 1.1.4.4 Registered users **shall be able to** share posts. 
-- 1.1.4.5 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
-- 1.1.4.6 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
-- 1.1.4.7 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
-- 1.1.4.8 Registered users **shall be able to** upload images while creating a post.
-- 1.1.4.9 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
-- 1.1.4.10 Registered users **shall be able to** create posts to share opinions, questions, etc. 
-
+* 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
+* 1.1.4.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
+* 1.1.4.3 Registered users **shall be able to** write comments under posts.
+* 1.1.4.4 Registered users **shall be able to** share posts. 
+* 1.1.4.5 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
+* 1.1.4.6 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
+* 1.1.4.7 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
+* 1.1.4.8 Registered users **shall be able to** upload images while creating a post.
+* 1.1.4.9 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
+* 1.1.4.10 Registered users **shall be able to** create posts to share opinions, questions, etc. 
 
 #### 1.1.5 Subforum Management
-- 1.1.5.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
-- 1.1.5.2 Admin users **shall be able to** delete subforums. 
-- 1.1.5.3 Admin users **shall be able to** ban users.
+* 1.1.5.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
+* 1.1.5.2 Admin users **shall be able to** delete subforums. 
+* 1.1.5.3 Admin users **shall be able to** ban users.
 
 
 #### 1.1.6 News Filtering
-- 1.1.6.1 Registered user **shall be able to** categorize news articles by asset type and relevance.
-- 1.1.6.2 Registered  user **shall be able to** filter forum news based on desired financial assets.
-- 1.1.6.3 Registered  user **should be able to** set up personalized news feeds for selected assets.
+* 1.1.6.1 Registered user **shall be able to** categorize news articles by asset type and relevance.
+* 1.1.6.2 Registered  user **shall be able to** filter forum news based on desired financial assets.
+* 1.1.6.3 Registered  user **should be able to** set up personalized news feeds for selected assets.
 
 #### 1.1.7 Portfolio Sharing
-- 1.1.7.1 Registered user **shall be able to** create and share their own financial portfolios.
-- 1.1.7.2 Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
-- 1.1.7.3 Registered user **shall be able to** view portfolio performance metrics and analytics.
+* 1.1.7.1 Registered user **shall be able to** create and share their own financial portfolios.
+* 1.1.7.2 Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
+* 1.1.7.3 Registered user **shall be able to** view portfolio performance metrics and analytics.
 
 
 
@@ -104,14 +103,14 @@ This document outlines the functional and non-functional requirements for the St
 ### 1.2 System Requirements
 #### 1.2.1 Financial Asset Integration
 
-- 1.2.1.1 The system **shall be able to** provide the current values of financial assets mentioned in the topics.
-- 1.2.1.2 The system **shall be able to** retrieve financial data from reliable third-party APIs.
-- 1.2.1.3 The system **should be able to** update financial asset values in real-time or at regular intervals.
+* 1.2.1.1 The system **shall be able to** provide the current values of financial assets mentioned in the topics.
+* 1.2.1.2 The system **shall be able to** retrieve financial data from reliable third-party APIs.
+* 1.2.1.3 The system **should be able to** update financial asset values in real-time or at regular intervals.
 
 #### 1.2.2 Search and Navigation
-- 1.2.2.1 The system **shall be able to** provide a search function to find topics, users, and assets.
-- 1.2.2.2 The system **should be able to** offer advanced search filters (e.g., date range, asset type).
-- 1.2.2.3 The system **shall be able to** allow easy navigation between different sections of the forum.
+* 1.2.2.1 The system **shall be able to** provide a search function to find topics, users, and assets.
+* 1.2.2.2 The system **should be able to** offer advanced search filters (e.g., date range, asset type).
+* 1.2.2.3 The system **shall be able to** allow easy navigation between different sections of the forum.
 
 
 
@@ -121,27 +120,27 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.1 Performance
 
-- 2.1.1 The system **shall be able to** load pages within 6 seconds under normal network conditions. 
-- 2.1.2 The system **should be able to** handle up to 100 concurrent users without performance degradation.
+* 2.1.1 The system **shall be able to** load pages within 6 seconds under normal network conditions. 
+* 2.1.2 The system **should be able to** handle up to 100 concurrent users without performance degradation.
 
 ### 2.2 Security
 
-- 2.2.1 The system **shall be able to** encrypt user passwords and sensitive data.
-- 2.2.2 The system **should be able to** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
-- 2.2.3 The system **shall be able to** comply with relevant data protection regulations.
+* 2.2.1 The system **shall be able to** encrypt user passwords and sensitive data.
+* 2.2.2 The system **should be able to** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
+* 2.2.3 The system **shall be able to** comply with relevant data protection regulations.
 
 ### 2.3 Usability
 
-- 2.3.1 The system **shall be able to** have an intuitive and user-friendly interface.
-- 2.3.2 The system **should be able to** be accessible on various devices (desktop, tablet, mobile).
-- 2.3.3 The system **should be able to** follow UI/UX best practices for navigation and layout.
+* 2.3.1 The system **shall be able to** have an intuitive and user-friendly interface.
+* 2.3.2 The system **should be able to** be accessible on various devices (desktop, tablet, mobile).
+* 2.3.3 The system **should be able to** follow UI/UX best practices for navigation and layout.
 
 ### 2.4 Scalability
 
-- 2.4.1 The system **should be able to** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
-- 2.4.2 The system **shall be able to** use scalable technologies and architectures.
+* 2.4.1 The system **should be able to** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
+* 2.4.2 The system **shall be able to** use scalable technologies and architectures.
 
 ### 2.5 Reliability and Availability
 
-- 2.5.1 The system **shall be able to** have an uptime of 99.5% excluding scheduled maintenance.
-- 2.5.2 The system **should be able to** implement data backup and recovery mechanisms.
+* 2.5.1 The system **shall be able to** have an uptime of 99.5% excluding scheduled maintenance.
+* 2.5.2 The system **should be able to** implement data backup and recovery mechanisms.
