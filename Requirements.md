@@ -44,6 +44,7 @@ This document outlines the functional and non-functional requirements for the St
     * 1.1.1.6. Registered users **shall be able to** delete their accounts. 
     * 1.1.1.7. Registered users **shall be able to** change their password. 
     * 1.1.1.8. Registered users **shall be able to** follow the subforum topics.
+    * 1.1.1.9. Registered users **shall be able to** unfollow the subforum topics.
 
 
 
