@@ -34,6 +34,7 @@ This document outlines the functional and non-functional requirements for the St
             * 1.1.1.1.1.2. Registered users **should be able to** make the application remember their username and password. 
         * 1.1.1.1.2. Registered users **shall be able to** put up a profile picture. 
             * 1.1.1.1.2.1. Registered users **shall be able to** change their profile pictures.
+            * 1.1.1.1.2.2. Registered users **shall be able to** delete their profile pictures.
         * 1.1.1.1.3. Registered users **shall be able to** write their personal information in their personal pages while either creating their account or after registering the application.
             * 1.1.1.1.3.1. Registered users **shall be able to** change this information. 
     * 1.1.1.2. Guest users **shall be able to** use the application.
