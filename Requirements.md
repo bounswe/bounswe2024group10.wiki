@@ -73,13 +73,12 @@ This document outlines the functional and non-functional requirements for the St
 * 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
 * 1.1.4.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
 * 1.1.4.3 Registered users **shall be able to** write comments under posts.
-* 1.1.4.4 Registered users **shall be able to** share posts. 
-* 1.1.4.5 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
-* 1.1.4.6 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
-* 1.1.4.7 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
-* 1.1.4.8 Registered users **shall be able to** upload images while creating a post.
-* 1.1.4.9 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
-* 1.1.4.10 Registered users **shall be able to** create posts to share opinions, questions, etc. 
+* 1.1.4.4 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
+* 1.1.4.5 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
+* 1.1.4.6 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
+* 1.1.4.7 Registered users **shall be able to** upload images while creating a post.
+* 1.1.4.8 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
+* 1.1.4.9 Registered users **shall be able to** create posts to share opinions, questions, etc. 
 
 #### 1.1.5 Subforum Management
 * 1.1.5.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
