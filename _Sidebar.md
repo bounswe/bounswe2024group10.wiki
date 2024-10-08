@@ -27,6 +27,7 @@
 
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1)
 * [User Scenario 6](https://github.com/bounswe/bounswe2024group10/wiki/Finance-Forum-%E2%80%90-Scenario-6)
+* [User Scenario 7](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-7)
 
 </details>
 
