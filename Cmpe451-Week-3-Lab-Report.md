@@ -9,8 +9,8 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 
 | Coding area | Responsible members |
 | - | - | 
-| (Web) Frontend | [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka), [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI), [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer) | 
-| Backend | [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akp%C4%B1nar), [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu), [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas) |
+| (Web) Frontend | [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas), [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI), [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer) | 
+| Backend | [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akp%C4%B1nar), [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka), [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu),  |
 | Mobile | [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Ka%C4%9Fan-%C3%87i%C3%A7ekda%C4%9F), [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin-Karata%C5%9F), [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) | 
 
 * Our third task was to create a plan for the upcoming weeks, particularly for our 1st Customer Presentation which will be held at 22.10.2024 (two weeks after this lab). We talked with our TA and learned what basics should be completed until the 1st Customer Presentation. Accordingly, we made an overview plan and will assign necessary issues in our next weekly meeting (which will (probably) be held in Saturday).
