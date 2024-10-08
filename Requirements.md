@@ -46,34 +46,57 @@ This document outlines the functional and non-functional requirements for the St
 
 
 
-#### 1.1.2 Forum Topics and Discussions
-- 1.1.2.1 Registered users **shall be able to** create new topics related to financial assets. 
-- 1.1.2.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
-- 1.1.2.3 Registered users **shall be able to** write comments under posts.
-- 1.1.2.4 Registered users **shall be able to** share posts. 
-- 1.1.2.5 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
-- 1.1.2.6 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
-- 1.1.2.7 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
-- 1.1.2.8 Registered users **shall be able to** upload images while creating a post.
-- 1.1.2.9 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
-- 1.1.2.10 Registered users **shall be able to** create posts to share opinions, questions, etc. 
+* 1.1.2. Posts 
+    * 1.1.2.1. Registered users shall be able to post pictures.
+        * 1.1.2.1.1. Registered users shall be able to put texts to posts.
+        * 1.1.2.1.3. Registered users shall be able to add a date and time to the post.
+    
+    * 1.1.2.2. Registered users shall be able to like posts.
+       * 1.1.2.2.1. Users shall be able to see how many users have liked a post. 
+    * 1.1.2.3. Registered users shall be able to unlike a post. 
+    * 1.1.2.4. Registered users shall be able to dislike posts.
+       * 1.1.2.4.1. Users shall be able to see how many users have disliked a post.
+    * 1.1.2.5. Registered users shall be able to remove a dislike from a post.
+    * 1.1.2.6. Registered users shall be able to comment on posts.
+       * 1.1.2.6.1. Users shall be able to see the comments.
+    * 1.1.2.7. Registered users shall be able to delete their comment on a post.
+    * 1.1.2.8. Users shall be able to find information about the financial assets in the post.
+    * 1.1.2.10. Guest users shall not be able to post charts of financial assets.
+    * 1.1.2.11. Registered users shall be able to delete their posts.(Not Done)
 
 
-#### 1.1.3 Subforum Management
-- 1.1.3.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
-- 1.1.3.2 Admin users **shall be able to** delete subforums. 
-- 1.1.3.3 Admin users **shall be able to** ban users.
+ * 1.1.3. Search 
+        * 1.1.3.1.1. Users shall be able to search forums based on their name. 
+        * 1.1.3.1.2. Users should be able to search post and forums by their related tags.   
+
+#### 1.1.4 Forum Topics and Discussions
+- 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
+- 1.1.4.2 Registered users **shall be able to** like, unlike, dislike, and undislike posts.
+- 1.1.4.3 Registered users **shall be able to** write comments under posts.
+- 1.1.4.4 Registered users **shall be able to** share posts. 
+- 1.1.4.5 Registered users **shall be able to** delete their own posts and comments. (do we really need this?)
+- 1.1.4.6 Registered users **shall be able to** edit their own posts and comments. (do we really need this?)
+- 1.1.4.7 Registered users **shall be able to** add a title, description, and public tags while creating a post. 
+- 1.1.4.8 Registered users **shall be able to** upload images while creating a post.
+- 1.1.4.9 Registered users **shall be able to** comment under posts and reply to comments. (shall we change its place, to somewhere upper?)
+- 1.1.4.10 Registered users **shall be able to** create posts to share opinions, questions, etc. 
 
 
-#### 1.1.5 News Filtering
-- 1.1.5.1 Registered user **shall be able to** categorize news articles by asset type and relevance.
-- 1.1.5.2 Registered  user **shall be able to** filter forum news based on desired financial assets.
-- 1.1.5.3 Registered  user **should be able to** set up personalized news feeds for selected assets.
+#### 1.1.5 Subforum Management
+- 1.1.5.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
+- 1.1.5.2 Admin users **shall be able to** delete subforums. 
+- 1.1.5.3 Admin users **shall be able to** ban users.
 
-#### 1.1.6 Portfolio Sharing
-- 1.1.6.1 Registered user **shall be able to** create and share their own financial portfolios.
-- 1.1.6.2 Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
-- 1.1.6.3 Registered user **shall be able to** view portfolio performance metrics and analytics.
+
+#### 1.1.6 News Filtering
+- 1.1.6.1 Registered user **shall be able to** categorize news articles by asset type and relevance.
+- 1.1.6.2 Registered  user **shall be able to** filter forum news based on desired financial assets.
+- 1.1.6.3 Registered  user **should be able to** set up personalized news feeds for selected assets.
+
+#### 1.1.7 Portfolio Sharing
+- 1.1.7.1 Registered user **shall be able to** create and share their own financial portfolios.
+- 1.1.7.2 Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
+- 1.1.7.3 Registered user **shall be able to** view portfolio performance metrics and analytics.
 
 
 
@@ -89,8 +112,6 @@ This document outlines the functional and non-functional requirements for the St
 - 1.2.2.1 The system **shall be able to** provide a search function to find topics, users, and assets.
 - 1.2.2.2 The system **should be able to** offer advanced search filters (e.g., date range, asset type).
 - 1.2.2.3 The system **shall be able to** allow easy navigation between different sections of the forum.
-
-
 
 
 
