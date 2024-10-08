@@ -13,11 +13,13 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 | Backend | [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akp%C4%B1nar), [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu), [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas) |
 | Mobile | [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Ka%C4%9Fan-%C3%87i%C3%A7ekda%C4%9F), [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin-Karata%C5%9F), [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) | 
 
-* Our third task was to 
+* Our third task was to create a plan for the upcoming weeks, particularly for our 1st Customer Presentation which will be held at 22.10.2024 (two weeks after this lab). (will be continued)
 
 * We have discussed 
 
-* Our fifth task was to 
+* .................
+
+* Our final task was to write the lab report, explaining what we have done during the lab. This task was done by Yusuf Kağan Çiçekdağ.
 
 
 ## Personal Contributions
