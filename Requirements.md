@@ -118,21 +118,21 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.1 Performance
 
-* 2.1.1 The system **shall ** load pages within 6 seconds under normal network conditions. 
-* 2.1.2 The system **should ** handle up to 100 concurrent users without performance degradation.
+* 2.1.1 The system **shall** load pages within 6 seconds under normal network conditions. 
+* 2.1.2 The system **should** handle up to 100 concurrent users without performance degradation.
 
 ### 2.2 Security
 
-* 2.2.1 The system **shall ** encrypt user passwords and sensitive data.
-* 2.2.2 The system **should ** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
-* 2.2.3 The system **shall ** comply with relevant data protection regulations.
+* 2.2.1 The system **shall** encrypt user passwords and sensitive data.
+* 2.2.2 The system **should** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
+* 2.2.3 The system **shall** comply with relevant data protection regulations.
 
 ### 2.3 Usability
 
-* 2.3.1 The system **shall ** have an intuitive and user-friendly interface.
+* 2.3.1 The system **shall** have an intuitive and user-friendly interface.
 * 2.3.2 The system **should** be accessible on various devices (desktop, tablet, mobile).
 * 2.3.3 The system **should** follow UI/UX best practices for navigation and layout.
-* 2.3.4 The system **shall ** allow easy navigation between different sections of the forum.
+* 2.3.4 The system **shall** allow easy navigation between different sections of the forum.
 
 ### 2.4 Scalability
 
@@ -141,5 +141,5 @@ This document outlines the functional and non-functional requirements for the St
 
 ### 2.5 Reliability and Availability
 
-* 2.5.1 The system **shall ** have an uptime of 99.5% excluding scheduled maintenance.
-* 2.5.2 The system **should ** implement data backup and recovery mechanisms.
+* 2.5.1 The system **shall** have an uptime of 99.5% excluding scheduled maintenance.
+* 2.5.2 The system **should** implement data backup and recovery mechanisms.
