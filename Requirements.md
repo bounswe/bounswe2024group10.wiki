@@ -143,3 +143,15 @@ This document outlines the functional and non-functional requirements for the St
 
 * 2.5.1 The system **shall** have an uptime of 99.5% excluding scheduled maintenance.
 * 2.5.2 The system **should** implement data backup and recovery mechanisms.
+
+### 2.6 W3S Web Annotation
+* 2.6.1 Annotation Capability
+  * 2.6.1.1 The system shall support W3C Web Annotation standards, enabling users to annotate posts, comments, and financial analysis sections with text, 
+   tags, and links.
+  * 2.6.1.2 The system shall support various annotation types, such as highlighting, commenting, and linking within content.
+
+* 2.6.2 Annotation Storage and Retrieval
+   * 2.6.2.1 The system shall securely store annotations, associating them with the relevant content and users.
+   * 2.6.2.2 Users shall be able to retrieve their own and view others' annotations on relevant content.
+* 2.6.3 W3C Compliance
+   * 2.6.3.1 The system shall adhere to W3C Web Annotation standards, ensuring compatibility and consistency with external platforms and future technologies.
