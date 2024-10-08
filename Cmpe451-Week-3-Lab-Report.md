@@ -1,11 +1,16 @@
 ## Description of the Lab
-The aim of this lab is to 
+The main goal of this lab is to discuss our current situation and prepare a plan for the upcoming weeks, particularly for our 1st Customer Presentation which will be held at 22.10.2024 (two weeks after this lab). Some other tasks given for this lab include creating a requirements document, creating scenario mockups and prepare a report of what we have done in this lab.
  
 
 ## Tasks done during the lab
-* Our first task was to 
+* Our first task was to discuss our current situation about the project. These discussions include reviewing and editing our requirements, getting help from our TA about how should we fix our requirements. We have already created a ["Requirements" document](https://github.com/bounswe/bounswe2024group10/wiki/Requirements), so we do not need to create a "Requirements" document.
 
-* Our second task was to 
+* Our second task was to distribute our group member's main coding tasks. These tasks include (web) frontend, backend, and mobile. Task distribution is given as follows:
+| Coding area | Responsible members |
+| - | - | 
+| (Web) Frontend | [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka), [Yasin Atlı](https://github.com/bounswe/bounswe2024group10/wiki/Yasin-ATLI), [Oğuzhan Tuncer](https://github.com/bounswe/bounswe2024group10/wiki/O%C4%9Fuzhan-Tuncer) | 
+| Backend | [Mesut Melih Akpınar](https://github.com/bounswe/bounswe2024group10/wiki/Mesut-Melih-Akp%C4%B1nar), [Ömer Faruk Erzurumluoğlu](https://github.com/bounswe/bounswe2024group10/wiki/%C3%96mer-Faruk-Erzurumluo%C4%9Flu), [Onur Kafkas](https://github.com/bounswe/bounswe2024group10/wiki/Onur-Kafkas) |
+| Mobile | [Yusuf Kağan Çiçekdağ](https://github.com/bounswe/bounswe2024group10/wiki/Yusuf-Ka%C4%9Fan-%C3%87i%C3%A7ekda%C4%9F), [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin-Karata%C5%9F), [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) | 
 
 * Our third task was to 
 
