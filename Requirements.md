@@ -29,45 +29,45 @@ This document outlines the functional and non-functional requirements for the St
 
  * 1.1.1. Account
     * 1.1.1.1. Users shall be able to open an account.
-        * 1.1.1.1.1. Users shall enter their unique e-mail, unique username, and password to open an account to become a registered user.  
-            * 1.1.1.1.1.1. Registered users shall be able to enter the application using their own username and password.
-            * 1.1.1.1.1.2. Registered users should be able to make the application remember their username and password. 
-        * 1.1.1.1.2. Registered users shall be able to put up a profile picture. 
-            * 1.1.1.1.2.1. Registered users shall be able to change their profile pictures.
-        * 1.1.1.1.3. Registered users shall be able to write their personal information in their personal pages while either creating their account or after registering the application.
-            * 1.1.1.1.3.1. Registered users shall be able to change this information. 
-    * 1.1.1.2. Guest users shall be able to use the application.
-        * 1.1.1.2.1. Guest users shall be able to see the content of the forum.
-    * 1.1.1.3. Registered users shall enter their e-mail or username and password to re-enter their account if they are logged out.
-    * 1.1.1.4. Admin user should be able to block another authenticated user. 
-    * 1.1.1.5. Admin users should be able to unblock another authenticated user.
-    * 1.1.1.6. Registered users shall be able to delete their accounts. 
-    * 1.1.1.7. Registered users shall be able to change their password. 
+        * 1.1.1.1.1. Users **shall** enter their unique e-mail, unique username, and password to open an account to become a registered user.  
+            * 1.1.1.1.1.1. Registered users **shall be able to** enter the application using their own username and password.
+            * 1.1.1.1.1.2. Registered users **should be able to** make the application remember their username and password. 
+        * 1.1.1.1.2. Registered users **shall be able to** put up a profile picture. 
+            * 1.1.1.1.2.1. Registered users **shall be able to** change their profile pictures.
+        * 1.1.1.1.3. Registered users **shall be able to** write their personal information in their personal pages while either creating their account or after registering the application.
+            * 1.1.1.1.3.1. Registered users **shall be able to** change this information. 
+    * 1.1.1.2. Guest users **shall be able to** use the application.
+        * 1.1.1.2.1. Guest users **shall be able to** see the content of the forum.
+    * 1.1.1.3. Registered users **shall** enter their e-mail or username and password to re-enter their account if they are logged out.
+    * 1.1.1.4. Admin user **shall be able to** block another authenticated user. 
+    * 1.1.1.5. Admin users **shall be able to** unblock another authenticated user.
+    * 1.1.1.6. Registered users **shall be able to** delete their accounts. 
+    * 1.1.1.7. Registered users **shall be able to** change their password. 
 
 
 
 * 1.1.2. Posts 
-    * 1.1.2.1. Registered users shall be able to post pictures.
-        * 1.1.2.1.1. Registered users shall be able to put texts to posts.
-        * 1.1.2.1.3. Registered users shall be able to add a date and time to the post.
+    * 1.1.2.1. Registered users **shall be able to** post pictures.
+        * 1.1.2.1.1. Registered users **shall be able to** put texts to posts.
+        * 1.1.2.1.3. Registered users **shall be able to** add a date and time to the post.
     
-    * 1.1.2.2. Registered users shall be able to like posts.
-       * 1.1.2.2.1. Users shall be able to see how many users have liked a post. 
-    * 1.1.2.3. Registered users shall be able to unlike a post. 
-    * 1.1.2.4. Registered users shall be able to dislike posts.
-       * 1.1.2.4.1. Users shall be able to see how many users have disliked a post.
-    * 1.1.2.5. Registered users shall be able to remove a dislike from a post.
-    * 1.1.2.6. Registered users shall be able to comment on posts.
-       * 1.1.2.6.1. Users shall be able to see the comments.
-    * 1.1.2.7. Registered users shall be able to delete their comment on a post.
-    * 1.1.2.8. Users shall be able to find information about the financial assets in the post.
-    * 1.1.2.10. Guest users shall not be able to post charts of financial assets.
-    * 1.1.2.11. Registered users shall be able to delete their posts.(Not Done)
+    * 1.1.2.2. Registered users **shall be able to** like posts.
+       * 1.1.2.2.1. Users **shall be able to** see how many users have liked a post. 
+    * 1.1.2.3. Registered users **shall be able to** unlike a post. 
+    * 1.1.2.4. Registered users **shall be able to** dislike posts.
+       * 1.1.2.4.1. Users **shall be able to** see how many users have disliked a post.
+    * 1.1.2.5. Registered users **shall be able to** remove a dislike from a post.
+    * 1.1.2.6. Registered users **shall be able to** comment on posts.
+       * 1.1.2.6.1. Users **shall be able to** see the comments.
+    * 1.1.2.7. Registered users **shall be able to** delete their comment on a post.
+    * 1.1.2.8. Users **shall be able to** find information about the financial assets in the post.
+    * 1.1.2.10. Guest users **shall be able to** post charts of financial assets.
+    * 1.1.2.11. Registered users **shall be able to** delete their posts.(Not Done)
 
 
  * 1.1.3. Search 
-      * 1.1.3.1. Users shall be able to search forums based on their name. 
-      * 1.1.3.2. Users should be able to search post and forums by their related tags.   
+      * 1.1.3.1. Users **shall be able to** search forums based on their name. 
+      * 1.1.3.2. Users **should be able to** search post and forums by their related tags.   
 
 #### 1.1.4 Forum Topics and Discussions
 * 1.1.4.1 Registered users **shall be able to** create new topics related to financial assets. 
