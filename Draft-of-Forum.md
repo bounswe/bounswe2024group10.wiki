@@ -20,7 +20,7 @@
 * Every post will have open and hidden tags.
 
 # Features Based on Moderation
-* There are 5 types of users with various power over system: guests, users, admins.
+* There are 3 types of users with various power over system: guests, users, admins.
 * Guests are the ones who did not register to the system.
 * User has authority about to post, like, dislike, comment, etc. The user has the rights for their interactions but has no rights for others'.
 * Admins can ban forums, ban users, make new forums, interfere with the other users' posts.
