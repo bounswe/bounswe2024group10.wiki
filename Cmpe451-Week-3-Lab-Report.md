@@ -28,7 +28,7 @@ The main goal of this lab is to discuss our current situation and prepare a plan
 | Yusuf Kağan Çiçekdağ | Created issues about user & system requirements, database diagram creation, SpringBoot project initialization, writing a description for Customer Presentation 1 Milestone, and revising the lab report. Also writing this lab's report | [Issue about user & system requirements](https://github.com/bounswe/bounswe2024group10/issues/234), [Issue about database diagram creation](https://github.com/bounswe/bounswe2024group10/issues/235), [Lab report issue](https://github.com/bounswe/bounswe2024group10/issues/236), [Issue about SpringBoot project initialization](https://github.com/bounswe/bounswe2024group10/issues/239), [Issue about Customer Presentation 1 Milestone](https://github.com/bounswe/bounswe2024group10/issues/240), [Lab Report Revision Issue](https://github.com/bounswe/bounswe2024group10/issues/242) |  
 | Ömer Faruk Erzurumluoğlu | Was not absent | N/A |  
 | Onur Kafkas | Was not absent | N/A |  
-| Hüseyin Karataş | Was not absent | N/A |  
+| Hüseyin Karataş | Created Issue for docker set up, Edited *Draft of Forum* file's 'features based on moderation' part, Created User Scenario 1, Opened a mobile team set up meeting issue. | N/A |  
 | Gülşen Sabak | Was not absent | N/A |   
 | Oğuzhan Tuncer | Was not absent | N/A |  
 
