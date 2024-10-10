@@ -14,7 +14,7 @@
 - [24.09.2024 -- First Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#sep-24-2024---first-meeting)
 
 #### 🎯 Mobile Meetings
-- [10.10.2024 -- First Meeting]()
+- [10.10.2024 -- First Meeting](https://github.com/bounswe/bounswe2024group10/wiki/First-Mobile-Meeting-Note#oct-10-2024---first-meeting)
 
 
 <details>
