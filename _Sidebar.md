@@ -13,6 +13,10 @@
 - [01.10.2024 -- Second Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-01-2024---second-meeting)
 - [24.09.2024 -- First Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#sep-24-2024---first-meeting)
 
+#### 🎯 Mobile Meetings
+- [10.10.2024 -- First Meeting]()
+
+
 <details>
   <summary> Lab Reports</summary>
 
