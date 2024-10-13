@@ -1,4 +1,4 @@
-# Oct 10, 2024 - First Meeting
+# Oct 13, 2024 - Second Meeting
 ### ⏰ Time: 
 * 15 - 20.00
 
