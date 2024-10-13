@@ -1,4 +1,4 @@
-# Oct 13, 2024 - Fifth Meeting
+# Oct 13, 2024 - Sixth Meeting
 ### ⏰ Time: 
 * 23:00 - 23:15
 ### 👥 Channel: 
