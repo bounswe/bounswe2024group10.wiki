@@ -1,0 +1,29 @@
+# Oct 10, 2024 - First Meeting
+### ⏰ Time: 
+* 15 - 20.00
+
+### 👥 Channel: 
+* Face to Face
+
+### ✏️ Note taker: 
+* Hüseyin Karataş
+### ✅ Participants:
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Yusuf Kağan Çiçekdağ
+
+    
+### 📝 Agenda:
+* Sketched the mock up screens for mobile application.
+* Necessary tools (Node, Expo, Android Studio) for mobile development has been set up on every mobile developer's machine.
+* Mobile application has been created and pushed onto the github.
+
+### 💬 Discussion:
+* Discussions were held about the structure of the screen layouts.
+* Screen designs based on the user type (admin/user/guest).
+* Finalized our discussion on the branching strategy. 
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
