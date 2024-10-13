@@ -1,3 +1,36 @@
+# Oct 13, 2024 - Fifth Meeting
+### ⏰ Time: 
+* 23:00 - 23:15
+### 👥 Channel: 
+* Google MEet
+### ✏️ Note taker: 
+* Yasin ATLI  
+### ✅ Participants:
+* ✅ Gülşen Sabak
+* ✅ Hüseyin Karataş
+* ✅ Melih Akpınar
+* ✅ Nazlıcan Aka
+* ⬛ Onur Kafkas
+* ✅ Oğuzhan Tuncer
+* ✅ Ömer Faruk Erzurumluoğlu
+* ✅ Yasin Atlı
+* ✅ Yusuf Kağan Çiçekdağ
+    
+### 📝 Agenda:
+* Current Status of the Frontend,Backend and Mobile applications.  
+* Current Status of the Mock-ups and Scenarios.
+* Current Status of the Diagrams.
+
+### 💬 Discussion:
+*  
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+|  |  |  |
+
+
 # Oct 08, 2024 - Fifth Meeting
 ### ⏰ Time: 
 * 15.00 - 17.00
