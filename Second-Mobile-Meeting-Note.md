@@ -21,7 +21,8 @@
 ### 💬 Discussion:
 * Discussions were held about the structure of the screen layouts.
 * Screen designs based on the user type (admin/user/guest).
-* Finalized our discussion on the branching strategy. 
+* Finalized our discussion on the branching strategy.
+   * Branches for each features/bugs and one main branch for mobile.
 
 ### 🛠️ Action Items: 
    
