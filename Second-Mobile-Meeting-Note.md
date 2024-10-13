@@ -5,7 +5,7 @@
 ### 👥 Channel: 
 * Face to Face
 
-### ✏️ Note taker: 
+### ✏️ Note Taker: 
 * Hüseyin Karataş
 ### ✅ Participants:
 * ✅ Gülşen Sabak
