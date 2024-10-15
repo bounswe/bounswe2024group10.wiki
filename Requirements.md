@@ -53,7 +53,6 @@ This document outlines the functional and non-functional requirements for the St
     * 1.1.1.10. Registered users **shall be able to** choose a user tag according to their interests in finance.
         * 1.1.1.10.1. Registered users **shall be able to** choose one of the four user tags, which are investors, day traders, Financial Analysts/Researchers, or Financial Enthusiasts.
         * 1.1.1.10.2. Registered users **shall be able to** change their user tag to another user tag.
-        * 1.1.1.10.3. Registered users **shall be able to** delete their tag.
 
 
 
