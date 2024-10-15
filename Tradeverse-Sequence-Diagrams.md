@@ -168,6 +168,34 @@ sequenceDiagram
     end
 ```
 
+### 1.8. Unban User (by Admin)
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to unban a user>>
+    activate Interface
+    Interface ->>System: unban(user)
+    activate System
+    System->>Database: insert_unban(userID, userID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error while following message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    actor NotifiedUser
+    Interface --)NotifiedUser: <<The user is unbanned you message>>
+    deactivate System 
+    Interface --)User: <<Display The user successfully unbanned message>>
+    deactivate Interface
+    
+    end
+```
+
+
 # 2. Post
 
 ### 2.1. Create Post
