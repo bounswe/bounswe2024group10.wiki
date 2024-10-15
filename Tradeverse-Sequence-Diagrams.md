@@ -276,44 +276,30 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor User
-    User ->>Interface: <<Type to search bar>>
+    User ->> Interface: <<Type to search bar>>
     activate Interface
-    Interface ->>System: query(input)
+    Interface ->> System: query(input)
     activate System
-    System ->>System:determineQuery(input)
-    alt user searches another user
-    System ->>Database: getProfile(userName)
-    activate Database    
-    alt error
-    Database --)System: error
-    System --)Interface: error
-    Interface --)User: <<Show error message>>
-    else successful
-    Database --)System: success
-    System --)Interface: success
-    Interface --)User: <<Show user profile>>
-    end
-    else user searches a finance tag
-    System ->>WikidataAPI: getFinanceData(financial_tag)
-    activate WikidataAPI
-    alt error
-    WikidataAPI --)System: <<error>>
-    System --)Interface: <<error>>
-    Interface --)User: <<Show error message>>
-    else success
-    WikidataAPI --)System: <<Finance data>>
-    deactivate WikidataAPI
-    System ->>Database: getPostsOnFinance(financial_tag)
-    Database --)System: <<Finance posts>>
-    deactivate Database
-    System --) Interface: <<Financial data, users and posts>>
-    deactivate System
-    Interface --) User: <<Show financial data, users and posts>>
-    deactivate Interface
-    end
-    end 
-```
+    System ->> System: determineQuery(input)
 
+    %% Single query for multiple results %%
+    System ->> Database: searchAll(input)
+    activate Database
+    alt error
+        Database --) System: error
+        System --) Interface: <<error>>
+        Interface --) User: <<Show error message>>
+    else success
+        Database --) System: <<usernames, posts, tags>>
+        deactivate Database
+        
+        %% Process and show results %%
+        System --) Interface: <<Results (usernames, posts, tags)>>
+        deactivate System
+        Interface --) User: <<Show search results (usernames, posts, tags)>>
+        deactivate Interface
+    end
+```
 # 4. Subforum
 ### 4.1. Create Subforum (by Admin)
 ```mermaid
