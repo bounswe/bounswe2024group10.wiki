@@ -404,6 +404,30 @@ sequenceDiagram
 ```
 
 
+### 4.3. Follow Subforum
+```mermaid
+sequenceDiagram
+    actor User
+    User->> Interface: <<Try to follow a subforum>>
+    activate Interface
+    Interface ->>System: follow(subforum)
+    activate System
+    System->>Database: insert_subforum(userID, userID)
+    activate Database
+    alt error
+    Database --)System: failure
+    System --)Interface: failure
+    Interface --)User: <<Display error while following message>>
+    else successful
+    Database --)System: success
+    deactivate Database
+    System --)Interface: success
+    deactivate System 
+    Interface --)User: <<Display successful follow message>>
+    deactivate Interface
+    
+    end
+```
 
 
 
