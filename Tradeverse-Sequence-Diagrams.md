@@ -219,6 +219,40 @@ sequenceDiagram
     end
 ```
 
+### 1.10 User Tag
+```mermaid
+sequenceDiagram
+    actor User
+    User ->> Interface: <<Select tag or Update tag>>
+    activate Interface
+    Interface ->> System: selectTagRequest(tagId)
+    activate System
+    alt action is "SelectTag"
+        System ->> Database: selectTag(tagId)
+        activate Database
+        alt successful
+            Database --) System: <<Tag selected successfully>>
+            System --) Interface: <<Success>>
+            Interface --) User: <<Updated Profile Data>>
+        else error
+            Database --) System: <<Error occurred>>
+            System --) Interface: <<Error>>
+            Interface --) User: <<Failed to select tag>>
+        end
+    else action is "UpdateTag"
+        System ->> Database: updateUserTag(tagId)
+        activate Database
+        alt successful
+            Database --) System: <<Tag updated successfully>>
+            System --) Interface: <<Success>>
+            Interface --) User: <<Tag updated successfully>>
+        else error
+            Database --) System: <<Error occurred>>
+            System --) Interface: <<Error>>
+            Interface --) User: <<Failed to update tag>>
+        end
+    end
+```
 
 # 2. Post
 
