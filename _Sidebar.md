@@ -4,6 +4,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
 * [Mock-Ups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams)
 
 
 ## 🎯 Meetings
