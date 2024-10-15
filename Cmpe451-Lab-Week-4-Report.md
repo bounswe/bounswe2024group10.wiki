@@ -26,4 +26,4 @@ The main goal of this lab was to
 
 Date: 15.10.2024
 
-Written by: Onur Kafkas, 2021400240
+Written by: Onur Kafkas, 2020400129
