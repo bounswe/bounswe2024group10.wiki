@@ -351,6 +351,29 @@ sequenceDiagram
     end
 ```
 
+### 4.2. View Subforum
+```mermaid
+sequenceDiagram
+    actor User
+    User ->>Interface: <<View subforum request>>
+    activate Interface
+    Interface ->> System: getSubforum(subforumId)
+    activate System
+    System ->> Database: getSubforum(subforumId)
+    activate Database
+    alt successful
+    Database --)System: <<Subforum Data>>
+    System --)Interface: <<Subforum Data>>
+    Interface --)User: <<Display the subforum>>
+    else error
+    Database --)System: failure
+    deactivate Database
+    System --)Interface: failure
+    deactivate System
+    Interface --)User: <<Display error message>>
+    deactivate Interface
+    end
+```
 
 
 
