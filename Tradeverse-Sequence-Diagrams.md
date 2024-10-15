@@ -195,6 +195,30 @@ sequenceDiagram
     end
 ```
 
+### 1.9. Create Portfolio
+```mermaid
+sequenceDiagram
+    actor User
+    User ->>Interface: <<Create portfolio request>>
+    activate Interface
+    Interface ->> System: createPortfolio(AssetList)
+    activate System
+    System ->> Database: addPortfolio(AssetList)
+    activate Database
+    alt successful
+    Database --)System: success
+    System --)Interface: success
+    Interface --)User: <<Display successful portfolio creation message>>
+    else error
+    Database --)System: failure
+    deactivate Database
+    System --)Interface: failure
+    deactivate System
+    Interface --)User: <<Display unsuccessful portfolio creation message>>
+    deactivate Interface
+    end
+```
+
 
 # 2. Post
 
