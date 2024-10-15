@@ -1,34 +1,35 @@
 User Story:
 
-Name: Efe Çetin
-Age: 45
+Name: Naz Tufan
+Age: 30
 Role: Small Business Owner
 
 Background:
-Efe runs a café chain in Ankara and is starting to invest some of his business profits. He’s interested in socially responsible investing (SRI) but is new to finance apps. He wants to find investments that align with his values, such as sustainability and ethics.
+Naz runs a café chain in Bilecik and is starting to invest some of his business profits. She’s interested in socially responsible investing (SRI) but is new to finance apps. She wants to find investments that align with his values, such as sustainability and ethics.
 
 Scenario:
 
 Discovering the App:
-Efe hears about the app from a friend and decides to check it out. He downloads the app and browses as a guest, seeing posts about ethical investing that catch his attention.
+Naz hears about the app from a friend and decides to check it out. Naz downloads the app and browses as a guest, seeing posts about ethical investing that catch his attention.
 
 Creating an Account:
-To explore more, Efe signs up and selects "Beginner" as his level. During sign-up, he chooses "Sustainability" as an interest so that his feed shows content related to socially responsible investing.
+To explore more, Naz signs up and selects "Beginner" as his level. During sign-up, he chooses "Sustainability" as an interest so that her feed shows content related to socially responsible investing.
 
-Building His Portfolio:
-Efe uses the app to create a simple portfolio, adding a few stocks and funds focused on sustainability. He enjoys the app’s tools, which show the environmental impact of his investments.
+Building Her Portfolio:
+Naz uses the app to create a simple portfolio, adding a few stocks and funds focused on sustainability. She enjoys the app’s tools, which show the environmental impact of her investments.
 
 Engaging with the Community:
-He joins discussions on sustainable investing, asking for tips and learning from more experienced users. Over time, Efe feels more confident in his decisions.
+She joins discussions on sustainable investing, asking for tips and learning from more experienced users. Over time, She feels more confident in her decisions.
 
 Preconditions:
 
-Efe has downloaded the app and created an account with "Beginner" and "Sustainability" tags.
-User Actions:
+She has downloaded the app and created an account with "Beginner" and "Sustainability" tags.
 
-Efe browses the app as a guest.
-He creates an account and customizes his feed for SRI.
-Efe builds a simple investment portfolio.
-He joins discussions and learns from others.
+User Actions:
+* Naz browses the app as a guest.
+* She creates an account and customizes her feed for SRI.
+* Naz builds a simple investment portfolio.
+* She joins discussions and learns from others.
+
 Outcome:
-Efe feels more comfortable with investing and is happy to align his investments with his values. The app becomes a helpful tool for his financial growth.
+* She feels more comfortable with investing and is happy to align his investments with his values. The app becomes a helpful tool for his financial growth.
