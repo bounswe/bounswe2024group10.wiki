@@ -1,5 +1,5 @@
 ## Description of the Lab
-The main goal of this lab was to
+The main goal of this lab was to prepare for the presentation next week. We were also expected to start writing our design documents and have a class diagram, a use case diagram, and sequence diagrams ready. 
  
 
 ## Tasks done during the lab
