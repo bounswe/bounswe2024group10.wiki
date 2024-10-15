@@ -2,7 +2,7 @@
 ### ⏰ Time: 
 * 23:00 - 23:15
 ### 👥 Channel: 
-* Google MEet
+* Google Meet
 ### ✏️ Note taker: 
 * Yasin ATLI  
 ### ✅ Participants:
