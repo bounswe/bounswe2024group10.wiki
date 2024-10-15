@@ -146,6 +146,28 @@ sequenceDiagram
     deactivate Interface
     end
 ```
+
+### 1.7 View own profile
+```mermaid
+sequenceDiagram
+    actor User
+    User ->> Interface: <<Select new<br>profile picture>>
+    activate Interface
+    Interface ->> System: <<Upload<br>profile picture>>
+    activate System
+    System ->> Database: updateProfilePicture(userID, newPicture)
+    activate Database
+    alt successful
+        Database --) System: <<Profile picture<br>updated successfully>>
+        System --) Interface: <<Success>>
+        Interface --) User: <<Profile picture<br>updated successfully>>
+    else error
+        Database --) System: <<Error occurred>>
+        System --) Interface: <<Error>>
+        Interface --) User: <<Failed to update<br>profile picture>>
+    end
+```
+
 # 2. Post
 
 ### 2.1. Create Post
