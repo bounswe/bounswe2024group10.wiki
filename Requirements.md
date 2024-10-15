@@ -10,6 +10,7 @@ This document outlines the functional and non-functional requirements for the St
 * **Post:** A user-generated content piece, such as an opinion or question, that can include photo,description, time,date,and also can be commented by other registered users.
 * **Subforum:** A dedicated area within the forum for specific topics, such as "Bitcoin" or "Borsa Istanbul," created and managed by admins.
 * **Tag:** A keyword or term associated with a post for easier search and categorization.
+* **User Tag:** A tag that defines users with respect to their interests.
 * **Financial Asset:** An economic resource represented by topics, such as stocks or cryptocurrencies.
 * **Portfolio:** A user-created collection of financial assets they wish to monitor or share.
 * **Personalized News Feed:** A custom feed of news articles that matches user-selected financial assets.
@@ -49,6 +50,9 @@ This document outlines the functional and non-functional requirements for the St
     * 1.1.1.7. Registered users **shall be able to** change their password. 
     * 1.1.1.8. Registered users **shall be able to** follow the subforum topics.
     * 1.1.1.9. Registered users **shall be able to** unfollow the subforum topics.
+    * 1.1.1.10. Registered users **shall** be able to choose a user tag according to their interests in finance.
+        * 1.1.1.10.1. Registered users shall be able to choose one of the four user tags, which are investors, day traders, Financial Analysts/Researchers, or Financial Enthusiasts.
+        * 1.1.1.10.2. Registered users shall be able to change their user tag to another user tag.
 
 
 
