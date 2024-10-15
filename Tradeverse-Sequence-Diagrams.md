@@ -294,7 +294,7 @@ sequenceDiagram
     Interface --)User: <<Show user profile>>
     end
     else user searches a finance tag
-    System ->>WikidataAPI: getFinanceData(animalName)
+    System ->>WikidataAPI: getFinanceData(financial_tag)
     activate WikidataAPI
     alt error
     WikidataAPI --)System: <<error>>
