@@ -6,7 +6,7 @@
 * [Mock-Ups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram)
-* [UseCase Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram)
 
 
 ## 🎯 Meetings
