@@ -17,7 +17,7 @@ The main goal of this lab was to prepare for the presentation next week. We were
 
 | Member| Contributions | Related Links | 
 | - | - | - | 
-| Nazlıcan Aka | | |
+| Nazlıcan Aka | Class Diagram with Mesut Melih Akpınar. Modification in requirements. Planing with my teammates for presentation.|[class diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram), (Requirement modification)[https://github.com/bounswe/bounswe2024group10/issues/257], (planing)[https://github.com/bounswe/bounswe2024group10/issues/258]|
 | Mesut Melih Akpınar | | | 
 | Yasin Atlı | | |   
 | Yusuf Kağan Çiçekdağ | | |  
