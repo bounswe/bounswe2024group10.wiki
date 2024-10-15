@@ -24,7 +24,7 @@ The main goal of this lab was to prepare for the presentation next week. We were
 | Ömer Faruk Erzurumluoğlu | | |
 | Onur Kafkas | My main task was writing the lab report. In doing so I kept track of what my teammates did and explained the tasks they completed in the report. I also talked with our TA about semantic search. Finally, I participated in the discussion about the details of our upcoming presentation. | [Lab Report](https://github.com/bounswe/bounswe2024group10/issues/253), [Semantic Search](https://github.com/bounswe/bounswe2024group10/issues/259), [Presentation Discussion](https://github.com/bounswe/bounswe2024group10/issues/258) | 
 | Hüseyin Karataş | | |  
-| Gülşen Sabak | | |   
+| Gülşen Sabak | We need to create some diagrams. Me, Hüseyin and Yusuf Kağan took the sequence diagram. We have created nearly all of the sequence diagrams in the lab. We have also show it to our TA Kutay hoca. In addition, I talked with Kutay hoca about semantic and lexical search, how we can implement these search types to our project and what kind of design we can use in the search part. Lastly, we have talked about the details of the upcoming milestone and customer representation. Also, as a mobile team we have decided which functionalities we are going to implement. | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/issues/255), [Semantic Search](https://github.com/bounswe/bounswe2024group10/issues/259), [Presentation Discussion](https://github.com/bounswe/bounswe2024group10/issues/258) |   
 | Oğuzhan Tuncer | | |  
 
 
