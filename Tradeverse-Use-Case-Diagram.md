@@ -2,6 +2,5 @@
 
 
 
-Written by : 
-2020400246 Yasin ATLI 
-           Oğuzhan TUNCER
+*  Yasin ATLI  2020400246
+*  Oğuzhan TUNCER
