@@ -1,30 +1,33 @@
 **User Scenario**
 
-**Name:** Leo P., 35 years old, finance analyst at a multinational company.
+**Name**: David K., 45 years old, small business owner and real estate investor.
 
-**Background:** Leo has been working in the finance sector for nearly a decade, and he’s quite experienced with investment strategies, asset allocation, and market analysis. He regularly stays up-to-date on financial news, market trends, and economic developments. Leo also enjoys participating in online finance communities to share insights and gain new perspectives on his own investment strategies.
+**Background:**
+David owns a chain of local cafes and has been diversifying his income by investing in residential and commercial real estate for the past 15 years. He’s knowledgeable about the real estate market but wants to broaden his portfolio to include more traditional investments, like stocks and ETFs. David is analytical and enjoys looking at long-term trends, especially those that align with the stability and growth potential he seeks. He wants a platform that allows him to explore new investment opportunities, particularly in sectors related to real estate and infrastructure.
 
-**Scenario:** 
 
-Leo recently came across the finance app while browsing for resources to discuss and share financial insights. He decided to download the app to see if it could be a new platform for him to discuss trends and get fresh perspectives on various asset classes, including stocks, bonds, and cryptocurrencies.
+**Scenario:**
 
-When Leo first opened the app, he logged in as a guest to explore its features. He noticed sub-forums covering different topics, including asset types, investment strategies, and current market trends. As a guest, he could view discussions and even see a preview of some charts related to stocks and other financial assets. Impressed with the range of content and analytical tools, he decided to create an account.
+David downloaded the finance app after reading a positive review about its tools for new investors. He hoped it could help him explore assets beyond real estate and provide a way to connect with other investors who could offer advice on diversifying his portfolio.
 
-While setting up his account, Leo chose the "Advanced" tag to reflect his experience level. His feed now displayed in-depth articles, technical analysis, and user posts about global financial markets, risk management, and asset diversification strategies. He enjoyed the ability to interact with posts, and he started liking and commenting on content that offered valuable perspectives.
+After setting up his account, David chose the "Intermediate" experience level, reflecting his financial knowledge. His feed was instantly filled with articles about market trends, overviews of different asset classes, and some advanced analyses on real estate investment trusts (REITs). David found the content both insightful and relevant to his goals, especially the discussions on infrastructure stocks and ETFs related to real estate.
 
-Leo was also interested in sharing his own market analysis, so he posted a detailed breakdown of the current state of the cryptocurrency market, including charts and relevant financial data. After his post received positive feedback, he continued to post regularly, establishing himself as a knowledgeable member of the community. He used the app's advanced search features to locate posts by asset type and discuss specific financial topics with others.
+One of the features David appreciated most was the app’s portfolio simulation tool, which allowed him to test different investment strategies with virtual funds. This feature enabled him to experiment with different asset classes, such as REITs, ETFs, and even municipal bonds, to see how they would perform together. He also followed sub-forum topics like "Real Estate Investment," "Infrastructure Stocks," and "Long-Term Growth Strategies," allowing him to tailor his feed and discussions to align with his interests.
 
-To stay informed about recent developments, Leo followed several sub-forum topics, including "Emerging Markets" and "Cryptocurrency," allowing him to receive real-time updates and relevant news. He also set up a personalized news feed to focus on assets he was tracking, ensuring he wouldn't miss any updates on them.
+David soon started contributing to the discussions, sharing his experience with property investments and offering advice to newer members about the real estate market. He was pleased with the feedback he received and appreciated the diversity of perspectives on the app. In turn, he found helpful insights on other investment avenues, such as dividend stocks and income-focused ETFs, which he began incorporating into his own portfolio.
+
+
 
 **Preconditions:**
-- Leo has opened an account, chosen the "Advanced" experience level, and customized his feed to focus on high-level financial content.
+David has created an account, chosen the "Intermediate" experience level, and customized his feed to focus on real estate and long-term investment strategies.
 
 **User Actions:**
-- Leo used the app as a guest to explore content.
-- Leo created an account and tagged himself as an "Advanced" user.
-- Leo interacted with posts by liking, commenting, and posting his own analyses.
-- Leo followed sub-forum topics to receive updates on specific financial assets and markets.
-- Leo customized his news feed to focus on assets he tracks and remains informed about market developments. 
 
-**Outcome:** 
-Leo has established himself within the community by sharing his insights and engaging in meaningful discussions. The app has become a go-to resource for him to stay informed on the latest financial news and trends, while also allowing him to share his knowledge with other finance enthusiasts.
+* David explored the app and followed sub-forum topics related to real estate, infrastructure, and long-term growth.
+* He used the portfolio simulation tool to experiment with different asset allocations.
+* David engaged with the community by sharing his real estate experience and offering advice in related discussions.
+* He began integrating feedback from others into his own investment strategies, adding stocks and ETFs to his portfolio.
+* David set up a personalized news feed to stay updated on infrastructure and income-generating assets.
+
+**Outcome:**
+David successfully expanded his investment knowledge beyond real estate, diversifying his portfolio and gaining new strategies for achieving long-term growth. He established himself as a valuable contributor in the community, while the app became a resource he relied on for tracking market trends and staying updated on investment opportunities aligned with his goals.
