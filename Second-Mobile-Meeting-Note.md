@@ -1,6 +1,6 @@
 # Oct 13, 2024 - Second Meeting
 ### ⏰ Time: 
-* 15 - 20.00
+* 15.00 - 20.00
 
 ### 👥 Channel: 
 * Face to Face
