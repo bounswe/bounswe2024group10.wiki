@@ -1,21 +1,100 @@
 **Mock-Ups**
 
-# Mockup 1
-[Mockup 1.pdf](https://github.com/user-attachments/files/17445468/Mockup.1.pdf)
+# Post Screen
+![image](https://github.com/user-attachments/assets/1a224c22-069d-4c94-bd40-a81699f3a906)
 
-# Mockup 2
-[Mockup 2.pdf](https://github.com/user-attachments/files/17445470/Mockup.2.pdf)
+# My Posts
+![image](https://github.com/user-attachments/assets/bd1cba2f-923d-46e3-880e-f902f08ce48a)
 
-# Mockup 3
-[Mockup 3.pdf](https://github.com/user-attachments/files/17445472/Mockup.3.pdf)
+# Followed Users
+![image](https://github.com/user-attachments/assets/21d45276-001f-4c64-820a-9c6ea395165b)
 
-# Mockup 4
-[Mockup 4.pdf](https://github.com/user-attachments/files/17445473/Mockup.4.pdf)
+# Followed Tags
+![image](https://github.com/user-attachments/assets/6a9096f4-0aac-4932-8524-077d2fb15eab)
 
-# Mockup 5
-[Mockup 5.pdf](https://github.com/user-attachments/files/17445474/Mockup.5.pdf)
+# User Account Screen
+![image](https://github.com/user-attachments/assets/8281ec8a-f819-49ac-8787-7790f3355e3a)
 
-# Mockup 6
-[Mockup 6.pdf](https://github.com/user-attachments/files/17445476/Mockup.6.pdf)
+# Profile Edit Screen
+![image](https://github.com/user-attachments/assets/c99b9ee0-6c11-4181-88ea-3a1795eb1bdc)
+
+# User Add Screen
+![image](https://github.com/user-attachments/assets/1417d770-2267-401d-8b9b-3a04ddc016a4)
+
+# User/Admin Profile Photo Edit Screen
+![image](https://github.com/user-attachments/assets/6059e4a0-41ee-4206-80a5-5542a853b75d)
+
+# aaa
+![image](https://github.com/user-attachments/assets/facd6619-3c44-4f34-b843-72f01e5b7bb9)
+
+# aaa
+![image](https://github.com/user-attachments/assets/1c273a12-1da6-4467-8a0c-cc280e485daa)
+
+# aaa
+![image](https://github.com/user-attachments/assets/a185edda-4a9b-41a9-a893-d50f3e27f808)
+
+# aaa
+![image](https://github.com/user-attachments/assets/e2458bec-99b2-421c-97dd-a360dd6cef12)
+
+# aaa
+![image](https://github.com/user-attachments/assets/be56a860-2c43-4970-a1a5-97ce2addb335)
+
+# aaa
+![image](https://github.com/user-attachments/assets/700ec3e7-9357-4661-b9f6-292ad693d07a)
+
+# aaa
+![image](https://github.com/user-attachments/assets/641d2b64-bd09-471c-bb0a-26205cd8ef27)
+
+# aaa
+![image](https://github.com/user-attachments/assets/3414cc22-18e5-4af0-bdfc-bbf554adafd5)
+
+# aaa
+![image](https://github.com/user-attachments/assets/52fd8391-1dfc-44d2-b0b5-482766191589)
+
+# aaa
+![image](https://github.com/user-attachments/assets/981a92db-02eb-4242-8d70-1cb6b6a9f612)
+
+# aaa
+![image](https://github.com/user-attachments/assets/f29ec601-f1d4-4b0f-ad33-16fcdc852bad)
+
+# aaa
+![image](https://github.com/user-attachments/assets/6e2e415e-a3b1-4eaf-b43b-0229b8a2dc8d)
+
+# aaa
+![image](https://github.com/user-attachments/assets/9061f0f3-a834-443b-8b60-8c165a0e16ed)
+
+# aaa
+![image](https://github.com/user-attachments/assets/3f43c75c-32e0-48e9-8e5e-d68110a9ca7a)
+
+# aaa
+![image](https://github.com/user-attachments/assets/9907b872-9a80-4975-b451-33850e0029d8)
+
+# aaa
+![image](https://github.com/user-attachments/assets/e7a5cab0-62d7-40e9-8a77-aced3de831a1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
