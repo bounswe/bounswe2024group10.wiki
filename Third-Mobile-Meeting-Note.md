@@ -38,3 +38,8 @@
 | Action | Assignee | Deadline |
 | --- | --- | --- |
 | [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
