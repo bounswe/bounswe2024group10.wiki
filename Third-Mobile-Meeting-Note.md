@@ -37,21 +37,22 @@
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
-| [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
+| [#270](https://github.com/bounswe/bounswe2024group10/issues/270) | Hüseyin Karataş | 21.10.2024 |
+| [#271](https://github.com/bounswe/bounswe2024group10/issues/271) | Hüseyin Karataş | 21.10.2024 |
+| [#272](https://github.com/bounswe/bounswe2024group10/issues/272) | Hüseyin Karataş | 21.10.2024 |
+| [#273](https://github.com/bounswe/bounswe2024group10/issues/273) | Hüseyin Karataş | 21.10.2024 |
+| [#274](https://github.com/bounswe/bounswe2024group10/issues/274) | Hüseyin Karataş | 21.10.2024 |
+| [#275](https://github.com/bounswe/bounswe2024group10/issues/275) | Hüseyin Karataş | 21.10.2024 |
+| [#276](https://github.com/bounswe/bounswe2024group10/issues/276) | Hüseyin Karataş | 21.10.2024 |
+| [#277](https://github.com/bounswe/bounswe2024group10/issues/277) | Hüseyin Karataş | 21.10.2024 |
+| [#287](https://github.com/bounswe/bounswe2024group10/issues/287) | Hüseyin Karataş | 21.10.2024 |
+| [#278](https://github.com/bounswe/bounswe2024group10/issues/278) | Gülşen Sabak | 20.10.2024 |
+| [#279](https://github.com/bounswe/bounswe2024group10/issues/279) | Gülşen Sabak | 21.10.2024 |
+| [#280](https://github.com/bounswe/bounswe2024group10/issues/280) | Gülşen Sabak | 21.10.2024 |
+| [#281](https://github.com/bounswe/bounswe2024group10/issues/281) | Gülşen Sabak | 21.10.2024 |
+| [#282](https://github.com/bounswe/bounswe2024group10/issues/282) | Gülşen Sabak | 21.10.2024 |
+| [#283](https://github.com/bounswe/bounswe2024group10/issues/283) | Gülşen Sabak | 21.10.2024 |
+| [#284](https://github.com/bounswe/bounswe2024group10/issues/284) | Gülşen Sabak | 21.10.2024 |
+| [#285](https://github.com/bounswe/bounswe2024group10/issues/285) | Gülşen Sabak | 21.10.2024 |
+| [#286](https://github.com/bounswe/bounswe2024group10/issues/286) | Gülşen Sabak | 21.10.2024 |
 | [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
