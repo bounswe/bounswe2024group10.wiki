@@ -24,9 +24,31 @@
 * Finalize the branch naming rules
 * Navigation bar code is written together
 * Screens are distributed among us.
-  * Hüseyin Karataş:
+  * Hüseyin Karataş: 
+    * User Account Screen
+    * Welcoming Screen
+    * Home Screen
+    * Post Create Screen
+    * User Profile Edit Screen
+    * Customized Subbar
+    * Subforum Create Screen
+    * Explore Screen
+
   * Gülşen Sabak:
+    * Create Subforum/Post Screen
+    * Register Screen
+    * Login Screen
+    * Followed Subtopics Screen
+    * Add Portfolio Asset Screen
+    * Search Results Screen
+    * Search Asset Screen
+    * Account Screen
+
   * Yusuf Kağan Çiçekdağ:
+    * Portfolio Screen
+    * Post Detail Screen
+    * Subforum Detail Screen
+    * Followed Users Screen
 
 ### 💬 Discussion:
 * Discussions were held about the application skelethon.
