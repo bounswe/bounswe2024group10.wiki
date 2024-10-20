@@ -1,3 +1,35 @@
+# Mock-Ups (Web)
+
+## Login Screen
+![image](https://github.com/user-attachments/assets/5d328d33-6c28-48b2-9922-be96799d7491)
+Created by : Yasin ATLI 2020400246
+## Signup Screen
+(
+![image](https://github.com/user-attachments/assets/a94daf0f-666b-4cd4-acc7-e63abf984a0a)
+Created by : Yasin ATLI 2020400246
+
+## Main Feed
+![image](https://github.com/user-attachments/assets/40ee9e2f-a2a3-49e9-86d6-c5a788a630f3)
+Created by : Yasin ATLI 2020400246
+## Header User Dropbox
+![image](https://github.com/user-attachments/assets/6cdc02dc-8cf8-4569-87d4-f484e6c5f2ca)
+Created by : Yasin ATLI 2020400246
+## Profile Page
+![image](https://github.com/user-attachments/assets/a71642e1-29ee-4ec7-85c9-806e9b139e1a)
+Created by : Yasin ATLI 2020400246
+## Add Asset
+![image](https://github.com/user-attachments/assets/376c2055-f1d7-4068-903b-4c345f0e7bfb)
+Created by : Yasin ATLI 2020400246
+## Subforum Page
+![image](https://github.com/user-attachments/assets/d6368164-55d5-40bf-8f20-378c8f0b628a)
+Created by : Yasin ATLI 2020400246
+## Profile Settings
+![image](https://github.com/user-attachments/assets/9ce253c3-8e6b-4bd6-89e8-0856b3406f45)
+Created by : Yasin ATLI 2020400246
+
+
+
+
 **Mock-Ups (Mobile)**
 
 # Post Screen
