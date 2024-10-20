@@ -39,7 +39,7 @@ Created by : Yasin ATLI 2020400246
 * Portfolio Simulation Tool
 ![image](https://github.com/user-attachments/assets/a71642e1-29ee-4ec7-85c9-806e9b139e1a)
 Created by : Yasin ATLI 2020400246
-
+* Adding Asset
 ![image](https://github.com/user-attachments/assets/376c2055-f1d7-4068-903b-4c345f0e7bfb)
 Created by : Yasin ATLI 2020400246
 * Real Estate Subforum
