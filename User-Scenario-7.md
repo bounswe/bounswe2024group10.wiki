@@ -49,9 +49,8 @@ Created by : Yasin ATLI 2020400246
 ** Addressed Requirements:**
 
 * 1.1.1.1. Users shall be able to open an account.
-* 1.1.2.1.5.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name.
-* 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name.
-* 1.1.2.3. Authenticated users shall be able to comment on posts.
-* 1.1.2.3.1. Users shall be able to see which users have commented on a post.
-* 1.2.2.2. System shall implement basic text search.
-* 1.2.2.2.3. Users shall be able to find "Unknown" name tagged posts.
+* 1.1.1.8. Registered users shall be able to follow the subforum topics.
+* 1.1.1.10.1. Registered users shall be able to choose one of the four user tags, which are investors, day traders, Financial Analysts/Researchers, or Financial Enthusiasts.
+* 1.1.3.1. Users shall be able to search forums based on their name.
+* 1.1.7.1 Registered user shall be able to create and share their own financial portfolios.
+* 1.2.1.1 The system shall be able to provide the current values of financial assets mentioned in the topics.
