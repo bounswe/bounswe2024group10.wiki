@@ -24,7 +24,7 @@
 
 
 <details>
-  <summary> Lab Reports</summary>
+  <summary>💻 Lab Reports</summary>
 
 * [Lab 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report)
 * [Lab 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report)
@@ -34,7 +34,7 @@
 </details>
 
 <details>
-  <summary>User Scenarios</summary>
+  <summary>👨🏻‍💼👩🏻‍💼 User Scenarios</summary>
 
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1)
 * [User Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Scenario)
