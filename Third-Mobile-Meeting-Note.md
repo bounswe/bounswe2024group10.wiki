@@ -33,7 +33,7 @@
     * Subforum Create Screen
     * User Profile Edit Screen
     * Explore Screen
-    * Search Results Screen (All views except Assets View )
+    * Search Results Screen
     * Customized Tabbar Component
 
   * Gülşen Sabak:
