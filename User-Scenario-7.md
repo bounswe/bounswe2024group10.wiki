@@ -54,3 +54,5 @@ Created by : Yasin ATLI 2020400246
 * 1.1.3.1. Users shall be able to search forums based on their name.
 * 1.1.7.1 Registered user shall be able to create and share their own financial portfolios.
 * 1.2.1.1 The system shall be able to provide the current values of financial assets mentioned in the topics.
+
+** This scenario is created by Created by : Yasin ATLI 2020400246 ** 
