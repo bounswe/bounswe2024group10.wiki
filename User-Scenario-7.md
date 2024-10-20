@@ -23,11 +23,11 @@ David has created an account, chosen the "Intermediate" experience level, and cu
 
 **User Actions:**
 
-* David explored the app and followed sub-forum topics related to real estate, infrastructure, and long-term growth.
-* He used the portfolio simulation tool to experiment with different asset allocations.
-* David engaged with the community by sharing his real estate experience and offering advice in related discussions.
-* He began integrating feedback from others into his own investment strategies, adding stocks and ETFs to his portfolio.
-* David set up a personalized news feed to stay updated on infrastructure and income-generating assets.
+* 1-) David explored the app and followed sub-forum topics related to real estate, infrastructure, and long-term growth.
+* 2-) He used the portfolio simulation tool to experiment with different asset allocations.
+* 3-) David engaged with the community by sharing his real estate experience and offering advice in related discussions.
+* 4-) He began integrating feedback from others into his own investment strategies, adding stocks and ETFs to his portfolio.
+* 5-) David set up a personalized news feed to stay updated on infrastructure and income-generating assets.
 
 **Outcome:**
 David successfully expanded his investment knowledge beyond real estate, diversifying his portfolio and gaining new strategies for achieving long-term growth. He established himself as a valuable contributor in the community, while the app became a resource he relied on for tracking market trends and staying updated on investment opportunities aligned with his goals.
