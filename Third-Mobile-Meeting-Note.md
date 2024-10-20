@@ -23,26 +23,28 @@
 * Commit standarts are determined
 * Finalize the branch naming rules
 * Navigation bar code is written together
-* Screens are distributed among us.
+* Screens, Views and Main Components are distributed among us.
   * Hüseyin Karataş: 
     * User Account Screen
-    * Welcoming Screen
+    * Welcoming Screen 1
+    * Welcoming Screen 2
     * Home Screen
     * Post Create Screen
-    * User Profile Edit Screen
-    * Customized Subbar
     * Subforum Create Screen
+    * User Profile Edit Screen
     * Explore Screen
+    * Search Results Screen (All views except Assets View )
+    * Customized Tabbar Component
 
   * Gülşen Sabak:
-    * Create Subforum/Post Screen
+    * Create Screen
     * Register Screen
     * Login Screen
     * Followed Subtopics Screen
     * Add Portfolio Asset Screen
-    * Search Results Screen
-    * Search Asset Screen
-    * Account Screen
+    * Search Results Screen -> Assets View
+    * Asset Detail Screen
+    * Profile Screen
 
   * Yusuf Kağan Çiçekdağ:
     * Portfolio Screen
