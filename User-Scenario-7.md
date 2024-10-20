@@ -55,4 +55,4 @@ Created by : Yasin ATLI 2020400246
 * 1.1.7.1 Registered user shall be able to create and share their own financial portfolios.
 * 1.2.1.1 The system shall be able to provide the current values of financial assets mentioned in the topics.
 
-** This scenario is created by Created by : Yasin ATLI 2020400246 ** 
+**This scenario is created by Created by : Yasin ATLI 2020400246** 
