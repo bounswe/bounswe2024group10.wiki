@@ -1,5 +1,9 @@
 **User Scenario**
 
+
+<img src="https://github.com/user-attachments/assets/823d1861-836d-4acd-84d2-6814618ad618" height="400">
+
+
 **Name**: David K., 45 years old, small business owner and real estate investor.
 
 **Background:**
