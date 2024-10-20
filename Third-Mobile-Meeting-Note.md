@@ -79,4 +79,8 @@
 | [#284](https://github.com/bounswe/bounswe2024group10/issues/284) | Gülşen Sabak | 21.10.2024 |
 | [#285](https://github.com/bounswe/bounswe2024group10/issues/285) | Gülşen Sabak | 21.10.2024 |
 | [#286](https://github.com/bounswe/bounswe2024group10/issues/286) | Gülşen Sabak | 21.10.2024 |
+| [#289](https://github.com/bounswe/bounswe2024group10/issues/289) | Yusuf Kağan Çiçekdağ| 21.10.2024 |
+| [#290](https://github.com/bounswe/bounswe2024group10/issues/290) | Yusuf Kağan Çiçekdağ| 21.10.2024 |
+| [#291](https://github.com/bounswe/bounswe2024group10/issues/291) | Yusuf Kağan Çiçekdağ| 21.10.2024 |
+| [#292](https://github.com/bounswe/bounswe2024group10/issues/292) | Yusuf Kağan Çiçekdağ| 21.10.2024 |
 | [#247](https://github.com/bounswe/bounswe2024group10/issues/247) | Yusuf Kağan Çiçekdağ | 18.10.2024 |
