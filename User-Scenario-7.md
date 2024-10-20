@@ -33,6 +33,19 @@ David has created an account, chosen the "Intermediate" experience level, and cu
 * 4-) He began integrating feedback from others into his own investment strategies, adding stocks and ETFs to his portfolio.
 * 5-) David set up a personalized news feed to stay updated on infrastructure and income-generating assets.
 
+* Explore APP
+![image](https://github.com/user-attachments/assets/40ee9e2f-a2a3-49e9-86d6-c5a788a630f3)
+Created by : Yasin ATLI 2020400246
+* Portfolio Simulation Tool
+![image](https://github.com/user-attachments/assets/a71642e1-29ee-4ec7-85c9-806e9b139e1a)
+Created by : Yasin ATLI 2020400246
+
+![image](https://github.com/user-attachments/assets/376c2055-f1d7-4068-903b-4c345f0e7bfb)
+Created by : Yasin ATLI 2020400246
+* Real Estate Subforum
+![image](https://github.com/user-attachments/assets/d6368164-55d5-40bf-8f20-378c8f0b628a)
+Created by : Yasin ATLI 2020400246
+
 ** Addressed Requirements:**
 
 * 1.1.1.1. Users shall be able to open an account.
