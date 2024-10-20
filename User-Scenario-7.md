@@ -29,5 +29,12 @@ David has created an account, chosen the "Intermediate" experience level, and cu
 * 4-) He began integrating feedback from others into his own investment strategies, adding stocks and ETFs to his portfolio.
 * 5-) David set up a personalized news feed to stay updated on infrastructure and income-generating assets.
 
-**Outcome:**
-David successfully expanded his investment knowledge beyond real estate, diversifying his portfolio and gaining new strategies for achieving long-term growth. He established himself as a valuable contributor in the community, while the app became a resource he relied on for tracking market trends and staying updated on investment opportunities aligned with his goals.
+** Addressed Requirements:**
+
+* 1.1.1.1. Users shall be able to open an account.
+* 1.1.2.1.5.1. Authenticated users shall be able to put the "Unknown" nametag if they do not know the animal's name.
+* 1.1.2.1.5.1.1. Verified users shall be able to put the animal's correct name.
+* 1.1.2.3. Authenticated users shall be able to comment on posts.
+* 1.1.2.3.1. Users shall be able to see which users have commented on a post.
+* 1.2.2.2. System shall implement basic text search.
+* 1.2.2.2.3. Users shall be able to find "Unknown" name tagged posts.
