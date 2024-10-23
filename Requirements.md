@@ -92,6 +92,7 @@ This document outlines the functional and non-functional requirements for the St
 * 1.1.5.1 Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
 * 1.1.5.2 Admin users **shall be able to** delete subforums. 
 * 1.1.5.3 Admin users **shall be able to** ban users.
+* 1.1.5.4 Admin users **shall be able to** add only one base tag to the subforums.
 
 
 #### 1.1.6 News Filtering
@@ -103,6 +104,8 @@ This document outlines the functional and non-functional requirements for the St
 * 1.1.7.1 Registered user **shall be able to** create and share their own financial portfolios.
 * 1.1.7.2 Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
 * 1.1.7.3 Registered user **shall be able to** view portfolio performance metrics and analytics.
+* 1.1.7.4 The registered user who has portfolios in the application **shall not be able to** share his/her portfolios on feeds. 
+* 1.1.7.5 The registered user who has portfolios in the application **shall be able to** change the visibility of his/her portfolios on his/her profile page.
 
 
 
