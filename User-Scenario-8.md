@@ -13,17 +13,17 @@ Discovering the App:
 Naz hears about the app from a friend and decides to check it out. Naz downloads the app and browses as a guest, seeing posts about ethical investing that catch his attention.
 
 Creating an Account:
-To explore more, Naz signs up and selects "Beginner" as his level. During sign-up, he chooses "Sustainability" as an interest so that her feed shows content related to socially responsible investing.
+To explore more, Naz signs up and selects "Beginner" as his level.
 
 Building Her Portfolio:
-Naz uses the app to create a simple portfolio, adding a few stocks and funds focused on sustainability. She enjoys the app’s tools, which show the environmental impact of her investments.
+Naz uses the app to create a simple portfolio, adding a few stocks and funds.
 
 Engaging with the Community:
 She joins discussions on sustainable investing, asking for tips and learning from more experienced users. Over time, She feels more confident in her decisions.
 
 Preconditions:
 
-She has downloaded the app and created an account with "Beginner" and "Sustainability" tags.
+She has downloaded the app and created an account with "Beginner" tag.
 
 **User Actions**:
 * Naz browses the app as a guest.
@@ -40,10 +40,10 @@ She has downloaded the app and created an account with "Beginner" and "Sustainab
 Naz starts as a guest, browsing posts about ethical investing (Requirement 1.1.1.2). She can view the content but can't engage until creating an account.
 
 * Creating an Account (Registered User)
-Naz signs up, choosing "Beginner" and "Sustainability" as her interests (Requirement 1.1.1.1, 1.1.1.12). Her personalized feed shows content about sustainable investing (Requirement 1.1.6.3).
+Naz signs up, choosing "Beginner"(Requirement 1.1.1.1, 1.1.1.12).
 
 * Building a Portfolio
-Naz creates a portfolio focusing on sustainability (Requirement 1.1.7.1). She can choose privacy settings like public or private (Requirement 1.1.7.2), and the app shows her portfolio’s environmental impact, integrating financial assets (Requirement 1.2.1).
+Naz creates a portfolio(Requirement 1.1.7.1). She can choose privacy settings like public or private (Requirement 1.1.7.2).
 
 * Engaging with the Community
 Naz joins discussions about sustainable investing (Requirement 1.1.2, 1.1.4) and gains confidence over time by learning from other users.
