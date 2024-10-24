@@ -25,11 +25,25 @@ Preconditions:
 
 She has downloaded the app and created an account with "Beginner" and "Sustainability" tags.
 
-User Actions:
+**User Actions**:
 * Naz browses the app as a guest.
 * She creates an account and customizes her feed for SRI.
 * Naz builds a simple investment portfolio.
 * She joins discussions and learns from others.
 
-Outcome:
+**Outcome**:
 * She feels more comfortable with investing and is happy to align his investments with his values. The app becomes a helpful tool for his financial growth.
+
+**Address Requirements**:
+
+* Discovering the App (Guest User)
+Naz starts as a guest, browsing posts about ethical investing (Requirement 1.1.1.2). She can view the content but can't engage until creating an account.
+
+* Creating an Account (Registered User)
+Naz signs up, choosing "Beginner" and "Sustainability" as her interests (Requirement 1.1.1.1, 1.1.1.12). Her personalized feed shows content about sustainable investing (Requirement 1.1.6.3).
+
+* Building a Portfolio
+Naz creates a portfolio focusing on sustainability (Requirement 1.1.7.1). She can choose privacy settings like public or private (Requirement 1.1.7.2), and the app shows her portfolio’s environmental impact, integrating financial assets (Requirement 1.2.1).
+
+* Engaging with the Community
+Naz joins discussions about sustainable investing (Requirement 1.1.2, 1.1.4) and gains confidence over time by learning from other users.
