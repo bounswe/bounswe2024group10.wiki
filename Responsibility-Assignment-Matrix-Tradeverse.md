@@ -27,7 +27,12 @@
 | Fifth Meeting | | | | | | | | | | |
 | Sixth Meeting | | | | | | | | | | |
 | **Web** | | | | | | | | | | |
-| Validate-Token Endpoint | | | | | | | | | | |
+| Implement Authentication Wrapper | | | | | | | | | | |
+| Implement User Context | | | | | | | | | | |
+| Create Forum Component | | | | | | | | | | |
+| Create Login Page | | | | | | | | | | |
+| Create Signup Page | | | | | | | | | | |
+| Implement Routing| | | | | | | | | | |
 | **Mobile** | | | | | | | | | | |
 | Mobile First Meeting | | | | | | | | | | |
 | Mobile Second Meeting | | | | | | | | | | |
@@ -54,6 +59,7 @@
 | **Backend** | | | | | | | | | | |
 | Follow Mechanism | | | | | | | | | | |
 | Authentication Endpoints | | | | | | | | | | |
+| Validate-Token Endpoint | | | | | | | | | | |
 | Initialize SpringBoot Project | | | | | | | | | | |
 | Add Bio Field for the User | | | | | | | | | | |
 | **Deployment** | | | | | | | | | | |
