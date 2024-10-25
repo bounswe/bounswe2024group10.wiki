@@ -45,6 +45,65 @@
 ## 3.2 Yusuf Kağan Çiçekdağ
 ## 3.3 Oğuzhan Tuncer
 ## 3.4 Gülşen Şabak
+### Responsibilities
+  * Creating necessary mobile screens
+  * Attending mobile meetings
+  * Deciding the UI/UX design of the mobile application
+  * Creating app skeleton with mobile team
+  * Creating sequence diagram
+  * Writing and organizing requirements
+  * Organize wiki and repository
+  * Create a user scenario
+  * Draw mock-ups for mobile
+  * Present the customer presentation
+
+  ### Main contributions
+  * Contributions for Milestone 1 included the development of mobile screens and mock-ups, structuring of UI/UX workflows, and the creation of sequence diagrams to support design clarity. Additionally, I organized requirements documentation, maintained the project wiki and repository, and presented project progress to the customer.
+
+  ### Code related issues
+  | Task Name | Related issue | Related PR's|
+  | --- | --- | --- | 
+  | Create "Asset Detail" Screen  | [#286](https://github.com/bounswe/bounswe2024group10/issues/286)| [PR](https://github.com/bounswe/bounswe2024group10/pull/302)   |
+  | Create "Profile" Screen | [#285](https://github.com/bounswe/bounswe2024group10/issues/285)|  [PR](https://github.com/bounswe/bounswe2024group10/pull/310)   |
+  | Create "Add Portfolio Asset" Screen | [#283](https://github.com/bounswe/bounswe2024group10/issues/283)|  [PR](https://github.com/bounswe/bounswe2024group10/pull/301)   |
+  | Create "Followed Subtopics" Screen | [#282](https://github.com/bounswe/bounswe2024group10/issues/282) | [PR](https://github.com/bounswe/bounswe2024group10/pull/312) |
+  | Create "Login" Screen #281 | [#281](https://github.com/bounswe/bounswe2024group10/issues/281) | [PR](https://github.com/bounswe/bounswe2024group10/pull/298) | 
+  | Create "Register" Screen | [#280](https://github.com/bounswe/bounswe2024group10/issues/280) | [PR](https://github.com/bounswe/bounswe2024group10/pull/298) |  
+  | Create "Create" Screen | [#279](https://github.com/bounswe/bounswe2024group10/issues/279) | [PR](https://github.com/bounswe/bounswe2024group10/pull/297) |
+  | Create App Skeleton | [#267](https://github.com/bounswe/bounswe2024group10/issues/267)| [PR](https://github.com/bounswe/bounswe2024group10/pull/269) |
+
+  ### Non-code related issues
+  | Task Name | Related issue | Explanation |
+  | --- | --- | --- |
+  | Write mock scenario 2 for determined topic | [#208](https://github.com/bounswe/bounswe2024group10/issues/208) | Developed a second user interaction scenario to test and refine the user experience for specific app functionalities. |
+  | Write the meeting notes of the Oct 1 lab session | [#219](https://github.com/bounswe/bounswe2024group10/issues/219) | Documented key discussions, decisions, and action points from the Oct 1 lab session for team alignment and reference. |
+  | Write user requirements | [#211](https://github.com/bounswe/bounswe2024group10/issues/221) | Created detailed user requirements to clarify expected app functionality and guide development processes. |
+  | Write Meeting Notes | [#229](https://github.com/bounswe/bounswe2024group10/issues/229) | Summarized meeting discussions and decisions to keep the team informed and provide a record of project progress. | 
+  | Correct User & System Requirements | [#234](https://github.com/bounswe/bounswe2024group10/issues/234) | Reviewed and updated requirements to ensure accuracy, completeness, and alignment with customer expectations. |
+  | Mobile App Set Up | [#241](https://github.com/bounswe/bounswe2024group10/issues/241) | Established the initial setup for the mobile app, including configuring dependencies and development environment. |
+  | Creating Mockup Screens for Mobile | [#243](https://github.com/bounswe/bounswe2024group10/issues/243) | Designed mockup screens to visualize app layouts, guide development, and gather feedback on UI/UX from stakeholders. | 
+  | Document Mobile Meeting Notes | [#244](https://github.com/bounswe/bounswe2024group10/issues/244) | Recorded key points from mobile-focused meetings to ensure team alignment on app design and feature development. |
+  | Create Sequence Digrams | [#255](https://github.com/bounswe/bounswe2024group10/issues/255) | Developed sequence diagrams to illustrate user interactions, app workflows, and data exchanges within the app. |
+  | Discuss About Customer Presentation 1 | [#258](https://github.com/bounswe/bounswe2024group10/issues/258) | Planned content and structure for the first customer presentation to effectively communicate project progress. | 
+  | Discuss on semantics aspect of the project| [#259](https://github.com/bounswe/bounswe2024group10/issues/259) | Engaged in discussions about the semantic aspects to align project terminology and improve communication accuracy. |
+  | Document Third Mobile Meeting Note | [#278](https://github.com/bounswe/bounswe2024group10/issues/278) | Compiled notes from the third mobile meeting to track progress and decisions regarding mobile app development. |
+
+
+  ### Pull requests ( created, merged, and reviewed)
+  * [Create "Create" screen](https://github.com/bounswe/bounswe2024group10/pull/297)
+  * [Create Login Screen and Register Screen](https://github.com/bounswe/bounswe2024group10/pull/298)
+  * [Create Add Asset Screen](https://github.com/bounswe/bounswe2024group10/pull/301)
+  * [Create Asset Detail Screen](https://github.com/bounswe/bounswe2024group10/pull/302)
+  * [Create Profile Screen](https://github.com/bounswe/bounswe2024group10/pull/310)
+  * [Text out of Text component error, Missing Global Screen component](https://github.com/bounswe/bounswe2024group10/pull/311)
+  * [Create Followed Tags Screen](https://github.com/bounswe/bounswe2024group10/pull/312)
+  * [Create Login Screen and Register Screen](https://github.com/bounswe/bounswe2024group10/pull/298)
+  * [Delete expo boilerplate and build app skeleton](https://github.com/bounswe/bounswe2024group10/pull/269)
+  * [Add Asset Results View into search results screen](https://github.com/bounswe/bounswe2024group10/pull/296)
+ 
+  ### Additional information
+
+
 ## 3.5 Hüseyin Karataş
 ## 3.6 Ömer Faruk Erzurumluoğlu
 ## 3.7 Nazlıcan Aka 
