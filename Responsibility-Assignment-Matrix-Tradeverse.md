@@ -70,9 +70,9 @@
 | User Portfolio Screen | | | | | | | | | 🟥 |
 | User Account Screen | | | | | | | | | |
 | **Backend** | | | | | | | | | |
-| Authentication endpoints | | | 🟥 | | | | | | |
+| Authentication endpoints | | | 🟥 | 🟧| | | | | |
 | Implement validate-token endpoint | | | 🟧 | | | | | 🟥 | |
-| Initialize Spring Boot Project | | | 🟥 | | | | | | |
+| Initialize Spring Boot Project | | | 🟥 | 🟧| | | | | |
 | Get/set user details | | | 🟥 | | | | | | |
 | Implement following/unfollowing endpoints | | | 🟥 | | | | | | |
 | Get follower/following endpoints | | | 🟥 | | | | | | |
