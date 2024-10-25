@@ -71,6 +71,7 @@
   | Create Milestones & Project | [#218](https://github.com/bounswe/bounswe2024group10/issues/218), [#245](https://github.com/bounswe/bounswe2024group10/issues/245) |
   | Lab Reports | [#201](https://github.com/bounswe/bounswe2024group10/issues/201), [#236](https://github.com/bounswe/bounswe2024group10/issues/236) |
   | Community Features | [#149](https://github.com/bounswe/bounswe2024group10/issues/215) |
+  | Mockups | [#243](https://github.com/bounswe/bounswe2024group10/issues/243), [#247](https://github.com/bounswe/bounswe2024group10/issues/247) |
   ### Pull requests ( created, merged, and reviewed)
   * [Portfolio Screen PR](https://github.com/bounswe/bounswe2024group10/pull/313)
   * [Followed Users Screen PR](https://github.com/bounswe/bounswe2024group10/pull/314)
