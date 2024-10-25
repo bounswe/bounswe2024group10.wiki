@@ -52,6 +52,7 @@
   * Deciding the UI/UX design of the mobile application
   * Helping for creation of app skeleton with mobile team
   * Helping for sequence diagram creation
+  * Deciding on community features
   * Organizing requirements
   * Draw mock-ups for mobile
   ### Main contributions
