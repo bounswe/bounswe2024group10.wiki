@@ -27,21 +27,21 @@
 | Fifth Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Sixth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Web** | | | | | | | | | |
-| Initialize web project | | | 🟧 | | | 🟥 | | | |
+| Initialize web project | | | 🟧 | | 🟨 | 🟥 | | | |
 | Add basic routing | | | 🟧 | | | 🟥 | | | |
 | Write readme-dev for project setup | | | 🟧 | | | 🟥 | | | |
-| Write dockerfile for web project | | | 🟧 | | | 🟥 | | | |
+| Write dockerfile for web project | | | 🟧 | | 🟨 | 🟥 | | | |
 | Implement Authentication Wrapper | | | | | | 🟧 | | 🟥 | |
 | Implement User Context | | | | | | 🟧 | | 🟥 | |
 | Create Forum Component | | | | | | 🟧 | | 🟥 | |
 | Create Login Page | | | | | | 🟧 | | 🟥 | |
 | Create Signup Page | | | | | | 🟧 | | 🟥 | |
 | Implement Routing | | | | | | 🟧 | | 🟥 | |
-| Create pageHeader component | | | 🟧 | | | 🟥 | | 🟨 | |
-| Create subforumNavigation component | | | 🟧 | | | 🟥 | | | |
-| Revise Feed page ui | | | 🟧 | | | 🟥 | | | |
-| Create Post Page | | | 🟧 | | | 🟥 | | | |
-| Create comment component | | | 🟧 | | | 🟥 | | | |
+| Create pageHeader component | | | 🟧 | | 🟨 | 🟥 | | 🟨 | |
+| Create subforumNavigation component | | | 🟧 | | 🟨 | 🟥 | | | |
+| Revise Feed page ui | | | 🟧 | | 🟨 | 🟥 | | | |
+| Create Post Page | | | 🟧 | | 🟨 | 🟥 | | | |
+| Create comment component | | | 🟧 | | 🟨 | 🟥 | | | |
 | Design web logo | | | | | | 🟥 | | | |
 | Create mock data | | | | | | 🟨 | | 🟥 | |
 | **Mobile** | | | | | | | | | |
