@@ -21,3 +21,6 @@
 **Third Part Of the Chart**
 
 <img width="1252" alt="third_part_chart" src="https://github.com/user-attachments/assets/e5456331-8e7e-4a9e-9653-b81f0ad3a471">
+
+
+Nazlıcan Aka - 2020400027
