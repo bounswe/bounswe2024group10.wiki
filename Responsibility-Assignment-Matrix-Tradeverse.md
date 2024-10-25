@@ -17,8 +17,8 @@
 * YA: Yasin Atlı  
 * YKÇ: Yusuf Kağan Çiçekdağ  
 
-| GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
-|----|----|----|----|----|----|-----|----|-----|
+| | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
+|----|----|----|----|----|----|----|-----|----|-----|
 | **Meetings** | | | | | | | | | |
 | First Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
 | Second Meeting | 🟩 | | 🟩 | | | 🟩 | 🟩 | | 🟩 |
