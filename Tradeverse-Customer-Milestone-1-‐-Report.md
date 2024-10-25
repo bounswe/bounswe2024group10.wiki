@@ -147,7 +147,47 @@ For the customer presentation, I collaborated closely with team members to prepa
 
 ## 3.5 Hüseyin Karataş
 ## 3.6 Ömer Faruk Erzurumluoğlu
-## 3.7 Nazlıcan Aka 
+## 3.7 Nazlıcan Aka
+### Responsibilities
+  * Update wiki page, create archive for animal trove project. Update personal pages. Move templates and updated personal pages to the wiki page.
+  * Help to determine project topic.
+  * Help to create communication plan and general plan
+  * Revise lab reports.
+  * Create mock-up scenarios for the project.
+  * Create class diagrams
+  * Modify requirements.
+  * Create responsibility assignment matrix.
+  * Write the section “A summary of the customer feedback and reflections” part in the milestone-1 report.
+  
+
+  ### Main contributions
+  * My main contributions are creating mock-up scenarios, creating class diagram, creating RAM, and helping to write milestone-1 report. I am also in the backend team, so I have reviewed some codes from the backend.
+ 
+
+  ### Non-code related issues
+  | Task Name | Related issue | Explanation |
+  | --- | --- | --- |
+  | [RAM](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix-Tradeverse) |[#338](https://github.com/bounswe/bounswe2024group10/issues/338) | --- |
+  | [Project plan](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse)| [#338](https://github.com/bounswe/bounswe2024group10/issues/338) | --- |
+  | [Milestone-1 report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)|[#338](https://github.com/bounswe/bounswe2024group10/issues/338) | write summary of the customer feedback and reflections|
+  | semantics aspect of the project | [#259](https://github.com/bounswe/bounswe2024group10/issues/259) | discuss semantic aspect of the project. What kind of parameters will be play role on the semantic search results. Additionally, discuss the way how post contents are going to obtain the tags. |
+  | Customer Presentation 1 | [#258](https://github.com/bounswe/bounswe2024group10/issues/258) | discuss about Customer Presentation 1; for example, what would we present, who will present, etc. |
+  | [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)| [#257](https://github.com/bounswe/bounswe2024group10/issues/257)| Modify Requirements According to user tags |
+  | [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram) | [#254](https://github.com/bounswe/bounswe2024group10/issues/254) | create Create class diagrams for our forum as the backend team |
+  | [Mock-up Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-8)| [#224](https://github.com/bounswe/bounswe2024group10/issues/224)| Create Mock up scenario for our financial forum |
+  | General Plan | [#206](https://github.com/bounswe/bounswe2024group10/issues/206) | talked about our roadmap (communication methods, using GitHub efficiently, project domain preference, etc.)  |
+  | [Lab Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-1-Lab-Report)| [#205](https://github.com/bounswe/bounswe2024group10/issues/205) | First lab report was revised. |
+  | Update Wiki pages | [#200](https://github.com/bounswe/bounswe2024group10/issues/200) | 	Update the personal pages. Update the sidebar. Create an archive tab. Move the templates and personal pages to the updated wiki.|
+
+
+  ### Pull requests ( created, merged, and reviewed)
+  * [README](https://github.com/bounswe/bounswe2024group10/pull/265 ), reviewed.
+  * [Implement authentication](https://github.com/bounswe/bounswe2024group10/pull/262 ), reviewed.
+  * [Initialize Spring Boot project](https://github.com/bounswe/bounswe2024group10/pull/246 ), reviewed.
+  
+ 
+  ### Additional information
+I was take notes during the customer 1 presentation. By utilizing these notes I have written the section “A summary of the customer feedback and reflections” part in the milestone-1 report. 
 ## 3.8 Yasin Atlı
 ### Responsibilities
   * Development on the frontend.
