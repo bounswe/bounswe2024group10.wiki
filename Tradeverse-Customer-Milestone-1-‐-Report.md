@@ -123,8 +123,7 @@ Also, you can view our app at [ Web App ](http://35.246.188.121:3000/)
 ### Non-code related issues
   | Task Name | Related issue | Explanation |
   | --- | --- | --- |
-  | Prepare class diagram | | Designed class diagrams to define the structure and relationships of backend components, improving the team's understanding of the architecture. |
-  | Write and update README | | Provided detailed setup instructions and usage guidelines for the project, assisting new contributors with onboarding. |
+  | Prepare class diagram | [#254](https://github.com/bounswe/bounswe2024group10/issues/254) | Designed class diagrams to define the structure and relationships of backend components, improving the team's understanding of the architecture. |
   | Deploy to Google Cloud Platform | | Managed backend deployment on Google Cloud, ensuring high availability and scalability of the services. |
 
 ### Pull requests (created, merged, and reviewed)
