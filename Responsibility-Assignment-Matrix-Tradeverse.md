@@ -20,12 +20,12 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | | | | | | | | |🟩 | |
-| Second Meeting | | | | | | | | | | |
-| Third Meeting | | | | | | | | |🟩 | |
-| Fourth Meeting | | | | | | | | | | |
-| Fifth Meeting | | | | | | | | | 🟩| |
-| Sixth Meeting | | | | | | | | |🟩 | |
+| First Meeting | |🟩 | | | | | | |🟩 | |
+| Second Meeting | |🟩| | | | | | | | |
+| Third Meeting | |🟩| | | | | | |🟩 | |
+| Fourth Meeting | |🟩| | | | | | | | |
+| Fifth Meeting | |🟩| | | | | | | 🟩| |
+| Sixth Meeting | |🟩| | | | | | |🟩 | |
 | **Web** | | | | | | | | | | |
 | Implement Authentication Wrapper | | | | | | | | |🟥 | |
 | Implement User Context | | | | | | | | | 🟥| |
@@ -37,15 +37,15 @@
 | Mobile First Meeting | | | | | | | | | | |
 | Mobile Second Meeting | | | | | | | | | | |
 | Mobile Third Meeting | | | | | | | | | | |
-| Asset Detail Screen | | | | | | | | | | |
-| Account Screen | | | | | | | | | | |
-| Add Portfolio Asset Screen | | | | | | | | | | |
-| Followed Subtopics Screen | | | | | | | | | | |
-| Login Screen | | | | | | | | | | |
-| Register Screen | | | | | | | | | | |
-| Create Screen | | | | | | | | | | |
-| Create App Skeleton | | | | | | | | | | |
-| Mobile App Set-up | | | | | | | | | | |
+| Asset Detail Screen | |🟥| | | | | | | | |
+| Account Screen | |🟥| | | | | | | | |
+| Add Portfolio Asset Screen | |🟥| | | | | | | | |
+| Followed Subtopics Screen | |🟥| | | | | | | | |
+| Login Screen | |🟥| | | | | | | | |
+| Register Screen | |🟥| | | | | | | | |
+| Create Screen | |🟥| | | | | | | | |
+| Create App Skeleton | |🟨| | | | | | | | |
+| Mobile App Set-up | |🟨| | | | | | | | |
 | Search Result Screen | | | | | | | | | | |
 | Explore Screen | | | | | | | | | | |
 | Subforum Create Screen | | | | | | | | | | |
@@ -65,22 +65,22 @@
 | **Deployment** | | | | | | | | | | |
 | Docker Compose | | | | | | | | | | |
 | **Archiving Old Project** | | | | | | | | | | |
-| Organize repository  | | | | | | | | | | |
-| Organize wiki  | | | | | | | | | | |
+| Organize repository  | |🟨| | | | | | | | |
+| Organize wiki  | |🟨| | | | | | | | |
 | **Labs** | | | | | | | | | | |
-| Lab Attendance | | | | | | | | | | |
+| Lab Attendance | |🟩| | | | | | | | |
 | Lab Reports | | | | | | | | | | |
 | **Design** | | | | | | | | | | |
-| Requirements | | | | | | | | | | |
+| Requirements | |🟨| | | | | | | | |
 | Community Features | | | | | | | | | | |
-| User Scenarios | | | | | | | | | | |
-| Mock-ups | | | | | | | | |🟨 | |
-| Sequence Diagram | | | | | | | | | | |
+| User Scenarios | |🟨| | | | | | | | |
+| Mock-ups | |🟨| | | | | | |🟨 | |
+| Sequence Diagram | |🟨| | | | | | | | |
 | User Scenarios | | | | | | | | |🟨 | |
 | Class Diagram | | | | | | | | | | |
 | Use Case Diagrams | | | | | | | | |🟨 | |
 | **Customer Presentation-1** | | | | | | | | | | |
-| Customer Presentation-1 Attendance | | | | | | | | | | |
-| Customer Presentation-1 Preparation | | | | | | | | | | |
+| Customer Presentation-1 Attendance | |🟩| | | | | | | | |
+| Customer Presentation-1 Preparation | |🟨| | | | | | | | |
 | **Milestones** | | | | | | | | | | |
 | Milestone-1 Report | | | | | | | | |🟨 | |
