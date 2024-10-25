@@ -100,5 +100,5 @@
 | Customer Presentation-1 Preparation | 🟨 | 🟩 | | 🟨 | | | | | |
 | **Milestones** | | | | | | | | | |
 | Milestone-1 Report | | 🟨 | | 🟨 | | | 🟨 | 🟨 | |
-| RAM | | | | 🟥 | | | | | |
+| RAM | | 🟨 | | 🟥 | | | | | |
 | Project Plan | | | | 🟥 | | | | | |
