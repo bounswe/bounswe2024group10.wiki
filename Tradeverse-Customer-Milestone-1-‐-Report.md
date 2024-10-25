@@ -163,12 +163,14 @@ For the customer presentation, I collaborated closely with team members to prepa
   * Created feed on frontend.
   * Created Mock Data for frontend implementation.
   ### Code related issues
-  | Task Name | Related issue |
-  | --- | --- |
-  | x | [#149]()|
-  | x | [#149]()|
-  | x | [#149]()|
-  | x | [#149]()|
+  | Task Name | Related issue | Related PR|
+  | --- | --- | --- |
+  | Implement Authentication Wrapper (AuthWrapper)| [#303](https://github.com/bounswe/bounswe2024group10/issues/303)|[ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268) |
+  | Create Login & Register Pages for Web | [#304](https://github.com/bounswe/bounswe2024group10/issues/304)|[ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268) |
+  | Create Forum Components | [#305](https://github.com/bounswe/bounswe2024group10/issues/305)|[ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268) |
+  | Implement Routing | [#306](https://github.com/bounswe/bounswe2024group10/issues/306)|[ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268) |
+  | Implement validate-token Endpoint | [#307](https://github.com/bounswe/bounswe2024group10/issues/307)| [ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268)|
+
   ### Non-code related issues
   | Task Name | Related issue |
   | --- | --- |
