@@ -133,6 +133,44 @@ Also, you can view our app at [ Web App ](http://35.246.188.121:3000/)
   * [Subforum Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/319)
   * [Post Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/320)
 ## 2.3 Oğuzhan Tuncer
+
+### Responsibilities
+  * Initialize the web project
+  * Write the dockerfile for web project
+  * Create the basic routing for web app
+  * Create the readme file for development environment setup
+  * Create the subforum navigation bar
+  * Create postHeader component
+  * Revise post component
+  * Create comment component
+  * Design and implement post page
+  * Create user scenario
+  * Create use case diagram
+  * Contribute to requirement analysis discussions
+  * Review web dev team's pull requests
+
+  ### Main contributions
+  > I contributed to the development of the web pages. I first initialized the React web project and wrote a readme file about development environment setup. I also implemented the dockerfile for the web app. I created the use case diagrams with Yasin Atlı. I contributed by writing a user scenario. I created subforum navbar, post page and comment components. I revised some parts of the feed page as well post component. 
+
+  ### Code related issues
+  | Task Name | Related Issue |
+  | --- | --- |
+  | Revise feed page UI | [#344](https://github.com/bounswe/bounswe2024group10/issues/344) |
+  | Create Post Page | [#343](https://github.com/bounswe/bounswe2024group10/issues/343) |
+  | Create Comment Component | [#342](https://github.com/bounswe/bounswe2024group10/issues/342) |
+  | Create pageHeader Component | [#340](https://github.com/bounswe/bounswe2024group10/issues/340) |
+   | Dockerize Web App| [#251](https://github.com/bounswe/bounswe2024group10/issues/251) |
+  | Initialize React Project | [#250](https://github.com/bounswe/bounswe2024group10/issues/250) |
+  ### Non-code related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  | Use Case Diagram | [#256](https://github.com/bounswe/bounswe2024group10/issues/256) |
+  | Design Web Logo | [#341](https://github.com/bounswe/bounswe2024group10/issues/251) |
+  ### Pull requests ( created, merged, and reviewed)
+  
+  * [Reviwed PR](https://github.com/bounswe/bounswe2024group10/pull/268)
+  * [Web UI Improvements](https://github.com/bounswe/bounswe2024group10/pull/324)
+  
 ## 2.4 Gülşen Sabak
 ### Responsibilities
   * Creating necessary mobile screens
