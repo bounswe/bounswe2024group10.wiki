@@ -28,15 +28,15 @@
 | Sixth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Web** | | | | | | | | | |
 | Initialize web project | | | 🟧 | | 🟨 | 🟥 | | | |
-| Add basic routing | | | 🟧 | | | 🟥 | | | |
-| Write readme-dev for project setup | | | 🟧 | | | 🟥 | | | |
+| Add basic routing | | | 🟧 | | 🟧 | 🟥 | | | |
+| Write readme-dev for project setup | | | 🟧 | | 🟧 | 🟥 | | | |
 | Write dockerfile for web project | | | 🟧 | | 🟨 | 🟥 | | | |
-| Implement Authentication Wrapper | | | | | | 🟧 | | 🟥 | |
-| Implement User Context | | | | | | 🟧 | | 🟥 | |
-| Create Forum Component | | | | | | 🟧 | | 🟥 | |
-| Create Login Page | | | | | | 🟧 | | 🟥 | |
-| Create Signup Page | | | | | | 🟧 | | 🟥 | |
-| Implement Routing | | | | | | 🟧 | | 🟥 | |
+| Implement Authentication Wrapper | | | | | 🟧 | 🟧 | | 🟥 | |
+| Implement User Context | | | | | 🟧 | 🟧 | | 🟥 | |
+| Create Forum Component | | | | | 🟧 | 🟧 | | 🟥 | |
+| Create Login Page | | | | | 🟧 | 🟧 | | 🟥 | |
+| Create Signup Page | | | | | 🟧 | 🟧 | | 🟥 | |
+| Implement Routing | | | | | 🟧 | 🟧 | | 🟥 | |
 | Create pageHeader component | | | 🟧 | | 🟨 | 🟥 | | 🟨 | |
 | Create subforumNavigation component | | | 🟧 | | 🟨 | 🟥 | | | |
 | Revise Feed page ui | | | 🟧 | | 🟨 | 🟥 | | | |
