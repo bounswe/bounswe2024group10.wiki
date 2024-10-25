@@ -105,7 +105,7 @@
   * [Add Asset Results View into search results screen](https://github.com/bounswe/bounswe2024group10/pull/296)
  
   ### Additional information
-
+For the customer presentation, I collaborated closely with team members to prepare and organize content, ensuring it aligned with project objectives and met customer expectations. I developed a structured presentation covering key aspects, including project progress, current milestones, and upcoming tasks. I have presented the presentation to the customer, explaining each section in detail and gathering valuable feedback to guide the next steps in the project. Also, as a team we have answered customers questions.
 
 ## 3.5 Hüseyin Karataş
 ## 3.6 Ömer Faruk Erzurumluoğlu
