@@ -37,7 +37,7 @@
 | Create Login Page | | | | | | |🟧 | | 🟥| |
 | Create Signup Page | | | | | | |🟧 | | 🟥| |
 | Implement Routing| | | | | | |🟧 | |🟥 | |
-| Create pageHeader component | | | |🟧 | | |🟥 | | | |
+| Create pageHeader component | | | |🟧 | | |🟥 | |🟨 | |
 | Create subforumNavigation component | | | |🟧 | | |🟥 | | | |
 | Revise Feed page ui | | | |🟧 | | |🟥 | | | |
 | Create Post Page | | | |🟧 | | |🟥 | | | |
@@ -80,7 +80,7 @@
 | **Deployment** | | | | | | | | | | |
 | Docker Compose | | | |🟥 | | | | | | |
 | **Archiving Old Project** | | | | | | | | | | |
-| Organize repository  | |🟨| |🟨 | | | | | | |
+| Organize repository  | |🟨| |🟨 | | | | |🟨 | |
 | Organize wiki  | |🟨| |🟨 | | | | | | |
 | **Labs** | | | | | | | | | | |
 | Lab Attendance | |🟩| | | | |🟩 |🟩| 🟩|🟩|
@@ -89,7 +89,7 @@
 | Requirements | |🟨| | | | |🟨 |🟨|🟨 |🟨|
 | Community Features | | | | | | |🟨 | | |🟨|
 | User Features | | | | | | | |🟥| | |
-| User Scenarios | |🟨| |🟨 | | | |🟨| | |
+| User Scenarios | |🟨| |🟨 | | | |🟨|🟨 | |
 | Mock-ups | |🟨| | | | |🟨 | |🟨 |🟨|
 | Sequence Diagram | |🟨| | | | | | | |🟨|
 | User Scenarios | | | |🟨 | | |🟨 | |🟨 | |
