@@ -96,7 +96,7 @@
 | Use Case Diagrams | | | | | | 🟥 | | 🟨 | |
 | README | | | 🟨 | | | | | | |
 | **Customer Presentation-1** | | | | | | | | | |
-| Customer Presentation-1 Attendance | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Customer Presentation-1 Attendance | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Customer Presentation-1 Preparation | 🟨 | | | 🟨 | | | | | |
 | **Milestones** | | | | | | | | | |
 | Milestone-1 Report | | | | 🟨 | | | 🟨 | 🟨 | |
