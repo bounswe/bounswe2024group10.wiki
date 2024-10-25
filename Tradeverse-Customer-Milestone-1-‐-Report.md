@@ -331,6 +331,7 @@ Created App Release |   |  
 <li><a href="https://github.com/bounswe/bounswe2024group10/pull/330">Mobile App Authentication</a></li>
 <li><a href="https://github.com/bounswe/bounswe2024group10/pull/334">Splash Screen Showing</a></li>
 </ul>
+
 ## 2.6 Ömer Faruk Erzurumluoğlu
 ### Responsibilities
   * Development on the backend.
