@@ -24,10 +24,12 @@
 * There are three feed pages: "for you", "followed subforums", "follewed users". The feeds can be sorted by date, trend. Currently, these data are embedded to the site and are mock.
 * There subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
 * The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments.
+* The user account page has been implemented. Currently, these data are embedded to the site and are mock.
 * The user profile page has been implemented. Currently, these data are embedded to the site and are mock.
 * The user portfolio & add portfolio page has been implemented. Currently, these data are embedded to the site and are mock.
 * The asset page has been implemented. Currently, these data are embedded to the site and are mock.
 * There is a search page which can search at popular, assets, subforums, etc. Currently, these data are embedded to the site and are mock.
+* There is a create page which can be used for add new post & create subforum. Currently, it does not work.
 
 
 
