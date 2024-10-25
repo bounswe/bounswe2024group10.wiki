@@ -83,7 +83,7 @@
 | Organize repository  | |🟨| |🟨 | | | | | | |
 | Organize wiki  | |🟨| |🟨 | | | | | | |
 | **Labs** | | | | | | | | | | |
-| Lab Attendance | |🟩| | | | |🟩 |🟩| |🟩|
+| Lab Attendance | |🟩| | | | |🟩 |🟩| 🟩|🟩|
 | Lab Reports | | | | | | | | | |🟨|
 | **Design** | | | | | | | | | | |
 | Requirements | |🟨| | | | |🟨 |🟨|🟨 |🟨|
