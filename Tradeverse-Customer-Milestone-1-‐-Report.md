@@ -30,6 +30,7 @@
 * The asset page has been implemented. Currently, these data are embedded to the site and are mock.
 * There is a search page which can search at popular, assets, subforums, etc. Currently, these data are embedded to the site and are mock.
 * There is a create page which can be used for add new post & create subforum. Currently, it does not work.
+* There are pages for followed topics & followed users. Currently, these data are embedded to the site and are mock.
 
 
 
