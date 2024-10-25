@@ -80,16 +80,16 @@
 | Docker Compose | | | 🟥 | 🟧 | | | 🟧| | |
 | **Archiving Old Project** | | | | | | | | | |
 | Organize repository | 🟨 | | 🟨 | 🟨 | | | | 🟨 | |
-| Organize wiki | 🟨 | | 🟨 | 🟨 | 🟨 | | | | |
+| Organize wiki | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | | | | |
 | **Labs** | | | | | | | | | |
 | Lab Attendance | 🟩 | |🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Lab Reports | | | | 🟧 | | | 🟨| | 🟨 |
+| Lab Reports | | 🟨 | | 🟧 | | | 🟨| | 🟨 |
 | **Design** | | | | | | | | | |
 | Requirements | 🟨 | | | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |
 | Community Features | | | | | | 🟨 | | | 🟨 |
 | User Features | | | | | 🟨 | | 🟥 | | |
-| User Scenarios | 🟨 | | 🟨 | 🟨 | | | 🟨 | 🟨 | |
-| Mock-ups | 🟨 | | | | | 🟨 | | 🟨 | 🟨 |
+| User Scenarios | 🟨 | 🟨 | 🟨 | 🟨 | | | 🟨 | 🟨 | |
+| Mock-ups | 🟨 | 🟨 | | | | 🟨 | | 🟨 | 🟨 |
 | Sequence Diagram | 🟨 | 🟩 | | | | | | | 🟨 |
 | User Scenarios | | | 🟨 | | | 🟨 | | 🟨 | |
 | Class Diagram | | | 🟨 | 🟨 | 🟨 | | | | |
@@ -97,7 +97,7 @@
 | README | | | 🟨 | | | | | | |
 | **Customer Presentation-1** | | | | | | | | | |
 | Customer Presentation-1 Attendance | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Customer Presentation-1 Preparation | 🟨 | | | 🟨 | | | | | |
+| Customer Presentation-1 Preparation | 🟨 | 🟩 | | 🟨 | | | | | |
 | **Milestones** | | | | | | | | | |
 | Milestone-1 Report | | | | 🟨 | | | 🟨 | 🟨 | |
 | RAM | | | | 🟥 | | | | | |
