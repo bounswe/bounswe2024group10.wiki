@@ -27,25 +27,18 @@ Lastly, Customers asked for semantic search, and told that we need to pay more a
 Overall, the presentation was quite fruitful, but we have some point to give attention from the feedback of the presentation.
 
 ## 1.3 List of Deliverables
-
-### Web
-* Register and login pages are fully functional. The user can create and login to its account and it can logout from its account. 
-* There is a feed page which the feed can be sorted by date and trend. Currently, these data are embedded to the site and are mock.
-* There is a bar for subforums and subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
-* The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock.
-
-### Mobile
-* Register and login pages are fully functional. The user can create and login to its account and it can logout from its account. 
-* There are three feed pages: "for you", "followed subforums", "follewed users". The feeds can be sorted by date, trend. Currently, these data are embedded to the site and are mock.
-* There subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
-* The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments.
-* The user account page has been implemented. Currently, these data are embedded to the site and are mock.
-* The user profile page has been implemented. Currently, these data are embedded to the site and are mock.
-* The user portfolio & add portfolio page has been implemented. Currently, these data are embedded to the site and are mock.
-* The asset page has been implemented. Currently, these data are embedded to the site and are mock.
-* There is a search page which can search at popular, assets, subforums, etc. Currently, these data are embedded to the site and are mock.
-* There is a create page which can be used for add new post & create subforum. Currently, it does not work.
-* There are pages for followed topics & followed users. Currently, these data are embedded to the site and are mock.
+| Deliverable | Status | Link | 
+ | - | - | - | 
+ | Project Repository | Completed | [Repository](https://github.com/bounswe/bounswe2024group10) |
+ | Requirements Spec | Completed | [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements) |
+ | Scenerios | Completed | [Scenerio-1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1), [Scenerio-2](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Scenario), [Scenerio-3](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-3), [Scenerio-4](https://github.com/bounswe/bounswe2024group10/wiki/Finance-Forum-%E2%80%90-Scenario-6), [Scenerio-5](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-7), [Scenerio-6](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-8) |
+ | Mockups | Completed | [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups) |
+ | Responsibility Assignment Matrix | Completed | [RAM](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix-Tradeverse) |
+ | Communication Plan | Completed | [Communication plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan) | 
+ | Meeting Notes | Completed | [Meetings](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes) | 
+ | Issues | Completed | [Issues](https://github.com/bounswe/bounswe2024group10/issues) |
+ | Project Plan | Completed | [Project Roadmap](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse) |
+| Diagrams | Completed | [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams), [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram), [Use-Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram) |
 ## 1.5  Evaluation of Tools
 ### 1.5.1 Diagrams
 For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
