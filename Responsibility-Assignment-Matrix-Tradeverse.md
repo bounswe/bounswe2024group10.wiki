@@ -20,28 +20,28 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | |🟩 | | | | |🟩 |🟩|🟩 |🟩|
-| Second Meeting | |🟩| | | | |🟩 |🟩| |🟩|
+| First Meeting | |🟩 | |🟩 | | |🟩 |🟩|🟩 |🟩|
+| Second Meeting | |🟩| |🟩 | | |🟩 |🟩| |🟩|
 | Third Meeting | |🟩| | | | | |🟩|🟩 |🟩|
-| Fourth Meeting | |🟩| | | | |🟩 |🟩| | |
-| Fifth Meeting | |🟩| | | | |🟩 |🟩| 🟩|🟩|
-| Sixth Meeting | |🟩| | | | |🟩 |🟩|🟩 |🟩|
+| Fourth Meeting | |🟩| |🟩 | | |🟩 |🟩| | |
+| Fifth Meeting | |🟩| |🟩 | | |🟩 |🟩| 🟩|🟩|
+| Sixth Meeting | |🟩| |🟩 | | |🟩 |🟩|🟩 |🟩|
 | **Web** | | | | | | | | | | |
-| Initialize web project | | | | | | |🟥 | | | |
-| Add basic routing | | | | | | |🟥 | | | |
-| Write readme-dev for project setup | | | | | | |🟥 | | | |
-| Write dockerfile for web project | | | | | | |🟥 | | | |
+| Initialize web project | | | |🟧 | | |🟥 | | | |
+| Add basic routing | | | |🟧 | | |🟥 | | | |
+| Write readme-dev for project setup | | | |🟧 | | |🟥 | | | |
+| Write dockerfile for web project | | | |🟧 | | |🟥 | | | |
 | Implement Authentication Wrapper | | | | | | |🟧 | |🟥 | |
 | Implement User Context | | | | | | |🟧 | | 🟥| |
 | Create Forum Component | | | | | | |🟧 | |🟥 | |
 | Create Login Page | | | | | | |🟧 | | 🟥| |
 | Create Signup Page | | | | | | |🟧 | | 🟥| |
 | Implement Routing| | | | | | |🟧 | |🟥 | |
-| Create pageHeader component | | | | | | |🟥 | | | |
-| Create subforumNavigation component | | | | | | |🟥 | | | |
-| Revise Feed page ui | | | | | | |🟥 | | | |
-| Create Post Page | | | | | | |🟥 | | | |
-| Create comment component | | | | | | |🟥 | | | |
+| Create pageHeader component | | | |🟧 | | |🟥 | | | |
+| Create subforumNavigation component | | | |🟧 | | |🟥 | | | |
+| Revise Feed page ui | | | |🟧 | | |🟥 | | | |
+| Create Post Page | | | |🟧 | | |🟥 | | | |
+| Create comment component | | | |🟧 | | |🟥 | | | |
 | Design web logo | | | | | | |🟥 | | | |
 | Create mock data | | | | | | |🟨 | |🟥 | |
 | **Mobile** | | | | | | | | | | |
@@ -71,16 +71,17 @@
 | User Account Screen | | | | | | | | | | |
 | Account Screen | | | | | | | | | | |
 | **Backend** | | | | | | | | | | |
-| Follow Mechanism | | | | | | | | | | |
-| Authentication Endpoints | | | | | | | | | | |
-| Validate-Token Endpoint | | | | | | | | |🟥 | |
-| Initialize SpringBoot Project | | | | | | | | | | |
-| Add Bio Field for the User | | | | | | | | | | |
+| Authentication endpoints | | | |🟥 | | | | | | |
+| Implement validate-token endpoint | | | |🟧 | | | | |🟥 | |
+| Initialize Spring Boot Project | | | |🟥 | | | | | | |
+| Get/set user details | | | |🟥 | | | | | | |
+| Implement following/unfollowing endpoints | | | |🟥 | | | | | | |
+| Get follower/following endpoints | | | |🟥 | | | | | | |
 | **Deployment** | | | | | | | | | | |
-| Docker Compose | | | | | | | | | | |
+| Docker Compose | | | |🟥 | | | | | | |
 | **Archiving Old Project** | | | | | | | | | | |
-| Organize repository  | |🟨| | | | | | | | |
-| Organize wiki  | |🟨| | | | | | | | |
+| Organize repository  | |🟨| |🟨 | | | | | | |
+| Organize wiki  | |🟨| |🟨 | | | | | | |
 | **Labs** | | | | | | | | | | |
 | Lab Attendance | |🟩| | | | |🟩 |🟩| |🟩|
 | Lab Reports | | | | | | | | | |🟨|
@@ -88,14 +89,15 @@
 | Requirements | |🟨| | | | |🟨 |🟨| |🟨|
 | Community Features | | | | | | |🟨 | | |🟨|
 | User Features | | | | | | | |🟥| | |
-| User Scenarios | |🟨| | | | | |🟨| | |
+| User Scenarios | |🟨| |🟨 | | | |🟨| | |
 | Mock-ups | |🟨| | | | |🟨 | |🟨 |🟨|
 | Sequence Diagram | |🟨| | | | | | | |🟨|
-| User Scenarios | | | | | | |🟨 | |🟨 | |
-| Class Diagram | | | | | | | | | | |
+| User Scenarios | | | |🟨 | | |🟨 | |🟨 | |
+| Class Diagram | | | |🟨 | | | | | | |
 | Use Case Diagrams | | | | | | |🟥 | |🟨 | |
+| README | | | |🟨 | | | | | | |
 | **Customer Presentation-1** | | | | | | | | | | |
-| Customer Presentation-1 Attendance | |🟩| | | | |🟩 |🟩| |🟩|
+| Customer Presentation-1 Attendance | |🟩| |🟩 | | |🟩 |🟩| |🟩|
 | Customer Presentation-1 Preparation | |🟨| | | | | | | | |
 | **Milestones** | | | | | | | | | | |
 | Milestone-1 Report | | | | | | | |🟨|🟨 | |
