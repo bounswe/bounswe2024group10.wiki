@@ -149,29 +149,36 @@ For the customer presentation, I collaborated closely with team members to prepa
 ## 3.7 Nazlıcan Aka 
 ## 3.8 Yasin Atlı
 ### Responsibilities
-  * 
-  * 
+  * Development on the frontend.
+  * Revising Backend endpoints to 
   *
   ### Main contributions
-  *  
-  *
+  * Implemented Authentication on the frontend.
+  * Implemented Routing on the frontend
+  * Implemented Validate token end point on backend. 
+  * Created login page for frontend.
+  * Created signup page for frontend.
+  * Revised the backend codes.
+  * Created Home page component.
+  * Created feed on frontend.
+  * Created Mock Data for frontend implementation.
   ### Code related issues
   | Task Name | Related issue |
   | --- | --- |
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
+  | x | [#149]()|
+  | x | [#149]()|
+  | x | [#149]()|
+  | x | [#149]()|
   ### Non-code related issues
   | Task Name | Related issue |
   | --- | --- |
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
+  | x | [#149]()|
+  | x | [#149]()|
+  | x | [#149]()|
+  | x | [#149]()|
   ### Pull requests ( created, merged, and reviewed)
-  * 
-  * 
+  * [Revised initialization of the web project](https://github.com/bounswe/bounswe2024group10/pull/252)
+  * [ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268)
   ### Additional information
 ## 3.9 Onur Kafkas
 
