@@ -39,6 +39,16 @@ Overall, the presentation was quite fruitful, but we have some point to give att
  | Issues | Completed | [Issues](https://github.com/bounswe/bounswe2024group10/issues) |
  | Project Plan | Completed | [Project Roadmap](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse) |
 | Diagrams | Completed | [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams), [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram), [Use-Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram) |
+## 1.4 Reflection
+**Evaluation of Deliverables and Impact on Project Plan**
+
+Overall, our project is progressing well, with foundational elements implemented on both the web and mobile platforms. Core features such as user authentication, feed display, and subforum navigation are in place and functional. While the current data are mock implementations, this gives us a valuable preview of how the app will look and operate, helping us test and refine the user interface and experience.
+
+On the web platform, we've successfully built a basic structure for user interactions, including login/logout, feed sorting, subforum navigation, and post page display. The groundwork is solid, but the lack of real-time data integration and limited support for nested comments indicates some limitations. As we transition from mock data to actual data integration, it will be essential to address scalability and load management to enhance the user experience.
+
+For the mobile app, we’ve expanded upon the web features with additional sections, including separate feeds for "For You," "Followed Subforums," and "Followed Users." The user profile, portfolio, asset pages, and search functionality are implemented, although currently only mock data populates them. This provides a good foundation for extending personalization features but will need considerable backend support to function fully.
+
+While the implemented features mark good progress, the heavy reliance on mock data is a current limitation that impacts our testing accuracy. Additionally, features like nested comments, search functionality, and new post creation are incomplete or nonfunctional. Completing these will require focused development on backend integration and real-time database support, which we should prioritize in our project plan moving forward. Shifting focus to implement database connections and API endpoints for live data should be a primary goal in the next phase.
 ## 1.5  Evaluation of Tools
 ### 1.5.1 Diagrams
 For creating the sequence diagrams we used the Mermaid language. Learning it was quite easy since the [tutorial](https://mermaid.js.org/syntax/sequenceDiagram.html) for creating sequence diagrams with it is really clear. Also the language itself is optimal for creating the sequence diagrams because the creator writes the codes downwards in the same order as the messages and replies as the diagram thus making it easy to follow the flow.
