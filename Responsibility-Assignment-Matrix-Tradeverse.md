@@ -20,12 +20,12 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | |🟩 | | | | |🟩 | |🟩 | |
-| Second Meeting | |🟩| | | | |🟩 | | | |
-| Third Meeting | |🟩| | | | | | |🟩 | |
-| Fourth Meeting | |🟩| | | | |🟩 | | | |
-| Fifth Meeting | |🟩| | | | |🟩 | | 🟩| |
-| Sixth Meeting | |🟩| | | | |🟩 | |🟩 | |
+| First Meeting | |🟩 | | | | |🟩 |🟩|🟩 | |
+| Second Meeting | |🟩| | | | |🟩 |🟩| | |
+| Third Meeting | |🟩| | | | | |🟩|🟩 | |
+| Fourth Meeting | |🟩| | | | |🟩 |🟩| | |
+| Fifth Meeting | |🟩| | | | |🟩 |🟩| 🟩| |
+| Sixth Meeting | |🟩| | | | |🟩 |🟩|🟩 | |
 | **Web** | | | | | | | | | | |
 | Initialize web project | | | | | | |🟥 | | | |
 | Add basic routing | | | | | | |🟥 | | | |
