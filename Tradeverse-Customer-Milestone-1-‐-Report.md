@@ -215,7 +215,7 @@ For the customer presentation, I collaborated closely with team members to prepa
 
 Task Name | Related issue
 -- | --
-Create "Search Results" Screen | #284
+Create "Search Results" Screen | [#284](https://github.com/bounswe/bounswe2024group10/issues/284)
 Create "Explore" Screen | #277
 Create "Add Subforum" Screen | #276
 Create "Add Post" Screen | #273
