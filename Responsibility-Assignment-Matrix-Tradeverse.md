@@ -80,9 +80,9 @@
 | Docker Compose | | | 🟥 | 🟧 | | | | | |
 | **Archiving Old Project** | | | | | | | | | |
 | Organize repository | 🟨 | | 🟨 | 🟨 | | | | 🟨 | |
-| Organize wiki | 🟨 | | 🟨 | 🟨 | | | | | |
+| Organize wiki | 🟨 | | 🟨 | 🟨 | 🟨 | | | | |
 | **Labs** | | | | | | | | | |
-| Lab Attendance | 🟩 | | | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
+| Lab Attendance | 🟩 | | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Lab Reports | | | | 🟧 | | | | | 🟨 |
 | **Design** | | | | | | | | | |
 | Requirements | 🟨 | | | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |
