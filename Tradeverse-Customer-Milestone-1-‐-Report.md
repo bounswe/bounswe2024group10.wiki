@@ -147,6 +147,51 @@ For the customer presentation, I collaborated closely with team members to prepa
 
 ## 3.5 Hüseyin Karataş
 ## 3.6 Ömer Faruk Erzurumluoğlu
+### Responsibilities
+  * Development on the backend.
+  * Revising Backend endpoints to provide better implementation.
+  * Write Milestone-1 Report
+  * Organize wiki and repository
+  * Create a user scenario
+  * Talking to teacher/TAs for better implementations
+
+  ### Main contributions
+  * Talking many times with TA/teacher about our project
+  * Taking some of the meeting notes
+  * Writing a meeting note
+  * Attending meetings
+  * Determining user features
+  * Writing the draft of the requirements
+  * Wrote a mock-up scenario
+  * Making the DB diagram
+  * Attending the meetings
+  * Reviewing pull requests
+  * Writing Milestone-1 report
+  * Taking an active role in the decision making process
+  ### Code related issues
+  | Task Name | Related issue | Related PR|
+  | --- | --- | --- |
+  | Write the docker-compose file| [#233](https://github.com/bounswe/bounswe2024group10/issues/233)|-|
+( I was sick and was not able to do it.)
+
+  ### Non-code related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  |Acquire information| [#212](https://github.com/bounswe/bounswe2024group10/issues/212)|
+  | User Features | [#216](https://github.com/bounswe/bounswe2024group10/issues/216)|
+  | Create a Mockup Scenario | [#220](https://github.com/bounswe/bounswe2024group10/issues/220)|
+  | Draft of the Requirements | [#222](https://github.com/bounswe/bounswe2024group10/issues/222)|
+  | Feature Based on Moderation | [#230](https://github.com/bounswe/bounswe2024group10/issues/230)|
+  | Create Database Diagram | [#235](https://github.com/bounswe/bounswe2024group10/issues/235)|
+  | Discuss on semantics | [#259](https://github.com/bounswe/bounswe2024group10/issues/259)|
+  | Write Milestone-1 Report | [#336](https://github.com/bounswe/bounswe2024group10/issues/336)|
+  | Addressed Requirements|[#338](https://github.com/bounswe/bounswe2024group10/issues/338)|
+  | Writing meeting notes | [#339](https://github.com/bounswe/bounswe2024group10/issues/339)|
+
+  ### Pull requests ( created, merged, and reviewed)
+None
+  ### Additional information
+Even though I was very active before my illness, I was not able help much while I was ill. Because of this I will try to be more active on the next milestones.
 ## 3.7 Nazlıcan Aka
 ### Responsibilities
   * Update wiki page, create archive for animal trove project. Update personal pages. Move templates and updated personal pages to the wiki page.
