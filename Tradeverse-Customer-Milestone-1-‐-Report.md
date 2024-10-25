@@ -300,6 +300,7 @@ Create App’s Skeleton |  N/I
 
 
 <h3>Non-Code related issues</h3>
+
 Task Name | Related issue | Explanation
 -- | -- | --
 Semantics Of The Project | #259 | Discussed the semantics structure of the application closely with backend team in order to provide clarification.
