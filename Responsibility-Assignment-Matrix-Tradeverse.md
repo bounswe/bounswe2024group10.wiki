@@ -74,9 +74,9 @@
 | Requirements | | | | | | | | | | |
 | Community Features | | | | | | | | | | |
 | User Scenarios | | | | | | | | | | |
-| Mock-ups | | | | | | | | | | |
+| Mock-ups | | | | | | | | |🟨 | |
 | Sequence Diagram | | | | | | | | | | |
-| User Scenarios | | | | | | | | | | |
+| User Scenarios | | | | | | | | |🟨 | |
 | Class Diagram | | | | | | | | | | |
 | Use Case Diagrams | | | | | | | | |🟨 | |
 | **Customer Presentation-1** | | | | | | | | | | |
