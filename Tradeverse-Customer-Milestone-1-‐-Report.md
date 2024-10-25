@@ -194,6 +194,116 @@ Also, you can view our app at [ Web App ](http://35.246.188.121:3000/)
 For the customer presentation, I collaborated closely with team members to prepare and organize content, ensuring it aligned with project objectives and met customer expectations. I developed a structured presentation covering key aspects, including project progress, current milestones, and upcoming tasks. I have presented the presentation to the customer, explaining each section in detail and gathering valuable feedback to guide the next steps in the project. Also, as a team we have answered customers questions.
 
 ## 2.5 Hüseyin Karataş
+<h3>Responsibilities</h3>
+<ul>
+<li>Creating mobile application screens.</li>
+<li>Creating the UI and UX design of the mobile application on figma.</li>
+<li>Giving insight as backend response formats by designing the application.</li>
+<li>Attending mobile meetings</li>
+<li>Creating app skeleton with mobile team.</li>
+<li>Creating sequence diagram.</li>
+<li>Organize wiki and repository.</li>
+<li>Create a mock user scenario.</li>
+<li>Draw mock-ups for mobile.</li>
+<li>Attend the presentation as app user on Milestone 1.</li>
+</ul>
+<h3>Main contributions</h3>
+<ul>
+<li>I have designed the whole structure of the mobile application on figma and distributed tasks among mobile team members. I also mainly directed the mobile development process, reviewed codes and deciding on codebase design. I also discussed how the project will be structured for semantics search closely with backend team.</li>
+</ul>
+<h3>Code related issues</h3>
+
+Task Name | Related issue
+-- | --
+Create "Search Results" Screen | #284
+Create "Explore" Screen | #277
+Create "Add Subforum" Screen | #276
+Create "Add Post" Screen | #273
+Create "Profile Edit" Screen #281 | #274
+Create "Account" Screen | #270
+Create "Home" Screen | #272
+Create “Welcoming Screens” | #271
+Create App’s Skeleton |  
+
+
+<h3>Pull requests ( created, merged, and reviewed)</h3>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/269">Delete Expo Boilerplate code and build app skeleton.</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/288">Create Account Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/301">Create Add Asset Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/293">Create Home Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/294">Create Explore Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/295">Create Search Results Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/299">Create Welcoming Screens</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/309">Profile Settings Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/316">Post Creation Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/318">Subforum Creation Screen</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/321">App Navigation And Link Flow</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/325">Mock Data Usage on App</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/330">Mobile App Authentication</a></li>
+<li><a href="https://github.com/bounswe/bounswe2024group10/pull/334">Splash Screen Showing</a></li>
+</ul>
+<!-- notionvc: 8fa312ee-1878-48be-9690-9c1d284f42b1 -->### Responsibilities
+
+- Creating mobile application screens.
+- Creating the UI and UX design of the mobile application on figma.
+- Giving insight as backend response formats by designing the application.
+- Attending mobile meetings
+- Creating app skeleton with mobile team.
+- Creating sequence diagram.
+- Organize wiki and repository.
+- Create a mock user scenario.
+- Draw mock-ups for mobile.
+- Attend the presentation as app user on Milestone 1.
+
+### Main contributions
+
+- I have designed the whole structure of the mobile application on figma and distributed tasks among mobile team members. I also mainly directed the mobile development process, reviewed codes and deciding on codebase design. I also discussed how the project will be structured for semantics search closely with backend team.
+
+### Code related issues
+
+| Task Name | Related issue |
+| --- | --- |
+| Create "Search Results" Screen | [[#284](https://github.com/bounswe/bounswe2024group10/issues/284)](https://github.com/bounswe/bounswe2024group10/issues/284) |
+| Create "Explore" Screen | [[#277](https://github.com/bounswe/bounswe2024group10/issues/277)](https://github.com/bounswe/bounswe2024group10/issues/277) |
+| Create "Add Subforum" Screen | [[#276](https://github.com/bounswe/bounswe2024group10/issues/276)](https://github.com/bounswe/bounswe2024group10/issues/276) |
+| Create "Add Post" Screen | [[#273](https://github.com/bounswe/bounswe2024group10/issues/284)](https://github.com/bounswe/bounswe2024group10/issues/284) |
+| Create "Profile Edit" Screen #281 | [[#274](https://github.com/bounswe/bounswe2024group10/issues/284)](https://github.com/bounswe/bounswe2024group10/issues/284) |
+| Create "Account" Screen | [[#270](https://github.com/bounswe/bounswe2024group10/issues/270)](https://github.com/bounswe/bounswe2024group10/issues/270) |
+| Create "Home" Screen | [[#272](https://github.com/bounswe/bounswe2024group10/issues/272)](https://github.com/bounswe/bounswe2024group10/issues/272) |
+| Create “Welcoming Screens” | [[#271](https://github.com/bounswe/bounswe2024group10/issues/284)](https://github.com/bounswe/bounswe2024group10/issues/284) |
+| Create App’s Skeleton |  |
+
+### Non-code related issues
+
+| Task Name | Related issue | Explanation |
+| --- | --- | --- |
+| Semantics Of The Project | [[#259](https://github.com/bounswe/bounswe2024group10/issues/284)](https://github.com/bounswe/bounswe2024group10/issues/284) | Discussed the semantics structure of the application closely with backend team in order to provide clarification. |
+| Create Sequence Diagrams | [[#255](https://github.com/bounswe/bounswe2024group10/issues/255)](https://github.com/bounswe/bounswe2024group10/issues/255) | Contributed to developing sequence diagrams to illustrate user interactions, app workflows, and data exchanges within the app. |
+| Drawing Mockup Screens for Mobile on white paper. | [[#243](https://github.com/bounswe/bounswe2024group10/issues/243)](https://github.com/bounswe/bounswe2024group10/issues/243) | Designed mockup screens to visualize app layouts, guide development on paper sheets. |
+| Documented Second Lab’s Report | [[#217](https://github.com/bounswe/bounswe2024group10/issues/217)](https://github.com/bounswe/bounswe2024group10/issues/217) | Documented the report of the second lab report. |
+| Create Mobile App’s Skeleton | [[#243](https://github.com/bounswe/bounswe2024group10/issues/243)](https://github.com/bounswe/bounswe2024group10/issues/243) | Created the main layout of the mobile app to provide our mobile team to give a cleaner development process. |
+| Mobile App Set Up | [[#241](https://github.com/bounswe/bounswe2024group10/issues/241)](https://github.com/bounswe/bounswe2024group10/issues/241) | Created the expo mobile app and informed team basics on react native. |
+| Creating Mockup Scenario | [[#207](https://github.com/bounswe/bounswe2024group10/issues/207)](https://github.com/bounswe/bounswe2024group10/issues/207) | Created MockUp scenario that simulates the beneficial usage of the application. |
+| Discuss About Customer Presentation 1 | [[#258](https://github.com/bounswe/bounswe2024group10/issues/258)](https://github.com/bounswe/bounswe2024group10/issues/258) | Planned content and structure for the first customer presentation to effectively communicate project progress. |
+| Created App Release |  |  |
+
+### Pull requests ( created, merged, and reviewed)
+
+- [[Delete Expo Boilerplate code and build app skeleton.](https://github.com/bounswe/bounswe2024group10/pull/269)](https://github.com/bounswe/bounswe2024group10/pull/269)
+- [[Create Account Screen](https://github.com/bounswe/bounswe2024group10/pull/288)](https://github.com/bounswe/bounswe2024group10/pull/288)
+- [[Create Add Asset Screen](https://github.com/bounswe/bounswe2024group10/pull/301)](https://github.com/bounswe/bounswe2024group10/pull/301)
+- [[Create Home Screen](https://github.com/bounswe/bounswe2024group10/pull/293)](https://github.com/bounswe/bounswe2024group10/pull/293)
+- [[Create Explore Screen](https://github.com/bounswe/bounswe2024group10/pull/294)](https://github.com/bounswe/bounswe2024group10/pull/294)
+- [[Create Search Results Screen](https://github.com/bounswe/bounswe2024group10/pull/295)](https://github.com/bounswe/bounswe2024group10/pull/295)
+- [[Create Welcoming Screens](https://github.com/bounswe/bounswe2024group10/pull/299)](https://github.com/bounswe/bounswe2024group10/pull/299)
+- [[Profile Settings Screen](https://github.com/bounswe/bounswe2024group10/pull/309)](https://github.com/bounswe/bounswe2024group10/pull/309)
+- [[Post Creation Screen](https://github.com/bounswe/bounswe2024group10/pull/316)](https://github.com/bounswe/bounswe2024group10/pull/316)
+- [[Subforum Creation Screen](https://github.com/bounswe/bounswe2024group10/pull/318)](https://github.com/bounswe/bounswe2024group10/pull/318)
+- [[App Navigation And Link Flow](https://github.com/bounswe/bounswe2024group10/pull/321)](https://github.com/bounswe/bounswe2024group10/pull/321)
+- [[Mock Data Usage on App](https://github.com/bounswe/bounswe2024group10/pull/325)](https://github.com/bounswe/bounswe2024group10/pull/325)
+- [[Mobile App Authentication](https://github.com/bounswe/bounswe2024group10/pull/330)](https://github.com/bounswe/bounswe2024group10/pull/330)
+- [[Splash Screen Showing](https://github.com/bounswe/bounswe2024group10/pull/334)](https://github.com/bounswe/bounswe2024group10/pull/334)
 ## 2.6 Ömer Faruk Erzurumluoğlu
 ### Responsibilities
   * Development on the backend.
