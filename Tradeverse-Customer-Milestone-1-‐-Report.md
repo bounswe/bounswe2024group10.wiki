@@ -78,7 +78,6 @@
   * [Followed Users Screen PR](https://github.com/bounswe/bounswe2024group10/pull/314)
   * [Subforum Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/319)
   * [Post Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/320)
-  ### Additional information
 ## 3.3 Oğuzhan Tuncer
 ## 3.4 Gülşen Sabak
 ### Responsibilities
