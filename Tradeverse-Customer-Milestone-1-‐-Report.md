@@ -13,6 +13,13 @@
 
 ## 1.3 List of Deliverables
 
+### Web
+* 
+
+### Mobile
+
+### Both
+
 
 # 2. Project Plan
 
