@@ -22,7 +22,7 @@
 | **Meetings** | | | | | | | | | |
 | First Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Second Meeting | 🟩 | | 🟩 | | 🟩 | 🟩 | 🟩 | | 🟩 |
-| Third Meeting | 🟩 | | | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
+| Third Meeting | 🟩 | | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 |
 | Fourth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | | |
 | Fifth Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Sixth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
