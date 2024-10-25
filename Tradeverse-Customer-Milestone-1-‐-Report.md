@@ -14,12 +14,20 @@
 ## 1.3 List of Deliverables
 
 ### Web
-* Register and login pages are fully functional.
-* Feed page is functional and the feed can be sorted according to date or karma.
-* There is a bar for sub-forums and sub-forums are functional. User can see all of the tags and comments.
-* The user can logout from the forum.
+* Register and login pages are fully functional. The user can create and login to its account and it can logout from its account. 
+* There is a feed page which the feed can be sorted by date and trend. Currently, these data are embedded to the site and are mock.
+* There is a bar for subforums and subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
+* The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock.
 
 ### Mobile
+* Register and login pages are fully functional. The user can create and login to its account and it can logout from its account. 
+* There are three feed pages which the feeds are sorted by date, trend and currently non-implemented "for you" metric. Currently, these data are embedded to the site and are mock.
+* There subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
+* The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments.
+* The user profile page has been implemented. Currently, these data are embedded to the site and are mock.
+* The user portfolio & add portfolio page has been implemented. Currently, these data are embedded to the site and are mock.
+* The asset page has been implemented. Currently, these data are embedded to the site and are mock.
+
 
 
 
