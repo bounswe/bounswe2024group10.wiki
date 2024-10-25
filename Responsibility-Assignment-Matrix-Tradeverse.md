@@ -27,12 +27,12 @@
 | Fifth Meeting | | | | | | | | | 🟩| |
 | Sixth Meeting | | | | | | | | |🟩 | |
 | **Web** | | | | | | | | | | |
-| Implement Authentication Wrapper | | | | | | | | | | |
-| Implement User Context | | | | | | | | | | |
-| Create Forum Component | | | | | | | | | | |
-| Create Login Page | | | | | | | | | | |
-| Create Signup Page | | | | | | | | | | |
-| Implement Routing| | | | | | | | | | |
+| Implement Authentication Wrapper | | | | | | | | |🟥 | |
+| Implement User Context | | | | | | | | | 🟥| |
+| Create Forum Component | | | | | | | | |🟥 | |
+| Create Login Page | | | | | | | | | 🟥| |
+| Create Signup Page | | | | | | | | | 🟥| |
+| Implement Routing| | | | | | | | |🟥 | |
 | **Mobile** | | | | | | | | | | |
 | Mobile First Meeting | | | | | | | | | | |
 | Mobile Second Meeting | | | | | | | | | | |
