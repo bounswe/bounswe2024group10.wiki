@@ -78,7 +78,7 @@
   * [Post Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/320)
   ### Additional information
 ## 3.3 Oğuzhan Tuncer
-## 3.4 Gülşen Şabak
+## 3.4 Gülşen Sabak
 ### Responsibilities
   * Creating necessary mobile screens
   * Attending mobile meetings
