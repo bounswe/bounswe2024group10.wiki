@@ -59,7 +59,7 @@
 | **Backend** | | | | | | | | | | |
 | Follow Mechanism | | | | | | | | | | |
 | Authentication Endpoints | | | | | | | | | | |
-| Validate-Token Endpoint | | | | | | | | | | |
+| Validate-Token Endpoint | | | | | | | | |🟥 | |
 | Initialize SpringBoot Project | | | | | | | | | | |
 | Add Bio Field for the User | | | | | | | | | | |
 | **Deployment** | | | | | | | | | | |
