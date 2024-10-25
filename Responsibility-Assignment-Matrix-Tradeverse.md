@@ -70,20 +70,20 @@
 | User Portfolio Screen | | | | | | | | | 🟥 |
 | User Account Screen | | | | | | | | | |
 | **Backend** | | | | | | | | | |
-| Authentication endpoints | | | 🟥 | 🟧| | | | | |
-| Implement validate-token endpoint | | | 🟧 | | | | | 🟥 | |
-| Initialize Spring Boot Project | | | 🟥 | 🟧| | | | | |
+| Authentication endpoints | | | 🟥 | 🟧| | |🟧 | | |
+| Implement validate-token endpoint | | | 🟧 | | | | 🟧| 🟥 | |
+| Initialize Spring Boot Project | | | 🟥 | 🟧| | | 🟧| | |
 | Get/set user details | | | 🟥 | | | | | | |
 | Implement following/unfollowing endpoints | | | 🟥 | | | | | | |
 | Get follower/following endpoints | | | 🟥 | | | | | | |
 | **Deployment** | | | | | | | | | |
-| Docker Compose | | | 🟥 | 🟧 | | | | | |
+| Docker Compose | | | 🟥 | 🟧 | | | 🟧| | |
 | **Archiving Old Project** | | | | | | | | | |
 | Organize repository | 🟨 | | 🟨 | 🟨 | | | | 🟨 | |
 | Organize wiki | 🟨 | | 🟨 | 🟨 | 🟨 | | | | |
 | **Labs** | | | | | | | | | |
 | Lab Attendance | 🟩 | |🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Lab Reports | | | | 🟧 | | | | | 🟨 |
+| Lab Reports | | | | 🟧 | | | 🟨| | 🟨 |
 | **Design** | | | | | | | | | |
 | Requirements | 🟨 | | | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |
 | Community Features | | | | | | 🟨 | | | 🟨 |
