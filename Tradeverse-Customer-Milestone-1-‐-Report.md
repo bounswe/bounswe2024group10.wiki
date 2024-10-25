@@ -94,9 +94,45 @@ Also, you can view our app at [ Web App ](http://35.246.188.121:3000/)
 # 2. Member Contributions
  
 ## 2.1 Mesut Melih Akpınar 
-  
+### Responsibilities
+  * Leading backend development efforts.
+  * Setting up and initializing the Spring Boot project.
+  * Implementing backend endpoints for user registration, login, and retrieval of user details.
+  * Designing and implementing follow/unfollow functionality.
+  * Creating endpoints for retrieving followers and followings.
+  * Preparing class diagrams to define backend architecture.
+  * Maintaining project documentation, including the README.
+  * Dockerizing the project for consistent and efficient deployment.
+  * Managing deployment of backend services on Google Cloud Platform for scalability.
 
+### Main contributions
+  * For Milestone 1, I led the backend development by setting up the Spring Boot project and implementing key user authentication endpoints. I also handled the Dockerization of the application for smoother deployment and ensured comprehensive documentation in the README. My contributions in the design phase included class diagrams that supported team discussions and architectural decisions.
 
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Initialize Spring Boot project | [#239](https://github.com/bounswe/bounswe2024group10/issues/239) | [PR](https://github.com/bounswe/bounswe2024group10/pull/246) |
+  | Implement register endpoint | [#261](https://github.com/bounswe/bounswe2024group10/issues/261) | [PR](https://github.com/bounswe/bounswe2024group10/pull/262), [PR](https://github.com/bounswe/bounswe2024group10/pull/327) |
+  | Implement login endpoint | [#261](https://github.com/bounswe/bounswe2024group10/issues/261) | [PR](https://github.com/bounswe/bounswe2024group10/pull/262) |
+  | Implement user details endpoint | | [PR](https://github.com/bounswe/bounswe2024group10/pull/329) |
+  | Implement follow/unfollow endpoints | [#331](https://github.com/bounswe/bounswe2024group10/issues/331) | [PR](https://github.com/bounswe/bounswe2024group10/pull/333) |
+  | Implement follower/following endpoints | [#331](https://github.com/bounswe/bounswe2024group10/issues/331) | [PR](https://github.com/bounswe/bounswe2024group10/pull/333) |
+  | Add README | [#263](https://github.com/bounswe/bounswe2024group10/issues/263) | [PR](https://github.com/bounswe/bounswe2024group10/pull/265), [PR](https://github.com/bounswe/bounswe2024group10/pull/326) |
+  | Dockerize project | [#246](https://github.com/bounswe/bounswe2024group10/issues/246) | [PR](https://github.com/bounswe/bounswe2024group10/pull/246) |
+
+### Non-code related issues
+  | Task Name | Related issue | Explanation |
+  | --- | --- | --- |
+  | Prepare class diagram | | Designed class diagrams to define the structure and relationships of backend components, improving the team's understanding of the architecture. |
+  | Write and update README | | Provided detailed setup instructions and usage guidelines for the project, assisting new contributors with onboarding. |
+  | Deploy to Google Cloud Platform | | Managed backend deployment on Google Cloud, ensuring high availability and scalability of the services. |
+
+### Pull requests (created, merged, and reviewed)
+  * [Initialize Spring Boot Project and Dockerization](https://github.com/bounswe/bounswe2024group10/pull/246)
+  * [Implement authentication endpoints](https://github.com/bounswe/bounswe2024group10/pull/262)
+  * [Implement user details retrieval](https://github.com/bounswe/bounswe2024group10/pull/329)
+  * [Implement follow/unfollow and follower/following endpoints](https://github.com/bounswe/bounswe2024group10/pull/333)
+  * [Add README documentation](https://github.com/bounswe/bounswe2024group10/pull/265)
 
 
 ## 2.2 Yusuf Kağan Çiçekdağ
