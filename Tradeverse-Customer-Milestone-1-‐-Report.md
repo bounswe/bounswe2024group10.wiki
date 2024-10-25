@@ -51,6 +51,8 @@ Our main communication channel was Whatsapp because everyone can immediately see
 ### 1.5.3. Project Plan
 For the project plan we used ProjectLibre. ProjectLibre makes adding tasks and interdependencies and seeing the order of tasks really easy. Moreover, being able to add tasks while seeing the chart itself makes it easier to follow the flow while creating it.
 
+Teammates can easily review their old works, worked with whom and how much time spent while doing the work. Here is the [link](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse) for screenshots of the plan, here is the [link](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan.pod) for the code.
+
 ### 1.5.4. Backend Framework
 We used Java Spring for our backend framework, decision was almost unanimous, because most members were more experienced in Java's class structure rather than Python's. Also the team members who are knowledgable in Java Spring were able to teach the other backend subgroup members' the ropes effectively.
 
