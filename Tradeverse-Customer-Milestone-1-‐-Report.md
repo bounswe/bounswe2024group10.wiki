@@ -40,7 +40,6 @@ Overall, the presentation was quite fruitful, but we have some point to give att
  | Project Plan | Completed | [Project Roadmap](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse) |
 | Diagrams | Completed | [Sequence Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams), [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram), [Use-Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram) |
 ## 1.4 Reflection
-**Evaluation of Deliverables and Impact on Project Plan**
 
 Overall, our project is progressing well, with foundational elements implemented on both the web and mobile platforms. Core features such as user authentication, feed display, and subforum navigation are in place and functional. While the current data are mock implementations, this gives us a valuable preview of how the app will look and operate, helping us test and refine the user interface and experience.
 
