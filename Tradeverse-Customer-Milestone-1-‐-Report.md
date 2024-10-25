@@ -33,10 +33,10 @@
 * There are pages for followed topics & followed users. Currently, these data are embedded to the site and are mock.
 
 ## 1.6 Addressed Requirements
-We have changed the colors of the [requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements):
-* Green is for requirements that we finished implementing it.
-* Yellow is for requirements that we have started working on but not finished.
-* Red is for requirements that we have not started.
+We have put emojis before every requirement at [requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements):
+* ✅ is for requirements that we finished implementing it.
+* ⚠️ is for requirements that we have started working on but not finished.
+* ❌ is for requirements that we have not started.
 
 
 
