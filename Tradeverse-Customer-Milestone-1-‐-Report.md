@@ -150,8 +150,8 @@ For the customer presentation, I collaborated closely with team members to prepa
 ## 3.8 Yasin Atlı
 ### Responsibilities
   * Development on the frontend.
-  * Revising Backend endpoints to 
-  *
+  * Revising Backend endpoints to provide better implementation.
+  * Write Milestone-1 Report
   ### Main contributions
   * Implemented Authentication on the frontend.
   * Implemented Routing on the frontend
@@ -181,7 +181,7 @@ For the customer presentation, I collaborated closely with team members to prepa
   | Correct User & System Requirements | [#234](https://github.com/bounswe/bounswe2024group10/issues/234)|
   | Revising Lab Report | [#242](https://github.com/bounswe/bounswe2024group10/issues/242)|
   | Create Use Case Diagram | [#256](https://github.com/bounswe/bounswe2024group10/issues/256)|
-  | x | [#228](https://github.com/bounswe/bounswe2024group10/issues/228)|
+  | Write Milestone-1 Report | [#345](https://github.com/bounswe/bounswe2024group10/issues/345)|
 
   ### Pull requests ( created, merged, and reviewed)
   * [Revised initialization of the web project](https://github.com/bounswe/bounswe2024group10/pull/252)
