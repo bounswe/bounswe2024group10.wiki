@@ -56,7 +56,7 @@
   * Organizing requirements
   * Draw mock-ups for mobile
   ### Main contributions
-  *  My main contributions for Customer Milestone 1 are creating necessary mobile screens, editing their UI/UX designs, helping for creation of sequence diagrams; as well as organizing our application requirements, deciding on our community features, organizing our GitHub milestones and Wiki page, and opening corresponding issues for all these tasks.
+  *  My main contributions for Customer Milestone 1 are creating necessary mobile screens with their mockups, editing their UI/UX designs, helping for creation of sequence diagrams; as well as organizing our application requirements, deciding on our community features, organizing our GitHub milestones and Wiki page, and opening corresponding issues for all these tasks.
   ### Code related issues
   | Task Name | Related Issue |
   | --- | --- |
