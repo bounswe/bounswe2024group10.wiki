@@ -79,19 +79,19 @@
 | Organize repository  | |🟨| | | | | | | | |
 | Organize wiki  | |🟨| | | | | | | | |
 | **Labs** | | | | | | | | | | |
-| Lab Attendance | |🟩| | | | | | | | |
+| Lab Attendance | |🟩| | | | |🟩 | | | |
 | Lab Reports | | | | | | | | | | |
 | **Design** | | | | | | | | | | |
-| Requirements | |🟨| | | | | | | | |
-| Community Features | | | | | | | | | | |
+| Requirements | |🟨| | | | |🟨 | | | |
+| Community Features | | | | | | |🟨 | | | |
 | User Scenarios | |🟨| | | | | | | | |
-| Mock-ups | |🟨| | | | | | |🟨 | |
+| Mock-ups | |🟨| | | | |🟨 | |🟨 | |
 | Sequence Diagram | |🟨| | | | | | | | |
-| User Scenarios | | | | | | | | |🟨 | |
+| User Scenarios | | | | | | |🟨 | |🟨 | |
 | Class Diagram | | | | | | | | | | |
-| Use Case Diagrams | | | | | | | | |🟨 | |
+| Use Case Diagrams | | | | | | |🟥 | |🟨 | |
 | **Customer Presentation-1** | | | | | | | | | | |
-| Customer Presentation-1 Attendance | |🟩| | | | | | | | |
+| Customer Presentation-1 Attendance | |🟩| | | | |🟩 | | | |
 | Customer Presentation-1 Preparation | |🟨| | | | | | | | |
 | **Milestones** | | | | | | | | | | |
 | Milestone-1 Report | | | | | | | | |🟨 | |
