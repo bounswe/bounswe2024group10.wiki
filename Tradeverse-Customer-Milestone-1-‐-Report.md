@@ -14,11 +14,13 @@
 ## 1.3 List of Deliverables
 
 ### Web
-* 
+* Register and login pages are fully functional.
+* Feed page is functional and the feed can be sorted according to date or karma.
+* There is a bar for sub-forums and sub-forums are functional. User can see all of the tags and comments.
+* The user can logout from the forum.
 
 ### Mobile
 
-### Both
 
 
 # 2. Project Plan
