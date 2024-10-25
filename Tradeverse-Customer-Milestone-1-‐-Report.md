@@ -38,7 +38,12 @@ We have put emojis before every requirement at [requirements](https://github.com
 * ⚠️ is for requirements that we have started working on but not finished.
 * ❌ is for requirements that we have not started.
 
+## 1.7. Code and Release Tag
+For our initial prerelease, version v.0.1.0, we have implemented significant features and provided essential documentation to facilitate development and usage:
 
+This release marks the completion of key functionalities essential for user registration, authentication, and basic search capabilities.
+
+We created v.0.1.0 as a Github prerelease which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-1).
 
 # 2. Project Plan
 
