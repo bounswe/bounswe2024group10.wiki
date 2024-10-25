@@ -20,12 +20,12 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | | | | | | | | | | |
+| First Meeting | | | | | | | | |🟩 | |
 | Second Meeting | | | | | | | | | | |
-| Third Meeting | | | | | | | | | | |
+| Third Meeting | | | | | | | | |🟩 | |
 | Fourth Meeting | | | | | | | | | | |
-| Fifth Meeting | | | | | | | | | | |
-| Sixth Meeting | | | | | | | | | | |
+| Fifth Meeting | | | | | | | | | 🟩| |
+| Sixth Meeting | | | | | | | | |🟩 | |
 | **Web** | | | | | | | | | | |
 | Implement Authentication Wrapper | | | | | | | | | | |
 | Implement User Context | | | | | | | | | | |
