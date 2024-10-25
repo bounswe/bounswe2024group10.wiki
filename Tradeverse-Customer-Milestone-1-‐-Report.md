@@ -460,6 +460,25 @@ I was take notes during the customer 1 presentation. By utilizing these notes I 
   * [ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268)
   ### Additional information
 ## 2.9 Onur Kafkas
+### Responsibilities
+  * Web
+  * Attending Web meetings
+  * Deploying docker
+  * Contributing in use case diagram creation
+  ### Main contributions
+  *  My main contributions for Customer Milestone 1 are on the front-end part of the code. Together with my teammates we initialized the web project and wrote the necessary dockerfile. We also created page headers, navbars, feed page, posts and comments.
+  ### Code related issues
+  | Task Name | Related Issue |
+  | --- | --- |
+  | Create Post Page | [#343](https://github.com/bounswe/bounswe2024group10/issues/343) |
+  | Create Comment Component | [#342](https://github.com/bounswe/bounswe2024group10/issues/342) |
+  | Create pageHeader Component | [#340](https://github.com/bounswe/bounswe2024group10/issues/340) |
+  ### Non-code related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  | Use Case Diagrams | [#256](https://github.com/bounswe/bounswe2024group10/issues/256) |
+    | Lab 4 Report | [#253](https://github.com/bounswe/bounswe2024group10/issues/253)
+    
 
 
 
