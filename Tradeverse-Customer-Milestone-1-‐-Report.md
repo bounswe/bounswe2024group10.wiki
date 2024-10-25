@@ -81,7 +81,7 @@ This release marks the completion of key functionalities essential for user regi
 
 We created v.0.1.0 as a Github prerelease which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-1).
 
-
+Also, you can view our app at [ Web App ](http://35.246.188.121:3000/)
 # 2. Member Contributions
  
 ## 2.1 Mesut Melih Akpınar 
