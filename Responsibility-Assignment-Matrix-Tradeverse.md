@@ -20,12 +20,12 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | |🟩 | |🟩 | | |🟩 |🟩|🟩 |🟩|
+| First Meeting | |🟩 | |🟩 |🟩| |🟩 |🟩|🟩 |🟩|
 | Second Meeting | |🟩| |🟩 | | |🟩 |🟩| |🟩|
-| Third Meeting | |🟩| | | | | |🟩|🟩 |🟩|
-| Fourth Meeting | |🟩| |🟩 | | |🟩 |🟩| | |
-| Fifth Meeting | |🟩| |🟩 | | |🟩 |🟩| 🟩|🟩|
-| Sixth Meeting | |🟩| |🟩 | | |🟩 |🟩|🟩 |🟩|
+| Third Meeting | |🟩| | |🟩| | |🟩|🟩 |🟩|
+| Fourth Meeting | |🟩| |🟩 |🟩 | |🟩 |🟩| | |
+| Fifth Meeting | |🟩| |🟩 |🟩| |🟩 |🟩| 🟩|🟩|
+| Sixth Meeting | |🟩| |🟩 |🟩 | |🟩 |🟩|🟩 |🟩|
 | **Web** | | | | | | | | | | |
 | Initialize web project | | | |🟧 | | |🟥 | | | |
 | Add basic routing | | | |🟧 | | |🟥 | | | |
@@ -78,26 +78,28 @@
 | Implement following/unfollowing endpoints | | | |🟥 | | | | | | |
 | Get follower/following endpoints | | | |🟥 | | | | | | |
 | **Deployment** | | | | | | | | | | |
-| Docker Compose | | | |🟥 | | | | | | |
+| Docker Compose | | | |🟥 | 🟧| | | | | |
 | **Archiving Old Project** | | | | | | | | | | |
-| Organize repository  | |🟨| |🟨 | | | | |🟨 | |
-| Organize wiki  | |🟨| |🟨 | | | | | | |
+| Organize repository  | |🟨| |🟨 | 🟨| | | |🟨 | |
+| Organize wiki  | |🟨| |🟨 |🟨 | | | | | |
 | **Labs** | | | | | | | | | | |
-| Lab Attendance | |🟩| | | | |🟩 |🟩| 🟩|🟩|
-| Lab Reports | | | | | | | | | |🟨|
+| Lab Attendance | |🟩| | | 🟩| |🟩 |🟩| 🟩|🟩|
+| Lab Reports | | | | |🟧 | | | | |🟨|
 | **Design** | | | | | | | | | | |
-| Requirements | |🟨| | | | |🟨 |🟨|🟨 |🟨|
+| Requirements | |🟨| | |🟨 | |🟨 |🟨|🟨 |🟨|
 | Community Features | | | | | | |🟨 | | |🟨|
 | User Features | | | | | | | |🟥| | |
-| User Scenarios | |🟨| |🟨 | | | |🟨|🟨 | |
+| User Scenarios | |🟨| |🟨 | 🟨| | |🟨|🟨 | |
 | Mock-ups | |🟨| | | | |🟨 | |🟨 |🟨|
 | Sequence Diagram | |🟨| | | | | | | |🟨|
 | User Scenarios | | | |🟨 | | |🟨 | |🟨 | |
-| Class Diagram | | | |🟨 | | | | | | |
+| Class Diagram | | | |🟨 | 🟨| | | | | |
 | Use Case Diagrams | | | | | | |🟥 | |🟨 | |
 | README | | | |🟨 | | | | | | |
 | **Customer Presentation-1** | | | | | | | | | | |
-| Customer Presentation-1 Attendance | |🟩| |🟩 | | |🟩 |🟩|🟩 |🟩|
-| Customer Presentation-1 Preparation | |🟨| | | | | | | | |
+| Customer Presentation-1 Attendance | |🟩| |🟩 |🟩 | |🟩 |🟩|🟩 |🟩|
+| Customer Presentation-1 Preparation | |🟨| | |🟨 | | | | | |
 | **Milestones** | | | | | | | | | | |
-| Milestone-1 Report | | | | | | | |🟨|🟨 | |
+| Milestone-1 Report | | | | |🟨 | | |🟨|🟨 | |
+| RAM | | | | |🟥 | | | | | |
+| Project Plan| | | | |🟥| | | | | |
