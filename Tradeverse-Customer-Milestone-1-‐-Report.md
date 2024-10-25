@@ -172,10 +172,15 @@ For the customer presentation, I collaborated closely with team members to prepa
   ### Non-code related issues
   | Task Name | Related issue |
   | --- | --- |
-  | x | [#149]()|
-  | x | [#149]()|
-  | x | [#149]()|
-  | x | [#149]()|
+  | x | [#200](https://github.com/bounswe/bounswe2024group10/issues/200)|
+  | x | [#223](https://github.com/bounswe/bounswe2024group10/issues/223)|
+  | x | [#227](https://github.com/bounswe/bounswe2024group10/issues/227)|
+  | x | [#228](https://github.com/bounswe/bounswe2024group10/issues/228)|
+  | x | [#234](https://github.com/bounswe/bounswe2024group10/issues/234)|
+  | x | [#242](https://github.com/bounswe/bounswe2024group10/issues/242)|
+  | x | [#256](https://github.com/bounswe/bounswe2024group10/issues/256)|
+  | x | [#228](https://github.com/bounswe/bounswe2024group10/issues/228)|
+
   ### Pull requests ( created, merged, and reviewed)
   * [Revised initialization of the web project](https://github.com/bounswe/bounswe2024group10/pull/252)
   * [ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268)
