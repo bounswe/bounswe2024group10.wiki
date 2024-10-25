@@ -303,14 +303,14 @@ Create App’s Skeleton |  N/I
 
 Task Name | Related issue | Explanation
 -- | -- | --
-Semantics Of The Project | #259 | Discussed the semantics structure of the application closely with backend team in order to provide clarification.
-Create Sequence Diagrams | #255 | Contributed to developing sequence diagrams to illustrate user interactions, app workflows, and data exchanges within the app.
-Drawing Mockup Screens for Mobile on white paper. | #243 | Designed mockup screens to visualize app layouts, guide development on paper sheets.
-Documented Second Lab’s Report | #217 | Documented the report of the second lab report.
-Create Mobile App’s Skeleton | #243 | Created the main layout of the mobile app to provide our mobile team to give a cleaner development process.
-Mobile App Set Up | #241 | Created the expo mobile app and informed team basics on react native.
-Creating Mockup Scenario | #207 | Created MockUp scenario that simulates the beneficial usage of the application.
-Discuss About Customer Presentation 1 | #258 | Planned content and structure for the first customer presentation to effectively communicate project progress.
+Semantics Of The Project | [#259](https://github.com/bounswe/bounswe2024group10/issues/259) | Discussed the semantics structure of the application closely with backend team in order to provide clarification.
+Create Sequence Diagrams | [#255](https://github.com/bounswe/bounswe2024group10/issues/255) | Contributed to developing sequence diagrams to illustrate user interactions, app workflows, and data exchanges within the app.
+Drawing Mockup Screens for Mobile on white paper. | [#243](https://github.com/bounswe/bounswe2024group10/issues/243) | Designed mockup screens to visualize app layouts, guide development on paper sheets.
+Documented Second Lab’s Report | [#217](https://github.com/bounswe/bounswe2024group10/issues/217) | Documented the report of the second lab report.
+Create Mobile App’s Skeleton | [#243](https://github.com/bounswe/bounswe2024group10/issues/243) | Created the main layout of the mobile app to provide our mobile team to give a cleaner development process.
+Mobile App Set Up | [#241](https://github.com/bounswe/bounswe2024group10/issues/241) | Created the expo mobile app and informed team basics on react native.
+Creating Mockup Scenario | [#207](https://github.com/bounswe/bounswe2024group10/issues/207) | Created MockUp scenario that simulates the beneficial usage of the application.
+Discuss About Customer Presentation 1 | [#258](https://github.com/bounswe/bounswe2024group10/issues/258) | Planned content and structure for the first customer presentation to effectively communicate project progress.
 Created App Release |   |  
 
 
