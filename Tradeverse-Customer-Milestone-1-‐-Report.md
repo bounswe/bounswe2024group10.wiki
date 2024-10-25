@@ -1,4 +1,17 @@
 # 1. Executive Summary 
+## 1.1 Project Status
+* We have decided on the community/topic which our application will be about. It is finance, since we have some of the group members which are a part of the community and helped developing other finance based applications.
+* We have decided on the features we will add to our application which will give a fulfilling experience to the user. More info about it can be found on [draft of the forum](https://github.com/bounswe/bounswe2024group10/wiki/Draft-of-Forum) and [community features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features) pages.
+* We have written many mock scenarios about the new features we want to add into our application.
+* We have written requirements according to the features we want to add, common forum features and some standards we wanted to implement.
+* We have designed mock-ups according to our requirements to determine how the UI would look.
+* We have made database, class, use-case, sequence diagrams to determine how we would implement the backend.
+* We have written the endpoints for user details, validating tokens, register & login.
+* We have written the docker-compose file for our server.
+* We have initialized the mobile application.
+* We have done many deliverables which will be talked about in the 1.3 subsection.
+
+## 1.3 List of Deliverables
 
 
 # 2. Project Plan
