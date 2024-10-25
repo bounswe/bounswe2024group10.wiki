@@ -21,13 +21,13 @@
 
 ### Mobile
 * Register and login pages are fully functional. The user can create and login to its account and it can logout from its account. 
-* There are three feed pages which the feeds are sorted by date, trend and currently non-implemented "for you" metric. Currently, these data are embedded to the site and are mock.
+* There are three feed pages: "for you", "followed subforums", "follewed users". The feeds can be sorted by date, trend. Currently, these data are embedded to the site and are mock.
 * There subforum page has been implemented. User can see all of the post, tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments. 
 * The post page has been implemented. User can see all of the tags and comments. Currently, these data are embedded to the site and are mock and the page does not support nested comments.
 * The user profile page has been implemented. Currently, these data are embedded to the site and are mock.
 * The user portfolio & add portfolio page has been implemented. Currently, these data are embedded to the site and are mock.
 * The asset page has been implemented. Currently, these data are embedded to the site and are mock.
-
+* There is a search page which can search at popular, assets, subforums, etc. Currently, these data are embedded to the site and are mock.
 
 
 
