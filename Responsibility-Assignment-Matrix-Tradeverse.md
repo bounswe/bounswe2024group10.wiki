@@ -20,12 +20,12 @@
 | | ABK | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 | - | - | - | - | - | - | - | - | - | - | - |
 | **Meetings** | | | | | | | | | | |
-| First Meeting | |🟩 | | | | |🟩 |🟩|🟩 | |
-| Second Meeting | |🟩| | | | |🟩 |🟩| | |
-| Third Meeting | |🟩| | | | | |🟩|🟩 | |
+| First Meeting | |🟩 | | | | |🟩 |🟩|🟩 |🟩|
+| Second Meeting | |🟩| | | | |🟩 |🟩| |🟩|
+| Third Meeting | |🟩| | | | | |🟩|🟩 |🟩|
 | Fourth Meeting | |🟩| | | | |🟩 |🟩| | |
-| Fifth Meeting | |🟩| | | | |🟩 |🟩| 🟩| |
-| Sixth Meeting | |🟩| | | | |🟩 |🟩|🟩 | |
+| Fifth Meeting | |🟩| | | | |🟩 |🟩| 🟩|🟩|
+| Sixth Meeting | |🟩| | | | |🟩 |🟩|🟩 |🟩|
 | **Web** | | | | | | | | | | |
 | Initialize web project | | | | | | |🟥 | | | |
 | Add basic routing | | | | | | |🟥 | | | |
@@ -45,9 +45,9 @@
 | Design web logo | | | | | | |🟥 | | | |
 | Create mock data | | | | | | |🟨 | |🟥 | |
 | **Mobile** | | | | | | | | | | |
-| Mobile First Meeting | | | | | | | | | | |
-| Mobile Second Meeting | | | | | | | | | | |
-| Mobile Third Meeting | | | | | | | | | | |
+| Mobile First Meeting | | | | | | | | | |🟩|
+| Mobile Second Meeting | | | | | | | | | |🟩|
+| Mobile Third Meeting | | | | | | | | | |🟩|
 | Asset Detail Screen | |🟥| | | | | | | | |
 | Account Screen | |🟥| | | | | | | | |
 | Add Portfolio Asset Screen | |🟥| | | | | | | | |
@@ -55,8 +55,10 @@
 | Login Screen | |🟥| | | | | | | | |
 | Register Screen | |🟥| | | | | | | | |
 | Create Screen | |🟥| | | | | | | | |
-| Create App Skeleton | |🟨| | | | | | | | |
-| Mobile App Set-up | |🟨| | | | | | | | |
+| Create App Skeleton | |🟨| | | | | | | |🟨|
+| Mobile App Set-up | |🟨| | | | | | | |🟨|
+| Followed Users Screen | | | | | | | | | |🟥|
+| Subforum Details Screen | | | | | | | | | |🟥|
 | Search Result Screen | | | | | | | | | | |
 | Explore Screen | | | | | | | | | | |
 | Subforum Create Screen | | | | | | | | | | |
@@ -64,7 +66,8 @@
 | Post Create Screen | | | | | | | | | | |
 | Home Screen | | | | | | | | | | |
 | User Welcoming Screen | | | | | | | | | | |
-| Post Create Screen | | | | | | | | | | |
+| Post Details Screen | | | | | | | | | |🟥|
+| User Portfolio Screen | | | | | | | | | |🟥|
 | User Account Screen | | | | | | | | | | |
 | Account Screen | | | | | | | | | | |
 | **Backend** | | | | | | | | | | |
@@ -79,20 +82,20 @@
 | Organize repository  | |🟨| | | | | | | | |
 | Organize wiki  | |🟨| | | | | | | | |
 | **Labs** | | | | | | | | | | |
-| Lab Attendance | |🟩| | | | |🟩 |🟩| | |
-| Lab Reports | | | | | | | | | | |
+| Lab Attendance | |🟩| | | | |🟩 |🟩| |🟩|
+| Lab Reports | | | | | | | | | |🟨|
 | **Design** | | | | | | | | | | |
-| Requirements | |🟨| | | | |🟨 |🟨| | |
-| Community Features | | | | | | |🟨 | | | |
+| Requirements | |🟨| | | | |🟨 |🟨| |🟨|
+| Community Features | | | | | | |🟨 | | |🟨|
 | User Features | | | | | | | |🟥| | |
 | User Scenarios | |🟨| | | | | |🟨| | |
-| Mock-ups | |🟨| | | | |🟨 | |🟨 | |
-| Sequence Diagram | |🟨| | | | | | | | |
+| Mock-ups | |🟨| | | | |🟨 | |🟨 |🟨|
+| Sequence Diagram | |🟨| | | | | | | |🟨|
 | User Scenarios | | | | | | |🟨 | |🟨 | |
 | Class Diagram | | | | | | | | | | |
 | Use Case Diagrams | | | | | | |🟥 | |🟨 | |
 | **Customer Presentation-1** | | | | | | | | | | |
-| Customer Presentation-1 Attendance | |🟩| | | | |🟩 |🟩| | |
+| Customer Presentation-1 Attendance | |🟩| | | | |🟩 |🟩| |🟩|
 | Customer Presentation-1 Preparation | |🟨| | | | | | | | |
 | **Milestones** | | | | | | | | | | |
 | Milestone-1 Report | | | | | | | |🟨|🟨 | |
