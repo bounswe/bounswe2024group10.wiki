@@ -45,11 +45,11 @@
 | Design web logo | | | | | | 🟥 | | | |
 | Create mock data | | | | | | 🟨 | | 🟥 | |
 | **Mobile** | | | | | | | | | |
-| Mobile First Meeting | | 🟩 | | | | | | | 🟩 |
-| Mobile Second Meeting | |🟩  | | | | | | | 🟩 |
-| Mobile Third Meeting | | |🟩 | | | | | | 🟩 |
+| Mobile First Meeting | | 🟥  | | | | | | | 🟩 |
+| Mobile Second Meeting | | 🟥   | | | | | | | 🟩 |
+| Mobile Third Meeting | | | 🟥  | | | | | | 🟩 |
 | Asset Detail Screen | 🟥 | | | | | | | | |
-| Account Screen | 🟥 | 🟩 | | | | | | | |
+| Account Screen |  | 🟥  | | | | | | | |
 | Add Portfolio Asset Screen | 🟥 | | | | | | | | |
 | Followed Subtopics Screen | 🟥 | | | | | | | | |
 | Login Screen | 🟥 | | | | | | | | |
@@ -62,13 +62,13 @@
 | Search Result Screen | |🟩 | | | | | | | |
 | Explore Screen | |🟩 | | | | | | | |
 | Subforum Create Screen | |🟩 | | | | | | | |
-| User Profile Edit Screen | | 🟩| | | | | | | |
-| Post Create Screen | | 🟩| | | | | | | |
-| Home Screen | | 🟩| | | | | | | |
-| User Welcoming Screen | |🟩 | | | | | | | |
+| User Profile Edit Screen | | 🟥  | | | | | | | |
+| Post Create Screen | | 🟥  | | | | | | | |
+| Home Screen | | 🟥  | | | | | | | |
+| User Welcoming Screen | | 🟥  | | | | | | | |
 | Post Details Screen | | | | | | | | | 🟥 |
 | User Portfolio Screen | | | | | | | | | 🟥 |
-| User Account Screen | | 🟩| | | | | | | |
+| User Account Screen | | 🟥  | | | | | | | |
 | **Backend** | | | | | | | | | |
 | Authentication endpoints | | | 🟥 | 🟧| | |🟧 | | |
 | Implement validate-token endpoint | | | 🟧 | | | | 🟧| 🟥 | |
@@ -82,7 +82,7 @@
 | Organize repository | 🟨 | | 🟨 | 🟨 | | | | 🟨 | |
 | Organize wiki | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | | | | |
 | **Labs** | | | | | | | | | |
-| Lab Attendance | 🟩 | |🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Lab Attendance | 🟩 | 🟩 |🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Lab Reports | | 🟨 | | 🟧 | | | 🟨| | 🟨 |
 | **Design** | | | | | | | | | |
 | Requirements | 🟨 | | | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |
@@ -99,6 +99,6 @@
 | Customer Presentation-1 Attendance | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Customer Presentation-1 Preparation | 🟨 | 🟩 | | 🟨 | | | | | |
 | **Milestones** | | | | | | | | | |
-| Milestone-1 Report | | | | 🟨 | | | 🟨 | 🟨 | |
+| Milestone-1 Report | | 🟨 | | 🟨 | | | 🟨 | 🟨 | |
 | RAM | | | | 🟥 | | | | | |
 | Project Plan | | | | 🟥 | | | | | |
