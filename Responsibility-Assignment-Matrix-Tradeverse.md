@@ -20,12 +20,12 @@
 | | GS | HK | MA | NA | OK | OT | ÖFE | YA | YKÇ |
 |----|----|----|----|----|----|----|-----|----|-----|
 | **Meetings** | | | | | | | | | |
-| First Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Second Meeting | 🟩 | | 🟩 | | 🟩 | 🟩 | 🟩 | | 🟩 |
-| Third Meeting | 🟩 | | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 |
-| Fourth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | | |
-| Fifth Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Sixth Meeting | 🟩 | | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
+| First Meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Second Meeting | 🟩 | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | | 🟩 |
+| Third Meeting | 🟩 | | 🟩 | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 |
+| Fourth Meeting | 🟩 | 🟩 | 🟩 | 🟩 | | 🟩 | 🟩 | | |
+| Fifth Meeting | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Sixth Meeting | 🟩 | 🟩 | 🟩 | 🟩 | | 🟩 | 🟩 | 🟩 | 🟩 |
 | **Web** | | | | | | | | | |
 | Initialize web project | | | 🟧 | | 🟨 | 🟥 | | | |
 | Add basic routing | | | 🟧 | | 🟧 | 🟥 | | | |
@@ -45,30 +45,30 @@
 | Design web logo | | | | | | 🟥 | | | |
 | Create mock data | | | | | | 🟨 | | 🟥 | |
 | **Mobile** | | | | | | | | | |
-| Mobile First Meeting | | | | | | | | | 🟩 |
-| Mobile Second Meeting | | | | | | | | | 🟩 |
-| Mobile Third Meeting | | | | | | | | | 🟩 |
+| Mobile First Meeting | | 🟩 | | | | | | | 🟩 |
+| Mobile Second Meeting | |🟩  | | | | | | | 🟩 |
+| Mobile Third Meeting | | |🟩 | | | | | | 🟩 |
 | Asset Detail Screen | 🟥 | | | | | | | | |
-| Account Screen | 🟥 | | | | | | | | |
+| Account Screen | 🟥 | 🟩 | | | | | | | |
 | Add Portfolio Asset Screen | 🟥 | | | | | | | | |
 | Followed Subtopics Screen | 🟥 | | | | | | | | |
 | Login Screen | 🟥 | | | | | | | | |
 | Register Screen | 🟥 | | | | | | | | |
-| Create Screen | 🟥 | | | | | | | | |
-| Create App Skeleton | 🟨 | | | | | | | | 🟨 |
-| Mobile App Set-up | 🟨 | | | | | | | | 🟨 |
+| Create Screen | 🟥 | 🟩 | | | | | | | |
+| Create App Skeleton | 🟨 | 🟩 | | | | | | | 🟨 |
+| Mobile App Set-up | 🟨 | 🟩 | | | | | | | 🟨 |
 | Followed Users Screen | | | | | | | | | 🟥 |
 | Subforum Details Screen | | | | | | | | | 🟥 |
-| Search Result Screen | | | | | | | | | |
-| Explore Screen | | | | | | | | | |
-| Subforum Create Screen | | | | | | | | | |
-| User Profile Edit Screen | | | | | | | | | |
-| Post Create Screen | | | | | | | | | |
-| Home Screen | | | | | | | | | |
-| User Welcoming Screen | | | | | | | | | |
+| Search Result Screen | |🟩 | | | | | | | |
+| Explore Screen | |🟩 | | | | | | | |
+| Subforum Create Screen | |🟩 | | | | | | | |
+| User Profile Edit Screen | | 🟩| | | | | | | |
+| Post Create Screen | | 🟩| | | | | | | |
+| Home Screen | | 🟩| | | | | | | |
+| User Welcoming Screen | |🟩 | | | | | | | |
 | Post Details Screen | | | | | | | | | 🟥 |
 | User Portfolio Screen | | | | | | | | | 🟥 |
-| User Account Screen | | | | | | | | | |
+| User Account Screen | | 🟩| | | | | | | |
 | **Backend** | | | | | | | | | |
 | Authentication endpoints | | | 🟥 | 🟧| | |🟧 | | |
 | Implement validate-token endpoint | | | 🟧 | | | | 🟧| 🟥 | |
