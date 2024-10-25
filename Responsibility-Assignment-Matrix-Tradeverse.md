@@ -90,7 +90,7 @@
 | User Features | | | | | 🟨 | | 🟥 | | |
 | User Scenarios | 🟨 | | 🟨 | 🟨 | | | 🟨 | 🟨 | |
 | Mock-ups | 🟨 | | | | | 🟨 | | 🟨 | 🟨 |
-| Sequence Diagram | 🟨 | | | | | | | | 🟨 |
+| Sequence Diagram | 🟨 | 🟩 | | | | | | | 🟨 |
 | User Scenarios | | | 🟨 | | | 🟨 | | 🟨 | |
 | Class Diagram | | | 🟨 | 🟨 | 🟨 | | | | |
 | Use Case Diagrams | | | | | | 🟥 | | 🟨 | |
