@@ -55,33 +55,26 @@
   * Organizing requirements
   * Draw mock-ups for mobile
   ### Main contributions
-  *  My main contributions for Customer Milestone 1 are creating necessary mobile screens, editing their UI/UX designs, helping for creation of sequence diagrams; as well as organizing our application requirements, organizing our GitHub milestones and Wiki page, and opening corresponding issues for these tasks.
+  *  My main contributions for Customer Milestone 1 are creating necessary mobile screens, editing their UI/UX designs, helping for creation of sequence diagrams; as well as organizing our application requirements, deciding on our community features, organizing our GitHub milestones and Wiki page, and opening corresponding issues for all these tasks.
   ### Code related issues
-  | Task Name | Related issue |
+  | Task Name | Related Issue |
   | --- | --- |
-  | Followed Users Screen | [#149]|
-  | Portfolio Screen | [#149]|
-  | Subforum Screen | [#149]|
-  | Post Details Screen | [#149]|
+  | Followed Users Screen | [#292](https://github.com/bounswe/bounswe2024group10/issues/292) |
+  | Portfolio Screen | [#289](https://github.com/bounswe/bounswe2024group10/issues/289) |
+  | Subforum Screen | [#291](https://github.com/bounswe/bounswe2024group10/issues/291) |
+  | Post Details Screen | [#290](https://github.com/bounswe/bounswe2024group10/issues/290) |
   ### Non-code related issues
   | Task Name | Related issue |
   | --- | --- |
-  | Sequence Diagrams | [#149]|
-  | Create Milestones | [#149]|
-  | Lab Reports | [#149]|
-  | (will be filled) | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
-  | x | [#149]|
+  | Sequence Diagrams | [#255](https://github.com/bounswe/bounswe2024group10/issues/255) |
+  | Create Milestones & Project | [#218](https://github.com/bounswe/bounswe2024group10/issues/218), [#245](https://github.com/bounswe/bounswe2024group10/issues/245) |
+  | Lab Reports | [#201](https://github.com/bounswe/bounswe2024group10/issues/201), [#236](https://github.com/bounswe/bounswe2024group10/issues/236) |
+  | Community Features | [#149](https://github.com/bounswe/bounswe2024group10/issues/215) |
   ### Pull requests ( created, merged, and reviewed)
-  * 
-  * 
+  * [Portfolio Screen PR](https://github.com/bounswe/bounswe2024group10/pull/313)
+  * [Followed Users Screen PR](https://github.com/bounswe/bounswe2024group10/pull/314)
+  * [Subforum Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/319)
+  * [Post Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/320)
   ### Additional information
 ## 3.3 Oğuzhan Tuncer
 ## 3.4 Gülşen Şabak
