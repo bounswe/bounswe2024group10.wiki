@@ -46,6 +46,35 @@
 
 
 ## 3.2 Yusuf Kağan Çiçekdağ
+### Responsibilities
+  * Creating necessary mobile screens
+  * Attending mobile meetings
+  * Deciding the UI/UX design of the mobile application
+  * Helping for creation of app skeleton with mobile team
+  * Helping for sequence diagram creation
+  * Organizing requirements
+  * Draw mock-ups for mobile
+  ### Main contributions
+  *  
+  *
+  ### Code related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  | x | [#149]|
+  | x | [#149]|
+  | x | [#149]|
+  | x | [#149]|
+  ### Non-code related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  | x | [#149]|
+  | x | [#149]|
+  | x | [#149]|
+  | x | [#149]|
+  ### Pull requests ( created, merged, and reviewed)
+  * 
+  * 
+  ### Additional information
 ## 3.3 Oğuzhan Tuncer
 ## 3.4 Gülşen Şabak
 ### Responsibilities
