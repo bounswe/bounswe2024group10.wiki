@@ -17,7 +17,7 @@ For our initial release, version v.1.0.0, we have implemented significant featur
 
 This release marks the completion of key functionalities essential for user registration, authentication, and basic search capabilities.
 
-We created v.1.0.0 as a Github release which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/v1.0.0).
+We created v.1.0.0 as a Github release which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-1).
 
 ## 1.4. Instruction for Building and Deploying the App
 ## Installing project
