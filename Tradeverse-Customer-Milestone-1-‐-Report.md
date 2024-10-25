@@ -81,18 +81,16 @@ This release marks the completion of key functionalities essential for user regi
 
 We created v.0.1.0 as a Github prerelease which can be seen [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-1).
 
-# 2. Project Plan
 
-
-# 3. Member Contributions
+# 2. Member Contributions
  
-## 3.1 Mesut Melih Akpınar 
+## 2.1 Mesut Melih Akpınar 
   
 
 
 
 
-## 3.2 Yusuf Kağan Çiçekdağ
+## 2.2 Yusuf Kağan Çiçekdağ
 ### Responsibilities
   * Creating necessary mobile screens
   * Attending mobile meetings
@@ -125,8 +123,8 @@ We created v.0.1.0 as a Github prerelease which can be seen [here](https://githu
   * [Followed Users Screen PR](https://github.com/bounswe/bounswe2024group10/pull/314)
   * [Subforum Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/319)
   * [Post Detail Screen PR](https://github.com/bounswe/bounswe2024group10/pull/320)
-## 3.3 Oğuzhan Tuncer
-## 3.4 Gülşen Sabak
+## 2.3 Oğuzhan Tuncer
+## 2.4 Gülşen Sabak
 ### Responsibilities
   * Creating necessary mobile screens
   * Attending mobile meetings
@@ -186,8 +184,8 @@ We created v.0.1.0 as a Github prerelease which can be seen [here](https://githu
   ### Additional information
 For the customer presentation, I collaborated closely with team members to prepare and organize content, ensuring it aligned with project objectives and met customer expectations. I developed a structured presentation covering key aspects, including project progress, current milestones, and upcoming tasks. I have presented the presentation to the customer, explaining each section in detail and gathering valuable feedback to guide the next steps in the project. Also, as a team we have answered customers questions.
 
-## 3.5 Hüseyin Karataş
-## 3.6 Ömer Faruk Erzurumluoğlu
+## 2.5 Hüseyin Karataş
+## 2.6 Ömer Faruk Erzurumluoğlu
 ### Responsibilities
   * Development on the backend.
   * Revising Backend endpoints to provide better implementation.
@@ -233,7 +231,7 @@ For the customer presentation, I collaborated closely with team members to prepa
 None
   ### Additional information
 Even though I was very active before my illness, I was not able help much while I was ill. Because of this I will try to be more active on the next milestones.
-## 3.7 Nazlıcan Aka
+## 2.7 Nazlıcan Aka
 ### Responsibilities
   * Update wiki page, create archive for animal trove project. Update personal pages. Move templates and updated personal pages to the wiki page.
   * Help to determine project topic.
@@ -274,7 +272,7 @@ Even though I was very active before my illness, I was not able help much while 
  
   ### Additional information
 I was take notes during the customer 1 presentation. By utilizing these notes I have written the section “A summary of the customer feedback and reflections” part in the milestone-1 report. 
-## 3.8 Yasin Atlı
+## 2.8 Yasin Atlı
 ### Responsibilities
   * Development on the frontend.
   * Revising Backend endpoints to provide better implementation.
@@ -314,7 +312,7 @@ I was take notes during the customer 1 presentation. By utilizing these notes I 
   * [Revised initialization of the web project](https://github.com/bounswe/bounswe2024group10/pull/252)
   * [ Implemented Authentication, Routing, and Forum Structure Enhancements ](https://github.com/bounswe/bounswe2024group10/pull/268)
   ### Additional information
-## 3.9 Onur Kafkas
+## 2.9 Onur Kafkas
 
 
 
