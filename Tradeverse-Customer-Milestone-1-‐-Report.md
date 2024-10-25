@@ -32,6 +32,12 @@
 * There is a create page which can be used for add new post & create subforum. Currently, it does not work.
 * There are pages for followed topics & followed users. Currently, these data are embedded to the site and are mock.
 
+## 1.6 Addressed Requirements
+We have changed the colors of the [requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements):
+* Green is for requirements that we finished implementing it.
+* Yellow is for requirements that we have started working on but not finished.
+* Red is for requirements that we have not started.
+
 
 
 # 2. Project Plan
