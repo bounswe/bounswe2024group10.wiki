@@ -216,14 +216,14 @@ For the customer presentation, I collaborated closely with team members to prepa
 Task Name | Related issue
 -- | --
 Create "Search Results" Screen | [#284](https://github.com/bounswe/bounswe2024group10/issues/284)
-Create "Explore" Screen | #277
-Create "Add Subforum" Screen | #276
-Create "Add Post" Screen | #273
-Create "Profile Edit" Screen #281 | #274
-Create "Account" Screen | #270
-Create "Home" Screen | #272
-Create “Welcoming Screens” | #271
-Create App’s Skeleton |  
+Create "Explore" Screen | [#277](https://github.com/bounswe/bounswe2024group10/issues/277)
+Create "Add Subforum" Screen | [#276](https://github.com/bounswe/bounswe2024group10/issues/276)
+Create "Add Post" Screen | [#273](https://github.com/bounswe/bounswe2024group10/issues/273)
+Create "Profile Edit" Screen | [#274](https://github.com/bounswe/bounswe2024group10/issues/274)
+Create "Account" Screen | [#270](https://github.com/bounswe/bounswe2024group10/issues/270)
+Create "Home" Screen | [#272](https://github.com/bounswe/bounswe2024group10/issues/272)
+Create “Welcoming Screens” | [#271](https://github.com/bounswe/bounswe2024group10/issues/271)
+Create App’s Skeleton |  N/I
 
 
 <h3>Pull requests ( created, merged, and reviewed)</h3>
