@@ -57,14 +57,6 @@ The W3C Web Annotation Data Model facilitates rich, structured, and interactive 
 
 
 
-
-
-
-
-
-
-
-
 # Annotation Implementation
 
 Annotations are data structures with specific properties. At a minimum, each annotation consists of:
