@@ -23,16 +23,16 @@
 * Open issues about related tasks
 
 ### 💬 Discussion:
-*  We have discussed some of the w3c standards. We entered this page: https://www.w3.org/TR/?status%5B0%5D=standard
+*  We have discussed some of the w3c standards. We entered this page: [W3C](https://www.w3.org/TR/?status%5B0%5D=standard)
 We have filtered the standards. We have started to investigate the standards. 
 
 * Firstly, we discussed using [Web annotation data model](https://www.w3.org/TR/annotation-model/). We discussed that this standard fits perfectly for both our mobile and web. For web part, all of us have the same point. We aggreed. However, for mobile part, we did not find it appropriate for our mobile app because of the structure of our mobile.
 
 * Secondly, we discussed using [Activity streams](https://www.w3.org/TR/activitystreams-core/). In that standard, we had a difference of opinion. Some of us thought that using this standard is going to attract the user since in general, people wonder what other people do. However, the implementation is also important. The other part of us discussed that implementing this standard is going to be hard. That's why, we decide not to use this standard.
 
-* Thirdly, we discussed using [JSON LD](). In that standard, we had a difference of opinion. Some of us thought that this is going to be useful since it converts the data into machine processible way. If someone wants to use our API, they can easily process the data. However, other part of us discussed that implementing this standard is not going to be useful for first user we mean for our customer.
+* Thirdly, we discussed using [JSON LD](https://www.w3.org/TR/json-ld11/). In that standard, we had a difference of opinion. Some of us thought that this is going to be useful since it converts the data into machine processible way. If someone wants to use our API, they can easily process the data. However, other part of us discussed that implementing this standard is not going to be useful for first user we mean for our customer.
 
-* Fourthly, we discussed using [accessibility]() for disabled users. In that standard, we discussed it with Kutay hoca. He said that you should not make shortcuts for using the application with one hand. Also, he said that you should implement the app for deaf people with speakers. Also, he said that you can control the application with keyboard for blind people. However, he said that implementing the application with deaf people is not sensible. That's why, we decide not to do it. When we said this to Kutay hoca, he said that I can explain the Web annotation since I know it better.
+* Fourthly, we discussed using [Accessibility](https://www.w3.org/WAI/standards-guidelines/) for disabled users. In that standard, we discussed it with Kutay hoca. He said that you should not make shortcuts for using the application with one hand. Also, he said that you should implement the app for deaf people with speakers. Also, he said that you can control the application with keyboard for blind people. However, he said that implementing the application with deaf people is not sensible. That's why, we decide not to do it. When we said this to Kutay hoca, he said that I can explain the Web annotation since I know it better.
 
 * Lastly, we discussed using [Web annotation data model](https://www.w3.org/TR/annotation-model/) with Kutay hoca. He explained how we can use the annotation in mobile and web part. After discussion, we have consensus about web annotation in our team. 
 
