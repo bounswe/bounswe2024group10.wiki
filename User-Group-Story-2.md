@@ -23,9 +23,9 @@ A small team of corporate finance professionals meets in the break room for coff
 ![Tags](https://github.com/user-attachments/assets/a716a577-9fa2-44ea-8847-3a45dd5a7c37)
 
 ## **Related Mobile Mockups**
-![BIST]()
-![Crypto and Blockchain]()
-![Register]()
+![BIST](https://github.com/user-attachments/assets/29a981e8-57a5-4365-9824-4f26d39c46ba)
+![Crypto and Blockchain](https://github.com/user-attachments/assets/bce59b02-2722-47da-9f7d-5220221b7615)
+![Register](https://github.com/user-attachments/assets/4f76e336-9a71-485f-aaf9-55ad39f14fd6)
 
 * Mobile Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
 * Web Mockups added by: Onur Kafkas, 2020400129
