@@ -43,6 +43,7 @@
   <summary>👨🏽‍🤝‍👨🏾 User Group Scenarios</summary>
 
 * [Group 1 Scenario ](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
+* [Group 2 Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2)
 
 </details>
 
