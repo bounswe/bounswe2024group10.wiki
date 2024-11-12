@@ -17,8 +17,8 @@ A small team of corporate finance professionals meets in the break room for coff
 
 ## **Related Mobile Mockups**
 ![Portfolio](https://github.com/user-attachments/assets/3eaa600c-c4e0-46e9-9e44-c3aecc12e914)
-![subforum_detail](https://github.com/user-attachments/assets/fd18ddc9-39be-4d33-99c4-5952d436698b)
-![post_detail](https://github.com/user-attachments/assets/df7e7517-85d9-47f3-84e7-0166299c1d31)
+![subforum_detail_sized](https://github.com/user-attachments/assets/d309a341-33aa-42cc-8b49-955266401c88)
+![post_detail_sized](https://github.com/user-attachments/assets/59328b73-bf09-46db-931c-6a4fb07b8125)
 ![Welcoming Screen Kullancii Tipi](https://github.com/user-attachments/assets/b2127e79-aeef-4d34-ae46-33439957cf0f)
 ![Tags](https://github.com/user-attachments/assets/a716a577-9fa2-44ea-8847-3a45dd5a7c37)
 
