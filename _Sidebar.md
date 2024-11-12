@@ -40,6 +40,13 @@
 </details>
 
 <details>
+  <summary>👨🏽‍🤝‍👨🏾 User Group Scenarios</summary>
+
+* [Group 1 Scenario ](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
+
+</details>
+
+<details>
   <summary>👨🏻‍💼👩🏻‍💼 User Scenarios</summary>
 
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1)
@@ -50,7 +57,6 @@
 * [User Scenario 8](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-8)
 
 </details>
-
 
 <details>
 <summary> 👤 Personal Pages</summary>
