@@ -22,7 +22,7 @@ A small team of corporate finance professionals meets in the break room for coff
 ![Welcoming Screen Kullancii Tipi](https://github.com/user-attachments/assets/b2127e79-aeef-4d34-ae46-33439957cf0f)
 ![Tags](https://github.com/user-attachments/assets/a716a577-9fa2-44ea-8847-3a45dd5a7c37)
 
-
+* Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
 
 
 
