@@ -24,5 +24,6 @@ A group of finance students gathers in their dorm common area after dinner to ca
 ![Posts]()
 ![Users]()
 
-* Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
+* Mobile Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
+* Web Mockups added by: Onur Kafkas, 2020400129
 
