@@ -13,3 +13,16 @@
 A small team of corporate finance professionals meets in the break room for coffee before starting the day. They use the finance app to check the performance of their public portfolios and monitor any new comments or questions from other users on their recent posts in the "Borsa Istanbul" and "Bitcoin" subforums. Each team member has chosen their user tag (e.g., Day Trader, Financial Analyst) to connect with others sharing similar interests. Using the app’s advanced search feature, they review the latest posts tagged with “emerging markets” and “tech stocks,” preparing insights for potential trades.
 
 * Written by: Gülşen Sabak 2020400072
+
+
+# **Related Mockups**
+![Portfolio](https://github.com/user-attachments/assets/3eaa600c-c4e0-46e9-9e44-c3aecc12e914)
+![subforum_detail](https://github.com/user-attachments/assets/fd18ddc9-39be-4d33-99c4-5952d436698b)
+![post_detail](https://github.com/user-attachments/assets/df7e7517-85d9-47f3-84e7-0166299c1d31)
+![Welcoming Screen Kullancii Tipi](https://github.com/user-attachments/assets/b2127e79-aeef-4d34-ae46-33439957cf0f)
+![Tags](https://github.com/user-attachments/assets/a716a577-9fa2-44ea-8847-3a45dd5a7c37)
+
+
+
+
+
