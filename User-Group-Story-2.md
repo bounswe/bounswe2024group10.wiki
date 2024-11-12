@@ -15,7 +15,7 @@ A small team of corporate finance professionals meets in the break room for coff
 * Written by: Gülşen Sabak 2020400072
 
 
-# **Related Mockups**
+## **Related Mockups**
 ![Portfolio](https://github.com/user-attachments/assets/3eaa600c-c4e0-46e9-9e44-c3aecc12e914)
 ![subforum_detail](https://github.com/user-attachments/assets/fd18ddc9-39be-4d33-99c4-5952d436698b)
 ![post_detail](https://github.com/user-attachments/assets/df7e7517-85d9-47f3-84e7-0166299c1d31)
