@@ -1,6 +1,5 @@
 ## 💻 Project
 
-* [Lab 5 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-5-Meeting-Note)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)
 * [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
@@ -36,6 +35,7 @@
 * [Lab 3 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-3-Lab-Report)
 * [Lab 4 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-4-Lab-Report)
 * [Lab 5 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-5-Meeting-Note)
+* [Lab 6 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-6-Meeting-Notes)
 
 </details>
 
