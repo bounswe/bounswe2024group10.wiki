@@ -19,7 +19,7 @@ A group of finance students gathers in their dorm common area after dinner to ca
 ![Portfolio](https://github.com/user-attachments/assets/0fa62946-26d5-4e28-8323-e40879f8b6c9)
 ![Home](https://github.com/user-attachments/assets/c987bec6-6ca7-459b-84c0-7fd0178ac691)
 
-## **Related Mobile Mockups**
+## **Related Web Mockups**
 ![Search](https://github.com/user-attachments/assets/2bc4ee0a-77e1-42d3-808d-321e1aee496d)
 ![Posts](https://github.com/user-attachments/assets/dcf26f71-e4a8-4bfd-8108-315484ef57de)
 ![Users](https://github.com/user-attachments/assets/1dbe4ff6-b57e-4617-b193-0ec389e966f0)
