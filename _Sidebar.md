@@ -35,6 +35,7 @@
 * [Lab 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-2-Lab-Report)
 * [Lab 3 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-3-Lab-Report)
 * [Lab 4 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-4-Lab-Report)
+* [Lab 5 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-5-Meeting-Note)
 
 </details>
 
