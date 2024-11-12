@@ -27,7 +27,8 @@ A small team of corporate finance professionals meets in the break room for coff
 ![Crypto and Blockchain]()
 ![Register]()
 
-* Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
+* Mobile Mockups added by: Yusuf Kağan Çiçekdağ, 2021400240
+* Web Mockups added by: Onur Kafkas, 2020400129
 
 
 
