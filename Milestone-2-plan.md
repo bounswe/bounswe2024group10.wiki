@@ -8,4 +8,8 @@
 
 
 ## Presenter
+- Gülşen Sabak
+- Mesut Melih Akpınar
+- Hüseyin Karataş
+
 ## 
