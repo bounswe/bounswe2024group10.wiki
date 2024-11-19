@@ -20,6 +20,25 @@ A group of finance students gathers in a dormitory to explore cryptocurrency and
   * Decision: Optimize load times and ensure smooth navigation for a 30-minute user session.
   * Rationale: Maximizes time efficiency, ensuring users can review a significant amount of information within their short time frame.
 
+* Color Scheme for Legibility and Readability:
+  * Decision: Adopt a color palette that contrasts well between text and background, optimizing legibility during evening usage.
+  * Rationale: Ensures information remains easy to read in low-light settings common in dorms.
+
+* Subbar for Quick Navigation:
+  * Decision: Include a subbar featuring shortcuts between search page, home page, profile page etc.
+  * Rationale: Streamlines navigation to the most relevant sections during short group discussions.
+
+
+* Tag System for Scannability:
+  * Decision: Highlight tags such as "Trending" or "Top Performers" within public portfolios.
+  * Rationale: Helps students quickly find key insights, maximizing the effectiveness of their 30-minute session.
+
+* Hamburger Menu for Efficient Screen Switching:
+  * Decision: Use a hamburger menu for switching between subforums, personalized news feeds, and public portfolios.
+  * Rationale: Reduces cognitive load and facilitates fluid transitions between different content types.
+
+
+
 # Story 2: Corporate Finance Professionals at a Startup Office
 * Scenario Summary:
 Corporate finance professionals use the app to monitor portfolio performance and prepare for the trading day.
@@ -40,6 +59,14 @@ Corporate finance professionals use the app to monitor portfolio performance and
 * Quick Access Interface:
   * Decision: Design a streamlined interface that displays essential information within 15 minutes.
   * Rationale: Ensures professionals can efficiently prepare for the trading day without disrupting their work routines.
+
+* Color Scheme for Legibility and Readability:
+  * Decision: Adopt a color palette that contrasts well between text and background, optimizing legibility during evening usage.
+  * Rationale: Ensures information remains easy to read in low-light settings common in dorms.
+
+* Subbar for Quick Navigation:
+  * Decision: Include a subbar featuring shortcuts between search page, home page, profile page etc.
+  * Rationale: Streamlines navigation to the most relevant sections during short group discussions.
 
 # General UX Considerations:
 * Cross-Device Compatibility:
