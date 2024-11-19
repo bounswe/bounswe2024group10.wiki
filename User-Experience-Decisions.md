@@ -35,7 +35,7 @@ Corporate finance professionals use the app to monitor portfolio performance and
 
 * Advanced Search with Tagging:
   * Decision: Develop an advanced search that prioritizes results based on tags like "emerging markets" and "tech stocks."
-Rationale: Helps users quickly find posts relevant to specific industries or investment interests, aiding pre-market strategy planning.
+  * Rationale: Helps users quickly find posts relevant to specific industries or investment interests, aiding pre-market strategy planning.
 
 * Quick Access Interface:
   * Decision: Design a streamlined interface that displays essential information within 15 minutes.
