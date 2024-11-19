@@ -1,5 +1,5 @@
 ## 💻 Project
-
+* [Milestone 2 plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
 * [User Experience Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)
 * [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
