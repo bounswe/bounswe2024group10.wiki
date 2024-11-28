@@ -31,6 +31,7 @@ For our project, we planned to use the "W3C Web Annotation Data Model" as our ma
 ## 1.3 Testing
 ### 1.3.1 General test plan
 About our general testing plan, we divided it into subparts, which will be explained below:
+
 1-) Unit testing: Unit testing is essential for software development because it ensures the quality, reliability, and maintainability of our codebase. As a team, we are planning to write unit tests for all sensitive areas inside our code. Also, each team member will write at least one unit test for our application. Some important parts about the unit test include:
   * Account Management System
   * Posts System
