@@ -31,7 +31,7 @@ For our project, we planned to use the "W3C Web Annotation Data Model" as our ma
 ## 1.3 Testing
 ### 1.3.1 General test plan
 About our general testing plan, we divided it into subparts, which will be explained below:
-  * 1-) Unit testing: Unit testing is essential for software development because it ensures the quality, reliability, and maintainability of our codebase. As a team, we are planning to write unit tests for all sensitive areas inside our code. Also, each team member will write at least one unit test for our application. Some important parts about the unit test include:
+1-) Unit testing: Unit testing is essential for software development because it ensures the quality, reliability, and maintainability of our codebase. As a team, we are planning to write unit tests for all sensitive areas inside our code. Also, each team member will write at least one unit test for our application. Some important parts about the unit test include:
   * Account Management System
   * Posts System
   * Search Functionality
@@ -39,14 +39,15 @@ About our general testing plan, we divided it into subparts, which will be expla
   * Privacy and Personalization
   * Financial Asset Integration
 
-  * 2-) Integration testing: Integration testing is also a crucial part of our software, as it verifies that different modules or components of an application work together as expected. While unit tests focus on individual components in isolation, integration tests ensure the harmony and functionality of interconnected parts. We are also planning to separate the integration tests among our team members as well. Some important parts about the unit test include:
+2-) Integration testing: Integration testing is also a crucial part of our software, as it verifies that different modules or components of an application work together as expected. While unit tests focus on individual components in isolation, integration tests ensure the harmony and functionality of interconnected parts. We are also planning to separate the integration tests among our team members as well. Some important parts about the unit test include:
   * Account and Authentication System
   * Portfolio Sharing and Privacy
   * Posts and Comments
   * Financial Asset Integration
   * Subforum Management System
 
-  * 3-) Mock data: In order to demonstrate our application's backend connections in Customer Presentation 2, we have written a basic mock data for our application. For the Final Milestone, we are planning to expand our mock data (implemented in our backend server, not in frontend) and making it more sophisticated; including many users, their posts, comments, assets, followings and followers, etc. 
+3-) Mock data: In order to demonstrate our application's backend connections in Customer Presentation 2, we have written a basic mock data for our application. For the Final Milestone, we are planning to expand our mock data (implemented in our backend server, not in frontend) and making it more sophisticated; including many users, their posts, comments, assets, followings and followers, etc. 
+
 
 More details can be found in [Unit Test Plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan#unit-test-plan), [Integration Test Plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan#integration-test-plan)
 
