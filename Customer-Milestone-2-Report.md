@@ -62,7 +62,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- | 
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -96,7 +96,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- |  
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -130,7 +130,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- | 
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -164,7 +164,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- | 
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -198,7 +198,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- |  
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -232,13 +232,46 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- | 
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
 ### Additional Information
   * xxx
 
+
+## 2.7 Nazlıcan Aka
+### Responsibilities
+  * xxx
+  * xxx
+  * xxx
+
+### Main contributions
+  * xxx
+
+### API contributions
+  * xxx
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Aaa | [PR xx]() |
+  | Bbb | [PR xx]() |
+
+### Additional Information
+  * xxx
 
 ## 2.8 Yasin Atlı
 ### Responsibilities
@@ -266,7 +299,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- |  
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
@@ -300,7 +333,7 @@
 
 ### PRs
   | Task Name | Related PR |
-  | --- --- | 
+  | --- | --- | 
   | Aaa | [PR xx]() |
   | Bbb | [PR xx]() |
 
