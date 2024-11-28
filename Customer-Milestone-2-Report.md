@@ -6,6 +6,7 @@ In this milestone, our general aim is to improve our delivered application at Cu
 ## 1.2 Deliverables
 ### 1.2.1 List and status of deliverables
   | Deliverable | Status | Link |
+  | --- | --- | --- | 
   | Pre-release of our software | Completed | [pre-release of our software](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-2) |
   | UX Decisions | In progress | [UX Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions) | 
   | W3C Standard Decision & Implementation | In progress | [W3C Standard Decision & Implementation](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation) |
