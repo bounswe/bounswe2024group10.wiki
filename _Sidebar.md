@@ -1,7 +1,7 @@
 ## 💻 Project
 * [Milestone 2 plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
 * [User Experience Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions)
-* [Milestone 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)
+
 * [Communication Plan](https://github.com/bounswe/bounswe2024group10/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2024group10/wiki/Requirements)
 * [Community Features](https://github.com/bounswe/bounswe2024group10/wiki/Community-Features)
@@ -12,7 +12,8 @@
 * [RAM - Tradeverse](https://github.com/bounswe/bounswe2024group10/wiki/Responsibility-Assignment-Matrix-Tradeverse)
 * [Project Plan - Tradeverse](https://github.com/bounswe/bounswe2024group10/wiki/Project-Plan-%E2%80%90-Tradeverse)
 * [W3C Standard - Annotation](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation)
-* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-2-Report)
+
+
 
 
 ## 🎯 Meetings
@@ -28,7 +29,6 @@
 - [13.10.2024 -- Second Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Second-Mobile-Meeting-Note#oct-13-2024---second-meeting)
 - [19.10.2024 -- Third Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Third-Mobile-Meeting-Note)
 
-
 <details>
   <summary>💻 Lab Reports</summary>
 
@@ -38,6 +38,15 @@
 * [Lab 4 Report](https://github.com/bounswe/bounswe2024group10/wiki/Cmpe451-Week-4-Lab-Report)
 * [Lab 5 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-5-Meeting-Note)
 * [Lab 6 meeting note](https://github.com/bounswe/bounswe2024group10/wiki/Lab-6-Meeting-Notes)
+
+</details>
+
+
+<details>
+  <summary> 📝 Milestone Reports</summary>
+
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)
+* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-2-Report)
 
 </details>
 
