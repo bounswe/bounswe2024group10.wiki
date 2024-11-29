@@ -355,45 +355,73 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.8 Yasin Atlı
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * I was responsible for the Front-End part of the project.
+  * I was responsible for implementing pages.
+  * I was responsible for creating components.
+  * I was responsible for connecting backend endpoints. 
+  * I was responsible for using some third party apis like TradingView and Yahoo Finance.
+  * I was responsible for reviewing PR's.
+  * I was responsible for testing backend API's and giving feedback.
 
 ### Main contributions
-  * xxx
+  * Creating NewsView component for assets.
+  * Creating Chart component for assets.
+  * Creating Create Post component and attaching Subforums and Asset charts in it.
+  * Creating Search page.
+  * Rendering Subforums on the Header component.
+  * Implementing Post,Subforum,Tag,Assets search connected to Backend.
+  * Testing backend API's and providing feedback.
+  * Implementing assets and their chart symbols both on front-end and backend.
+  * Reviewing my teammates pr's and giving them feedback.
+  * Favicon and web Title change
 
 ### API contributions
-  * xxx
+  * TradingView scripts implemented on the Chart Component.
+  * TradingView scripts implemented on the News Component.
+  * I implemented assets and their chart symbols and provided them to backend. Then, backend embeedded them in the database.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Creating NewsView component for assets. | [#368](https://github.com/bounswe/bounswe2024group10/issues/368) | [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
+  | Creating Chart component for assets. | [#368](https://github.com/bounswe/bounswe2024group10/issues/368) | [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
+  | Creating Create Post component and attaching Subforums and Asset charts in it. | [#368](https://github.com/bounswe/bounswe2024group10/issues/368) | [PR 411](https://github.com/bounswe/bounswe2024group10/pull/411) |
+  | Creating Search page. | [#365](https://github.com/bounswe/bounswe2024group10/issues/365) | [PR 436](https://github.com/bounswe/bounswe2024group10/pull/436), [PR 440](https://github.com/bounswe/bounswe2024group10/pull/440) |
+  | Favicon and web Title change| N/A | [PR380 ](https://github.com/bounswe/bounswe2024group10/pull/380)|
+  | Rendering Subforums on the Header component. | N/A | [PR 446](https://github.com/bounswe/bounswe2024group10/pull/446) |
+  | Implementing assets and their chart symbols both on front-end and backend. | N/A| [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402)|
+  | Web UI improvements | [#357](https://github.com/bounswe/bounswe2024group10/issues/357) | [PR xx](), [PR xx]() |
+  
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Testing Backend API's and providing feedback | N/A | N/A  |
+  | Reviewing The realted PR and providing feedback |  N/A  |[PR 390 ](https://github.com/bounswe/bounswe2024group10/pull/390) |
+  | Reviewing The realted PR and providing feedback |  N/A  |[PR 395 ](https://github.com/bounswe/bounswe2024group10/pull/395) |
+  | Reviewing The realted PR and providing feedback |  N/A  | [PR 397 ](https://github.com/bounswe/bounswe2024group10/pull/397)|
+  | Reviewing The realted PR and providing feedback |  N/A  | [PR 414 ](https://github.com/bounswe/bounswe2024group10/pull/414)|
+  | Third party API research(Yahoo Finance , TradingView) | N/A |  [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | Aaa | [PR 376](https://github.com/bounswe/bounswe2024group10/pull/376) |
-  | Bbb | [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
-  | Bbb | [PR 411](https://github.com/bounswe/bounswe2024group10/pull/411) |
-  | Bbb | [PR 436](https://github.com/bounswe/bounswe2024group10/pull/436) |
-  | Bbb | [PR 440](https://github.com/bounswe/bounswe2024group10/pull/440) |
-  | Bbb | [PR 446](https://github.com/bounswe/bounswe2024group10/pull/446) |
+  |  Search functionality & mock data improvements | [PR 376](https://github.com/bounswe/bounswe2024group10/pull/376) |
+  | Chart component and asset datas | [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
+  | Create post functionality | [PR 411](https://github.com/bounswe/bounswe2024group10/pull/411) |
+  | Search functions | [PR 436](https://github.com/bounswe/bounswe2024group10/pull/436) |
+  | Popular search fix | [PR 440](https://github.com/bounswe/bounswe2024group10/pull/440) |
+  | Header-subforums  | [PR 446](https://github.com/bounswe/bounswe2024group10/pull/446) |
 
 
 ### Additional Information
-  * xxx
+  * In this project, I ensured the successful implementation of all tasks assigned to me, prioritizing timely and high-quality delivery. However, some challenges were encountered due to delays from the backend team in providing the required endpoints. Despite these setbacks, I proactively tested available APIs, provided detailed feedback to the backend team to facilitate their development process, and adapted my work to accommodate these delays without compromising the overall project timeline.
+
+   * I also played a key role in integrating third-party APIs like TradingView and Yahoo Finance, which were essential for the application's core functionalities. My responsibilities included not only front-end development but also effective communication and coordination with the backend team to ensure seamless integration of features.
+
+   * Additionally, I consistently reviewed pull requests from teammates, offering constructive feedback to improve code quality and maintain consistency throughout the project. My involvement extended beyond implementation, as I contributed to refining UI/UX elements, enhancing the user experience, and ensuring that the product met the project requirements and goals.
+
+
 
 
 
