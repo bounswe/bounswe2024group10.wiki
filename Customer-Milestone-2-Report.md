@@ -371,37 +371,54 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   * xxx
 
 
+
 ## 2.9 Onur Kafkas
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * As I am on the web-frontend team, I was mostly responsible for frontend related issues.
+  * We communicated with the team daily, catching up on each others works and planning ahead.
 
 ### Main contributions
-  * xxx
+  * User page for viewing other users' profile pages.
+  * Account page with editing functionality for a users own profile page.
+  * Filling these pages with mock data.
+  * Connecting the user page and the account page with the backend endpoints.
+  * Subforums bar UX changes.
+  * Sidebar UX changes.
+  
 
 ### API contributions
-  * xxx
+  * None
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Web Color Palette | [#357](https://github.com/bounswe/bounswe2024group10/issues/357) | - |
+  | Web Account Page | [#370](https://github.com/bounswe/bounswe2024group10/issues/370) | [PR 418](https://github.com/bounswe/bounswe2024group10/pull/418) |
+  | Web User Page | [#372](https://github.com/bounswe/bounswe2024group10/issues/372) | [PR 427](https://github.com/bounswe/bounswe2024group10/pull/427), [PR 438](https://github.com/bounswe/bounswe2024group10/pull/438) |
+  | Link Account Page to Sidebar | [#416](https://github.com/bounswe/bounswe2024group10/issues/416) | [PR 418](https://github.com/bounswe/bounswe2024group10/pull/418) |
+  | Add Post Component to Account and User page | [#417](https://github.com/bounswe/bounswe2024group10/issues/417) | [PR 418](https://github.com/bounswe/bounswe2024group10/pull/418) |
+  | Right Menu Button Fix | [#423](https://github.com/bounswe/bounswe2024group10/issues/423) | [PR 424](https://github.com/bounswe/bounswe2024group10/pull/424) |
+  | Navbar Shadowing | [#439](https://github.com/bounswe/bounswe2024group10/issues/439) | [PR 442](https://github.com/bounswe/bounswe2024group10/pull/442) |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Choose Post Language | [#363](https://github.com/bounswe/bounswe2024group10/issues/363) | - |
+  | Document W3C Standard Enforcement | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) | - |
+  | Second Milestone Planning | [#377](https://github.com/bounswe/bounswe2024group10/issues/377) | - |
+
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Web Account Page | [PR 418](https://github.com/bounswe/bounswe2024group10/pull/418) |
+  | Right Menu Button Fix | [PR 424](https://github.com/bounswe/bounswe2024group10/pull/424) |
+  | User Page | [PR 427](https://github.com/bounswe/bounswe2024group10/pull/427) |
+  | Default Profile Picture | [PR 438](https://github.com/bounswe/bounswe2024group10/pull/438) |
+  | Navbar Shadowing | [PR 442](https://github.com/bounswe/bounswe2024group10/pull/442) |
+
 
 ### Additional Information
-  * xxx
+  * 
 
 
