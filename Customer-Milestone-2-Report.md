@@ -219,6 +219,7 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | --- | --- | --- | 
   | Document the determined standard | [#351](https://github.com/bounswe/bounswe2024group10/issues/351) |  |
   | Outline the software quality plan, including unit test coverage and integration testing | [#379](https://github.com/bounswe/bounswe2024group10/issues/379) |  |
+  | Second Milestone Planing | [#377](https://github.com/bounswe/bounswe2024group10/issues/377) |
 
 ### PRs
   | Task Name | Related PR |
