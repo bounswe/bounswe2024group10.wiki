@@ -211,8 +211,8 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Implement Follow Endpoints on Mobile | [#383](https://github.com/bounswe/bounswe2024group10/issues/383) | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
-  | Implement Like, Dislike functions on Mobile | [#382](https://github.com/bounswe/bounswe2024group10/issues/382) | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
+  | Implement Follow, Unfollow Endpoints on Mobile | [#383](https://github.com/bounswe/bounswe2024group10/issues/383) | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
+  | Implement Like, Unlike, Dislike, Undislike functions on Mobile | [#382](https://github.com/bounswe/bounswe2024group10/issues/382) | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
@@ -224,11 +224,11 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Implement Like, Dislike endpoints | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
-  | Implement Follow endpoints | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
+  | Implement Like, Unlike, Dislike, Undislike endpoints | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
+  | Implement Follow, Unfollow endpoints | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
   | Document user group story | [#361](https://github.com/bounswe/bounswe2024group10/pull/361) 
-  |Single page storage handling | [#400](https://github.com/bounswe/bounswe2024group10/pull/400) |
-  |Fix syntax errors | [#432](https://github.com/bounswe/bounswe2024group10/pull/432) [#431](https://github.com/bounswe/bounswe2024group10/pull/431)   | 
+  | Single page storage handling | [#400](https://github.com/bounswe/bounswe2024group10/pull/400) |
+  | Fix syntax errors | [#432](https://github.com/bounswe/bounswe2024group10/pull/432) [#431](https://github.com/bounswe/bounswe2024group10/pull/431)   | 
 
 ### Additional Information
   * xxx
