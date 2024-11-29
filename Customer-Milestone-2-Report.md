@@ -211,8 +211,8 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Implement Follow Endpoints on Mobile | [#383](https://github.com/bounswe/bounswe2024group10/issues/383) | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
+  | Implement Like, Dislike functions on Mobile | [#382](https://github.com/bounswe/bounswe2024group10/issues/382) | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
