@@ -250,14 +250,14 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | --- | --- | --- | 
   | Update auth logic | [#381](https://github.com/bounswe/bounswe2024group10/issues/381) | [PR 384](https://github.com/bounswe/bounswe2024group10/pull/384) |
   | Animated Tabbar | [#275](https://github.com/bounswe/bounswe2024group10/issues/275) | [PR 348](https://github.com/bounswe/bounswe2024group10/pull/348) |
-| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 3396](https://github.com/bounswe/bounswe2024group10/pull/396) |
-| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 3396](https://github.com/bounswe/bounswe2024group10/pull/396) |
+| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 396](https://github.com/bounswe/bounswe2024group10/pull/396) |
+| Add Asset to Portfolio | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 447](https://github.com/bounswe/bounswe2024group10/pull/447) |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | W3 Standard Discussion | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) | [PR xx](), [PR xx]() |
-  | Post Content Structure | [#363](https://github.com/bounswe/bounswe2024group10/issues/363) | [PR xx](), [PR xx]() |
+  | W3 Standard Discussion | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) |  |
+  | Post Content Structure | [#363](https://github.com/bounswe/bounswe2024group10/issues/363) |  |
 
 ### PRs
   | Task Name | Related PR |
