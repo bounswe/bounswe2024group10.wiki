@@ -366,36 +366,193 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.7 Nazlıcan Aka
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Document the determined standard. [See](https://github.com/bounswe/bounswe2024group10/issues/351)
+  * Planing backend process. [See](https://github.com/bounswe/bounswe2024group10/issues/359)
+  * Create project plan for the milestone-2, add .pom file to the codes. [See](https://github.com/bounswe/bounswe2024group10/issues/450), [See]()
+  * Outline the software quality plan, including unit test coverage and integration testing. [See](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
+  * Write Unit test for Portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/443), [PR](https://github.com/bounswe/bounswe2024group10/pull/445)
+  * Implement portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/360), [PR]()
+  * Edit portfolio endpoints according to reviews. [See](https://github.com/bounswe/bounswe2024group10/issues/401)
+  * Do tests for portfolio endpoints in Postman. [See](https://github.com/bounswe/bounswe2024group10/issues/403)
+  * Write unit tests for portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/443), [PR]()
+  * Planning of second milestone. [See](https://github.com/bounswe/bounswe2024group10/issues/377)
+  * Document annotation standart. [See](https://github.com/bounswe/bounswe2024group10/issues/351)
+  * Add user details endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/328), [PR]()
+ 
 
 ### Main contributions
-  * xxx
+ * Backend Process Planning
+    * Led the planning of the backend processes, ensuring efficient structure and workflows.
+    * [Issue](https://github.com/bounswe/bounswe2024group10/issues/359)
+* Project and Milestone Planning
+    * Created a comprehensive project plan for Milestone-2, including adding the .pom file for project configuration.
+    * [Issue 1](https://github.com/bounswe/bounswe2024group10/issues/450) | [Milestone Plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
+*Portfolio Endpoints Development
+    * Implemented and iteratively improved portfolio endpoints based on code reviews.
+    * [Implementation Issue](https://github.com/bounswe/bounswe2024group10/issues/360) | [Edit Issue](https://github.com/bounswe/bounswe2024group10/issues/401)
+*Testing and Validation
+    * Conducted extensive testing of portfolio endpoints using Postman.
+    * Developed and executed unit tests for portfolio functionality.
+    * [Postman Testing](https://github.com/bounswe/bounswe2024group10/issues/403) | [Unit Testing Issue](https://github.com/bounswe/bounswe2024group10/issues/443)
+*Annotation Standard Documentation
+    * Documented and standardized the annotation process for the project.
+    * [Annotation Standard](https://github.com/bounswe/bounswe2024group10/issues/351)
+*User Details Endpoints
+    * Added and configured user details endpoints to enhance user data management.
+    * [Issue](https://github.com/bounswe/bounswe2024group10/issues/328)
+*Portfolio Endpoints
+    * Added portfolio endpoints for enhancement of our project.
+    * [Issue](https://github.com/bounswe/bounswe2024group10/issues/328)
+
 
 ### API contributions
-  * xxx
+  * API endpoints from user details:
+	"/api/user/get-user-details"
+Example call and response:
+Call: 
+Username is used while calling the API as a path variable
+
+/api/user/get-user-details/{Nazlıcan Aka}
+
+Response:
+{
+    "email": “[nazlican.aka@std.bogazici.edu](mailto:nazlican.aka@bogazici.edu).tr”,
+    "username": "Nazlıcan Aka",
+    "name": “Nazlıcan”,
+    "profilePhoto": “none”,
+    “Tag”: “3”,
+    “Bio”: “none”
+}
+
+	"/api/user/set-user-details"
+Example call and response:
+Call: 
+{
+    "email": “[nazlican.aka@std.bogazici.edu](mailto:nazlican.aka@bogazici.edu).tr”,
+    "profilePhoto": “none”,
+    “Bio”: “nano”,
+    “Tag”: “1”
+}
+
+Response:
+{
+    "email": “[nazlican.aka@bogazici.edu](mailto:nazlican.aka@bogazici.edu).tr”,
+    "username": "Nazlıcan Aka",
+    "name": “Nazlıcan”,
+    "profilePhoto": “none”,
+    “Tag”: “0”,
+    “Bio”: “none”
+}
+
+* Places API used in project:
+Get-user-details, and set user details are used in user personal pages.
+Scenario:
+Nazlıcan see Tradeverse forum and want to learn more about finance. Enter the forum, to like, dislike and comment to post, she sign-in. She entered her e-mail, username, name, don’ t put a profile photo, she chose “Financial Enthusiasts” as a tag.  And, enter the Tradeverse. A couple of days later, she found financereually interesting and started to investing more getting influenced by other users. Therefore, she changed her tag to “Day Traders”. 
+
+
+
+* API endpoints from portfolio:
+	"/api/portfolio/create“
+Example call and response:
+Call:
+{
+    "username": "Nazlıcan Aka",
+    "name": "BIST",
+    "amount": "100"
+}
+
+Response:
+{
+    "id": 10,
+    "username": "Nazlıcan Aka",
+    "name": "BIST",
+    "message": "Portfolio created successfully",
+    "successful": true
+}
+
+
+	"/api/portfolio/get-portfolio“
+
+Example call and response:
+Call:
+{
+    "username": "Nazlıcan Aka"
+}
+
+Response:
+{
+    "isSuccessful": true,
+    "message": "Portfolios retrieved successfully",
+    "portfolios": [
+        {
+            "id": 10,
+            "username": “Nazlıcan Aka”,
+            "name": "BIST",
+            "amount": 100.00
+        }
+    ]
+}
+
+	"/api/portfolio/update“
+Example call and response:
+Call:
+{
+    "username": “Nazlıcan Aka”,
+    "name": "ABC",
+    "amount": 0
+}
+
+Response:
+{
+    "isSuccessful": true,
+    "id": 10,
+    "message": "Portfolio updated successfully"
+}
+
+* Places API used in project:
+Portfolio endpoints are used in users’ profiles. Every user can have a portfolio, can add assets to their portfolios, update assets.
+Scenario:
+Nazlıcan wants to add a portfolio to her profile. She added “BIST” 100 pieces. She has added “ABC” to her portfolio, but she sold all ABC, so she changed its piece as 0.
+
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Move get-user-details endpoint from /api/auth to /api/user. | [#328](https://github.com/bounswe/bounswe2024group10/issues/328) | [PR 350](https://github.com/bounswe/bounswe2024group10/pull/350) |
+  | Change request type of get-user-details from POST to GET. | [#328](https://github.com/bounswe/bounswe2024group10/issues/328) | [PR 350](https://github.com/bounswe/bounswe2024group10/pull/350) |
+  | Implement the set-user-details endpoint to allow users to update their email, profile picture, bio, and tag. | [#328](https://github.com/bounswe/bounswe2024group10/issues/328) | [PR 350](https://github.com/bounswe/bounswe2024group10/pull/350) |
+  |Design portfolio database and create Portfolio model. | [#360](https://github.com/bounswe/bounswe2024group10/issues/360)| [PR 387](https://github.com/bounswe/bounswe2024group10/pull/387) | 
+  | Implement /api/portfolio controllers. | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) | 
+  | Implement the logic. | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406)| 
+  | Test the endpoints. | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) | 
+  |Do test in Postman for portfolio end-points | [#403](https://github.com/bounswe/bounswe2024group10/issues/403)  | none | 
+  | Write Unit test for Portfolio endpoints | [#443](https://github.com/bounswe/bounswe2024group10/issues/443) | [PR 445](https://github.com/bounswe/bounswe2024group10/pull/445) | 
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | User stories and UI | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | [PR 361](https://github.com/bounswe/bounswe2024group10/pull/361) |
+  | Document the determined standard | [#351](https://github.com/bounswe/bounswe2024group10/issues/351) | none |
+  | Create project plan for the milestone-2, add .pom file to the codes. | [#450](https://github.com/bounswe/bounswe2024group10/issues/450) | none | 
+  | Outline the software quality plan, including unit test coverage and integration testing. | [#379](https://github.com/bounswe/bounswe2024group10/issues/379) | [Page](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan) | 
+  | Planing backend process. | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | none | 
+  | Planning of second milestone.  | [#377](https://github.com/bounswe/bounswe2024group10/issues/377) | none | 
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Backend user detail endpoints |  [PR 350](https://github.com/bounswe/bounswe2024group10/pull/350)  |
+  | Create portfolio table and repository class| [PR 387](https://github.com/bounswe/bounswe2024group10/pull/387) |  
+  | Implement portfolio endpoints | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) |
+  | Write Unit test for Portfolio endpoints  | [PR 445](https://github.com/bounswe/bounswe2024group10/pull/445) |  
+
+While merging [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) to the main, I have changed also table and repository class of portfolio, so there are conflicts because of the [PR 387](https://github.com/bounswe/bounswe2024group10/pull/387). I have solved the conflict from GitHub. Basically, choose the last changes and discard the older ones, and when convicts resolved, I have merged it with the main. 
 
 ### Additional Information
-  * xxx
+  * I have collaborated with Mesut Melih Akpınar and Ömer Faruk Erzurumluoğlu so many times. They are quite helpful because I have learned the tools, such as spring boot, or postman recently.
+  * I have firstly created the [PR 390](https://github.com/bounswe/bounswe2024group10/pull/390) but Melih merged it accidentally, so we have created a new [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406)d with the same commits I have done in the [PR 390](https://github.com/bounswe/bounswe2024group10/pull/390) so that don’ t confused about PR’ s and the person who actually worked on it. 
+  * For the portfolio endpoints, portfolio does not shown in the demo because at the last minute there was a connection error between frontend. So, it will be shown in the third milestone.
+  * I have learned a lot of useful tools and collaborate with my teammates. I have worked really hard but it worth.
 
 ## 2.8 Yasin Atlı
 ### Responsibilities
