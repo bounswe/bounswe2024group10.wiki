@@ -38,6 +38,7 @@
 | Action | Assignee | Deadline |
 | --- | --- | --- |
 | Write the user stories | Gülşen Sabak, Hüseyin Karataş | 12.11.2024 |
+| Added related web & mobile mockups to our written user stories | Yusuf Kağan Çiçekdağ, Oğuzhan Tuncer | 12.11.2024 |
 | Change the color palette of the web page| Oğuzhan Tuncer, Onur Kafkas | 12.11.2024 |
 | Add the search bar to web page | Yasin Atlı | 12.11.2024|
 | Discuss the Yahoo finance integration | Melih Akpınar, Ömer Faruk Erzurumluoğlu, Nazlıcan Aka | 12.11.2024 |
