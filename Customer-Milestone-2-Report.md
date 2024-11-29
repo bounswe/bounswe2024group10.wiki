@@ -75,7 +75,7 @@ About the web standard implementation part, it is also as task which is related 
 
 
 ### 1.4.3 Link for our detailed project plan
-(will be written)
+[Project plan-2](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan-2.pod)
 
 
 ## 1.5 Evaluation
