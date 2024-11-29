@@ -357,6 +357,10 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
   | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
+  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
   | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
 
 ### Management related issues
@@ -368,8 +372,13 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Aaa | [PR 376](https://github.com/bounswe/bounswe2024group10/pull/376) |
+  | Bbb | [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402) |
+  | Bbb | [PR 411](https://github.com/bounswe/bounswe2024group10/pull/411) |
+  | Bbb | [PR 436](https://github.com/bounswe/bounswe2024group10/pull/436) |
+  | Bbb | [PR 440](https://github.com/bounswe/bounswe2024group10/pull/440) |
+  | Bbb | [PR 446](https://github.com/bounswe/bounswe2024group10/pull/446) |
+
 
 ### Additional Information
   * xxx
