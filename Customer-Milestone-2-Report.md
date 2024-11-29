@@ -372,6 +372,7 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 
 
+
 ## 2.9 Onur Kafkas
 ### Responsibilities
   * As I am on the web-frontend team, I was mostly responsible for frontend related issues.
@@ -382,12 +383,11 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   * Account page with editing functionality for a users own profile page.
   * Filling these pages with mock data.
   * Connecting the user page and the account page with the backend endpoints.
-  * Subforums bar UX changes.
+  * Creating links on the relevant link points for pages.
+  * Subforums bar UX changes
+  * Added shadow to the selected subforums background to improve user experience.
   * Sidebar UX changes.
-  
-
-### API contributions
-  * None
+  * Imported a default profile picture icon to display both on our mock user pages and for further use on users with no profile picture.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
@@ -416,9 +416,5 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | User Page | [PR 427](https://github.com/bounswe/bounswe2024group10/pull/427) |
   | Default Profile Picture | [PR 438](https://github.com/bounswe/bounswe2024group10/pull/438) |
   | Navbar Shadowing | [PR 442](https://github.com/bounswe/bounswe2024group10/pull/442) |
-
-
-### Additional Information
-  * 
 
 
