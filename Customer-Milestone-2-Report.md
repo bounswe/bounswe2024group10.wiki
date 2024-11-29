@@ -242,7 +242,7 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   * Connected new backend endpoints to the mobile application.
   * Fixed bugs on mobile and improved the existing features.
   * Gave a decision on how to store posts for different type of contents.
-  * Created user group story 1 on a lab pr.
+  * Created user group story 1 during lab.
 
 
 ### Code related issues
@@ -252,6 +252,8 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | Animated Tabbar | [#275](https://github.com/bounswe/bounswe2024group10/issues/275) | [PR 348](https://github.com/bounswe/bounswe2024group10/pull/348) |
 | Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 396](https://github.com/bounswe/bounswe2024group10/pull/396) |
 | Add Asset to Portfolio | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 447](https://github.com/bounswe/bounswe2024group10/pull/447) |
+| Explore Screen Endpoints | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 429](https://github.com/bounswe/bounswe2024group10/pull/429) |
+
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
@@ -270,8 +272,6 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | Connect Explore endpoints | [PR 429](https://github.com/bounswe/bounswe2024group10/pull/429) |
   | Connect Portfolio endpoints | [PR 447](https://github.com/bounswe/bounswe2024group10/pull/447) |
 
-### Additional Information
-  * xxx
 
 
 ## 2.6 Ömer Faruk Erzurumluoğlu
