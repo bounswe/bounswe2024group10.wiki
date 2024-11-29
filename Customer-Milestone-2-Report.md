@@ -204,9 +204,9 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ### API contributions
 * Created a `services` folder, where each namespace, such as `auth`, has its own dedicated folder containing endpoint definitions for better organization and maintainability.
-  * Connected the /feed and /explore endpoints for the feed page.
-  * Connected /get-post endpoint to render a specific post.
-  * Connected /like, /dislike, /unlike, /undislike endpoints in the post page.
+* Connected the /feed and /explore endpoints for the feed page.
+* Connected /get-post endpoint to render a specific post.
+* Connected /like, /dislike, /unlike, /undislike endpoints in the post page.
   
 
 ### Code related issues
