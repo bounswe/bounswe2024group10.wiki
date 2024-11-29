@@ -99,37 +99,51 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 # 2. Individual Contributions
 ## 2.1 Mesut Melih Akpınar 
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Led the backend development efforts for the project as the Backend Lead.
+  * Ensured the quality and scalability of the backend architecture using Spring Boot and Java.
+  * Designed and implemented the API endpoints required for seamless communication between the frontend and backend.
+  * Reviewed team members' pull requests, ensuring adherence to coding standards and project guidelines.
+  * Conducted weekly meetings to discuss backend progress, blockers, and future goals.
 
 ### Main contributions
-  * xxx
+  * Designed and developed the core backend infrastructure of the application using Spring Boot.
+  * Implemented critical backend features such as user authentication, asset management, and portfolio APIs.
+  * Contributed to database schema design, ensuring optimized queries and robust data models.
+  * Integrated external APIs (e.g., YahooFinance) to enhance the functionality of the system.
+  * Actively participated in debugging and resolving high-priority bugs to maintain system stability.
 
 ### API contributions
-  * xxx
+  * Implemented APIs for user registration and login with token-based authentication.
+  * Created endpoints for asset management, including adding, updating, and retrieving financial assets.
+  * Developed the follow mechanism, enabling users to interact with one another.
+  * Designed and implemented endpoints for fetching user and portfolio details, ensuring efficient data handling.
 
 ### Code related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Task Name                         | Related issue          | Related PRs                                              |
+  | --------------------------------- | ---------------------- | -------------------------------------------------------- |
+  | Implement asset model             | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR #409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Fix adding comment to DB          | [#362](https://github.com/bounswe/bounswe2024group10/issues/362) | [PR #428](https://github.com/bounswe/bounswe2024group10/pull/428) |
+  | Implement YahooFinance endpoints  | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR #386](https://github.com/bounswe/bounswe2024group10/pull/386) |
+  | Implement follow mechanism        | [#331](https://github.com/bounswe/bounswe2024group10/issues/331) | [PR #333](https://github.com/bounswe/bounswe2024group10/pull/333) |
 
 ### Management related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Task Name                         | Related issue          | Related PRs                                              |
+  | --------------------------------- | ---------------------- | -------------------------------------------------------- |
+  | Distribute backend tasks          | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | None                                                     |
+  | Organize user stories and UI tasks| [#361](https://github.com/bounswe/bounswe2024group10/issues/361) | None                                                     |
 
 ### PRs
-  | Task Name | Related PR |
-  | --- | --- | 
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Task Name                         | Related PR                                                |
+  | --------------------------------- | -------------------------------------------------------- |
+  | Implement asset model             | [PR #409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Fix adding comment to DB          | [PR #428](https://github.com/bounswe/bounswe2024group10/pull/428) |
+  | Implement YahooFinance endpoints  | [PR #386](https://github.com/bounswe/bounswe2024group10/pull/386) |
+  | Implement follow mechanism        | [PR #333](https://github.com/bounswe/bounswe2024group10/pull/333) |
 
 ### Additional Information
-  * xxx
-
+  * Mentored team members in Spring Boot and Java development.
+  * Worked collaboratively with the frontend team to define API requirements.
+  * Actively tracked and resolved issues related to backend performance and functionality.
 
 ## 2.2 Yusuf Kağan Çiçekdağ
 ### Responsibilities
