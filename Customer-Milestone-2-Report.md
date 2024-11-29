@@ -177,36 +177,66 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.3 Oğuzhan Tuncer
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Organized the front-end team meetings
+  * Added the user type selection part in the sign-in flow. Updated the related api request.
+  * Revised the overall user interface of the sign-in and log-in pages.
+  * Created the sidebar for the navigation and better user experience.
+  * Revised the postHeader component and the feed page.
+  * Connected the related endpoints for the feed page.
+  * Revised the comment component for the nested comment structure.
+  * Added comment creation and reply interfaces.
+  * Connected the like and dislike related endpoints
+  * Connected the related the endpoints with the comment creation, reply and the nested render mechanism for the comments.
+  * Created the modularized CSS resolve previous CSS conflicts by scoping styles to individual components.
+  * Created a `services` folder, where each namespace, such as `auth`, has its own dedicated folder containing endpoint definitions for better organization and maintainability.
+  * Created some users and updated the profile photos for the demo.
+  * Created some realistic posts for the demo.
 
 ### Main contributions
-  * xxx
+  * Revised postHeader component and the feed page.
+  * Revised comment component, made it suitable for the nested comments.
+  * Created modularized CSS to prevent conflicts.
+  * Added sidebar.
+  * Revised the sign-in flow, added the user type selection process.
+  * Revised the user interface of the sign-in and the log-in pages.
+  * Connected /like, /dislike, /unlike, /undislike endpoints in the post page.
+  * 
 
 ### API contributions
-  * xxx
+* Created a `services` folder, where each namespace, such as `auth`, has its own dedicated folder containing endpoint definitions for better organization and maintainability.
+  * Connected the /feed and /explore endpoints for the feed page.
+  * Connected /get-post endpoint to render a specific post.
+  * Connected /like, /dislike, /unlike, /undislike endpoints in the post page.
+  
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Add Create User Flow | [#374](https://github.com/bounswe/bounswe2024group10/issues/374) | [PR 414](https://github.com/bounswe/bounswe2024group10/pull/414) |
+  | Implement Comment, Like, and Dislike functionalities | [#373](https://github.com/bounswe/bounswe2024group10/issues/373) | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433) 
+  | Redesign Web Homepage | [#371](https://github.com/bounswe/bounswe2024group10/issues/371) | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433), [PR 395](https://github.com/bounswe/bounswe2024group10/pull/395) 
+  | Create Sidebar | [#369](https://github.com/bounswe/bounswe2024group10/issues/369) | [PR 397](https://github.com/bounswe/bounswe2024group10/pull/397) 
+  | Create comment component | [#342](https://github.com/bounswe/bounswe2024group10/issues/342) | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433)
+  | Web API Services | | [PR 422](https://github.com/bounswe/bounswe2024group10/pull/422) |
+
+  
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Web Update Meting | [#375](https://github.com/bounswe/bounswe2024group10/issues/375) |  |
+  | W3 Standard Discussion | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) |  |
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
-
-### Additional Information
-  * xxx
+  | Add Create User Flow | [PR 414](https://github.com/bounswe/bounswe2024group10/pull/414) |
+  | Implement Comment, Like, and Dislike functionalities | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433) |
+  | Redesign Web Homepage | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433), [PR 395](https://github.com/bounswe/bounswe2024group10/pull/395)  |
+  | Create Sidebar | [PR 397](https://github.com/bounswe/bounswe2024group10/pull/397)|
+  | Create comment component | [PR 433](https://github.com/bounswe/bounswe2024group10/pull/433) |
+  | Web API Services  | [PR 422](https://github.com/bounswe/bounswe2024group10/pull/422) |
+          
 
 
 ## 2.4 Gülşen Sabak
