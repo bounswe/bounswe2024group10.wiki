@@ -59,18 +59,34 @@ More details can be found in [Unit Test Plan](https://github.com/bounswe/bounswe
 
 ## 1.4 Planning and Team Process
 ### 1.4.1 Changes made or will be made (after Milestone 1)
+Until Milestone 1, our main focus was on implementing necessary pages for frontend, as we weren't have to use our mock data from the backend. Accordingly, as the frontend teams (web and mobile) have finished most of their pages until Customer Presentation 1, our focus was shifted to implementing the necessary backend endpoints and providing necessary frontend-backend connections at the time between Customer Presentation 1 and 2. However, due to some time management and communication issues, we were not able to either implement all endpoints properly, or connect corresponding pages to related endpoints correctly. Consequently, we still have some missing parts both at the backend and at the frontend. For the final customer presentation, our main goal is to close up our missing parts at the implementation part (both backend and frontend), and implement our decided web standard (W3C Annotation)
 
 ### 1.4.2 Plan for completing our project
+As explained in 1.4.1, we still have some missing parts at the backend as well as the frontend. Our first plan is to understand our mistakes and take lessons from them. As explained in 1.4.1, we had both time and communication related issues, and to provide a solution, we are planning to spread our work into time instead of leaving all tasks at the very last minute; while also providing better frontend-backend communication during the implementation stage. An idea for this is to instead of letting frontend and backend doing their tas in a "discrete" mannner (eg. backend implements an endpoint, informs the frontend, frontend takes the endpoint and tries to connect it to a page, gets an error, informs the backend, then backend tries to debug it, informs the frontend after debugging, the frontend checks it once again, and so on...), we can somehow join their tasks by letting (at least) one person from backend and frontend do their related tasks in parallel under a better communication environment (either face to face, or in an online meeting, etc.); which might drastically improve our task completion speed as well as compatability between frontend and backend.
+
+About the web standard implementation part, it is also as task which is related to both backend and frontend teams. Consequently, a possible approach is to assign 2-3 people (at least 1 person from frontend and backend) from our team to the "web standard implementation" task; where they will first understand the core mechanism of the related standard, then go to the imlementation stage. With better time management and communication, we believe that all these plans will come true and we would be able to successfully finalize our application with all the necessary requirements.
+
 
 ### 1.4.3 Link for our detailed project plan
+(will be written)
 
 
 ## 1.5 Evaluation
 ### 1.5.1 Summary of the customer feedback and reflections
+During our Customer Presentation 2, we had some valuable feedbacks from both our professor as well as our teaching assistants. It was told that our presentation was overall good, however we had some missing parts. First of all, we had not done anything about the web standard part, so we have to complete necessary parts about the web standard implementation until the Final Presentation. Also, while showing our assets page, our professor told that instead of only showing the company name abbreviations at the related page, we can also show a brief introduction text for each company listed as well as what each company abbreviation stands for; which would provide the customer an ease of use with a better understanding about these companies. Specifically about the web standard part, our professor told that we first have to really understand the core mechanism of the related web standard, how it should work in principle, and how it can be adapted to our application; and only after understanding that mechanism very well we should implement it with our application (our web standard should be somewhat independent from our application as it is a general standard rather than an application-specific one). We took notes during the Customer Feedback 2 and our plan is to imply the points mentioned during our presentation into our application accordingly.
+
 
 ### 1.5.2 Evaluation of the status of deliverables
+Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status of our main three deliverables are explained below:
+1-) Our software: As explained before, our current software has some missing parts both at the backend and frontend, as well as not having anything about the web standard except the choice and plan for the web standard. Until the Final Presentation, we are planning to complete the missing parts at the frontend and backend, while also understanding and implementing the related web standard for our application.
+
+2-) UX Decisions: During the frontend implementation stage, we tried to follow the basic UX decisions explained [here](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions), however there might be some missing parts. Until the Final Presentation, our plan is to completely follow our explained UX guidelines and provide a smooth user experience in our application.
+
+3-) W3C Standard Decision & Implementation : As said above, we only have made the decision about which standard will be implemented, explained some general properties about the related standard, and a basic plan for the implementation stage. Until the Final Milestone, our plan is to deeply understand the main mechanism of our standard, and after that properly implement the standard for our application.
+
 
 ### 1.5.3 Evaluation of tools and processes used
+(will be written)
 
 
 
@@ -111,37 +127,33 @@ More details can be found in [Unit Test Plan](https://github.com/bounswe/bounswe
 
 ## 2.2 Yusuf Kağan Çiçekdağ
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Helping team members during Lab sessions
+  * Creating mock data for our backend server
+  * Writing the Customer Presentation 2 Report
 
 ### Main contributions
-  * xxx
+  * Documenting the requirements of our determined standard
+  * Added related mobile mockups to our created basic user stories
+  * Writing a basic user scenario for the Customer Presentation 2
+  * Creating mock data for our backend server
+  * Writing the Customer Presentation 2 Report
 
 ### API contributions
-  * xxx
+  * None
 
 ### Code related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  * None
 
 ### Management related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  * None
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Mock Data Creation for Backend | [#449](https://github.com/bounswe/bounswe2024group10/pull/449) |
 
 ### Additional Information
-  * xxx
-
+  * During our Lab sessions (Lab 5,6, and 7) between two customer presentations, I documented the [requirements of our determined standard](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation) with Oğuzhan Tuncer and Mesut Melih Akpınar at Lab 5 (Issue: [#352](https://github.com/bounswe/bounswe2024group10/issues/352)). At Lab 6, I have added related mobile mockups for our basic user stories ([User Group Story 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1#related-mobile-mockups), [User Group Story 2](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2#related-mobile-mockups)). At Lab 7, I helped Gülşen Sabak and Hüseyin Karataş for [User Experience Decision Documentation](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions) and wrote a [basic user scenario](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan#what-we-plan-to-present-as-a-scenario) for the Customer Presentation 2. Apart from these, I have also [created mock data for our backend server](https://github.com/bounswe/bounswe2024group10/pull/449) and wrote the Customer Presentation 2 Report.
 
 ## 2.3 Oğuzhan Tuncer
 ### Responsibilities
