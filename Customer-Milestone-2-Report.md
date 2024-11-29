@@ -230,8 +230,6 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | Single page storage handling | [#400](https://github.com/bounswe/bounswe2024group10/pull/400) |
   | Fix syntax errors | [#432](https://github.com/bounswe/bounswe2024group10/pull/432) [#431](https://github.com/bounswe/bounswe2024group10/pull/431)   | 
 
-### Additional Information
-  * xxx
 
 
 
