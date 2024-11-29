@@ -276,15 +276,27 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.6 Ömer Faruk Erzurumluoğlu
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Generating the database which would hold sub-forums/posts/comments
+  * Writing the endpoints which have sub-forum/post/comment data
+  * Implementing the back-end of annotation standard
 
 ### Main contributions
-  * xxx
-
+  * Wrote the model, repository of "posts" and "follow sub-forum".
+  * Wrote endpoints for getting, setting, deleting endpoints for "posts"
+  * Wrote endpoints for following, unfollowing and get followed sub-forums endpoints
+  * Wrote a data initializer
+  * Wrote explore & feed endpoints
+  * Researched about web annotation data model
+ 
 ### API contributions
-  * xxx
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
