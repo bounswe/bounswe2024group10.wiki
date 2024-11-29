@@ -250,7 +250,7 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | --- | --- | --- | 
   | Update auth logic | [#381](https://github.com/bounswe/bounswe2024group10/issues/381) | [PR 384](https://github.com/bounswe/bounswe2024group10/pull/384) |
   | Animated Tabbar | [#275](https://github.com/bounswe/bounswe2024group10/issues/275) | [PR 348](https://github.com/bounswe/bounswe2024group10/pull/348) |
-| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 396](https://github.com/bounswe/bounswe2024group10/pull/396) |
+| Create Post | [453](https://github.com/bounswe/bounswe2024group10/issues/453) | [PR 396](https://github.com/bounswe/bounswe2024group10/pull/396) |
 | Add Asset to Portfolio | [451](https://github.com/bounswe/bounswe2024group10/issues/451) | [PR 447](https://github.com/bounswe/bounswe2024group10/pull/447) |
 | Explore Screen Endpoints | [452](https://github.com/bounswe/bounswe2024group10/issues/452) | [PR 429](https://github.com/bounswe/bounswe2024group10/pull/429) |
 
