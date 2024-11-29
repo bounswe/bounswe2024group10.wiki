@@ -25,7 +25,7 @@
 --- 
 
 ## UNIT TEST PLAN
-* Kutay hoca said that all of us should write the unit test. That's why we separate the unit tests. Unit testing is essential for software development because it ensures the quality, reliability, and maintainability of our codebase. We need to write unit tests for all sensitive areas in our code. 
+* Kutay hoca said that all of us should write at least one unit test. That's why we separate the unit tests. Unit testing is essential for software development because it ensures the quality, reliability, and maintainability of our codebase. We need to write unit tests for all sensitive areas in our code. 
 
 ---
 
