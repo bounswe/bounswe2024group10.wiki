@@ -231,33 +231,40 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.5 Hüseyin Karataş
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Managing and improving the mobile application for the milestone 2.
+  * Connecting new backend endpoints to the mobile application.
 
 ### Main contributions
-  * xxx
+  * Connected new backend endpoints to the mobile application.
+  * Fixed bugs on mobile and improved the existing features.
+  * Gave a decision on how to store posts for different type of contents.
+  * Created user group story 1 on a lab pr.
 
-### API contributions
-  * xxx
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Update auth logic | [#381](https://github.com/bounswe/bounswe2024group10/issues/381) | [PR 384](https://github.com/bounswe/bounswe2024group10/pull/384) |
+  | Animated Tabbar | [#275](https://github.com/bounswe/bounswe2024group10/issues/275) | [PR 348](https://github.com/bounswe/bounswe2024group10/pull/348) |
+| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 3396](https://github.com/bounswe/bounswe2024group10/pull/396) |
+| Create Post | [--](https://github.com/bounswe/bounswe2024group10/issues/--) | [PR 3396](https://github.com/bounswe/bounswe2024group10/pull/396) |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | W3 Standard Discussion | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) | [PR xx](), [PR xx]() |
+  | Post Content Structure | [#363](https://github.com/bounswe/bounswe2024group10/issues/363) | [PR xx](), [PR xx]() |
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Improve Auth Logic | [PR 384](https://github.com/bounswe/bounswe2024group10/pull/384) |
+  | Create Custom Tabbar | [PR 348](https://github.com/bounswe/bounswe2024group10/pull/348) |
+  | Set Up Linter | [PR 349](https://github.com/bounswe/bounswe2024group10/pull/349) |
+  | User Group Story | [PR 361](https://github.com/bounswe/bounswe2024group10/pull/361) |
+  | Create Post | [PR 396](https://github.com/bounswe/bounswe2024group10/pull/396) |
+  | Connect Explore endpoints | [PR 429](https://github.com/bounswe/bounswe2024group10/pull/429) |
+  | Connect Portfolio endpoints | [PR 447](https://github.com/bounswe/bounswe2024group10/pull/447) |
 
 ### Additional Information
   * xxx
