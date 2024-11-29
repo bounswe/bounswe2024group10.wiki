@@ -197,15 +197,16 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 
 ## 2.4 Gülşen Sabak
 ### Responsibilities
-  * xxx
-  * xxx
-  * xxx
+  * Present the customer milestone 2.
+  * Improving the mobile application for the milestone 2.
+  * Connecting backend endpoints to the mobile application.
 
 ### Main contributions
-  * xxx
-
-### API contributions
-  * xxx
+  * Present the customer milestone 2.
+  * Connected assigned backend endpoints to mobile application.
+  * Created user group story 2 on a lab pr.
+  * Single page storage handling.
+  * Fixed syntax errors and bugs on mobile.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
@@ -216,17 +217,20 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | Document the determined standard | [#351](https://github.com/bounswe/bounswe2024group10/issues/351) |  |
+  | Outline the software quality plan, including unit test coverage and integration testing | [#379](https://github.com/bounswe/bounswe2024group10/issues/379) |  |
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | Implement Like, Dislike endpoints | [PR xx]() |
+  | Implement Follow endpoints | [PR xx]() |
+  | Document user group story | [#361](https://github.com/bounswe/bounswe2024group10/pull/361) 
+  |Single page storage handling | [#400](https://github.com/bounswe/bounswe2024group10/pull/400) |
 
 ### Additional Information
   * xxx
+
 
 
 ## 2.5 Hüseyin Karataş
