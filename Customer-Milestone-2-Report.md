@@ -390,7 +390,7 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
   | Favicon and web Title change| N/A | [PR380 ](https://github.com/bounswe/bounswe2024group10/pull/380)|
   | Rendering Subforums on the Header component. | N/A | [PR 446](https://github.com/bounswe/bounswe2024group10/pull/446) |
   | Implementing assets and their chart symbols both on front-end and backend. | N/A| [PR 402](https://github.com/bounswe/bounswe2024group10/pull/402)|
-  | Web UI improvements | [#357](https://github.com/bounswe/bounswe2024group10/issues/357) | [PR xx](), [PR xx]() |
+  | Web UI improvements | [#357](https://github.com/bounswe/bounswe2024group10/issues/357) | [PR 367](https://github.com/bounswe/bounswe2024group10/pull/367) |
   
 
 ### Management related issues
