@@ -290,34 +290,64 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
  
 ### API contributions
   * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
-  * Wrote the back-end of /get-subforums
+  * Wrote the back-end of /get-subforums/non-recursive
+  * Wrote the back-end of /get-posts-of-subforum
+  * Wrote the back-end of /get-posts-of-subforum/non-recursive
+  * Wrote the back-end of /get-comments-of-post-or-comment
+  * Wrote the back-end of /get-comments-of-post-or-comment/non-recursive
+  * Wrote the back-end of /get-post
+  * Wrote the back-end of /get-post/non-recursive
+  * Wrote the back-end of /create-post
+  * Wrote the back-end of /create-subforum
+  * Wrote the back-end of /create-comment
+  * Wrote the back-end of /edit-comment
+  * Wrote the back-end of /edit-post
+  * Wrote the back-end of /edit-subforum
+  * Wrote the back-end of /delete-post
+  * Wrote the back-end of /delete-subforum
+  * Wrote the back-end of /delete-comment
+  * Wrote the back-end of /general-get-post
+  * Wrote the back-end of /general-get-post\non-recursive
+  * Wrote the back-end of /general-get-childeren
+  * Wrote the back-end of /general-delete
+  * Wrote the back-end of /explore
+  * Wrote the back-end of /explore/non-recursive
+  * Wrote the back-end of /feed
+  * Wrote the back-end of /feed/non-recursive
+  * Wrote the back-end of /explore/search
+  * Wrote the back-end of /explore/search/non-recursive
+  * Wrote the back-end of /follow-subforum
+  * Wrote the back-end of /unfollow-subforum
+  * Wrote the back-end of /get-followings
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | --- | --- | --- |
+  | Fix some bugs | [#388](https://github.com/bounswe/bounswe2024group10/issues/388) |  |
+  | Implement Search Endpoint | [#391](https://github.com/bounswe/bounswe2024group10/issues/391) |  |
+  | Get Endpoints with the Liked-Disliked data of the User | [#392](https://github.com/bounswe/bounswe2024group10/issues/392) |  |
+  | Create Search Subforum endpoint | [#393](https://github.com/bounswe/bounswe2024group10/issues/393) |  |
+  | Return subforum Id on post | [#394](https://github.com/bounswe/bounswe2024group10/issues/394) |  |
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Aaa | [#xxx]() | [PR xx](), [PR xx]() |
-  | Bbb | [#xxx]() | [PR xx](), [PR xx]() |
+  | W3 Standard Discussion | [#353](https://github.com/bounswe/bounswe2024group10/issues/353) |  |
+  | Post Content Structure | [#363](https://github.com/bounswe/bounswe2024group10/issues/363) |  |
+  | Planing for Second Milestone | [#377](https://github.com/bounswe/bounswe2024group10/issues/377) |  |
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Aaa | [PR xx]() |
-  | Bbb | [PR xx]() |
+  | New data initializer | [#449](https://github.com/bounswe/bounswe2024group10/issues/449) |
+  | Add post unit test | [#441](https://github.com/bounswe/bounswe2024group10/issues/441) |  
+  | Write backend for posts | [#385](https://github.com/bounswe/bounswe2024group10/issues/385) |
+  | Fix bugs | [#389](https://github.com/bounswe/bounswe2024group10/issues/389) |
+  | Follow subforum | [#407](https://github.com/bounswe/bounswe2024group10/issues/407) |
+  | Feed endpoint | [#410](https://github.com/bounswe/bounswe2024group10/issues/410) |
+  | Fixing endpoints | [#413](https://github.com/bounswe/bounswe2024group10/issues/413) |
 
-### Additional Information
-  * xxx
+
 
 
 ## 2.7 Nazlıcan Aka
