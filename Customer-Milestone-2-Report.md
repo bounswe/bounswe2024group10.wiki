@@ -223,10 +223,11 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### PRs
   | Task Name | Related PR |
   | --- | --- | 
-  | Implement Like, Dislike endpoints | [PR xx]() |
-  | Implement Follow endpoints | [PR xx]() |
+  | Implement Like, Dislike endpoints | [#412](https://github.com/bounswe/bounswe2024group10/pull/412) |
+  | Implement Follow endpoints | [#425](https://github.com/bounswe/bounswe2024group10/pull/425) [#426](https://github.com/bounswe/bounswe2024group10/pull/426) |
   | Document user group story | [#361](https://github.com/bounswe/bounswe2024group10/pull/361) 
   |Single page storage handling | [#400](https://github.com/bounswe/bounswe2024group10/pull/400) |
+  |Fix syntax errors | [#432](https://github.com/bounswe/bounswe2024group10/pull/432) [#431](https://github.com/bounswe/bounswe2024group10/pull/431)   | 
 
 ### Additional Information
   * xxx
