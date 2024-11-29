@@ -15,9 +15,15 @@ In this milestone, our general aim is to improve our delivered application at Cu
 
 
 ### 1.2.2 UX design 
-For the UX design, our main principles are as follows; providing a cross-compatible environment between various devices, creating a scalable UX design, while also providing fundamental privacy and security measurements. It should be easily usable for users who are not familiar to our application, and should provide quick access for main features, such as profile access, search functionality access, etc. More details are provided in [User Experience (UX) Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions) where we have considered two basic application usage scenarios.
+For the UX design, our main principles are as follows; providing a cross-compatible environment between various devices, creating a scalable UX design, while also providing fundamental privacy and security measurements. It should be easily usable for users who are not familiar to our application, and should provide quick access for main features, such as profile access, search functionality access, etc.
 
-(domain-specific part will be written)
+About the domain-specific parts of our UX design, we designed our application-specific parts' UX designs in a proper manner. For example, at the "Public Portfolio Browsing" part, our decision is to allow users to view public portfolios, including asset choices and performance metrics. Another example can be the "Personalized News Feed", where we decided to design a personalized news feed that aggregates trending articles based on user-selected financial assets. Other domain-specific UX design decisions include:
+  * Portfolio Performance Monitoring -> Providing real-time performance updates and notifications for public portfolios and related comments
+  * User Tags and Networking -> Enabling selection of user tags (e.g., Day Trader, Financial Analyst) to personalize the experience and connect with users of similar interests
+  * Advanced Search with Tagging -> Develop an advanced search that prioritizes results based on tags like "emerging markets" and "tech stocks"
+  * Tag System for Scannability -> Highlighting tags such as "Trending" or "Top Performers" within public portfolios
+
+More details are provided in [User Experience (UX) Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions) where we have considered two basic application usage scenarios and wrote corresponding UX decisions, both general and domain-specific ones.
 
 
 ### 1.2.3 Description of the standard being utilized
