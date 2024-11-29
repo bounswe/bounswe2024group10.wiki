@@ -45,6 +45,7 @@ About our general testing plan, we divided it into subparts, which will be expla
   * Subforum Management System
   * Privacy and Personalization
   * Financial Asset Integration
+  * Portfolio Endpoints
 
 2-) Integration testing: Integration testing is also a crucial part of our software, as it verifies that different modules or components of an application work together as expected. While unit tests focus on individual components in isolation, integration tests ensure the harmony and functionality of interconnected parts. We are also planning to separate the integration tests among our team members as well. Some important parts about the unit test include:
   * Account and Authentication System
@@ -398,16 +399,16 @@ Excluding our "User Group Scenarios" and "Lab PRs & Meeting Notes", the status o
 ### Responsibilities
   * Document the determined standard. [See](https://github.com/bounswe/bounswe2024group10/issues/351)
   * Planing backend process. [See](https://github.com/bounswe/bounswe2024group10/issues/359)
-  * Create project plan for the milestone-2, add .pom file to the codes. [See](https://github.com/bounswe/bounswe2024group10/issues/450), [See]()
+  * Create project plan for the milestone-2, add .pom file to the codes. [See](https://github.com/bounswe/bounswe2024group10/issues/450), [PR 454](https://github.com/bounswe/bounswe2024group10/pull/454)
   * Outline the software quality plan, including unit test coverage and integration testing. [See](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
   * Write Unit test for Portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/443), [PR](https://github.com/bounswe/bounswe2024group10/pull/445)
-  * Implement portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/360), [PR]()
+  * Implement portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/360)
   * Edit portfolio endpoints according to reviews. [See](https://github.com/bounswe/bounswe2024group10/issues/401)
   * Do tests for portfolio endpoints in Postman. [See](https://github.com/bounswe/bounswe2024group10/issues/403)
-  * Write unit tests for portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/443), [PR]()
+  * Write unit tests for portfolio endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/443)
   * Planning of second milestone. [See](https://github.com/bounswe/bounswe2024group10/issues/377)
   * Document annotation standart. [See](https://github.com/bounswe/bounswe2024group10/issues/351)
-  * Add user details endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/328), [PR]()
+  * Add user details endpoints. [See](https://github.com/bounswe/bounswe2024group10/issues/328)
  
 
 ### Main contributions
@@ -557,6 +558,7 @@ Nazlıcan wants to add a portfolio to her profile. She added “BIST” 100 piec
   | Test the endpoints. | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) | 
   |Do test in Postman for portfolio end-points | [#403](https://github.com/bounswe/bounswe2024group10/issues/403)  | none | 
   | Write Unit test for Portfolio endpoints | [#443](https://github.com/bounswe/bounswe2024group10/issues/443) | [PR 445](https://github.com/bounswe/bounswe2024group10/pull/445) | 
+  | Create project plan for the milestone-2, add .pom file to the codes.| [#450](https://github.com/bounswe/bounswe2024group10/issues/450) | [PR 454](https://github.com/bounswe/bounswe2024group10/pull/454) | 
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
@@ -575,6 +577,7 @@ Nazlıcan wants to add a portfolio to her profile. She added “BIST” 100 piec
   | Create portfolio table and repository class| [PR 387](https://github.com/bounswe/bounswe2024group10/pull/387) |  
   | Implement portfolio endpoints | [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) |
   | Write Unit test for Portfolio endpoints  | [PR 445](https://github.com/bounswe/bounswe2024group10/pull/445) |  
+  | Create project plan for the milestone-2, add .pom file to the codes. | [PR 454](https://github.com/bounswe/bounswe2024group10/pull/454) |
 
 While merging [PR 406](https://github.com/bounswe/bounswe2024group10/pull/406) to the main, I have changed also table and repository class of portfolio, so there are conflicts because of the [PR 387](https://github.com/bounswe/bounswe2024group10/pull/387). I have solved the conflict from GitHub. Basically, choose the last changes and discard the older ones, and when convicts resolved, I have merged it with the main. 
 
