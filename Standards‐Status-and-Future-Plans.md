@@ -4,9 +4,7 @@ The **W3C Web Annotation Data Model** is a robust standard developed by the Worl
 
 ## Current Status
 
-### 1. **Adherence to W3C Web Annotation Data Model**
-
-We have successfully analyzed and integrated the W3C Web Annotation Data Model into our development process. Here’s a summary of the key elements we are currently working with:
+### 1. **Implementation Plan**
 
 - **Annotation Structure**: Each annotation will consist of the following primary fields:
   - **`id`**: Unique identifier for each annotation.
@@ -50,17 +48,7 @@ Our back-end system will manage annotation data using the following structure:
 
 ## Future Plans and Implementation Roadmap
 
-### 1. **Enhancing Annotation Features**
-
-Our goal is to extend the capabilities of the Web Annotation Data Model to suit the needs of our users. The following features will be added in future iterations:
-
-- **Rich Media Annotations**: In addition to text-based annotations, we plan to support multimedia annotations (e.g., images, videos) that can be embedded in the annotation body.
-  
-- **Versioning and History**: We will implement version control for annotations, allowing users to view annotation history, track changes, and restore previous versions.
-
-- **Collaborative Annotations**: By incorporating user roles and permissions, we plan to enhance collaboration features, allowing groups to annotate shared content with different levels of access and editing rights.
-
-### 2. **Cross-Platform Compatibility**
+### 1. **Cross-Platform Compatibility**
 
 To ensure that our annotation system is usable across various devices and platforms, we will focus on the following:
 
@@ -68,7 +56,7 @@ To ensure that our annotation system is usable across various devices and platfo
   
 - **Cross-Browser Testing**: We will perform rigorous cross-browser testing to ensure compatibility with all major browsers (Chrome, Firefox, Safari, Edge) and provide a consistent experience for users.
 
-### 3. **Interoperability with Other Systems**
+### 2. **Interoperability with Other Systems**
 
 We understand the importance of **data portability** and **interoperability** with other annotation systems. As part of our future plans:
 
@@ -76,15 +64,13 @@ We understand the importance of **data portability** and **interoperability** wi
 
 - **Integration with Other Tools**: We plan to integrate our annotation system with popular content management systems (CMS) and learning management systems (LMS) to increase its utility in research, education, and content management workflows.
 
-### 4. **Testing and Debugging**
+### 3. **Testing and Debugging**
 
 We will implement a comprehensive testing and debugging process to ensure the robustness of the annotation system:
 
 - **Unit and Integration Tests**: Automated tests will be created for both the front-end and back-end components to verify the functionality of the annotation system.
-  
-- **User Acceptance Testing (UAT)**: We will involve actual users to test the annotation functionality in real-world scenarios and gather feedback for further improvements.
 
-### 5. **Security Considerations**
+### 4. **Security Considerations**
 
 As part of ensuring data integrity and user privacy, we will:
 
@@ -93,6 +79,6 @@ As part of ensuring data integrity and user privacy, we will:
 
 ## Conclusion
 
-We have made significant progress in implementing the **W3C Web Annotation Data Model** into our software. Our current focus is on integrating front-end and back-end components while ensuring adherence to the model’s standards. Looking forward, we will expand the feature set to support rich media, collaboration, and cross-platform compatibility. Our roadmap includes ensuring interoperability with other systems, enhancing user engagement, and implementing robust security measures.
+We have made some progress in implementing the **W3C Web Annotation Data Model** into our software. Our current focus is to first understand the fundamentals of the annotation mechanism and the standard, then to integrate front-end and back-end components while ensuring adherence to the model’s standards. Our roadmap includes ensuring interoperability with other systems, enhancing user engagement, and implementing robust security measures.
 
-With these plans in place, we are confident that our annotation system will provide a powerful tool for content annotation and interaction on the web.
+With these plans in place, we are confident that our annotation system will provide a powerful tool for content annotation and interaction on the frontend.
