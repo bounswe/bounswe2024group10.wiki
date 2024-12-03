@@ -91,11 +91,7 @@ As we handle sensitive financial data, ensuring data integrity and user privacy 
 
 ### 5. **Domain-Specific Features**
 
-To further tailor the annotation system to the finance domain, we are considering the following domain-specific features:
-
-- **Asset-specific Annotations**: Users will be able to annotate financial assets, such as stocks, bonds, or commodities, with insights, comments on performance, or external data. For example, users could annotate a company’s earnings report with a commentary on the company’s future prospects.
-  
-- **Portfolio Annotations**: Portfolio managers and investors will be able to annotate individual assets within their portfolios, providing insights on performance, investment strategy, or external market events affecting their assets.
+To further tailor the annotation system to the finance domain, we are considering the following domain-specific feature:
 
 - **Post Annotations**: Users will also have the ability to annotate posts within the application, such as news articles, financial analysis, or market updates. These annotations could include comments, questions, or links to additional resources that provide further context or analysis. For instance, a user might annotate a news article about a company’s merger announcement with an analysis of how the merger will affect the stock price or offer a link to a previous post or report that provides further background. This feature will foster collaboration and discussion around financial news and insights, enabling users to contribute their perspectives and share valuable information.
 
@@ -103,6 +99,6 @@ To further tailor the annotation system to the finance domain, we are considerin
 
 ## Conclusion
 
-We have made substantial progress in implementing the **W3C Web Annotation Data Model** into our finance application. Our current focus is on understanding the standard, integrating front-end and back-end components, and ensuring adherence to the model’s standards. Our roadmap includes cross-platform compatibility, interoperability with other systems, and domain-specific features like asset-specific annotations and portfolio tracking.
+We have made substantial progress in implementing the **W3C Web Annotation Data Model** into our finance application. Our current focus is on understanding the standard, integrating front-end and back-end components, and ensuring adherence to the model’s standards. Our roadmap includes cross-platform compatibility, interoperability with other systems, and domain-specific features like asset-specific annotations and post annotation.
 
 By following this plan, we aim to create a comprehensive and flexible annotation system that supports the diverse needs of users within the finance sector. Our annotation system will provide a powerful tool for content annotation, collaboration, and enhanced financial analysis in our application.
