@@ -1,6 +1,6 @@
-# Web Annotation Data Model - Status and Future Plans
-
 ## Introduction
+
+Chosen standard: **W3C Web Annotation Data Model**
 
 The **W3C Web Annotation Data Model** is a robust standard developed by the World Wide Web Consortium (W3C) to enable users to annotate web content in a structured and interoperable manner. It allows users to add comments, highlights, tags, and references to specific parts of a webpage, which can then be shared, stored, and displayed across different platforms. We have undertaken the task of implementing this model into our software, creating an interface that supports user-generated annotations. This document provides an overview of our progress, our adherence to standards, and our future plans for implementation.
 
