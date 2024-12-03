@@ -44,67 +44,31 @@
 
 
 
+### **Test Case 1: Sign-Up Web (SUCCESS)**
 
+- **Test ID**: 1  
+- **Title**: Sign-Up Web (SUCCESS)  
+- **Designed By**: Oğuzhan Tuncer
+- **Related Requirements**: 1.1.1.1 and 1.1.1.1.1  
 
+#### **Pre-Conditions**  
+1. This is a new user who is not yet registered in the system.  
 
+#### **Steps**
 
+| **Step No.** | **Actions**                                   | **Input Data**                                             | **Expected Output**                       | **Actual Output**                       | **Result**  |
+|--------------|-----------------------------------------------|------------------------------------------------------------|-------------------------------------------|-----------------------------------------|-------------|
+| 1            | User navigates to the "Sign-Up" page and presses the "Next" button | -                                                          | The "Sign-Up" page appears.               | The "Sign-Up" page appears.             | Success     |
+| 2            | User fills in the required fields in Step 1   | Name: John Doe<br>Email: johndoe@example.com<br>Password: password123<br>Username: johndoe | Fields are filled successfully.           | Fields are filled successfully.         | Success     |
+| 3            | User presses the "Next" button               | -                                                          | The user is navigated to Step 2.          | The user is navigated to Step 2.        | Success     |
+| 4            | User selects a user type and submits the form | User Type: Beginner                                        | User becomes a member of the application. | User becomes a member of the application.| Success     |
 
+#### **Post-Conditions**  
+- The user's information is successfully stored in the system.  
+- The user is now a registered member of the application.  
 
+---
 
+### **Test Execution Details**
 
-
-
-## TEST CASE 3
-##### Test ID: 3.1
-##### Title: Search user
-##### Designed By: Gülşen Sabak
-##### Related Requirements: 1.1.1.1.1.1, 1.1.3.2.
-##### Pre-Conditions:
-1.	User is signed-in to the system.
-2.	User is currently on a Search Page
-
-| Steps | Actions | Input Data| Expected Output| Actual Output | Result| 
-| --- | --- | --- | --- | --- | --- |
-| 1 | Click search icon from bottom bar | gulsen | - | - | Success| 
-| 2 | Click search button on search bar. | - | Search page will be displayed. The user which has username “gulsen” will be shown | The user “gulsen” is shown | Success | 
-
-##### Post-Conditions:
-
---------------------------------------------------------------------
-
-##### Test ID: 3.2
-##### Title: Search species
-##### Designed By: Gülşen Sabak
-##### Related Requirements: 1.1.1.1.1.1, 1.1.3.1.
-##### Pre-Conditions:
-1.	User is signed-in to the system.
-2.	User is currently on a Search Page
-
-| Steps | Actions | Input Data| Expected Output| Actual Output | Result| 
-| --- | --- | --- | --- | --- | --- |
-| 1 | Click search icon from bottom bar | Egyptian Goose | - | - | Success| 
-| 2 | Click the search button on the search bar. | - | Search page will be displayed. The same family members with the species are shown. Also, the properties of the species is shown. | Search page will be displayed. The same family members with the species are shown. Also, the properties of the species is shown. | Success | 
-
-##### Post-Conditions:
-
-----------------------------------------------------------------------
-
-##### Test ID: 3.3
-##### Title: Search by family
-##### Designed By: Oğuzhan Tuncer
-##### Related Requirements: 1.1.1.1.1.1, 1.1.3.2.
-##### Pre-Conditions:
-1.	User is signed-in to the system.
-2.	User is currently on a Search Page
-
-| Steps | Actions | Input Data| Expected Output| Actual Output | Result| 
-| --- | --- | --- | --- | --- | --- |
-| 1 | Click search icon from bottom bar | house cat | - | - | Success| 
-| 2 | Click the search button on the search bar. | - | Search page will be displayed. The same family members with the species are shown. | Search page will be displayed. The same family members with the species are shown. | Success | 
-
-##### Post-Conditions:
-
-
-
-
-
+The above test verifies that the **Sign-Up** process for the web platform works correctly when all the required inputs are provided. It validates the multi-step form's ability to handle user navigation, input validation, and successful completion of the registration process. 
