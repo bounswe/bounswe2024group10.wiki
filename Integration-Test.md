@@ -1,6 +1,6 @@
 ## TEST CASE 1
 ##### Test ID: 1
-##### Title: Sign Up (SUCCESS)
+##### Title: Sign Up Mobile (SUCCESS)
 ##### Designed By: Gülşen Sabak
 ##### Related Requirements: 1.1.1.1. and 1.1.1.1.1.
 ##### Pre-Conditions:
