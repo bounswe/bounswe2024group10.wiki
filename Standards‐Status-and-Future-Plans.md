@@ -4,6 +4,12 @@ The **W3C Web Annotation Data Model** is a robust standard developed by the Worl
 
 ## Current Status
 
+### 0. **Understanding the Standard**
+
+After choosing this standard as a team with some advice of one of our TAs (Kutay hoca), we did some search about this standard. Accordingly, we have done a documentation linked [here](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation); we we have explained what the **Web Annotation Data Model** is for, its benefits, and some basics about its implementation. 
+
+It should be emphasised that the implementation of the standard will be independent of our application, as otherwise we would violate fundamentals of a "standard".
+
 ### 1. **Implementation Plan**
 
 - **Annotation Structure**: Each annotation will consist of the following primary fields:
@@ -61,8 +67,6 @@ To ensure that our annotation system is usable across various devices and platfo
 We understand the importance of **data portability** and **interoperability** with other annotation systems. As part of our future plans:
 
 - **Exporting Annotations**: We will implement features to export annotations in various formats (such as RDF, JSON-LD) to facilitate sharing and integration with other tools or platforms.
-
-- **Integration with Other Tools**: We plan to integrate our annotation system with popular content management systems (CMS) and learning management systems (LMS) to increase its utility in research, education, and content management workflows.
 
 ### 3. **Testing and Debugging**
 
