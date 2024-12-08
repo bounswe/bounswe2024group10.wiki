@@ -19,6 +19,7 @@
 
 
 ## 🎯 Meetings
+- [08.12.2024 -- Seventh Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#dec-08-2024---seventh-meeting)
 - [13.10.2024 -- Sixth Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-13-2024---sixth-meeting)
 - [08.10.2024 -- Fifth Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-08-2024---fifth-meeting)
 - [06.10.2024 -- Fourth Meeting](https://github.com/bounswe/bounswe2024group10/wiki/Meeting-Notes#oct-06-2024---fourth-meeting)
