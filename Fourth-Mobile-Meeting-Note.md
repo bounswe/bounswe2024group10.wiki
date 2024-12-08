@@ -58,5 +58,6 @@
 | Action | Assignee | Deadline |
 | --- | --- | --- |
 | [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
-| [#487](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
-| [#488](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
+| [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | Gülşen Sabak | Dec 10 2024 |
+| [#488](https://github.com/bounswe/bounswe2024group10/issues/488) | Gülşen Sabak | Dec 10 2024 |
+| [#489](https://github.com/bounswe/bounswe2024group10/issues/489) | Hüseyin Karataş | Dec 10 2024 |
