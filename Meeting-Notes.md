@@ -1,3 +1,64 @@
+# Dec 08, 2024 - Seventh Meeting
+### ⏰ Time: 
+* 19.00 - 19.30
+### 👥 Channel: 
+* Google Meet
+### ✏️ Note taker: 
+* ✅ Gülşen Sabak
+### ✅ Participants:
+* ✅ Hüseyin Karataş
+* ✅ Gülşen Sabak
+* ✅ Mesut Melih Akpınar
+* ✅ Oğuzhan Tuncer
+
+    
+### 📝 Agenda:
+1. **Backend**  
+   - Ensure the "views count" for posts is returned.  
+
+2. **Endpoints**  
+   - Fix and implement endpoints for:  
+     - *For You*  
+     - *Followed Topics*  
+     - *Followed People*  
+
+3. **Explore Section**  
+   - Separate "Popular" and "Recent" categories.  
+   - Create a dedicated search functionality within Explore.  
+
+4. **User Type**  
+   - Return the user type in API responses.  
+
+5. **User Profile Endpoint**  
+   - Create an endpoint at `api/user/profile` to return:  
+     - Username  
+     - Avatar  
+     - Number of posts  
+     - Number of followers  
+     - Follow status (whether the current user is following them)  
+     - Popular and recent posts  
+
+6. **Subforum Model**  
+   - Add a `color` field to allow admins to select a color for subforums.  
+
+7. **My Portfolio Section**  
+   - Ensure the assets’ images are returned in the response.  
+
+8. **Date Fields**  
+   - Ensure the date is returned for posts and comments where it's currently missing.  
+
+### 💬 Discussion:
+* Discussed adherence to W3 standards.
+
+### 🛠️ Action Items: 
+   
+| Action | Assignee | Deadline |
+| --- | --- | --- |
+| [link]() |  | |
+
+
+
+
 # Oct 13, 2024 - Sixth Meeting
 ### ⏰ Time: 
 * 23:00 - 23:15
