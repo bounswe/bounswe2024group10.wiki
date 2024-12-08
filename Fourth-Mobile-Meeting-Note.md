@@ -1,4 +1,4 @@
-# Oct 19, 2024 - Third Meeting
+# Dec 8, 2024 - Fourth Meeting
 ### ⏰ Time: 
 * 18.30 - 19.00
 
@@ -23,7 +23,7 @@
    - Ensure the `admin` type is returned correctly in API responses.  
 
 4. **Subforum Visibility**  
-   - Hide "Create Subforum" option if the user type is `admin` (*Assignee: Gülşen*).  
+   - Hide "Create Subforum" option if the user type is not `admin` (*Assignee: Gülşen*).  
 
 5. **Profile**  
    - Implement the "Followings" section in the profile (*Assignee: Gülşen*).  
@@ -36,7 +36,7 @@
    - Implement the "My Posts" section in the profile (*Assignee: Gülşen*).  
 
 8. **Tag Details**  
-   - Create a page to display posts related to a specific tag when clicked (*Assignee: Everyone*).  
+   - Create a page to display posts related to a specific tag when clicked (*Assignee: Everyone*). This has a low priority.
 
 9. **Post Views**  
     - Ensure the "views count" for posts is returned from the backend.  
@@ -49,12 +49,14 @@
 
 
 ### 💬 Discussion:
-* Discussions were held about what we want from backend.
-* Discussions were held about W3C standards.
+* Discussions were held about what we want from backend. We decided that some backend functionalities need improvement and some of them returns missing fields according to our design. So we took notes for declaring those to backend team in the following general team meet.
+* Also we talked about the data fetching method of our application. For screens or views that includes tabs for multiple data views, we decided to use a separate backend endpoints for higher speed and less response time. This will also be talked in the general meeting and related issues will be generated for backend team.
 
 
 ### 🛠️ Action Items: 
    
 | Action | Assignee | Deadline |
 | --- | --- | --- |
-| [#link]() |  |  |
+| [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
+| [#487](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
+| [#488](https://github.com/bounswe/bounswe2024group10/issues/486) | Gülşen Sabak | Dec 10 2024 |
