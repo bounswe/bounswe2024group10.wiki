@@ -34,3 +34,4 @@ MOBIL:
 
 Issues:
 * [Document scenarios](https://github.com/bounswe/bounswe2024group10/issues/496)
+* [Fix & add endpoints](https://github.com/bounswe/bounswe2024group10/issues/498)
