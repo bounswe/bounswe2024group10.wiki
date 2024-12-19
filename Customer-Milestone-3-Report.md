@@ -34,14 +34,16 @@ The project is on track, with all major features implemented and tested. Documen
 ## Final Release Notes
 ## Changes from the Previous Milestone
 ## Reflections and Lessons Learned
-## What could have been done Differently
+## What could have been done differently
+
+During our project, we had some setbacks including both minor and major ones as a team. Our first -and probably the foremost- issue was the general time management & effort distribution during the project. Most of our contributions were provided just some days ago between our major milestones (Customer Presentation 1,2; and the Final Milestone) and other times our repository was much more stable. Our overall effort can be more equally distributed which would provide a constant ongoing progess to the project, as well as establishing more harmony between our subteams (web, mobile, and backend) and lower our stress accordingly. Another thing we might have done differently is the communication & progress tracking inside and in-between frontend and backend teams. At some parts of the project, the frontend teams were way ahead of the backend team, which resulted in a rush at the backend team trying to provide necessary endpoints to the frontend teams, while frontend teams were at the same time trying to connect their pages to these endpoints; and when everything was combined with code bugs and lack of time, things did not go very well for us unfortunately. Some other things which can be done differently include more equal task distribution inside our subteams, using GitHub in a more effective manner, etc.
 
 # Progress Based on Teamwork
 ## Summary of Work
 | Name                     | Summary of Work       |
 |--------------------------|-----------------------|
-| Mesut Melih Akpınar     |                        |
-| Yusuf Kağan Çiçekdağ     |                       |
+| Mesut Melih Akpınar      |                       |
+| Yusuf Kağan Çiçekdağ     | Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints, writing reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports), giving support to team members in related tasks, especially during Lab hours |
 | Oğuzhan Tuncer           |                       |
 | Gülşen Sabak             |                       |
 | Hüseyin Karataş          |                       |
