@@ -263,6 +263,10 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 ## User Scenarios and mockups
 ## Project Plan
 ## Unit Tests
+Below are links for our prepared unit tests:
+1-) [Post Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/PostServiceUnitTest.java)
+2-) [Subforum Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/SubforumServiceUnitTest.java)
+3-) [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
 
 
 # Software Package
