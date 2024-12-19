@@ -52,6 +52,7 @@
 
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Customer-Milestone-1-%E2%80%90-Report)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-2-Report)
+* [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report)
 
 </details>
 
