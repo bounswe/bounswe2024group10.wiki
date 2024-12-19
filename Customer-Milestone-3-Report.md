@@ -1,0 +1,345 @@
+# Project Status Summary
+
+## Overview
+
+Tradeverse Forum is a web application designed to facilitate discussions on financial news, analyses, and related topics. It provides users with a collaborative platform to share insights and engage in interactive discussions about various financial assets, aided by real-time data.
+
+## Current Status
+
+The Tradeverse project is successfully deployed and operational. The following functionalities have been implemented:
+
+- **User Registration and Authentication**: Users can register and log in securely using JWT-based authentication.
+- **Interactive Features**:
+  - Users can create posts, comment, like/dislike, and interact with others' content.
+  - Users can annotate posts and comments using the W3C Annotation Standard.
+  - Annotations are displayed on the right side of the screen, allowing users to view and interact with them.
+  - When a user mentions a stock in their post, an interactive chart showing recent price changes is displayed. This enhances posts with real-time stock data visualization.
+- **User Profiles and Portfolios**:
+  - Users can create and manage a personal portfolio.
+  - Profiles include customizable user information and user types selected during registration.
+  - User types include: Beginner, Day Trader, Investor, Finance Enthusiast, and Finance Analyst.
+- **Subforums**:
+  - Subforums enable users to participate in niche discussions, e.g., NASDAQ, Crypto.
+  - New subforums can be created dynamically to expand the scope of the forum.
+  
+## Achievements
+
+1. The platform is fully deployed and accessible to users.
+2. Real-time updates on financial assets are integrated, enhancing the interactivity of discussions.
+3. W3C standards for annotations are implemented, elevating the platform's compliance and usability.
+4. An extensive and intuitive user interface supports both beginners and seasoned finance professionals.
+
+The project is on track, with all major features implemented and tested. Documentation and deployment processes have been streamlined to ensure ease of maintenance and scalability.
+## Status of Deliverables 
+## Final Release Notes
+## Changes from the Previous Milestone
+## Reflections and Lessons Learned
+## What could have been done Differently
+
+# Progress Based on Teamwork
+## Summary of Work
+| Name                     | Summary of Work       |
+|--------------------------|-----------------------|
+| Mesut Melih Akpınar     |                        |
+| Yusuf Kağan Çiçekdağ     |                       |
+| Oğuzhan Tuncer           |                       |
+| Gülşen Sabak             |                       |
+| Hüseyin Karataş          |                       |
+| Ömer Faruk Erzurumluoğlu |                       |
+| Nazlıcan Aka             |                       |
+| Yasin Atlı               |                       |
+| Onur Kafkas              |                       |
+
+## Software Requirements (Copied from the prev milestone, to be edited)
+### Functional Requirements
+* #### 1.1. User Requirements
+
+ * 1.1.1. Account
+    * 1.1.1.1. ✅ Users shall be able to open an account.
+        * 1.1.1.1.1. ⚠️ Users **shall** enter their unique e-mail, unique username, and password to open an account to become a registered user.  
+            * 1.1.1.1.1.1. ✅ Registered users **shall be able to** enter the application using their own username and password.
+            * 1.1.1.1.1.2. ❌ Registered users **should be able to** make the application remember their username and password. 
+        * 1.1.1.1.2. ❌ Registered users **shall be able to** put up a profile picture. 
+            * 1.1.1.1.2.1. ❌ Registered users **shall be able to** change their profile pictures.
+            * 1.1.1.1.2.2. ❌ Registered users **shall be able to** delete their profile pictures.
+        * 1.1.1.1.3. ⚠️ Registered users **shall be able to** write their personal information in their personal pages while either creating their account or after registering the application.
+            * 1.1.1.1.3.1. ❌ Registered users **shall be able to** change this information. 
+    * 1.1.1.2. ✅ Guest users **shall be able to** use the application.
+        * 1.1.1.2.1. ✅ Guest users **shall be able to** see the content of the forum.
+    * 1.1.1.3. ✅ Registered users **shall** enter their e-mail or username and password to re-enter their account if they are logged out.
+    * 1.1.1.4. ❌ Admin user **shall be able to** block another authenticated user. 
+    * 1.1.1.5. ❌ Admin users **shall be able to** unblock another authenticated user.
+    * 1.1.1.6. ❌ Registered users **shall be able to** delete their accounts. 
+    * 1.1.1.7. ❌ Registered users **shall be able to** change their password. 
+    * 1.1.1.8. ❌ Registered users **shall be able to** follow the subforum topics.
+    * 1.1.1.9. ❌ Registered users **shall be able to** unfollow the subforum topics.
+    * 1.1.1.10. ❌ Registered users **shall be able to** follow the other users.
+    * 1.1.1.11. ❌ Registered users **shall be able to** unfollow the other users.
+    * 1.1.1.12. ⚠️ Registered users **shall be able to** choose a user tag according to their interests in finance.
+        * 1.1.1.12.1. ⚠️ Registered users **shall be able to** choose one of the four user tags, which are investors, day traders, Financial Analysts/Researchers, or Financial Enthusiasts.
+        * 1.1.1.12.2. ❌ Registered users **shall be able to** change their user tag to another user tag.
+
+
+
+* 1.1.2. Posts 
+    * 1.1.2.1. ❌ Registered users **shall be able to** post forum posts.
+    * 1.1.2.2. ❌ Registered users **shall be able to** like posts.
+       * 1.1.2.2.1. ⚠️ Users **shall be able to** see how many users have liked a post. 
+    * 1.1.2.3. ❌ Registered users **shall be able to** unlike a post. 
+    * 1.1.2.4. ❌ Registered users **shall be able to** dislike posts.
+       * 1.1.2.4.1. ⚠️ Users **shall be able to** see how many users have disliked a post.
+    * 1.1.2.5. ❌ Registered users **shall be able to** remove a dislike from a post.
+    * 1.1.2.6. ❌ Registered users **shall be able to** comment on posts.
+       * 1.1.2.6.1. ⚠️  Users **shall be able to** see the comments.
+    * 1.1.2.7. ❌ Registered users **shall be able to** delete their comment on a post.
+    * 1.1.2.8. ❌ Users **shall be able to** find information about the financial assets in the post.
+    * 1.1.2.10. ❌ Guest users **shall be able to** post charts of financial assets.
+    * 1.1.2.11. ❌ Registered users **shall be able to** delete their posts.
+
+ * 1.1.3. Search 
+      * 1.1.3.1. ⚠️ Users **shall be able to** search forums based on their name. 
+      * 1.1.3.2. ⚠️ Users **should be able to** search post and forums by their related tags.   
+
+##### 1.1.4 Forum Topics and Discussions
+* 1.1.4.1 ❌ Registered users **shall be able to** create new topics related to financial assets. 
+* 1.1.4.2 ❌ Registered users **shall be able to** like, unlike, dislike, and undislike posts.
+* 1.1.4.3 ❌ Registered users **shall be able to** write comments under posts.
+* 1.1.4.4 ❌ Registered users **shall be able to** delete their own posts and comments. 
+* 1.1.4.5 ❌ Registered users **shall be able to** edit their own posts and comments. 
+* 1.1.4.6 ❌ Registered users **shall be able to** add a title, description, and public tags while creating a post. 
+* 1.1.4.7 ❌ Registered users **shall be able to** upload images while creating a post.
+* 1.1.4.8 ❌ Registered users **shall be able to** comment under posts and reply to comments. 
+* 1.1.4.9 ❌ Registered users **shall be able to** create posts to share opinions, questions, etc. 
+
+##### 1.1.5 Subforum Management
+* 1.1.5.1 ❌ Admin users **shall be able to** create subforums (e.g., Bitcoin, Borsa Istanbul). 
+* 1.1.5.2 ❌ Admin users **shall be able to** delete subforums. 
+* 1.1.5.3 ❌ Admin users **shall be able to** ban users.
+* 1.1.5.4 ❌ Admin users **shall be able to** add only one base tag to the subforums.
+
+
+##### 1.1.6 News Filtering
+* 1.1.6.1 ⚠️ Registered user **shall be able to** categorize news articles by asset type and relevance.
+* 1.1.6.2 ⚠️ Registered  user **shall be able to** filter forum news based on desired financial assets.
+* 1.1.6.3 ⚠️ Registered  user **should be able to** set up personalized news feeds for selected assets.
+
+##### 1.1.7 Portfolio Sharing
+* 1.1.7.1 ❌ Registered user **shall be able to** create and share their own financial portfolios.
+* 1.1.7.2 ❌ Registered user **should be able to** set privacy levels for their portfolios (public, friends-only, private).
+* 1.1.7.3 ❌ Registered user **shall be able to** view portfolio performance metrics and analytics.
+* 1.1.7.4 ❌ The registered user who has portfolios in the application **shall not be able to** share his/her portfolios on feeds. 
+* 1.1.7.5 ❌ The registered user who has portfolios in the application **shall be able to** change the visibility of his/her portfolios on his/her profile page.
+
+
+
+
+#### 1.2 System Requirements
+##### 1.2.1 Financial Asset Integration
+
+* 1.2.1.1 ❌ The system **shall be able to** provide the current values of financial assets mentioned in the topics.
+* 1.2.1.2 ❌ The system **shall be able to** retrieve financial data from reliable third-party APIs.
+* 1.2.1.3 ❌ The system **should be able to** update financial asset values in real-time or at regular intervals.
+
+#### 1.2.2 Search and Navigation
+* 1.2.2.1 ⚠️ The system **shall be able to** provide a search function to find topics, users, and assets.
+* 1.2.2.2 ❌ The system **should be able to** offer advanced search filters (e.g., date range, asset type).
+
+
+
+
+---
+
+###  🛠️ 2. Non-Functional Requirements
+
+#### 2.1 Performance
+
+* 2.1.1 ⚠️ The system **shall** load pages within 6 seconds under normal network conditions. 
+* 2.1.2 ⚠️ The system **should** handle up to 100 concurrent users without performance degradation.
+
+#### 2.2 Security
+
+* 2.2.1 ⚠️ The system **shall** encrypt user passwords and sensitive data.
+* 2.2.2 ⚠️ The system **should** implement measures against common web vulnerabilities (e.g., SQL injection, XSS).
+* 2.2.3 ⚠️  The system **shall** comply with relevant data protection regulations.
+
+#### 2.3 Usability
+
+* 2.3.1  ⚠️ The system **shall** have an intuitive and user-friendly interface.
+* 2.3.2 ✅ The system **should** be accessible on various devices (desktop, tablet, mobile).
+* 2.3.3 ⚠️ The system **should** follow UI/UX best practices for navigation and layout.
+* 2.3.4 ⚠️ The system **shall** allow easy navigation between different sections of the forum.
+
+#### 2.4 Scalability
+
+* 2.4.1 ⚠️ The system **should** be designed in a sustainable manner in order to accommodate future growth in user base and functionality.
+* 2.4.2 ✅ The system **shall** use scalable technologies and architectures.
+
+#### 2.5 Reliability and Availability
+
+* 2.5.1 ⚠️ The system **shall** have an uptime of 99.5% excluding scheduled maintenance.
+* 2.5.2 ❌ The system **should** implement data backup and recovery mechanisms.
+
+#### 2.6 W3S Web Annotation
+* 2.6.1 Annotation Capability
+  * 2.6.1.1 ❌ The system shall support W3C Web Annotation standards, enabling users to annotate posts, comments, and financial analysis sections with text, 
+   tags, and links.
+  * 2.6.1.2 ❌  The system shall support various annotation types, such as highlighting, commenting, and linking within content.
+
+* 2.6.2 Annotation Storage and Retrieval
+   * 2.6.2.1 ❌ The system shall securely store annotations, associating them with the relevant content and users.
+   * 2.6.2.2 ❌ Users shall be able to retrieve their own and view others' annotations on relevant content.
+* 2.6.3 W3C Compliance
+   * 2.6.3.1 ❌ The system shall adhere to W3C Web Annotation standards, ensuring compatibility and consistency with external platforms and future technologies.
+
+## API Endpoints
+
+
+## User Interface / User Experience
+### Links
+- [Annotation](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/annotation.module.css)
+- [Comment](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/comment.module.css)
+- [Feed](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/feed.module.css)
+- [Post](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/post.module.css)
+- [Post Header](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/postHeader.module.css)
+- [Home Page](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/style.module.css)
+- [Subforum Navbar](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/subforumNavbar.module.css)
+
+### Images (to be added)
+
+## W3C Standard - Annotations
+
+-   **Standard Adoption**:  
+    We adopted the **W3C Web Annotation Data Model** to structure annotations, ensuring compliance with international web standards.
+    
+-   **Annotation Features**:
+    
+    -   Users can annotate text within posts and comments.
+    -   Annotations are displayed contextually on the right-hand side of the screen for easy accessibility.
+    -   Both posts and comments can have multiple annotations, allowing users to highlight and discuss specific parts.
+-   **Backend Implementation**:
+    
+    -   The backend was designed to handle storing and retrieving annotations as JSON-LD (Linked Data).
+    -   Annotations are linked to specific posts or comments using unique identifiers.
+    -   RESTful endpoints for annotation CRUD (Create, Read, Update, Delete) operations were developed.
+-   **Frontend Integration**:
+    
+    -   A user-friendly annotation tool was integrated into the post/comment view. Users can select text and create an annotation with a simple interface.
+    -   Annotations are displayed in a sidebar, showing details such as the selected text, user who created the annotation, and any associated comments.
+-   **Real-Time Updates**:
+    
+    -   Annotations are synced in real time using WebSockets. Users viewing a post can see new annotations without refreshing the page.
+-   **Permissions and Visibility**:
+    
+    -   Annotations are user-specific, with options to make them public or private.
+    -   Public annotations are visible to all users, fostering collaborative discussions.
+    -   Private annotations are restricted to the user who created them.
+-   **Use Cases**:
+    
+    -   Highlighting key points in financial analyses.
+    -   Adding clarifications or insights to specific phrases in posts.
+    -   Enhancing discussions with targeted feedback or questions.
+
+## Scenarios
+
+# Project Artifacts
+## User Manual
+## System Manual
+## Software Requirements Specification
+## Software Design Documents
+## User Scenarios and mockups
+## Project Plan
+## Unit Tests
+
+
+# Software Package
+## Build Instructions
+### Prerequisites
+
+1.  Ensure Docker and Docker Compose are installed on your machine.
+    
+2.  Clone the repository:
+    
+    ```
+    git clone https://github.com/bounswe/bounswe2024group10.git
+    cd bounswe2024group10
+    ```
+    
+
+### Configuration
+1.  Edit `docker-compose.yaml` to update the database credentials if needed:
+    
+    ```
+    MYSQL_ROOT_PASSWORD=rootpassword
+    MYSQL_DATABASE=tradeverse
+    MYSQL_USER=tradeuser
+    MYSQL_PASSWORD=tradepassword
+    ```
+    
+
+### Building and Running with Docker
+
+1.  Build and run the application:
+    
+    ```
+    docker-compose up --build
+    ```
+    
+    This command will:
+    
+    -   Build the backend and frontend applications.
+        
+    -   Start the MySQL database.
+        
+2.  Once running:
+    
+    -   Access the main application at `http://localhost:3000/`.
+        
+    -   Access the backend API at `http://localhost:8080/api/`.
+        
+    -   Access the database at `http://localhost:3306/`.
+        
+
+### Mobile Application Setup
+
+1.  Clone the mobile project repository:
+    
+    ```
+    git clone <your-mobile-repo-url>
+    cd mobile/tradeverse
+    ```
+    
+2.  Install dependencies:
+    
+    ```
+    npm install
+    ```
+    
+3.  Start the development server:
+    
+    ```
+    npm start
+    ```
+    
+4.  Run the mobile application on an emulator or physical device:
+    
+    -   For Android: Use Android Studio or scan the QR code with the Expo Go app.
+        
+
+### Building the Mobile APK
+
+1.  Install the EAS CLI:
+    
+    ```
+    npm install -g eas-cli
+    ```
+    
+2.  Build the APK:
+    
+    ```
+    eas build --platform android
+    ```
+    
+3.  Download and install the APK on your Android device.
+
+
+
