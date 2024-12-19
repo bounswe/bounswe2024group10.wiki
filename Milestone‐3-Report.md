@@ -204,7 +204,7 @@ The project is on track, with all major features implemented and tested. Documen
 - [Home Page](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/style.module.css)
 - [Subforum Navbar](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/subforumNavbar.module.css)
 
-### Images (to be added)
+### Images (eklencek)
 
 ## W3C Standard - Annotations
 
