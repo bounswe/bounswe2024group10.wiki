@@ -1679,9 +1679,22 @@ All pages must include:
  * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams)
  * [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram)
 
-## User Scenarios and mockups
+## User Scenarios and Mockups
+
+Below are our user group scenarios, user scenarios and mockups; in addition to the ones given at []():
+
+* [Group 1 Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
+* [Group 2 Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2)
+* [User Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1)
+* [User Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Scenario)
+* [User Scenario 3](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-3)
+* [User Scenario 6](https://github.com/bounswe/bounswe2024group10/wiki/Finance-Forum-%E2%80%90-Scenario-6)
+* [User Scenario 7](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-7)
+* [User Scenario 8](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-8)
+* [Mock-Ups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups)
+
 ## Project Plan
-Project plan is created using project libre, [link](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan-3.pod)
+Project plan is created using Project Libre, [link](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan-3.pod)
 ## Unit Tests
 
 Below are links for our prepared unit tests:
