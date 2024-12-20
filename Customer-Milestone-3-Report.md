@@ -1507,21 +1507,31 @@ Link for unit tests that I implemented:
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
   | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
 
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  |  |  |  |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+
+
 
 ### PRs
   | Task Name | Related PR |
   | --- | --- |
-  |  |  |
+  | Refactor everything related to assets | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
 
 ### Additional Information
-
-
+* Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
+* Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
 
 
 # Software Package
