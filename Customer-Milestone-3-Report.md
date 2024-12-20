@@ -113,7 +113,7 @@ During our project, we had some setbacks including both minor and major ones as 
 ## Summary of Work
 | Name                     | Summary of Work       |
 |--------------------------|-----------------------|
-| Mesut Melih Akpınar      |  Led the backend development, refactored all the codebase in order to reduce technical debt. Designed the current backend architecture, distributed tasks. Implemented asset endpoints and created the portfolio logic. Scraped Yahoo Finance to get the YahooFinance links of assets. Changed the request/response structure of all subforum/post/comment endpoints. Designed and implemented For You/Explore algorithms.                    |
+| Mesut Melih Akpınar      |  Led the backend development, refactored all the codebase in order to reduce technical debt. Designed the current backend architecture, distributed tasks. Implemented asset endpoints and created the portfolio logic. Scraped Yahoo Finance to get the YahooFinance links of assets. Changed the request/response structure of all subforum/post/comment endpoints. Designed and implemented For You/Explore algorithms. Carried Base64 encoded photos to permanent storage to accelerate page-loading.                    |
 | Yusuf Kağan Çiçekdağ     | Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints, writing reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports), giving support to team members in related tasks, especially during Lab hours |
 | Oğuzhan Tuncer           |                       |
 | Gülşen Sabak             |                       |
@@ -1501,11 +1501,12 @@ Link for unit tests that I implemented:
 * Redesigned the request/response structure of all subforum, post, and comment endpoints.
 * Designed and implemented the "For You" and "Explore" algorithms.
 * Reviewed PRs from other backend members and some from other teams.
+* Carried Base64 encoded photos to permanent storage to accelerate page-loading.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  |  |  |  |
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
 
 
 ### Management related issues
