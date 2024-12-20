@@ -1305,7 +1305,8 @@ Link for unit tests that I implemented:
 
 
 
-## 2.2 Onur Kafkas
+
+## 2.4 Onur Kafkas
 ### Group: Group 10/Tradeverse, Subgroup: Frontend
 ### Responsibilities
   * Led the design and implementation of the personal profile page and user page.
@@ -1322,11 +1323,13 @@ Link for unit tests that I implemented:
 
 ### API contributions
   | Task Name | Related issue | Related PR |
+  | --- | --- | --- |
   | Account page endpoints | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#545](https://github.com/bounswe/bounswe2024group10/pull/545) |
   | User page endpoints | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
 
 ### Code related issues
   | Task Name | Related issue | Related PR |
+  | --- | --- | --- |
   | Navbar highlighting | - | [#468](https://github.com/bounswe/bounswe2024group10/pull/468) |
   | User page design | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
   | Routing for user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
@@ -1336,10 +1339,12 @@ Link for unit tests that I implemented:
 
 ### Management related issues
   | Task Name | Related issue |
+  | --- | --- |
   | Led the writing of Milestone 3 Report | [Milestone 3 Report](https://github.com/bounswe/bounswe2024group10/issues/563) |
 
 ### PRs
   | Task Name | Related PR |
+  | --- | --- |
   | User Page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
   | Account Page | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
 
