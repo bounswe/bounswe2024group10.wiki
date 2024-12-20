@@ -1215,6 +1215,14 @@ All pages must include:
 ## Project Plan
 ## Unit Tests
 
+Below are links for our prepared unit tests:
+
+1-) [Post Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/PostServiceUnitTest.java)
+
+2-) [Subforum Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/SubforumServiceUnitTest.java)
+
+3-) [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
+
 # Individual Documentation
 
 ## 2.1 Hüseyin Karataş
@@ -1316,14 +1324,6 @@ The refactored navigation structure not only simplified user journeys but also g
   * xxx
 
 
-
-Below are links for our prepared unit tests:
-
-1-) [Post Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/PostServiceUnitTest.java)
-
-2-) [Subforum Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/SubforumServiceUnitTest.java)
-
-3-) [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
 
 ## 2.3 Yasin ATLI 
 ### Group: Group 10/Tradeverse, Subgroup: Frontend / Backend
