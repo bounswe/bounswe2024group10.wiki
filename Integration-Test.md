@@ -34,7 +34,7 @@
 | Steps | Actions | Input Data| Expected Output| Actual Output | Result|
 | --- | --- | --- | --- | --- | --- | 
 | 1 | Click "Add Comment" button on comment section| - |An error message is displayed. | An error message is displayed. | Success| 
-| 2 | Write a comment in "Comment" text input. | How big cheetah | In UI comment is displayed| In UI comment is displayed | Success | 
+| 2 | Write a comment in "Comment" text input. | How an amazing asset | In UI comment is displayed| In UI comment is displayed | Success | 
 | 3 | Click the button to add the comment | - | In UI comment is displayed| In UI comment is displayed | Success | 
 
 ##### Post-Conditions:
