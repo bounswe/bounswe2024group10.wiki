@@ -595,7 +595,14 @@ Related ScreenShots will be given in same order.
 - [Home Page](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/style.module.css)
 - [Subforum Navbar](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/subforumNavbar.module.css)
 
-### Images (to be added)
+### Screenshots
+
+### Register and Login
+<img width="1265" alt="register" src="https://github.com/user-attachments/assets/ab6f4f3d-8aa7-4fd8-abae-d0bd7bddd491" />
+<img width="1268" alt="login" src="https://github.com/user-attachments/assets/e6d338be-0e6d-4910-9ee4-4b4758740abd" />
+
+
+
 
 ## W3C Standard - Annotations
 
