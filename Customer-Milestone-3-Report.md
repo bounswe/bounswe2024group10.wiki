@@ -1250,6 +1250,51 @@ Link for unit tests that I implemented:
 
 1-) [Follow service Unit Test](https://github.com/bounswe/bounswe2024group10/pull/550)
 
+
+## 2.4 Onur Kafkas
+### Group: Group 10/Tradeverse, Subgroup: Frontend
+### Responsibilities
+  * Led the design and implementation of the personal profile page and user page.
+  * Developed front-end components and integration with the backend through API connections.
+  * Managed the routing and navigation to ensure users could easily access their own profiles and view others’ profiles.
+  * Debugged and resolved issues across various pages to ensure consistent functionality and user experience.
+
+### Main contributions
+  * Created the layout and functionality of the personal profile and user pages, enhancing user interaction with their accounts.
+  * Integrated API calls to retrieve user data and posts, ensuring real-time updates.
+  * Implemented routing logic to switch between pages dynamically, improving the overall site navigation.
+  * Worked collaboratively with other team members to address design and technical challenges.
+
+
+### API contributions
+  | Task Name | Related issue | Related PR |
+  | Account page endpoints | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#545](https://github.com/bounswe/bounswe2024group10/pull/545) |
+  | User page endpoints | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+
+### Code related issues
+  | Task Name | Related issue | Related PR |
+  | Navbar highlighting | - | [#468](https://github.com/bounswe/bounswe2024group10/pull/468) | 
+  | User page design | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Routing for user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Portfolio addition to user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Account page access bug fix | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+  | Portfolio-account linking | | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
+### Management related issues
+  | Task Name | Related issue |
+  | Led the writing of Milestone 3 Report | [Milestone 3 Report](https://github.com/bounswe/bounswe2024group10/issues/563) |
+
+### PRs
+  | Task Name | Related PR |
+  | User Page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
+  | Account Page | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
+### Additional Information
+  * For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.
+
+
+
+
 # Software Package
 ## Build Instructions
 ### Prerequisites
