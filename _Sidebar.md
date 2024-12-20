@@ -1,4 +1,5 @@
 ## 💻 Project
+* [--scratch--](https://github.com/bounswe/bounswe2024group10/wiki/Scratch-Page)
 * [Milestone 2 plan](https://github.com/bounswe/bounswe2024group10/wiki/Milestone-2-plan)
 * [User Experience Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions)
 
