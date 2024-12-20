@@ -14,6 +14,7 @@
 * [W3C Standard - Annotation](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation)
 * [Standards‐Status and Future Plans](https://github.com/bounswe/bounswe2024group10/wiki/Standards%E2%80%90Status-and-Future-Plans)
 * [Integration Test](https://github.com/bounswe/bounswe2024group10/wiki/Integration-Test)
+* [User Tests](https://github.com/bounswe/bounswe2024group10/wiki/User-Tests-Tradeverse)
 
 
 
