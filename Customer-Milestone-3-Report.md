@@ -748,6 +748,458 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 
 8-) **"For You", "Followed Topics/Subforums", "Followed Users' Posts" Pages**: "He finally goes to for you page and looks for the posts of followed topics and followed users."
 
+# Individual Documentation
+
+## 2.1 Hüseyin Karataş
+### Responsibilities
+  * Leading and improving the mobile application for the milestone 3.
+  * Establishing connection to backend for newly added endpoints.
+  * Refactoring on mobile application logic relating to other endpoints both on programming and user experience level.
+  * Fixing network problem on the APK.
+
+### Main contributions
+  * Connected new backend endpoints to the mobile application.
+  * Determined backend response types and logics for some endpoints.
+  * Refactored mobile app according to new/modified endpoints.
+  * Documented mobile related parts of the Customer Milestone 3 Report
+  * Refactored mobile app's ui by creating skeleton loaders.
+  * Fixed major Network Problem occuring on APK.
+  * Added new feature named tag detail page which returns posts including the tag.
+  * Added new feature to post cards which allows user to add references to post for users, assets and tags. User can go to related entity detail page by pressing on them.
+  * Created Release Notes for the final customer milestone [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-presentation-3). 
+
+
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Subforum Features | [#480](https://github.com/bounswe/bounswe2024group10/issues/480) | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
+  | Fix APK Network Problem | [#546](https://github.com/bounswe/bounswe2024group10/issues/546) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+| Imrpoved Navigation | [542](https://github.com/bounswe/bounswe2024group10/issues/542) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+| Rich Post Content | [#544](https://github.com/bounswe/bounswe2024group10/issues/544) | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
+| Asset Details | [#562](https://github.com/bounswe/bounswe2024group10/issues/562) | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
+
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Finalize W3 Discussion | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | -- |
+  | Document Mobile Section for CM Report 3  | [#497](https://github.com/bounswe/bounswe2024group10/issues/564) | -- |
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Improve Subforum Features | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
+  | Refactor The Application | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+  | New Post Features | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
+  | Asset Details | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
+  
+### Summary and Additional Notes
+- Throughout Milestone 3, significant improvements were made to the mobile application's architecture to ensure better maintainability, scalability, and user experience.
+- Collaboration with the backend team was key in defining and integrating new endpoint logic, ensuring seamless communication between frontend and backend.
+- On the APK, I was constantly ecountering with the error that blocks our http requests to backend API. I researched and found that this is a new security measure for the new Android versions. So it was blocking http and forcing https for each network requests. Solution was to modify the application config so that android will allow our app to use http on the requests.
+- Introducing skeleton loaders in the UI enhanced the perceived performance and user experience by providing immediate visual feedback during loading times.
+- The addition of rich post content features, such as tag detail pages and post references, improved the app's functionality, making it more dynamic and user-centric.
+The refactored navigation structure not only simplified user journeys but also gave a user consistency across different parts of the application.
+- **One Mistake I made**: On the refactor branch, I, unintentionally, pushed some improvements that should have been opened as a seperate PR. Even the improvements were not huge, it would be more convenient to have them in seperate PRs.
+
+
+## 2.2 Yusuf Kağan Çiçekdağ 
+### Group: Group 10/Tradeverse, Subgroup: Android
+### Responsibilities
+  * Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints
+  * Writing some reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports)
+  * Giving support to team members in related tasks, especially during Lab hours
+
+### Main contributions
+  * Connecting (Mobile) Profile Update page with its related endpoint [#525](https://github.com/bounswe/bounswe2024group10/pull/525)
+  * Fixing Asset Details Screen
+  * Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen [#526](https://github.com/bounswe/bounswe2024group10/pull/526)
+  * Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F)  [#530](https://github.com/bounswe/bounswe2024group10/pull/530)
+  * Added some unit tests [#528](https://github.com/bounswe/bounswe2024group10/pull/528)
+  * Helped the team for adding realistic data to our application
+  * Writing some parts of the Final Milestone Report
+  * Helped [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka) and [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) for writing the Final Milestone Presentation Scenario
+
+
+### Code related significant issues
+  | Task Name | Related Issue |
+  | --- | --- |
+  | Connecting (Mobile) Profile Update page with its related endpoint | N/A |  
+  | Fixing Asset Details Screen | N/A |
+  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | N/A |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | N/A |
+  | Added some unit tests | N/A |
+
+### Management related significant issues
+  | Task Name | Related Issue |
+  | --- | --- |  
+  | Helped the team for adding realistic data to our application | (will be written) |
+  | Writing some parts of the Final Milestone Report | (will be written) |
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |
+  | Connecting (Mobile) Profile Update page with its related endpoint | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |  
+  | Fixing Asset Details Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
+  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
+  | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
+
+### Additional Information
+  * xxx
+
+
+
+## 2.3 Yasin ATLI 
+### Group: Group 10/Tradeverse, Subgroup: Frontend / Backend
+### Responsibilities
+  * Led the development of frontend pages, including critical components and user interaction features.
+
+  * Contributed to API development by adding and enhancing endpoints.
+
+  * Collaborated with team members to resolve critical issues and improve system performance.
+
+  * Solved errors and issues encountered by team members to ensure smooth progress.
+
+  * Documented API endpoints with clear examples for efficient onboarding and maintenance.
+
+### Main contributions
+  * Designed and implemented key API endpoints, including the "Get Asset by ID" and "Search Subforums" functionalities.
+
+  * Enhanced frontend components and pages, such as the Asset Info Page, Subforum Page, Tag Page, Create Subforum Page, and Search Page, to improve user experience and functionality.
+
+  * Created and integrated reusable components, including NewsWidget and ProfileWidget, to streamline UI development.
+
+  * Spearheaded API integration efforts, ensuring compatibility and robust interaction between frontend and backend systems.
+
+  * Contributed to UI enhancements and styling improvements, aligning with the project’s design standards.
+
+  * Actively resolved errors and provided technical support for issues faced by team members.
+
+
+### API contributions
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+  | isAdmin field integration | [#533](https://github.com/bounswe/bounswe2024group10/issues/533)| [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
+  | Get asset by id endpoint and user profile photo coloumn update | [#472](https://github.com/bounswe/bounswe2024group10/issues/472) |[PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
+  | Subforum Detail Endpoint | [#477](https://github.com/bounswe/bounswe2024group10/issues/477) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
+  | Search-subforums endpoint| [#478](https://github.com/bounswe/bounswe2024group10/issues/478) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+| Creating asset info component and page | N/A| [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
+  | Create TagPage | [#531](https://github.com/bounswe/bounswe2024group10/issues/531) | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |
+  | Create the CreateSubforumPage for Admins | [#532](https://github.com/bounswe/bounswe2024group10/issues/532) |   [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
+  | API Endpoint Integration and Post Interaction Updates | [#534](https://github.com/bounswe/bounswe2024group10/issues/534) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | UI Enhancements and Styling Improvements | [#535](https://github.com/bounswe/bounswe2024group10/issues/535) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | Search Page Enhancements  | [#536](https://github.com/bounswe/bounswe2024group10/issues/536)|   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
+  | Subforum Page Enhancements |[#537 ](https://github.com/bounswe/bounswe2024group10/issues/537) |   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
+  | Portfolio Page Enhancements with Asset Management and Visualization | [#538](https://github.com/bounswe/bounswe2024group10/issues/538) |   [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
+  | Posts and Subforum Link Enhancements | [539](https://github.com/bounswe/bounswe2024group10/issues/539) |  [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
+  | User page problem | [#551](https://github.com/bounswe/bounswe2024group10/issues/551) |   [PR 522 ](https://github.com/bounswe/bounswe2024group10/pull/522)|
+  | Account page problem | [#552](https://github.com/bounswe/bounswe2024group10/issues/552) |  [ PR 516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
+
+### Management related issues
+  | Task Name |Related Issue |
+  | --- | --- | 
+  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
+  
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Creating asset info component and page | [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
+  | Get asset by id endpoint and user profile photo coloumn update | [PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
+  | Subforum endpoints | [PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
+  | Web/last enpoints connections | [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | Web/search page subfroum page | [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |  
+  | Web/portfolio page | [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |  
+  | Web/create subforum | [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |  
+  | Account page error | [PR 516 ](https://github.com/bounswe/bounswe2024group10/pull/516) |  
+  | Add TagPage Functionality with Routing and Links | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |  
+  | User page | [PR 522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
+  | follow service test | [PR 550](https://github.com/bounswe/bounswe2024group10/pull/550) |  
+
+### Additional Information
+  * Throughout the development process, I demonstrated a high level of effort and responsibility. I consistently responded to issues as soon as possible, ensuring the team’s progress was not hindered. Despite my efforts to foster collaboration and maintain project timelines, some team members were less responsible in their roles. Their lack of accountability often limited our potential to make the forum even better. Additionally, our backend team showed a lack of responsibility at times, requiring frontend members to step in and contribute to the implementation of services. Nevertheless, I took initiative to address these gaps and ensured that the project met its essential goals.
+
+Link for unit tests that I implemented:
+
+1-) [Follow service Unit Test](https://github.com/bounswe/bounswe2024group10/pull/550)
+
+
+
+
+## 2.4 Onur Kafkas
+### Group: Group 10/Tradeverse, Subgroup: Frontend
+### Responsibilities
+  * Led the design and implementation of the personal profile page and user page.
+  * Developed front-end components and integration with the backend through API connections.
+  * Managed the routing and navigation to ensure users could easily access their own profiles and view others’ profiles.
+  * Debugged and resolved issues across various pages to ensure consistent functionality and user experience.
+
+### Main contributions
+  * Created the layout and functionality of the personal profile and user pages, enhancing user interaction with their accounts.
+  * Integrated API calls to retrieve user data and posts, ensuring real-time updates.
+  * Implemented routing logic to switch between pages dynamically, improving the overall site navigation.
+  * Worked collaboratively with other team members to address design and technical challenges.
+
+
+### API contributions
+  | Task Name | Related issue | Related PR |
+  | --- | --- | --- |
+  | Account page endpoints | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#545](https://github.com/bounswe/bounswe2024group10/pull/545) |
+  | User page endpoints | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+
+### Code related issues
+  | Task Name | Related issue | Related PR |
+  | --- | --- | --- |
+  | Navbar highlighting | - | [#468](https://github.com/bounswe/bounswe2024group10/pull/468) |
+  | User page design | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Routing for user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Portfolio addition to user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Account page access bug fix | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+  | Portfolio-account linking | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
+### Management related issues
+  | Task Name | Related issue |
+  | --- | --- |
+  | Led the writing of Milestone 3 Report | [Milestone 3 Report](https://github.com/bounswe/bounswe2024group10/issues/563) |
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |
+  | User Page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
+  | Account Page | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
+### Additional Information
+  * For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.
+
+
+
+## 2.5 Gülşen Sabak
+### Responsibilities
+  * Present the customer milestone 3.
+  * Improving the mobile application for the milestone 3.
+  * Connecting backend endpoints to the mobile application.
+  * Document integration tests and user tests
+
+### Main contributions
+  * Present the customer milestone 3.
+  * Connected assigned backend endpoints to mobile application.
+  * Created screens for mobile application.
+  * Created integration tests and user tests.
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Implement Followers Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
+  | Implement Followings Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
+| Implement My Posts Screen on Mobile integrated with real time fetched data | [#488](https://github.com/bounswe/bounswe2024group10/issues/488) | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
+| Implement admin check and hiding create subforum for regular users | [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
+| Unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) |  [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
+
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Document user tests | [#560](https://github.com/bounswe/bounswe2024group10/issues/560) |  |
+  | Document integration tests | [#559](https://github.com/bounswe/bounswe2024group10/issues/559) |  |
+  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | |
+  | Customer milestone 2 scenario correction after deploy | N/A  |   |
+  | Document general meeting note | [#485](https://github.com/bounswe/bounswe2024group10/issues/485) |  |
+  | Document fourth mobile meeting note  | [#484](https://github.com/bounswe/bounswe2024group10/issues/484) |  |
+
+
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- | 
+  | Implement Followers Screen on Mobile integrated with real time fetched data | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
+  | Implement Followings Screen on Mobile integrated with real time fetched data | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
+  | Implement My Posts Screen on Mobile integrated with real time fetched data | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
+  | Implement admin check and hiding create subforum for regular users | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
+  | Testing strategies (e.g. unit test coverage, integration testing, tools)| [#466](https://github.com/bounswe/bounswe2024group10/pull/466)   | 
+  | Unit test to check add asset to portfolio | [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
+
+### Additional Information
+* Link for unit tests that I implemented:
+[Portfolio Service Unit test](https://github.com/bounswe/bounswe2024group10/commit/3c6a253df2eaf871d071adedccce11bb97a8b6f2)
+
+
+## 2.6 Melih Akpınar
+### Responsibilities
+* Led the backend development.
+* Designed the current backend architecture and distributed tasks among the team.
+* Communicated with other teams for feature requests.
+
+### Main contributions
+* Refactored the entire codebase to reduce technical debt.
+* Implemented asset endpoints and created the portfolio logic.
+* Scraped Yahoo Finance to retrieve YahooFinance links for assets.
+* Redesigned the request/response structure of all subforum, post, and comment endpoints.
+* Designed and implemented the "For You" and "Explore" algorithms.
+* Reviewed PRs from other backend members and some from other teams.
+* Carried Base64 encoded photos to permanent storage to accelerate page-loading.
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Fix like and dislike endpoints | [#483](https://github.com/bounswe/bounswe2024group10/issues/483) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Feed and explore endpoints | [#482](https://github.com/bounswe/bounswe2024group10/issues/482) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Lab 8 - API and its documentation | [#455](https://github.com/bounswe/bounswe2024group10/issues/455) | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
+  | Portfolio endpoints | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) [#460](https://github.com/bounswe/bounswe2024group10/issues/460) [#523](https://github.com/bounswe/bounswe2024group10/issues/523) | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
+
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Meet and distribute backend tasks | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | |
+
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |
+  | Refactor everything related to assets | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Store images instead of storing their Base64 encoded versions. | [PR 465](https://github.com/bounswe/bounswe2024group10/pull/465) |
+  | Refactor backend | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Lab 8 - API and its documentation | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
+  | Add imageUrl to assets | [PR 476](https://github.com/bounswe/bounswe2024group10/pull/476) |
+  | Migrate profile photo storage to filesystem & move images to permanent storage | [PR 481](https://github.com/bounswe/bounswe2024group10/pull/481) |
+  | Feed and explore endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Add ImageController to serve images | [PR 506](https://github.com/bounswe/bounswe2024group10/pull/506) |
+  | Portfolio endpoints | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
+  | Utilized authentication token and security checks at each endpoint. | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Include total value of each asset in portfolio & Change addToPortfolio to add to the amount instead of setting it | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
+
+### Additional Information
+* Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
+* Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
+
+## 2.7 Nazlıcan Aka
+### Group: Group 10/Tradeverse, Subgroup: Backend
+### Responsibilities
+  * Collaborate mainly with backend team, and get feedbacks from frontend team.
+  * Test endpoints.
+  * Documentation of Milestone-3 report.
+  * Create project plan.  
+
+### Main contributions
+  * Fixed some endpoints according to feedback from the frontend team.
+  * Return “view counts” for posts.
+  * Return the date for posts and comments.
+  * Added unit tests for assets and portfolio endpoints.
+  * Increased forum activity with posts, comments, and interactions.
+  * Created the project plan using Project Libre according to progress in the team.
+  * Uploaded the project plan as a code for public accessibility.
+  * Separated the subsections of Milestone-3 report among teammates. 
+  * Documented scenario for the milestone-3 presentation for comprehensive coverage of all important features of Tradeverse.
+  * Took notes during milestone-3 presentation, document reflections from milestone-3 presentation.
+  * Document process improvements from previous milestones.
+  * Document API endpoints with 3 important features.
+  * Documented detailed and well-structured user manual for the system.
+
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- | --- |
+  | Fix portfolio endpoints  | [#460](https://github.com/bounswe/bounswe2024group10/issues/460)  |   [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |
+  | View count enhancement for posts | [#490](https://github.com/bounswe/bounswe2024group10/issues/490) | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) |
+  | Return the date for posts and comments | [#491](https://github.com/bounswe/bounswe2024group10/issues/491) | none |
+  | Unit test for assets | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469)|
+  | Hot fix unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) |
+  | Upload project plan for milestone-3| [#558](https://github.com/bounswe/bounswe2024group10/issues/558) | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) |
+
+### Management related issues
+ 
+  | Task Name |Related Issue |
+  | --- | --- |
+  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | 
+  | Increase Forum Activity with Posts, Comments, and Interactions | [#553](https://github.com/bounswe/bounswe2024group10/issues/553) | 
+  | Document Reflections from Milestone-3 | [#554](https://github.com/bounswe/bounswe2024group10/issues/554) | 
+  | Reflect and Document Process Improvements from Previous Milestones | [#555](https://github.com/bounswe/bounswe2024group10/issues/555) | 
+  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
+  | Get the Three important API | [#561](https://github.com/bounswe/bounswe2024group10/issues/561) | 
+  | Write the User Manual for the System | [#557](https://github.com/bounswe/bounswe2024group10/issues/557) | 
+ 
+### PRs
+  | Task Name | Related PR |
+  | --- | --- | 
+  | Fix portfolio endpoints  | [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |  
+  | View count enhancement for posts | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) | 
+  | Unit test for assets | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469) | 
+  | Hot fix unit test | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) | 
+  | Upload project plan for milestone-3 | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) | 
+  | User Unit Tests | [PR #528](https://github.com/bounswe/bounswe2024group10/pull/528), review | 
+
+### Unit Tests
+  | Task Name | Related PR |
+  | --- | --- | 
+  | Unit test for assets | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470)  | 
+ 
+### Additional Information
+ Because team wanted to prepare all requirements to final as soon as possible, experienced people worked on code related parts more. I have tried to get some parts but frontend wanted endpoints completely accurate with no error, they did not want to spend time on error corrections. As a result of this, there was an injustice separating tasks in backend. I have done my best in code part in this situation, and worked on documentation.
+
+## 2.8 Oğuzhan Tuncer
+### Responsibilities
+  * Discussed and designed some crucial web pages and components to enhance the user experience.
+
+  * Searched about the W3 annotation standard and examined the related documentations.
+  * Implemented the annotation service and its database.
+  * Implemented the frontend of the annotation standard to the web page. Added annotation create flow.
+  * Dockerized the annotation service and its database.
+  * Tested and reviewed team members' contributions and gave valuable feedback.
+  * Responded rapidly to errors and bugs and fixed them like the image rendering bug.
+  * Deployed the services and monitored for the possible issues.
+  * Added unit test for web page.
+
+
+
+### Main contributions
+  * Designed and implemented the annotation service which complies with the proposed annotation data models.
+
+  * Added the annotation creation and highlighting to the frontend.
+  * Added the related docker files and updated the docker compose file for the ease of deployment.
+  * Solved the image rendering issue for various components like postHeader, post, user etc.
+  * Helped team members to solve the problems faced during the implementation.
+  * Added dynamic refetch for comment posts and annotations for a better user experience.
+  * Added jest to create unit tests for the web page.
+
+
+### API contributions
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+  | Annotation Service Implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+| Add annotation feature | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+  | Web unit test | N/A | [PR 463](https://github.com/bounswe/bounswe2024group10/pull/463) |
+  | Fix User Photo Rendering | N/A |   [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
+  | Fix Image Rendering | [#505](https://github.com/bounswe/bounswe2024group10/issues/55) |   [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
+  | Dynamic post fetching | [#519](https://github.com/bounswe/bounswe2024group10/issues/519) |   [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+
+
+### Management related issues
+  | Task Name |Related Issue |
+  | --- | --- | 
+  | Discuss about the W3 standard implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | 
+  
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Annotation Service Implementation | [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+  | Web Image Render Fix| [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
+  | Fix User Photo Rendering | [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
+
+
+Link for unit tests that I implemented:
+
+1-) [Singin Unit Test](https://github.com/bounswe/bounswe2024group10/pull/463)
+
 # Project Artifacts
 ## User Manual
 Instructions for Using the Stock Forum System
@@ -1237,457 +1689,7 @@ Below are links for our prepared unit tests:
 
 3-) [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
 
-# Individual Documentation
 
-## 2.1 Hüseyin Karataş
-### Responsibilities
-  * Leading and improving the mobile application for the milestone 3.
-  * Establishing connection to backend for newly added endpoints.
-  * Refactoring on mobile application logic relating to other endpoints both on programming and user experience level.
-  * Fixing network problem on the APK.
-
-### Main contributions
-  * Connected new backend endpoints to the mobile application.
-  * Determined backend response types and logics for some endpoints.
-  * Refactored mobile app according to new/modified endpoints.
-  * Documented mobile related parts of the Customer Milestone 3 Report
-  * Refactored mobile app's ui by creating skeleton loaders.
-  * Fixed major Network Problem occuring on APK.
-  * Added new feature named tag detail page which returns posts including the tag.
-  * Added new feature to post cards which allows user to add references to post for users, assets and tags. User can go to related entity detail page by pressing on them.
-  * Created Release Notes for the final customer milestone [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-presentation-3). 
-
-
-
-### Code related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Subforum Features | [#480](https://github.com/bounswe/bounswe2024group10/issues/480) | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
-  | Fix APK Network Problem | [#546](https://github.com/bounswe/bounswe2024group10/issues/546) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
-| Imrpoved Navigation | [542](https://github.com/bounswe/bounswe2024group10/issues/542) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
-| Rich Post Content | [#544](https://github.com/bounswe/bounswe2024group10/issues/544) | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
-| Asset Details | [#562](https://github.com/bounswe/bounswe2024group10/issues/562) | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
-
-
-### Management related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Finalize W3 Discussion | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | -- |
-  | Document Mobile Section for CM Report 3  | [#497](https://github.com/bounswe/bounswe2024group10/issues/564) | -- |
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |  
-  | Improve Subforum Features | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
-  | Refactor The Application | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
-  | New Post Features | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
-  | Asset Details | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
-  
-### Summary and Additional Notes
-- Throughout Milestone 3, significant improvements were made to the mobile application's architecture to ensure better maintainability, scalability, and user experience.
-- Collaboration with the backend team was key in defining and integrating new endpoint logic, ensuring seamless communication between frontend and backend.
-- On the APK, I was constantly ecountering with the error that blocks our http requests to backend API. I researched and found that this is a new security measure for the new Android versions. So it was blocking http and forcing https for each network requests. Solution was to modify the application config so that android will allow our app to use http on the requests.
-- Introducing skeleton loaders in the UI enhanced the perceived performance and user experience by providing immediate visual feedback during loading times.
-- The addition of rich post content features, such as tag detail pages and post references, improved the app's functionality, making it more dynamic and user-centric.
-The refactored navigation structure not only simplified user journeys but also gave a user consistency across different parts of the application.
-- **One Mistake I made**: On the refactor branch, I, unintentionally, pushed some improvements that should have been opened as a seperate PR. Even the improvements were not huge, it would be more convenient to have them in seperate PRs.
-
-
-## 2.2 Yusuf Kağan Çiçekdağ 
-### Group: Group 10/Tradeverse, Subgroup: Android
-### Responsibilities
-  * Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints
-  * Writing some reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports)
-  * Giving support to team members in related tasks, especially during Lab hours
-
-### Main contributions
-  * Connecting (Mobile) Profile Update page with its related endpoint [#525](https://github.com/bounswe/bounswe2024group10/pull/525)
-  * Fixing Asset Details Screen
-  * Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen [#526](https://github.com/bounswe/bounswe2024group10/pull/526)
-  * Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F)  [#530](https://github.com/bounswe/bounswe2024group10/pull/530)
-  * Added some unit tests [#528](https://github.com/bounswe/bounswe2024group10/pull/528)
-  * Helped the team for adding realistic data to our application
-  * Writing some parts of the Final Milestone Report
-  * Helped [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka) and [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) for writing the Final Milestone Presentation Scenario
-
-
-### Code related significant issues
-  | Task Name | Related Issue |
-  | --- | --- |
-  | Connecting (Mobile) Profile Update page with its related endpoint | N/A |  
-  | Fixing Asset Details Screen | N/A |
-  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | N/A |
-  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | N/A |
-  | Added some unit tests | N/A |
-
-### Management related significant issues
-  | Task Name | Related Issue |
-  | --- | --- |  
-  | Helped the team for adding realistic data to our application | (will be written) |
-  | Writing some parts of the Final Milestone Report | (will be written) |
-
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |
-  | Connecting (Mobile) Profile Update page with its related endpoint | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |  
-  | Fixing Asset Details Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
-  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
-  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
-  | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
-
-### Additional Information
-  * xxx
-
-
-
-## 2.3 Yasin ATLI 
-### Group: Group 10/Tradeverse, Subgroup: Frontend / Backend
-### Responsibilities
-  * Led the development of frontend pages, including critical components and user interaction features.
-
-  * Contributed to API development by adding and enhancing endpoints.
-
-  * Collaborated with team members to resolve critical issues and improve system performance.
-
-  * Solved errors and issues encountered by team members to ensure smooth progress.
-
-  * Documented API endpoints with clear examples for efficient onboarding and maintenance.
-
-### Main contributions
-  * Designed and implemented key API endpoints, including the "Get Asset by ID" and "Search Subforums" functionalities.
-
-  * Enhanced frontend components and pages, such as the Asset Info Page, Subforum Page, Tag Page, Create Subforum Page, and Search Page, to improve user experience and functionality.
-
-  * Created and integrated reusable components, including NewsWidget and ProfileWidget, to streamline UI development.
-
-  * Spearheaded API integration efforts, ensuring compatibility and robust interaction between frontend and backend systems.
-
-  * Contributed to UI enhancements and styling improvements, aligning with the project’s design standards.
-
-  * Actively resolved errors and provided technical support for issues faced by team members.
-
-
-### API contributions
-  | Task Name | Related Issue | Related PR |
-  | --- | --- |   ---- |
-  | isAdmin field integration | [#533](https://github.com/bounswe/bounswe2024group10/issues/533)| [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
-  | Get asset by id endpoint and user profile photo coloumn update | [#472](https://github.com/bounswe/bounswe2024group10/issues/472) |[PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
-  | Subforum Detail Endpoint | [#477](https://github.com/bounswe/bounswe2024group10/issues/477) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
-  | Search-subforums endpoint| [#478](https://github.com/bounswe/bounswe2024group10/issues/478) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
-
-### Code related issues
-  | Task Name | Related Issue | Related PR |
-  | --- | --- |   ---- |
-| Creating asset info component and page | N/A| [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
-  | Create TagPage | [#531](https://github.com/bounswe/bounswe2024group10/issues/531) | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |
-  | Create the CreateSubforumPage for Admins | [#532](https://github.com/bounswe/bounswe2024group10/issues/532) |   [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
-  | API Endpoint Integration and Post Interaction Updates | [#534](https://github.com/bounswe/bounswe2024group10/issues/534) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
-  | UI Enhancements and Styling Improvements | [#535](https://github.com/bounswe/bounswe2024group10/issues/535) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
-  | Search Page Enhancements  | [#536](https://github.com/bounswe/bounswe2024group10/issues/536)|   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
-  | Subforum Page Enhancements |[#537 ](https://github.com/bounswe/bounswe2024group10/issues/537) |   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
-  | Portfolio Page Enhancements with Asset Management and Visualization | [#538](https://github.com/bounswe/bounswe2024group10/issues/538) |   [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
-  | Posts and Subforum Link Enhancements | [539](https://github.com/bounswe/bounswe2024group10/issues/539) |  [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
-  | User page problem | [#551](https://github.com/bounswe/bounswe2024group10/issues/551) |   [PR 522 ](https://github.com/bounswe/bounswe2024group10/pull/522)|
-  | Account page problem | [#552](https://github.com/bounswe/bounswe2024group10/issues/552) |  [ PR 516](https://github.com/bounswe/bounswe2024group10/pull/516) |
-
-
-### Management related issues
-  | Task Name |Related Issue |
-  | --- | --- | 
-  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
-  
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |  
-  | Creating asset info component and page | [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
-  | Get asset by id endpoint and user profile photo coloumn update | [PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
-  | Subforum endpoints | [PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
-  | Web/last enpoints connections | [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
-  | Web/search page subfroum page | [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |  
-  | Web/portfolio page | [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |  
-  | Web/create subforum | [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |  
-  | Account page error | [PR 516 ](https://github.com/bounswe/bounswe2024group10/pull/516) |  
-  | Add TagPage Functionality with Routing and Links | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |  
-  | User page | [PR 522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
-  | follow service test | [PR 550](https://github.com/bounswe/bounswe2024group10/pull/550) |  
-
-### Additional Information
-  * Throughout the development process, I demonstrated a high level of effort and responsibility. I consistently responded to issues as soon as possible, ensuring the team’s progress was not hindered. Despite my efforts to foster collaboration and maintain project timelines, some team members were less responsible in their roles. Their lack of accountability often limited our potential to make the forum even better. Additionally, our backend team showed a lack of responsibility at times, requiring frontend members to step in and contribute to the implementation of services. Nevertheless, I took initiative to address these gaps and ensured that the project met its essential goals.
-
-Link for unit tests that I implemented:
-
-1-) [Follow service Unit Test](https://github.com/bounswe/bounswe2024group10/pull/550)
-
-
-
-
-## 2.4 Onur Kafkas
-### Group: Group 10/Tradeverse, Subgroup: Frontend
-### Responsibilities
-  * Led the design and implementation of the personal profile page and user page.
-  * Developed front-end components and integration with the backend through API connections.
-  * Managed the routing and navigation to ensure users could easily access their own profiles and view others’ profiles.
-  * Debugged and resolved issues across various pages to ensure consistent functionality and user experience.
-
-### Main contributions
-  * Created the layout and functionality of the personal profile and user pages, enhancing user interaction with their accounts.
-  * Integrated API calls to retrieve user data and posts, ensuring real-time updates.
-  * Implemented routing logic to switch between pages dynamically, improving the overall site navigation.
-  * Worked collaboratively with other team members to address design and technical challenges.
-
-
-### API contributions
-  | Task Name | Related issue | Related PR |
-  | --- | --- | --- |
-  | Account page endpoints | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#545](https://github.com/bounswe/bounswe2024group10/pull/545) |
-  | User page endpoints | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
-
-### Code related issues
-  | Task Name | Related issue | Related PR |
-  | --- | --- | --- |
-  | Navbar highlighting | - | [#468](https://github.com/bounswe/bounswe2024group10/pull/468) |
-  | User page design | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
-  | Routing for user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
-  | Portfolio addition to user page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
-  | Account page access bug fix | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
-  | Portfolio-account linking | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
-
-### Management related issues
-  | Task Name | Related issue |
-  | --- | --- |
-  | Led the writing of Milestone 3 Report | [Milestone 3 Report](https://github.com/bounswe/bounswe2024group10/issues/563) |
-
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |
-  | User Page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |
-  | Account Page | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
-
-### Additional Information
-  * For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.
-
-
-
-## 2.5 Gülşen Sabak
-### Responsibilities
-  * Present the customer milestone 3.
-  * Improving the mobile application for the milestone 3.
-  * Connecting backend endpoints to the mobile application.
-  * Document integration tests and user tests
-
-### Main contributions
-  * Present the customer milestone 3.
-  * Connected assigned backend endpoints to mobile application.
-  * Created screens for mobile application.
-  * Created integration tests and user tests.
-
-### Code related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Implement Followers Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
-  | Implement Followings Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
-| Implement My Posts Screen on Mobile integrated with real time fetched data | [#488](https://github.com/bounswe/bounswe2024group10/issues/488) | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
-| Implement admin check and hiding create subforum for regular users | [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
-| Unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) |  [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
-
-
-### Management related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Document user tests | [#560](https://github.com/bounswe/bounswe2024group10/issues/560) |  |
-  | Document integration tests | [#559](https://github.com/bounswe/bounswe2024group10/issues/559) |  |
-  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | |
-  | Customer milestone 2 scenario correction after deploy | N/A  |   |
-  | Document general meeting note | [#485](https://github.com/bounswe/bounswe2024group10/issues/485) |  |
-  | Document fourth mobile meeting note  | [#484](https://github.com/bounswe/bounswe2024group10/issues/484) |  |
-
-
-
-### PRs
-  | Task Name | Related PR |
-  | --- | --- | 
-  | Implement Followers Screen on Mobile integrated with real time fetched data | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
-  | Implement Followings Screen on Mobile integrated with real time fetched data | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
-  | Implement My Posts Screen on Mobile integrated with real time fetched data | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
-  | Implement admin check and hiding create subforum for regular users | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
-  | Testing strategies (e.g. unit test coverage, integration testing, tools)| [#466](https://github.com/bounswe/bounswe2024group10/pull/466)   | 
-  | Unit test to check add asset to portfolio | [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
-
-### Additional Information
-* Link for unit tests that I implemented:
-[Portfolio Service Unit test](https://github.com/bounswe/bounswe2024group10/commit/3c6a253df2eaf871d071adedccce11bb97a8b6f2)
-
-
-## 2.6 Melih Akpınar
-### Responsibilities
-* Led the backend development.
-* Designed the current backend architecture and distributed tasks among the team.
-* Communicated with other teams for feature requests.
-
-### Main contributions
-* Refactored the entire codebase to reduce technical debt.
-* Implemented asset endpoints and created the portfolio logic.
-* Scraped Yahoo Finance to retrieve YahooFinance links for assets.
-* Redesigned the request/response structure of all subforum, post, and comment endpoints.
-* Designed and implemented the "For You" and "Explore" algorithms.
-* Reviewed PRs from other backend members and some from other teams.
-* Carried Base64 encoded photos to permanent storage to accelerate page-loading.
-
-### Code related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
-  | Fix like and dislike endpoints | [#483](https://github.com/bounswe/bounswe2024group10/issues/483) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Feed and explore endpoints | [#482](https://github.com/bounswe/bounswe2024group10/issues/482) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Lab 8 - API and its documentation | [#455](https://github.com/bounswe/bounswe2024group10/issues/455) | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
-  | Portfolio endpoints | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) [#460](https://github.com/bounswe/bounswe2024group10/issues/460) [#523](https://github.com/bounswe/bounswe2024group10/issues/523) | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
-
-
-### Management related issues
-  | Task Name | Related issue | Related PRs |
-  | --- | --- | --- | 
-  | Meet and distribute backend tasks | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | |
-
-
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |
-  | Refactor everything related to assets | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
-  | Store images instead of storing their Base64 encoded versions. | [PR 465](https://github.com/bounswe/bounswe2024group10/pull/465) |
-  | Refactor backend | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Lab 8 - API and its documentation | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
-  | Add imageUrl to assets | [PR 476](https://github.com/bounswe/bounswe2024group10/pull/476) |
-  | Migrate profile photo storage to filesystem & move images to permanent storage | [PR 481](https://github.com/bounswe/bounswe2024group10/pull/481) |
-  | Feed and explore endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Add ImageController to serve images | [PR 506](https://github.com/bounswe/bounswe2024group10/pull/506) |
-  | Portfolio endpoints | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
-  | Utilized authentication token and security checks at each endpoint. | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Include total value of each asset in portfolio & Change addToPortfolio to add to the amount instead of setting it | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
-
-### Additional Information
-* Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
-* Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
-
-## 2.7 Nazlıcan Aka
-### Group: Group 10/Tradeverse, Subgroup: Backend
-### Responsibilities
-  * Collaborate mainly with backend team, and get feedbacks from frontend team.
-  * Test endpoints.
-  * Documentation of Milestone-3 report.
-  * Create project plan.  
-
-### Main contributions
-  * Fixed some endpoints according to feedback from the frontend team.
-  * Return “view counts” for posts.
-  * Return the date for posts and comments.
-  * Added unit tests for assets and portfolio endpoints.
-  * Increased forum activity with posts, comments, and interactions.
-  * Created the project plan using Project Libre according to progress in the team.
-  * Uploaded the project plan as a code for public accessibility.
-  * Separated the subsections of Milestone-3 report among teammates. 
-  * Documented scenario for the milestone-3 presentation for comprehensive coverage of all important features of Tradeverse.
-  * Took notes during milestone-3 presentation, document reflections from milestone-3 presentation.
-  * Document process improvements from previous milestones.
-  * Document API endpoints with 3 important features.
-  * Documented detailed and well-structured user manual for the system.
-
-
-### Code related issues
-  | Task Name | Related Issue | Related PR |
-  | --- | --- | --- |
-  | Fix portfolio endpoints  | [#460](https://github.com/bounswe/bounswe2024group10/issues/460)  |   [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |
-  | View count enhancement for posts | [#490](https://github.com/bounswe/bounswe2024group10/issues/490) | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) |
-  | Return the date for posts and comments | [#491](https://github.com/bounswe/bounswe2024group10/issues/491) | none |
-  | Unit test for assets | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469)|
-  | Hot fix unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) |
-  | Upload project plan for milestone-3| [#558](https://github.com/bounswe/bounswe2024group10/issues/558) | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) |
-
-### Management related issues
- 
-  | Task Name |Related Issue |
-  | --- | --- |
-  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | 
-  | Increase Forum Activity with Posts, Comments, and Interactions | [#553](https://github.com/bounswe/bounswe2024group10/issues/553) | 
-  | Document Reflections from Milestone-3 | [#554](https://github.com/bounswe/bounswe2024group10/issues/554) | 
-  | Reflect and Document Process Improvements from Previous Milestones | [#555](https://github.com/bounswe/bounswe2024group10/issues/555) | 
-  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
-  | Get the Three important API | [#561](https://github.com/bounswe/bounswe2024group10/issues/561) | 
-  | Write the User Manual for the System | [#557](https://github.com/bounswe/bounswe2024group10/issues/557) | 
- 
-### PRs
-  | Task Name | Related PR |
-  | --- | --- | 
-  | Fix portfolio endpoints  | [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |  
-  | View count enhancement for posts | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) | 
-  | Unit test for assets | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469) | 
-  | Hot fix unit test | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) | 
-  | Upload project plan for milestone-3 | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) | 
-  | User Unit Tests | [PR #528](https://github.com/bounswe/bounswe2024group10/pull/528), review | 
-
-### Unit Tests
-  | Task Name | Related PR |
-  | --- | --- | 
-  | Unit test for assets | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470)  | 
- 
-### Additional Information
- Because team wanted to prepare all requirements to final as soon as possible, experienced people worked on code related parts more. I have tried to get some parts but frontend wanted endpoints completely accurate with no error, they did not want to spend time on error corrections. As a result of this, there was an injustice separating tasks in backend. I have done my best in code part in this situation, and worked on documentation.
-
-## 2.8 Oğuzhan Tuncer
-### Responsibilities
-  * Discussed and designed some crucial web pages and components to enhance the user experience.
-
-  * Searched about the W3 annotation standard and examined the related documentations.
-  * Implemented the annotation service and its database.
-  * Implemented the frontend of the annotation standard to the web page. Added annotation create flow.
-  * Dockerized the annotation service and its database.
-  * Tested and reviewed team members' contributions and gave valuable feedback.
-  * Responded rapidly to errors and bugs and fixed them like the image rendering bug.
-  * Deployed the services and monitored for the possible issues.
-  * Added unit test for web page.
-
-
-
-### Main contributions
-  * Designed and implemented the annotation service which complies with the proposed annotation data models.
-
-  * Added the annotation creation and highlighting to the frontend.
-  * Added the related docker files and updated the docker compose file for the ease of deployment.
-  * Solved the image rendering issue for various components like postHeader, post, user etc.
-  * Helped team members to solve the problems faced during the implementation.
-  * Added dynamic refetch for comment posts and annotations for a better user experience.
-  * Added jest to create unit tests for the web page.
-
-
-### API contributions
-  | Task Name | Related Issue | Related PR |
-  | --- | --- |   ---- |
-  | Annotation Service Implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
-
-### Code related issues
-  | Task Name | Related Issue | Related PR |
-  | --- | --- |   ---- |
-| Add annotation feature | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
-  | Web unit test | N/A | [PR 463](https://github.com/bounswe/bounswe2024group10/pull/463) |
-  | Fix User Photo Rendering | N/A |   [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
-  | Fix Image Rendering | [#505](https://github.com/bounswe/bounswe2024group10/issues/55) |   [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
-  | Dynamic post fetching | [#519](https://github.com/bounswe/bounswe2024group10/issues/519) |   [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
-
-
-### Management related issues
-  | Task Name |Related Issue |
-  | --- | --- | 
-  | Discuss about the W3 standard implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | 
-  
-### PRs
-  | Task Name | Related PR |
-  | --- | --- |  
-  | Annotation Service Implementation | [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
-  | Web Image Render Fix| [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
-  | Fix User Photo Rendering | [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
-
-
-Link for unit tests that I implemented:
-
-1-) [Singin Unit Test](https://github.com/bounswe/bounswe2024group10/pull/463)
 
 # Software Package
 ## Build Instructions
