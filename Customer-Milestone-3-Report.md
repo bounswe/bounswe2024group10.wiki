@@ -1681,17 +1681,17 @@ All pages must include:
 
 ## User Scenarios and Mockups
 
-Below are our user group scenarios, user scenarios and mockups; in addition to the ones given at []():
+Below are our user group scenarios, user scenarios and mockups; in addition to the ones given at [here](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#mobile---screenshots) and [here](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#screenshots):
 
-* [Group 1 Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
-* [Group 2 Scenario](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2)
+* [User Group Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
+* [User Group Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2)
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-1)
 * [User Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Scenario)
 * [User Scenario 3](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-3)
 * [User Scenario 6](https://github.com/bounswe/bounswe2024group10/wiki/Finance-Forum-%E2%80%90-Scenario-6)
 * [User Scenario 7](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-7)
 * [User Scenario 8](https://github.com/bounswe/bounswe2024group10/wiki/User-Scenario-8)
-* [Mock-Ups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups)
+* [Mockups](https://github.com/bounswe/bounswe2024group10/wiki/Mock%E2%80%90Ups)
 
 ## Project Plan
 Project plan is created using Project Libre, [link](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan-3.pod)
