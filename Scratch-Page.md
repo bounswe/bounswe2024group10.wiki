@@ -8,29 +8,38 @@
   * Giving support to team members in related tasks, especially during Lab hours
 
 ### Main contributions
-  * xxx
-  * xxx
+  * Connecting (Mobile) Profile Update page with its related endpoint [#525](https://github.com/bounswe/bounswe2024group10/pull/525)
+  * Fixing Asset Details Screen
+  * Helped [Hüseyin Karataş]() for Fixing Portfolio Screen [#526](https://github.com/bounswe/bounswe2024group10/pull/526)
+  * Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]()  [#530](https://github.com/bounswe/bounswe2024group10/pull/530)
+  * Added some unit tests [#528](https://github.com/bounswe/bounswe2024group10/pull/528)
+  * Helped the team for adding realistic data to our application
+  * Writing some parts of the Final Milestone Report
 
 
-### API contributions
-  | Task Name | Related PR |
-  | --- | --- |  
+### Code related significant issues
+  | Task Name | Related Issue |
   | --- | --- |
+  | Connecting (Mobile) Profile Update page with its related endpoint | N/A |  
+  | Fixing Asset Details Screen | N/A |
+  | Helped [Hüseyin Karataş]() for Fixing Portfolio Screen | N/A |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]() | N/A |
+  | Added some unit tests | N/A |
 
-### Code related issues
-  | Task Name | Related PR |
+### Management related significant issues
+  | Task Name | Related Issue |
   | --- | --- |  
-  | --- | --- |
-
-### Management related issues
-  | Task Name | Related PR |
-  | --- | --- |  
-  | --- | --- |
+  | Helped the team for adding realistic data to our application | (will be written) |
+  | Writing some parts of the Final Milestone Report | (will be written) |
 
 ### PRs
   | Task Name | Related PR |
-  | --- | --- |  
+  | Connecting (Mobile) Profile Update page with its related endpoint | --- |  
   | --- | --- |
+  | Fixing Asset Details Screen | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |
+  | Helped [Hüseyin Karataş]() for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]() | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
+  | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
 
 ### Additional Information
   * xxx
