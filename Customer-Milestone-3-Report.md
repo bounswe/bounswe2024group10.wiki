@@ -1529,10 +1529,15 @@ Link for unit tests that I implemented:
   | --- | --- |
   | Refactor everything related to assets | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
   | Store images instead of storing their Base64 encoded versions. | [PR 465](https://github.com/bounswe/bounswe2024group10/pull/465) |
-  | Fix like and dislike endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
-  | Feed and explore endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Refactor backend | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
   | Lab 8 - API and its documentation | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
+  | Add imageUrl to assets | [PR 476](https://github.com/bounswe/bounswe2024group10/pull/476) |
+  | Migrate profile photo storage to filesystem & move images to permanent storage | [PR 481](https://github.com/bounswe/bounswe2024group10/pull/481) |
+  | Feed and explore endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Add ImageController to serve images | [PR 506](https://github.com/bounswe/bounswe2024group10/pull/506) |
   | Portfolio endpoints | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
+  | Utilized authentication token and security checks at each endpoint. | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Include total value of each asset in portfolio & Change addToPortfolio to add to the amount instead of setting it | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
 
 ### Additional Information
 * Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
