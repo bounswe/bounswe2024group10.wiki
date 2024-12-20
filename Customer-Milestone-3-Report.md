@@ -125,7 +125,7 @@ Another thing we might have done differently is the communication & progress tra
 | Yasin Atlı               |   Throughout the project, I consistently demonstrated high levels of effort and responsibility, leading the development of frontend pages and key components while contributing to API development. I promptly addressed issues and solved errors to ensure steady progress. When the backend team fell short of their responsibilities, I stepped in to implement necessary services, ensuring the project stayed on track. Despite these challenges, I remained proactive and committed to delivering a successful outcome.                    |
 | Onur Kafkas              |  For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.                     |
 
-## Software Requirements
+## Status of Requirements
 ### Functional Requirements
 * #### 1.1. User Requirements
 
