@@ -220,6 +220,9 @@ During our project, we had some setbacks including both minor and major ones as 
 
 # API Documentation
 
+## Link to the API
+http://35.246.188.121:8080/swagger-ui/index.html#/
+
 ### Base URL
 `http://35.246.188.121:8080`
 
