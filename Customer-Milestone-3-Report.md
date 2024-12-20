@@ -850,7 +850,8 @@ The refactored navigation structure not only simplified user journeys but also g
   * [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
 
 ### Additional Information
-  * xxx
+  * As some important tasks in the mobile team were done at the last minute, I could not open related issues for these tasks inside such a hurry; so unfortunately ignored an important software convention. I am sorry about that inconvenience.
+  * Apart from the tasks explained above, I also helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) while trying to solve the APK Network Problem. He was the one managing to solve the problem, so I did not write this above but here instead.
 
 
 
