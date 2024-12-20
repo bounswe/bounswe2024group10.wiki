@@ -729,7 +729,7 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 
 # Relations with Features and Work Completed
 
-1-) **Guest User, Login & Register Properties** : "At first sight, he enters as a guest. After he spends time in the application, he likes the Tradeverse. He decides to sign up..."
+1-) **Guest User, Login & Register Properties**: "At first sight, he enters as a guest. After he spends time in the application, he likes the Tradeverse. He decides to sign up..."
 
 2-) **User Tags** : "... and put a tag as "beginner""
 
