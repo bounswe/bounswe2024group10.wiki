@@ -31,6 +31,17 @@ The Tradeverse project is successfully deployed and operational. The following f
 
 The project is on track, with all major features implemented and tested. Documentation and deployment processes have been streamlined to ensure ease of maintenance and scalability.
 ## Status of Deliverables 
+
+| Deliverable | Status | Link |
+  | --- | --- | --- | 
+  | Pre-release of our software | Completed | [Pre-release of our software](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-milestone-2) |
+  | UX Decisions | Completed | [UX Decisions](https://github.com/bounswe/bounswe2024group10/wiki/User-Experience-Decisions) | 
+  | W3C Standard Decision & Implementation | Completed | [W3C Standard Decision & Implementation](https://github.com/bounswe/bounswe2024group10/wiki/W3C-Standard-%E2%80%90-Annotation) |
+  | User Group Scenarios | Completed | [Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1), [Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2) |
+  | Lab PRs & Meeting Notes | Completed | [Lab 8 PR](https://github.com/bounswe/bounswe2024group10/pull/466) |
+  | Swagger | Completed | [Swagger](http://35.246.188.121:8080/swagger-ui/index.html#/) |
+  | Final release | Completed | [Url](http://35.246.188.121:3000/) |
+
 ## Final Release Notes
 ## Changes from the Previous Milestone
 Based on previous milestones, our team implemented several changes to improve the development process. One significant improvement was optimizing the backend to make the application faster. This included adding new endpoints and ensuring the backend completed its tasks earlier, giving the frontend team more time to connect with and test API endpoints effectively.
