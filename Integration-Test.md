@@ -74,7 +74,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 4
 ##### Title: User Login and Interactions (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 1.2.1.1., 1.2.1.2., 1.2.2.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is already registered.
 
@@ -93,7 +93,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 5
 ##### Title: Portfolio Management and Asset Insights (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 2.1.1., 2.1.2., 2.2.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is already registered.
 
@@ -112,7 +112,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 6
 ##### Title: Post Annotations and Interactions (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 3.1.1., 3.1.2., 3.2.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is already registered.
 
@@ -131,7 +131,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 7
 ##### Title: Sign Up and Initial Interactions (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 4.1.1., 4.1.2., 4.2.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is not registered.
 
@@ -149,7 +149,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 8
 ##### Title: Guest User Browsing (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 5.1.1., 5.1.2., 5.2.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is not registered.
 
@@ -165,7 +165,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 ##### Test ID: 9
 ##### Title: New User Registration and Interactions (SUCCESS)
 ##### Designed By: Gülşen Sabak
-##### Related Requirements: 6.1.1., 6.2.1., 6.3.1.
+##### Related Requirements: 1.1.1.1. and 1.1.1.1.1
 ##### Pre-Conditions:
 1. The user is not registered.
 
