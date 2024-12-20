@@ -1082,6 +1082,22 @@ Link for unit tests that I implemented:
 ### Additional Information
 * Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
 * Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
+## Ömer Faruk Erzurumluoğlu
+### Responsibilities
+  * Written most of the unit tests.
+  * Changed endpoint responces by requests from frontend.
+  * Fixed small mistakes in the backend code.
+  * Implemented search controller.
+  * Found photos for the assets.
+
+### API contributions
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+  | Search Controller | [#498](https://github.com/bounswe/bounswe2024group10/issues/498)| [PR 499](https://github.com/bounswe/bounswe2024group10/pull/499) |
+ | /api/post/get-posts-by-user | | [PR 514](https://github.com/bounswe/bounswe2024group10/pull/514)
+  | /api/post/{id} | [#498](https://github.com/bounswe/bounswe2024group10/issues/498) | |
+ | /api/post/get-posts-by-tag || [PR 510](https://github.com/bounswe/bounswe2024group10/pull/510)|
+
 
 ## 2.7 Nazlıcan Aka
 ### Group: Group 10/Tradeverse, Subgroup: Backend
