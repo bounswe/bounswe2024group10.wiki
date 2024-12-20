@@ -1588,8 +1588,9 @@ Link for unit tests that I implemented:
   | Upload project plan for milestone-3| [#558](https://github.com/bounswe/bounswe2024group10/issues/558) | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) |
 
 ### Management related issues
-  | --- | --- |
+ 
   | Task Name |Related Issue |
+  | --- | --- |
   | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | 
   | Increase Forum Activity with Posts, Comments, and Interactions | [#553](https://github.com/bounswe/bounswe2024group10/issues/553) | 
   | Document Reflections from Milestone-3 | [#554](https://github.com/bounswe/bounswe2024group10/issues/554) | 
