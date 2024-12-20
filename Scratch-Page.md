@@ -10,8 +10,8 @@
 ### Main contributions
   * Connecting (Mobile) Profile Update page with its related endpoint [#525](https://github.com/bounswe/bounswe2024group10/pull/525)
   * Fixing Asset Details Screen
-  * Helped [Hüseyin Karataş]() for Fixing Portfolio Screen [#526](https://github.com/bounswe/bounswe2024group10/pull/526)
-  * Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]()  [#530](https://github.com/bounswe/bounswe2024group10/pull/530)
+  * Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen [#526](https://github.com/bounswe/bounswe2024group10/pull/526)
+  * Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F)  [#530](https://github.com/bounswe/bounswe2024group10/pull/530)
   * Added some unit tests [#528](https://github.com/bounswe/bounswe2024group10/pull/528)
   * Helped the team for adding realistic data to our application
   * Writing some parts of the Final Milestone Report
@@ -22,8 +22,8 @@
   | --- | --- |
   | Connecting (Mobile) Profile Update page with its related endpoint | N/A |  
   | Fixing Asset Details Screen | N/A |
-  | Helped [Hüseyin Karataş]() for Fixing Portfolio Screen | N/A |
-  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]() | N/A |
+  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | N/A |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | N/A |
   | Added some unit tests | N/A |
 
 ### Management related significant issues
@@ -37,8 +37,8 @@
   | Connecting (Mobile) Profile Update page with its related endpoint | --- |  
   | --- | --- |
   | Fixing Asset Details Screen | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |
-  | Helped [Hüseyin Karataş]() for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
-  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş]() | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
+  | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
+  | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
   | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
 
 ### Additional Information
