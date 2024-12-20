@@ -1206,6 +1206,11 @@ All pages must include:
 
 
 ## Software Design Documents
+
+ * [Class Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Class-Diagram)
+ * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Sequence-Diagrams)
+ * [Use Case Diagram](https://github.com/bounswe/bounswe2024group10/wiki/Tradeverse-Use-Case-Diagram)
+
 ## User Scenarios and mockups
 ## Project Plan
 ## Unit Tests
