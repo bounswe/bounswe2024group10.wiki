@@ -1129,6 +1129,57 @@ All pages must include:
 
 # Individual Documentation
 
+## 2.1 Hüseyin Karataş
+### Responsibilities
+  * Leading and improving the mobile application for the milestone 3.
+  * Establishing connection to backend for newly added endpoints.
+  * Refactoring on mobile application logic relating to other endpoints both on programming and user experience level.
+  * Fixing network problem on the APK.
+
+### Main contributions
+  * Connected new backend endpoints to the mobile application.
+  * Determined backend response types and logics for some endpoints.
+  * Refactored mobile app according to new/modified endpoints.
+  * Documented mobile related parts of the Customer Milestone 3 Report
+  * Refactored mobile app's ui by creating skeleton loaders.
+  * Fixed major Network Problem occuring on APK.
+  * Added new feature named tag detail page which returns posts including the tag.
+  * Added new feature to post cards which allows user to add references to post for users, assets and tags. User can go to related entity detail page by pressing on them.
+
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Subforum Features | [#480](https://github.com/bounswe/bounswe2024group10/issues/480) | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
+  | Fix APK Network Problem | [#546](https://github.com/bounswe/bounswe2024group10/issues/546) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+| Imrpoved Navigation | [542](https://github.com/bounswe/bounswe2024group10/issues/542) | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+| Rich Post Content | [#544](https://github.com/bounswe/bounswe2024group10/issues/544) | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
+| Asset Details | [#562](https://github.com/bounswe/bounswe2024group10/issues/562) | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
+
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Finalize W3 Discussion | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | -- |
+  | Document Mobile Section for CM Report 3  | [#497](https://github.com/bounswe/bounswe2024group10/issues/564) | -- |
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Improve Subforum Features | [PR 479](https://github.com/bounswe/bounswe2024group10/pull/479) |
+  | Refactor The Application | [PR 527](https://github.com/bounswe/bounswe2024group10/pull/527) |
+  | New Post Features | [PR 541](https://github.com/bounswe/bounswe2024group10/pull/541) |
+  | Asset Details | [PR 474](https://github.com/bounswe/bounswe2024group10/pull/474) |
+  
+### Summary and Additional Notes
+- Throughout Milestone 3, significant improvements were made to the mobile application's architecture to ensure better maintainability, scalability, and user experience.
+- Collaboration with the backend team was key in defining and integrating new endpoint logic, ensuring seamless communication between frontend and backend.
+- On the APK, I was constantly ecountering with the error that blocks our http requests to backend API. I researched and found that this is a new security measure for the new Android versions. So it was blocking http and forcing https for each network requests. Solution was to modify the application config so that android will allow our app to use http on the requests.
+- Introducing skeleton loaders in the UI enhanced the perceived performance and user experience by providing immediate visual feedback during loading times.
+- The addition of rich post content features, such as tag detail pages and post references, improved the app's functionality, making it more dynamic and user-centric.
+The refactored navigation structure not only simplified user journeys but also gave a user consistency across different parts of the application.
+- **One Mistake I made**: On the refactor branch, I, unintentionally, pushed some improvements that should have been opened as a seperate PR. Even the improvements were not huge, it would be more convenient to have them in seperate PRs.
+
+
 ## 2.2 Yusuf Kağan Çiçekdağ 
 ### Group: Group 10/Tradeverse, Subgroup: Android
 ### Responsibilities
@@ -1163,6 +1214,8 @@ All pages must include:
 
 ### Additional Information
   * xxx
+
+
 
 Below are links for our prepared unit tests:
 
