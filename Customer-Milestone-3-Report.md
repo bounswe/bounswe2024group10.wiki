@@ -1402,7 +1402,6 @@ Link for unit tests that I implemented:
   * Connected assigned backend endpoints to mobile application.
   * Created screens for mobile application.
   * Created integration tests and user tests.
-  * Fixed some errors on mobile.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
@@ -1411,6 +1410,7 @@ Link for unit tests that I implemented:
   | Implement Followings Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
 | Implement My Posts Screen on Mobile integrated with real time fetched data | [#488](https://github.com/bounswe/bounswe2024group10/issues/488) | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
 | Implement admin check and hiding create subforum for regular users | [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
+| Unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) |  [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
 
 
 ### Management related issues
@@ -1418,6 +1418,7 @@ Link for unit tests that I implemented:
   | --- | --- | --- | 
   | Document user tests | [#560](https://github.com/bounswe/bounswe2024group10/issues/560) |  |
   | Document integration tests | [#559](https://github.com/bounswe/bounswe2024group10/issues/559) |  |
+  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | |
   | Customer milestone 2 scenario correction after deploy | N/A  |   |
   | Document general meeting note | [#485](https://github.com/bounswe/bounswe2024group10/issues/485) |  |
   | Document fourth mobile meeting note  | [#484](https://github.com/bounswe/bounswe2024group10/issues/484) |  |
