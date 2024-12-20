@@ -845,6 +845,9 @@ The refactored navigation structure not only simplified user journeys but also g
   | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
   | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
 
+### Unit Tests
+  * [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
+
 ### Additional Information
   * xxx
 
