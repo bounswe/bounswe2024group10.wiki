@@ -291,6 +291,93 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 # Project Artifacts
 ## User Manual
 ## System Manual
+
+### System Requirements
+
+#### For Web Application Deployment
+- **Operating System**: Any OS with Docker support (Linux, macOS, Windows)
+- **Software**: 
+  - Docker (version 20.10 or later)
+  - Docker Compose
+- **Hardware**:
+  - Minimum 4 GB RAM
+  - 10 GB of free disk space
+
+#### For Mobile Application Development
+- **Operating System**: Any OS with Node.js and Expo support
+- **Software**: 
+  - Node.js (version 16 or later)
+  - Expo CLI
+  - Android Studio (optional, for emulation)
+- **Hardware**:
+  - Minimum 4 GB RAM
+  - 5 GB of free disk space
+
+---
+
+### Installation Instructions
+
+#### Web Application Setup
+1. **Install Prerequisites**: Ensure Docker and Docker Compose are installed on your system.
+2. **Clone the Repository**:
+   ```bash
+   git clone https://github.com/bounswe/bounswe2024group10.git
+   cd bounswe2024group10
+      ```
+3. **Configure Environment Variables**:
+   - Open the `docker-compose.yaml` file.
+   - Modify the database credentials if necessary:
+     ```yaml
+     MYSQL_ROOT_PASSWORD=rootpassword
+     MYSQL_DATABASE=tradeverse
+     MYSQL_USER=tradeuser
+     MYSQL_PASSWORD=tradepassword
+     ```
+
+4. **Build and Run the Application**:
+   ```bash
+   docker-compose up --build
+    ```
+5. **Access the Application**:
+
+	-   Frontend: `http://localhost:3000/`
+	-   Backend API: `http://localhost:8080/api/`
+	-   Database: `http://localhost:3306/`
+
+#### Mobile Application Setup
+
+1.  **Install Prerequisites**: Ensure Node.js and Expo CLI are installed:
+    
+    `npm  install -g expo-cli`
+    
+2.  **Clone the Mobile Repository**:
+    
+    `git clone <your-mobile-repo-url> cd tradeverse/mobile`
+    
+4.  **Install Dependencies**: Navigate to the mobile directory and install the required dependencies:
+    
+    `npm  install`
+    
+5.  **Start the Development Server**: Start the Expo development server by running:
+    
+    `npm start`
+    
+    This will open a new tab in your browser with the Expo developer tools.
+6.  **Run the Application**:
+    -   **Using Android Emulator**:
+        -   Ensure Android Studio is installed and an emulator is set up.
+        -   In the Expo developer tools, click "Run on Android device/emulator."
+    -   **Using a Physical Device**:
+        -   Install the Expo Go app from the Google Play Store.
+        -   Scan the QR code displayed in the Expo developer tools to run the app on your device.
+7.  **Build the APK** (Optional for production): To create a standalone APK for the mobile app:
+    
+    `npm  install -g eas-cli eas build --platform android`
+    
+    -   **Follow the Prompts**: The EAS build process will guide you through configuration options.
+    -   **Download the APK**: Once the build is complete, you will receive a link to download the APK file. You can then install this APK on any Android device.
+
+
 ## Software Requirements Specification
 ## Software Design Documents
 ## User Scenarios and mockups
