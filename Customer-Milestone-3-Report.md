@@ -1388,6 +1388,65 @@ Link for unit tests that I implemented:
 ### Additional Information
   * For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.
 
+
+
+## 2.5 Gülşen Sabak
+### Responsibilities
+  * Present the customer milestone 3.
+  * Improving the mobile application for the milestone 3.
+  * Connecting backend endpoints to the mobile application.
+  * Document integration tests and user tests
+
+### Main contributions
+  * Present the customer milestone 3.
+  * Connected assigned backend endpoints to mobile application.
+  * Created screens for mobile application.
+  * Created integration tests and user tests.
+  * Fixed some errors on mobile.
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Implement Followers Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
+  | Implement Followings Screen on Mobile integrated with real time fetched data | [#487](https://github.com/bounswe/bounswe2024group10/issues/487) | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
+| Implement My Posts Screen on Mobile integrated with real time fetched data | [#488](https://github.com/bounswe/bounswe2024group10/issues/488) | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
+| Implement admin check and hiding create subforum for regular users | [#486](https://github.com/bounswe/bounswe2024group10/issues/486) | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
+
+
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  | Document user tests | [#560](https://github.com/bounswe/bounswe2024group10/issues/560) |  |
+  | Document integration tests | [#559](https://github.com/bounswe/bounswe2024group10/issues/559) |  |
+  | Customer milestone 2 scenario correction after deploy | N/A  |   |
+  | Document general meeting note | [#485](https://github.com/bounswe/bounswe2024group10/issues/485) |  |
+  | Document fourth mobile meeting note  | [#484](https://github.com/bounswe/bounswe2024group10/issues/484) |  |
+
+
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- | 
+  | Implement Followers Screen on Mobile integrated with real time fetched data | [#508](https://github.com/bounswe/bounswe2024group10/pull/508) |
+  | Implement Followings Screen on Mobile integrated with real time fetched data | [#509](https://github.com/bounswe/bounswe2024group10/pull/509) |
+  | Implement My Posts Screen on Mobile integrated with real time fetched data | [#507](https://github.com/bounswe/bounswe2024group10/pull/507) |
+  | Implement admin check and hiding create subforum for regular users | [#501](https://github.com/bounswe/bounswe2024group10/pull/501) |
+  | Testing strategies (e.g. unit test coverage, integration testing, tools)| [#466](https://github.com/bounswe/bounswe2024group10/pull/466)   | 
+  | Unit test to check add asset to portfolio | [#469](https://github.com/bounswe/bounswe2024group10/pull/469) |
+
+### Additional Information
+* Link for unit tests that I implemented:
+[Portfolio Service Unit test](https://github.com/bounswe/bounswe2024group10/commit/3c6a253df2eaf871d071adedccce11bb97a8b6f2)
+
+
+
+
+
+
+
+
+
+
 # Software Package
 ## Build Instructions
 ### Prerequisites
