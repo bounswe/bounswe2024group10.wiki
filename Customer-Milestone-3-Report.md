@@ -127,8 +127,11 @@ Another thing we might have done differently is the communication & progress tra
 
 ## Status of Requirements
 Some signs and their meanings are explained below:
+
 ❌: Not started
+
 ⚠️: Partially implemented/In Progress
+
 ✅: Completed (implemented, tested, documented, deployed)
 
 ### Functional Requirements
