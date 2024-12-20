@@ -443,12 +443,14 @@ GET http://35.246.188.121:8080/api/portfolio/get-portfolio?username=johndoe
   "totalValue": 1222.449966430664
 }
 ```
-Create a Post
-Endpoint: POST /api/post/create
 
-Headers:
-Authorization (string): Bearer token for authentication (Bearer {token}).
-Request Body:
+## Create a Post
+**Endpoint:** `POST /api/post/create`
+
+### Headers:
+- Authorization (string): Bearer token for authentication (Bearer {token}).
+
+### Request Body:
 ```http
 {
   "title": "BIST 100 Post performance 📈",
@@ -465,7 +467,8 @@ Request Body:
   "subforumID": 2
 }
 ```
-Example Response:
+
+### Example Response:
 ```http
 {
   "isSuccessful": true,
@@ -474,19 +477,20 @@ Example Response:
 }
 
 ```
-Retrieve Comments
-Endpoint: GET /api/comment/get-comments
 
-Parameters:
-postId (int): The ID of the post to retrieve comments for.
-Example Request:
-   
+## Retrieve Comments
+**Endpoint:** `GET /api/comment/get-comments`
+
+### Parameters:
+- postId (int): The ID of the post to retrieve comments for.
+
+### Example Request:
 ```http
 GET http://35.246.188.121:8080/api/comment/get-comments?postId=24
 
 ```
-Example Response:
 
+### Example Response:
 ```http
 [
   {
@@ -562,7 +566,6 @@ Example Response:
     "replies": []
   }
 ]
-
 ```
 
 ## User Interface / User Experience
