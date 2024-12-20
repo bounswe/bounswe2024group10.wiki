@@ -51,7 +51,7 @@ During our project, we had some setbacks including both minor and major ones as 
 | Yusuf Kağan Çiçekdağ     | Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints, writing reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports), giving support to team members in related tasks, especially during Lab hours |
 | Oğuzhan Tuncer           |                       |
 | Gülşen Sabak             |                       |
-| Hüseyin Karataş          | I leaded the mobile application development process along with its ui ux design. I made modifications for the previously added api connections and established new ones for the new api services. Also I came up with new feature implementation on mobile app which I mentioned about my individual contribution section.                       |
+| Hüseyin Karataş          | I leaded the mobile application development process along with its ui ux design. I made modifications for the previously added api connections and established new ones for the new api services. Also I came up with new feature implementation on mobile app which I mentioned about my individual contribution section. Designed a navigation system inside the application for higher user experience.                       |
 | Ömer Faruk Erzurumluoğlu |                       |
 | Nazlıcan Aka             |                       |
 | Yasin Atlı               |                       |
