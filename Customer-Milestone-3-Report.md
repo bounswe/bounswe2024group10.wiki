@@ -510,7 +510,30 @@ Example Response:
 ```
 
 ## User Interface / User Experience
-### Links
+
+### Mobile - Code Links related to Each Screens
+
+[Profile Settings](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/account-profile/index.jsx)
+[Profile](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/account-root/index.jsx)
+[Add Asset](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/add-asset/index.jsx)
+[Asset Detail](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/asset-detail/index.jsx)
+[Create](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/create-root/index.jsx)
+[Create Post](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/create-post/index.jsx)
+[Create Subforum](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/create-subforum/index.jsx)
+[Explore](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/explore-root/index.jsx)
+[Search Results](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/explore-search-results/index.jsx)
+[Followed Topics](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/followed-topics/index.jsx)
+[Follower Users](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/followers/index.jsx)
+[Following Users](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/following/index.jsx)
+[Home](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/home-root/index.jsx)
+[Portfolio](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/portfolio/index.jsx)
+[Post Detail](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/post-detail/index.jsx)
+[User Profile](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/profile/index.jsx)
+[Subforum Detail](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/subforum-detail/index.jsx)
+[Tag Detail](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/tag-detail/index.jsx)
+[Welcoming Screen](https://github.com/bounswe/bounswe2024group10/blob/main/mobile/tradeverse/screens/welcoming/index.jsx)
+
+### Web UI Links
 - [Annotation](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/annotation.module.css)
 - [Comment](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/comment.module.css)
 - [Feed](https://github.com/bounswe/bounswe2024group10/blob/main/web/tradeverse/src/components/styles/feed.module.css)
