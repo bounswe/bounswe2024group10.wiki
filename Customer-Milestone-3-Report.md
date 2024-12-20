@@ -731,9 +731,9 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 
 1-) **Guest User, Login & Register Properties** : "At first sight, he enters as a guest. After he spends time in the application, he likes the Tradeverse. He decides to sign up..."
 
-2-) User Tags: "... and put a tag as "beginner""
+2-) **User Tags** : "... and put a tag as "beginner""
 
-3-) Following Other Users: "He follows his professor, Warren Buffet and Doran Acemoğlu since he trusts their advices."
+3-) **Following Other Users** : "He follows his professor, Warren Buffet and Doran Acemoğlu since he trusts their advices."
 
 4-) Annotation Standard: "He wants to put some questions as annotation about what the professor writes in his post."
 
