@@ -717,39 +717,80 @@ Below are links for our prepared unit tests:
 ## 2.3 Yasin ATLI 
 ### Group: Group 10/Tradeverse, Subgroup: Frontend / Backend
 ### Responsibilities
-  * 
+  * Led the development of frontend pages, including critical components and user interaction features.
+
+  * Contributed to API development by adding and enhancing endpoints.
+
+  * Collaborated with team members to resolve critical issues and improve system performance.
+
+  * Solved errors and issues encountered by team members to ensure smooth progress.
+
+  * Documented API endpoints with clear examples for efficient onboarding and maintenance.
 
 ### Main contributions
-  * xxx
-  * xxx
+  * Designed and implemented key API endpoints, including the "Get Asset by ID" and "Search Subforums" functionalities.
+
+  * Enhanced frontend components and pages, such as the Asset Info Page, Subforum Page, Tag Page, Create Subforum Page, and Search Page, to improve user experience and functionality.
+
+  * Created and integrated reusable components, including NewsWidget and ProfileWidget, to streamline UI development.
+
+  * Spearheaded API integration efforts, ensuring compatibility and robust interaction between frontend and backend systems.
+
+  * Contributed to UI enhancements and styling improvements, aligning with the project’s design standards.
+
+  * Actively resolved errors and provided technical support for issues faced by team members.
 
 
 ### API contributions
-  | Task Name | Related PR |
-  | --- | --- |  
-  | --- | --- |
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+  | isAdmin field integration | [#533](https://github.com/bounswe/bounswe2024group10/issues/533)| [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
+  | Get asset by id endpoint and user profile photo coloumn update | [#472](https://github.com/bounswe/bounswe2024group10/issues/472) |[PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
+  | Subforum Detail Endpoint | [#477](https://github.com/bounswe/bounswe2024group10/issues/477) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
+  | Search-subforums endpoint| [#478](https://github.com/bounswe/bounswe2024group10/issues/478) |[PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
 
 ### Code related issues
-  | Task Name | Related PR |
-  | --- | --- |  
-  | --- | --- |
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+| Creating asset info component and page | N/A| [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
+  | Create TagPage | [#531](https://github.com/bounswe/bounswe2024group10/issues/531) | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |
+  | Create the CreateSubforumPage for Admins | [#532](https://github.com/bounswe/bounswe2024group10/issues/532) |   [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |
+  | API Endpoint Integration and Post Interaction Updates | [#534](https://github.com/bounswe/bounswe2024group10/issues/534) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | UI Enhancements and Styling Improvements | [#535](https://github.com/bounswe/bounswe2024group10/issues/535) |   [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | Search Page Enhancements  | [#536](https://github.com/bounswe/bounswe2024group10/issues/536)|   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
+  | Subforum Page Enhancements |[#537 ](https://github.com/bounswe/bounswe2024group10/issues/537) |   [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |
+  | Portfolio Page Enhancements with Asset Management and Visualization | [#538](https://github.com/bounswe/bounswe2024group10/issues/538) |   [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
+  | Posts and Subforum Link Enhancements | [539](https://github.com/bounswe/bounswe2024group10/issues/539) |  [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |
+  | User page problem | [#551](https://github.com/bounswe/bounswe2024group10/issues/551) |   [PR 522 ](https://github.com/bounswe/bounswe2024group10/pull/522)|
+  | Account page problem | [#552](https://github.com/bounswe/bounswe2024group10/issues/552) |  [ PR 516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+
 
 ### Management related issues
-  | Task Name | Related PR |
-  | --- | --- |  
-  | --- | --- |
-
+  | Task Name |Related Issue |
+  | --- | --- | 
+  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
+  
 ### PRs
   | Task Name | Related PR |
   | --- | --- |  
-  | --- | --- |
+  | Creating asset info component and page | [PR 462](https://github.com/bounswe/bounswe2024group10/pull/462) |
+  | Get asset by id endpoint and user profile photo coloumn update | [PR 471](https://github.com/bounswe/bounswe2024group10/pull/471) |
+  | Subforum endpoints | [PR 475](https://github.com/bounswe/bounswe2024group10/pull/475) |
+  | Web/last enpoints connections | [PR 500](https://github.com/bounswe/bounswe2024group10/pull/500) |
+  | Web/search page subfroum page | [PR 502](https://github.com/bounswe/bounswe2024group10/pull/502) |  
+  | Web/portfolio page | [PR 504](https://github.com/bounswe/bounswe2024group10/pull/504) |  
+  | Web/create subforum | [PR 513](https://github.com/bounswe/bounswe2024group10/pull/513) |  
+  | Account page error | [PR 516 ](https://github.com/bounswe/bounswe2024group10/pull/516) |  
+  | Add TagPage Functionality with Routing and Links | [PR 521](https://github.com/bounswe/bounswe2024group10/pull/521) |  
+  | User page | [PR 522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
+  | follow service test | [PR 550](https://github.com/bounswe/bounswe2024group10/pull/550) |  
 
 ### Additional Information
-  * xxx
+  * Throughout the development process, I demonstrated a high level of effort and responsibility. I consistently responded to issues as soon as possible, ensuring the team’s progress was not hindered. Despite my efforts to foster collaboration and maintain project timelines, some team members were less responsible in their roles. Their lack of accountability often limited our potential to make the forum even better. Additionally, our backend team showed a lack of responsibility at times, requiring frontend members to step in and contribute to the implementation of services. Nevertheless, I took initiative to address these gaps and ensured that the project met its essential goals.
 
-Below are links for our prepared unit tests:
+Link for unit tests that I implemented:
 
-1-) 
+1-) [Follow service Unit Test](https://github.com/bounswe/bounswe2024group10/pull/550)
 
 # Software Package
 ## Build Instructions
