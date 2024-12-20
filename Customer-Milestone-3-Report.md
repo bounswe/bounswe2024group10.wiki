@@ -873,6 +873,255 @@ Tradeverse is a comprehensive platform for financial discussions, networking, an
 
 
 ## Software Requirements Specification
+
+### **1. Introduction**
+
+#### **1.1 Purpose**
+The purpose of Tradeverse Forum is to create a collaborative platform for financial enthusiasts, traders, and analysts. It enables users to discuss financial topics, share analyses, and access real-time data about financial assets. 
+
+#### **1.2 Scope**
+Tradeverse Forum includes the following functionalities:
+- User registration and authentication.
+- Post creation with tagging for financial assets.
+- Annotation support for posts and comments.
+- Interactive stock charts displayed when stock symbols are mentioned in posts.
+- Subforums for niche financial discussions.
+- User profiles with a "user type" classification.
+
+The application integrates with APIs for real-time financial data and adheres to the W3C Web Annotation Data Model.
+
+### **2. Overall Description**
+
+#### **2.1 Product Perspective**
+Tradeverse Forum is a standalone web and mobile application built using Spring Boot (backend) and React (frontend). It integrates with third-party APIs for financial data and uses Docker for deployment.
+
+### **2.2 Product Features**
+- **Authentication**: Secure login/logout using JWT.
+- **Posting**: Create, like/dislike, and comment on posts.
+- **Annotations**: Highlight and annotate text in posts and comments.
+- **Interactive Charts**: Display stock price charts for mentioned symbols.
+- **Subforums**: Group discussions by financial topics (e.g., NASDAQ, crypto).
+- **User Profiles**: Display user information and posts.
+
+### **2.3 User Classes and Characteristics**
+- **Beginners**
+- **Day Traders**
+- **Investors**
+- **Finance Analysts**
+- **Finance Enthusiasts** 
+
+User classes help in connecting users with similar knowledge with each other, through our feed algorithm.
+
+---
+
+### 3. System Requirements
+
+#### 3.1 Functional Requirements
+
+#### 3.1.1 User Authentication and Authorization
+- **REQ-1:** System must support user registration with username and password
+  - Priority: High
+  - Status: Implemented
+  - Notes: No specific password requirements needed
+
+- **REQ-2:** System must implement three distinct user roles
+  - Priority: High
+  - Status: Implemented
+  - Notes: Roles include guest user, registered user, and admin
+
+- **REQ-3:** System must generate and manage JWT tokens for authenticated sessions
+  - Priority: High
+  - Status: Implemented
+  - Notes: Tokens used for maintaining user sessions and API access
+
+#### 3.1.2 Post Management
+- **REQ-4:** System must allow users to create posts with title and text content
+  - Priority: High
+  - Status: Implemented
+  - Notes: No length restrictions on either field
+
+- **REQ-5:** System must automatically detect and tag financial assets mentioned in posts
+  - Priority: High
+  - Status: Implemented
+  - Notes: Tags are used for search functionality
+
+- **REQ-6:** System must integrate TradingView charts for tagged financial assets
+  - Priority: High
+  - Status: Implemented
+  - Notes: Charts should be displayed inline with posts
+
+#### 3.1.3 Annotation System
+- **REQ-7:** System must implement W3C Web Annotation Data Model
+  - Priority: High
+  - Status: Implemented
+  - Notes: Applicable to all text content
+
+- **REQ-8:** System must highlight annotated text when corresponding annotation is selected
+  - Priority: High
+  - Status: Implemented
+  - Notes: Visual feedback for annotation navigation
+
+- **REQ-9:** System must allow any user to create and view annotations
+  - Priority: High
+  - Status: Implemented
+  - Notes: No permission restrictions on annotations
+
+#### 3.1.4 Financial Data Integration
+- **REQ-10:** System must integrate with TradingView API
+  - Priority: High
+  - Status: Implemented
+  - Notes: For real-time financial data and charts
+
+- **REQ-11:** System must provide interactive candlestick charts
+  - Priority: High
+  - Status: Implemented
+  - Notes: Charts must support zoom, pan, and scale operations
+
+#### 3.1.5 User Profiles and Portfolio
+- **REQ-12:** System must maintain user profiles with:
+  - Profile photo
+  - Follower count
+  - Post history
+  - Priority: High
+  - Status: Implemented
+
+- **REQ-13:** System must support portfolio management
+  - Priority: High
+  - Status: Implemented
+  - Notes: Users can add assets with quantities
+
+- **REQ-14:** System must generate pie charts for portfolio visualization
+  - Priority: High
+  - Status: Implemented
+  - Notes: Based on asset quantities in user portfolio
+
+#### 3.2 Use Cases
+
+#### 3.2.1 User Authentication
+- **Actor:** Unregistered User
+- **Description:** User creates an account and logs in
+- **Preconditions:** User is not logged in
+- **Basic Flow:**
+  1. User enters username and password
+  2. System validates credentials
+  3. System generates JWT token
+  4. User gains registered user privileges
+- **Postconditions:** User is authenticated and token is assigned
+
+#### 3.2.2 Post Creation
+- **Actor:** Registered User
+- **Description:** User creates a post with financial analysis
+- **Preconditions:** User is authenticated
+- **Basic Flow:**
+  1. User enters post title and content
+  2. System identifies financial assets in text
+  3. System adds appropriate tags
+  4. System embeds relevant TradingView charts
+  5. Post is published
+- **Postconditions:** Post is visible to all users
+
+#### 3.2.3 Portfolio Management
+- **Actor:** Registered User
+- **Description:** User manages their investment portfolio
+- **Preconditions:** User is authenticated
+- **Basic Flow:**
+  1. User adds asset to portfolio
+  2. User specifies asset quantity
+  3. System updates portfolio composition
+  4. System generates updated pie chart
+- **Postconditions:** Portfolio reflects new asset allocation
+
+#### 3.3 Performance Requirements
+- **REQ-15:** System must support 100 concurrent users
+  - Priority: High
+  - Status: Implemented
+
+- **REQ-16:** System must operate within 100GB storage limit
+  - Priority: High
+  - Status: Implemented
+  - Notes: Includes all user data, posts, and annotations
+
+#### 3.4 Data Requirements
+- **REQ-17:** System must store all post content and metadata
+  - Priority: High
+  - Status: Implemented
+  - Notes: Includes titles, content, tags, and timestamps
+
+- **REQ-18:** System must maintain user authentication data
+  - Priority: High
+  - Status: Implemented
+  - Notes: Includes usernames and passwords
+
+- **REQ-19:** System must store annotation data following W3C standard
+  - Priority: High
+  - Status: Implemented
+  - Notes: Includes selected text and annotation content
+
+### 4. External Interface Requirements
+
+#### 4.1 User Interfaces
+#### 4.1.1 General UI Requirements
+- The system must support both mobile and desktop interfaces
+- The application must maintain a responsive design that adapts to different screen sizes
+- The application must use a bright purple color scheme throughout
+
+#### 4.1.2 Required UI Components
+All pages must include:
+- Navigation bar at the top of the page
+- Sidebar for navigation options
+- Dropdown menu in the top right corner (for authenticated users only)
+
+#### 4.1.3 Layout Requirements
+- Mobile layout must automatically adjust from desktop version
+- Content must be readable and accessible on both mobile and desktop devices
+- UI elements must maintain consistent styling across all pages
+- Navigation elements must remain accessible regardless of device type
+
+### 4.2 Hardware Interfaces
+- The system must be platform-independent
+- No specific hardware requirements beyond basic internet-capable device
+- Must function on any operating system with a modern web browser
+
+#### 4.3 Software Interfaces
+
+#### 4.3.1 TradingView Integration
+- The system must integrate with TradingView's charting API
+- Requirements for chart display:
+  - Must display candlestick patterns
+  - Must show price movements over time
+  - Must update with market data
+  - Must be interactive (zoom/pan capabilities)
+
+#### 4.3.2 Database Interface
+- Must support storage and retrieval of:
+  - User data
+  - Post content
+  - Annotations
+  - Portfolio information
+  - Authentication tokens
+
+#### 4.4 Communication Interfaces
+
+#### 4.4.1 API Communication
+- Frontend-Backend communication must be implemented through RESTful API calls
+- API endpoints must support:
+  - User authentication
+  - Post management
+  - Portfolio updates
+  - Annotation management
+  - User profile operations
+
+#### 4.4.2 Data Exchange Format
+- All API requests and responses must use JSON format
+- API responses must include appropriate status codes
+- Error responses must include descriptive messages
+
+#### 4.4.3 Security
+- All API communications must transmit sensitive data securely
+- Authentication tokens must be included in API request headers
+
+
+
 ## Software Design Documents
 ## User Scenarios and mockups
 ## Project Plan
