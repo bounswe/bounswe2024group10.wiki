@@ -1611,6 +1611,7 @@ Link for unit tests that I implemented:
 
 ### Unit Tests
   | Task Name | Related PR |
+  | --- | --- | 
   | Unit test for assets | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470)  | 
  
 ### Additional Information
