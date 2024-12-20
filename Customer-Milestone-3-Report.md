@@ -115,7 +115,7 @@ During our project, we had some setbacks including both minor and major ones as 
 |--------------------------|-----------------------|
 | Mesut Melih Akpınar      |  Led the backend development, refactored all the codebase in order to reduce technical debt. Designed the current backend architecture, distributed tasks. Implemented asset endpoints and created the portfolio logic. Scraped Yahoo Finance to get the YahooFinance links of assets. Changed the request/response structure of all subforum/post/comment endpoints. Designed and implemented For You/Explore algorithms. Carried Base64 encoded photos to permanent storage to accelerate page-loading.                    |
 | Yusuf Kağan Çiçekdağ     | Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints, writing reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports), giving support to team members in related tasks, especially during Lab hours |
-| Oğuzhan Tuncer           |                       |
+| Oğuzhan Tuncer           | Discussed the user experience and design with the team members. Impelemented some key pages as well as component. Enhanced some components visuals and the user experience. Took the responsibility of the w3 annotation standard implementation. Implemented the annotation service as well as the frontend of the annotations. Implemented annotation creation and highlight flows. Dockerized the annotation service and its database. Took place in the devops and deployment processes.    |
 | Gülşen Sabak             |                       I have been presenting customer milestone 3, enhancing the mobile application for this milestone, creating screens for the app, integrating backend endpoints, and documenting both integration and user tests. |
 | Hüseyin Karataş          | I leaded the mobile application development process along with its ui ux design. I made modifications for the previously added api connections and established new ones for the new api services. Also I came up with new feature implementation on mobile app which I mentioned about my individual contribution section. Designed a navigation system inside the application for higher user experience.                      |
 | Ömer Faruk Erzurumluoğlu |                       |
@@ -1617,6 +1617,64 @@ Link for unit tests that I implemented:
  
 ### Additional Information
  Because team wanted to prepare all requirements to final as soon as possible, experienced people worked on code related parts more. I have tried to get some parts but frontend wanted endpoints completely accurate with no error, they did not want to spend time on error corrections. As a result of this, there was an injustice separating tasks in backend. I have done my best in code part in this situation, and worked on documentation.
+
+## 2.8 Oğuzhan Tuncer
+### Responsibilities
+  * Discussed and designed some crucial web pages and components to enhance the user experience.
+
+  * Searched about the W3 annotation standard and examined the related documentations.
+  * Implemented the annotation service and its database.
+  * Implemented the frontend of the annotation standard to the web page. Added annotation create flow.
+  * Dockerized the annotation service and its database.
+  * Tested and reviewed team members' contributions and gave valuable feedback.
+  * Responded rapidly to errors and bugs and fixed them like the image rendering bug.
+  * Deployed the services and monitored for the possible issues.
+  * Added unit test for web page.
+
+
+
+### Main contributions
+  * Designed and implemented the annotation service which complies with the proposed annotation data models.
+
+  * Added the annotation creation and highlighting to the frontend.
+  * Added the related docker files and updated the docker compose file for the ease of deployment.
+  * Solved the image rendering issue for various components like postHeader, post, user etc.
+  * Helped team members to solve the problems faced during the implementation.
+  * Added dynamic refetch for comment posts and annotations for a better user experience.
+  * Added jest to create unit tests for the web page.
+
+
+### API contributions
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+  | Annotation Service Implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- |   ---- |
+| Add annotation feature | [#497](https://github.com/bounswe/bounswe2024group10/issues/497)| [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+  | Web unit test | N/A | [PR 463](https://github.com/bounswe/bounswe2024group10/pull/463) |
+  | Fix User Photo Rendering | N/A |   [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
+  | Fix Image Rendering | [#505](https://github.com/bounswe/bounswe2024group10/issues/55) |   [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
+  | Dynamic post fetching | [#519](https://github.com/bounswe/bounswe2024group10/issues/519) |   [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+
+
+### Management related issues
+  | Task Name |Related Issue |
+  | --- | --- | 
+  | Discuss about the W3 standard implementation | [#497](https://github.com/bounswe/bounswe2024group10/issues/497) | 
+  
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | Annotation Service Implementation | [PR 515](https://github.com/bounswe/bounswe2024group10/pull/515) |
+  | Web Image Render Fix| [PR 520](https://github.com/bounswe/bounswe2024group10/pull/520) |
+  | Fix User Photo Rendering | [PR 548](https://github.com/bounswe/bounswe2024group10/pull/548) |
+
+
+Link for unit tests that I implemented:
+
+1-) [Singin Unit Test](https://github.com/bounswe/bounswe2024group10/pull/463)
 
 # Software Package
 ## Build Instructions
