@@ -1054,7 +1054,7 @@ Link for unit tests that I implemented:
 1.  Clone the mobile project repository:
     
     ```
-    git clone <your-mobile-repo-url>
+    git clone https://github.com/bounswe/bounswe2024group10.git
     cd mobile/tradeverse
     ```
     
