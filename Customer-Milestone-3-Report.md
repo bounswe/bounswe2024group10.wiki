@@ -74,7 +74,7 @@ During our project, we had some setbacks including both minor and major ones as 
 | Hüseyin Karataş          | I leaded the mobile application development process along with its ui ux design. I made modifications for the previously added api connections and established new ones for the new api services. Also I came up with new feature implementation on mobile app which I mentioned about my individual contribution section. Designed a navigation system inside the application for higher user experience.                      |
 | Ömer Faruk Erzurumluoğlu |                       |
 | Nazlıcan Aka             |                       |
-| Yasin Atlı               |                       |
+| Yasin Atlı               |   Throughout the project, I consistently demonstrated high levels of effort and responsibility, leading the development of frontend pages and key components while contributing to API development. I promptly addressed issues and solved errors to ensure steady progress. When the backend team fell short of their responsibilities, I stepped in to implement necessary services, ensuring the project stayed on track. Despite these challenges, I remained proactive and committed to delivering a successful outcome.                    |
 | Onur Kafkas              |                       |
 
 ## Software Requirements (Copied from the prev milestone, to be edited)
