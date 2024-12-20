@@ -8,7 +8,8 @@ Tradeverse Forum is a web application designed to facilitate discussions on fina
 
 The Tradeverse project is successfully deployed and operational. The following functionalities have been implemented:
 
-- **User Registration and Authentication**: Users can register and log in securely using JWT-based authentication.
+- **User Registration and Authentication**: 
+  - Users can register and log in securely using JWT-based authentication.
 - **Interactive Features**:
   - Users can create posts, comment, like/dislike, and interact with others' content.
   - Users can annotate posts and comments using the W3C Annotation Standard.
