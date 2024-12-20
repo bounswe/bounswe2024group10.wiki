@@ -1681,7 +1681,7 @@ All pages must include:
 
 ## User Scenarios and Mockups
 
-Below are our user group scenarios, user scenarios and mockups; in addition to the ones given at [here](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#mobile---screenshots) and [here](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#screenshots):
+Below are our user group scenarios, user scenarios and mockups; in addition to the ones given at [here (mobile)](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#mobile---screenshots) and [here (web)](https://github.com/bounswe/bounswe2024group10/wiki/Customer-Milestone-3-Report#screenshots):
 
 * [User Group Scenario 1](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-1)
 * [User Group Scenario 2](https://github.com/bounswe/bounswe2024group10/wiki/User-Group-Story-2)
