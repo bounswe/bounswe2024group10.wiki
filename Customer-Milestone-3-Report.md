@@ -1305,9 +1305,9 @@ The refactored navigation structure not only simplified user journeys but also g
 
 ### PRs
   | Task Name | Related PR |
-  | Connecting (Mobile) Profile Update page with its related endpoint | --- |  
   | --- | --- |
-  | Fixing Asset Details Screen | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |
+  | Connecting (Mobile) Profile Update page with its related endpoint | [#525](https://github.com/bounswe/bounswe2024group10/pull/525) |  
+  | Fixing Asset Details Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
   | Helped [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) for Fixing Portfolio Screen | [#526](https://github.com/bounswe/bounswe2024group10/pull/526) |
   | Added Tag Detail Screen with required endpoint connections with help of [Hüseyin Karataş](https://github.com/bounswe/bounswe2024group10/wiki/H%C3%BCseyin%20Karata%C5%9F) | [#530](https://github.com/bounswe/bounswe2024group10/pull/530) |
   | Added some unit tests | [#528](https://github.com/bounswe/bounswe2024group10/pull/528) |
