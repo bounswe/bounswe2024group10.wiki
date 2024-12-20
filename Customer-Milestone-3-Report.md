@@ -246,13 +246,21 @@ During our project, we had some setbacks including both minor and major ones as 
 Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a freshman. He wants to explore finance. Also, he needs money so he wants to get an insight how to make money from stock exchange. When they are in a microeconomic class, their professor suggest Tradeverse application. After class, Ege wants to give a chance to Tradeverse. At first sight, he enters as a guest. After he spends time in the application, he likes the Tradeverse. He decides to sign up, and put a tag as "beginner". He follows his professor, Warren Buffet and Doran Acemoğlu since he trusts their advices. After that, he sees the post of his professor. He wants to put some questions as annotation about what the professor writes in his post. Since he has some assets in stock exchange, he wants to share his portfolio with other users. Then, he searches the assets to add and add his assets. Then he goes to search page to see recent posts. He faces that Aygaz assets prices increases, so he wants to get an information about Aygaz. He clicked the asset name and faces the information page about Aygaz. He decides to buy some Aygaz assets, since he thinks that the price of Aygaz is going to increase. He goes back to his portfolio and add Aygaz assets. He finally goes to for you page and looks for the posts of followed topics and followed users.
 
 # Relations with Features and Work Completed
+
 1-) Guest User, Login & Register Properties: "At first sight, he enters as a guest. After he spends time in the application, he likes the Tradeverse. He decides to sign up..."
+
 2-) User Tags: "... and put a tag as "beginner""
+
 3-) Following Other Users: "He follows his professor, Warren Buffet and Doran Acemoğlu since he trusts their advices."
+
 4-) Annotation Standard: "He wants to put some questions as annotation about what the professor writes in his post."
+
 5-) Search Functionality, seeing recent posts: "Then, he searches the assets to add and add his assets. Then he goes to search page to see recent posts."
+
 6-) Asset Details: "He clicked the asset name and faces the information page about Aygaz."
+
 7-) Adding Assets to Portfolio: "He goes back to his portfolio and add Aygaz assets."
+
 8-) "For You", "Followed Topics/Subforums", "Followed Users' Posts" Pages: "He finally goes to for you page and looks for the posts of followed topics and followed users."
 
 # Project Artifacts
@@ -263,6 +271,43 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 ## User Scenarios and mockups
 ## Project Plan
 ## Unit Tests
+
+# Individual Documentation
+
+## 2.2 Yusuf Kağan Çiçekdağ 
+### Group: Group 10/Tradeverse, Subgroup: Android
+### Responsibilities
+  * Mobile aplication page design, writing/editing required functions and establishing connections between pages and backend endpoints
+  * Writing some reports (Most of Customer Presentation 2 Report, some parts of the Final Milestone Report, as well as some of the Lab reports)
+  * Giving support to team members in related tasks, especially during Lab hours
+
+### Main contributions
+  * xxx
+  * xxx
+
+
+### API contributions
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Code related issues
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Management related issues
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Additional Information
+  * xxx
 
 Below are links for our prepared unit tests:
 
