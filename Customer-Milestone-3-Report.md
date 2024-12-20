@@ -834,8 +834,8 @@ The refactored navigation structure not only simplified user journeys but also g
 ### Management related significant issues
   | Task Name | Related Issue |
   | --- | --- |  
-  | Helped the team for adding realistic data to our application | (will be written) |
-  | Writing some parts of the Final Milestone Report | (will be written) |
+  | Helped the team for adding realistic data to our application | N/A |
+  | Writing some parts of the Final Milestone Report | [#563](https://github.com/bounswe/bounswe2024group10/issues/563) |
 
 ### PRs
   | Task Name | Related PR |
