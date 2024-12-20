@@ -597,9 +597,39 @@ Related ScreenShots will be given in same order.
 
 ### Screenshots
 
-### Register and Login
+### Register, Login, User Type
 <img width="1265" alt="register" src="https://github.com/user-attachments/assets/ab6f4f3d-8aa7-4fd8-abae-d0bd7bddd491" />
 <img width="1268" alt="login" src="https://github.com/user-attachments/assets/e6d338be-0e6d-4910-9ee4-4b4758740abd" />
+<img width="1264" alt="user type" src="https://github.com/user-attachments/assets/40479351-7fa0-440e-82ee-3e3026ba7043" />
+
+### Home
+<img width="1267" alt="main" src="https://github.com/user-attachments/assets/29d9dfea-24ca-478b-a5c3-6c71fc5d61eb" />
+<img width="1267" alt="subforum" src="https://github.com/user-attachments/assets/e832906c-a66b-4cae-a2f8-2790bd273722" />
+<img width="778" alt="post with chart" src="https://github.com/user-attachments/assets/a74361d8-ef80-47bc-9c79-c0b0c9c387e9" />
+
+### Search
+<img width="1268" alt="search asset" src="https://github.com/user-attachments/assets/9fee7a03-1029-4dd7-a9aa-246425fe748e" />
+<img width="1268" alt="search tags" src="https://github.com/user-attachments/assets/1fc0017f-c7ee-4264-8194-1bccf37e06c4" />
+<img width="1265" alt="search subforum" src="https://github.com/user-attachments/assets/46a515a3-08c9-48e8-9771-89b426bfdc3e" />
+<img width="1265" alt="search post" src="https://github.com/user-attachments/assets/66cb9465-c7a7-48fd-8e4b-d756a1e9cbca" />
+<img width="1265" alt="search users" src="https://github.com/user-attachments/assets/2cbbc8de-87e7-4116-ae21-7a32ba281c7d" />
+
+### Portfolio
+<img width="1276" alt="my portfolio empty" src="https://github.com/user-attachments/assets/531ff4bf-a3a8-48fe-8d92-5bff119ca577" />
+<img width="1279" alt="my portfolio with assets" src="https://github.com/user-attachments/assets/b62c93ec-833e-4ea8-a459-0fe256e54e38" />
+
+### Account and user
+<img width="1264" alt="personal account" src="https://github.com/user-attachments/assets/8128ca3d-0b73-438b-b292-ee7d2dc02791" />
+<img width="1268" alt="user" src="https://github.com/user-attachments/assets/753e5f63-90b8-4487-84bc-1ecdc5f88572" />
+
+### Admin
+<img width="1277" alt="admin create subforum" src="https://github.com/user-attachments/assets/8ccf078e-fd57-4e2c-bf99-4e776b80e1c1" />
+
+### Annotation
+<img width="1268" alt="annotation" src="https://github.com/user-attachments/assets/9bf841e9-c79a-4083-aad2-c3d7fb001e9c" />
+
+### Comment and replies
+<img width="544" alt="comment and reply" src="https://github.com/user-attachments/assets/af5644b2-e268-46fc-b544-3d6d4a5a1ab8" />
 
 
 
