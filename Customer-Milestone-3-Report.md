@@ -33,6 +33,11 @@ The project is on track, with all major features implemented and tested. Documen
 ## Status of Deliverables 
 ## Final Release Notes
 ## Changes from the Previous Milestone
+Based on previous milestones, our team implemented several changes to improve the development process. One significant improvement was optimizing the backend to make the application faster. This included adding new endpoints and ensuring the backend completed its tasks earlier, giving the frontend team more time to connect with and test API endpoints effectively.
+
+Additionally, we avoided making last-minute changes, which significantly reduced the risk of breaking something critical right before deadlines. This was achieved by thoroughly planning every step in advance and prioritizing robust testing during development.
+
+Another key improvement was enhancing communication within the team. We ensured that everyone stayed aligned on goals and progress, which minimized misunderstandings and improved collaboration. Collectively, these changes led to smoother development cycles, higher-quality deliverables, and an overall more efficient project workflow.
 ## Reflections and Lessons Learned
 ## What could have been done differently
 
