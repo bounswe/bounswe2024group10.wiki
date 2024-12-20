@@ -126,6 +126,11 @@ Another thing we might have done differently is the communication & progress tra
 | Onur Kafkas              |  For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.                     |
 
 ## Status of Requirements
+Some signs and their meanings are explained below:
+❌: Not started
+⚠️: Partially implemented/In Progress
+✅: Completed (implemented, tested, documented, deployed)
+
 ### Functional Requirements
 * #### 1.1. User Requirements
 
