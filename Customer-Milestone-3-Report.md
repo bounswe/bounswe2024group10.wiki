@@ -1193,6 +1193,8 @@ All pages must include:
   * Fixed major Network Problem occuring on APK.
   * Added new feature named tag detail page which returns posts including the tag.
   * Added new feature to post cards which allows user to add references to post for users, assets and tags. User can go to related entity detail page by pressing on them.
+  * Created Release Notes for the final customer milestone [here](https://github.com/bounswe/bounswe2024group10/releases/tag/customer-presentation-3). 
+
 
 
 ### Code related issues
