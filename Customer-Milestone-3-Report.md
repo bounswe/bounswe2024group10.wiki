@@ -43,6 +43,41 @@ The project is on track, with all major features implemented and tested. Documen
   | Final release | Completed | [Url](http://35.246.188.121:3000/) |
 
 ## Final Release Notes
+
+### Overview
+We are excited to announce the final release of the Tradeverse Forum application! This update introduces improved API services with richer data, and expanded functionality  with better ui and ux design across web and mobile platforms. This release marks a significant increase in bringin the existing features to a higher level, creating new experiences for our users.
+
+### New Features and Enhancements
+
+#### Tag Search
+- Users now are able to search for tags in the explore page. Additionally, they can go to the detail screen for the tags and see related posts.
+
+#### Richer Post Content.
+- Post content can now include different references such as users, assets and tags. Users can see the details of this references simply by clicking on them.
+
+#### Asset Details.
+- Now having an asset detail screen, users can see the current valuation of the selected asset and choose a date range when viewing the graph to include more insight on the asset.
+- Besides the asset graph, a decent description for the asset itself is placed in this screen. Now a user can understand about the assets of which he is  not familiar.
+
+#### Detailed Portfolio Page.
+- User can see his/her portfolio in a more detailed way with the assets having the real current value fetched dynamically. Also one can see the total value of his portfolio assets.  
+
+#### Post Annotation on Web Application
+- Users can now annotate on a desired part of a post which improves the community interaction. A user can all the annotations made on posts to get insights from other people.
+
+
+### Technologies Used
+* **Backend**: Spring Boot (Java 17), MySQL, JWT, Docker, Swagger UI
+* **Frontend**: React for web, Expo for mobile
+* **Development Tools**: Docker for containerization, Node.js for mobile development
+
+### Setup Instructions
+- Refer to the updated README file for setup instructions, including prerequisites, cloning the repository, configuring environment variables, and running the application using Docker.
+
+### Conclusion
+This release adds significant new capabilities to the Tradeverse Forum, enhancing its functionality and usability. The improvement on Mobile, Web applications and the expanded API endpoints empower both developers and end-users, enabling better interaction and and more vibrant app community.
+
+
 ## Changes from the Previous Milestone
 Based on previous milestones, our team implemented several changes to improve the development process. One significant improvement was optimizing the backend to make the application faster. This included adding new endpoints and ensuring the backend completed its tasks earlier, giving the frontend team more time to connect with and test API endpoints effectively.
 
