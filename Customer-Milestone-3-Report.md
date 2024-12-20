@@ -537,7 +537,7 @@ Related ScreenShots will be given in same order.
 ### Mobile - ScreenShots
 
 ### Profile Settings - Profile - Add Asset
-<div style="display:flex; flexWrap:wrap;">
+<div style="display:flex; flexWrap:wrap; width:100%">
 <img width="360" alt="ProfileSettings" src="https://github.com/user-attachments/assets/f06027c3-987c-48f9-b1d7-22d543071809" />
 <img width="360" alt="Profile" src="https://github.com/user-attachments/assets/18d5f88e-de05-475e-9368-4c613345b6f6" />
 <img width="360" alt="AddAsset" src="https://github.com/user-attachments/assets/9edf098e-cdd4-4ae9-8ba5-86cdba4108db" />
