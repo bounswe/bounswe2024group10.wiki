@@ -734,9 +734,9 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
     -   **Using a Physical Device**:
         -   Install the Expo Go app from the Google Play Store.
         -   Scan the QR code displayed in the Expo developer tools to run the app on your device.
-7.  **Build the APK** (Optional for production): To create a standalone APK for the mobile app:
+7.  **Build the APK**: To create a standalone APK for the mobile app:
     
-    `npm  install -g eas-cli eas build --platform android`
+    `npm  install -g eas-cli eas build -p android --profile preview`
     
     -   **Follow the Prompts**: The EAS build process will guide you through configuration options.
     -   **Download the APK**: Once the build is complete, you will receive a link to download the APK file. You can then install this APK on any Android device.
