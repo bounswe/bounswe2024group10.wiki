@@ -17,37 +17,7 @@
 
 
 ### USER TEST 2
-#### User’s status: Want to register
-
-#### User’s actions:
-* User tries to login
-	* User cannot enter because s/he is not registered
-	* User wants to register
-* User signs up
-* User can login
-* User wants to search
-* User searches about an asset on Nasdaq
-* User wants to comment on other users’ posts
-* User wants to create his/her own post 
-* User dislikes some posts that s/he doesn’t like.
-* User wants to add some annotation to answer a question on the comment part in another user's post
-
-
-### USER TEST 3
-#### User’s status: Guest User
-
-#### User’s actions:
-* User just want to see the content of the other users (not comment, not like, not dislike)
-* User enters the app
-* User continues to use Tradeverse as guest user 
-* User wants to search about "PepsiCo"
-* User makes search and find information, hot news and the value change about PepsiCo.
-* User tries to like a post
-* User faces a pop up since s/he cannot like a post because of his/her status
-
-
-### USER TEST 4
-#### User’s status: Guest User
+#### User’s status: Register
 
 #### User’s actions:
 * User logs in
@@ -66,7 +36,7 @@
 * User can see the real time value change on asset from Tradeverse
 
 
-### USER TEST 5
+### USER TEST 3
 
 #### User’s status: Register
 
@@ -80,6 +50,36 @@
 * User puts another annotation to the same post same words (nested annotation)
 * User creates his/her own post 
 * User adds chart and images to his/her own post
+
+
+### USER TEST 4
+#### User’s status: Want to register
+
+#### User’s actions:
+* User tries to login
+	* User cannot enter because s/he is not registered
+	* User wants to register
+* User signs up
+* User can login
+* User wants to search
+* User searches about an asset on Nasdaq
+* User wants to comment on other users’ posts
+* User wants to create his/her own post 
+* User dislikes some posts that s/he doesn’t like.
+* User wants to add some annotation to answer a question on the comment part in another user's post
+
+
+### USER TEST 5
+#### User’s status: Guest User
+
+#### User’s actions:
+* User just want to see the content of the other users (not comment, not like, not dislike)
+* User enters the app
+* User continues to use Tradeverse as guest user 
+* User wants to search about "PepsiCo"
+* User makes search and find information, hot news and the value change about PepsiCo.
+* User tries to like a post
+* User faces a pop up since s/he cannot like a post because of his/her status
 
 
 ### USER TEST 6
