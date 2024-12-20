@@ -1473,7 +1473,7 @@ Link for unit tests that I implemented:
 2.  Build the APK:
     
     ```
-    eas build --platform android
+    eas build --platform android --profile preview
     ```
     
 3.  Download and install the APK on your Android device.
