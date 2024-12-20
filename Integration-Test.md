@@ -104,7 +104,7 @@ The above test verifies that the **Sign-Up** process for the web platform works 
 | 3 | User adds assets to portfolio. | Asset: AAPL, Quantity: 10 | Asset is added successfully. | Asset is added successfully. | Success |
 | 4 | User searches for a new asset. | Search Query: TSLA | Asset details and insights are displayed. | Asset details and insights are displayed. | Success |
 | 5 | User views the asset chart and adds indicators. | Indicators: Moving Average | Indicators are displayed on the chart. | Indicators are displayed on the chart. | Success |
-| 6 | User buys the asset. | Asset: TSLA, Quantity: 5 | Purchase is successful, and asset is added to the portfolio. | Purchase is successful, and asset is added to the portfolio. | Success |
+| 6 | User buys the asset and add it to his/her portfolio. | Asset: TSLA, Quantity: 5 | Asset is added to the portfolio. | Asset is added to the portfolio. | Success |
 
 ---
 
