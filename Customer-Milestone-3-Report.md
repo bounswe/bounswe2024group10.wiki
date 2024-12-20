@@ -1082,6 +1082,7 @@ Link for unit tests that I implemented:
 ### Additional Information
 * Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
 * Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
+
 ## Ömer Faruk Erzurumluoğlu
 ### Responsibilities
   * Written most of the unit tests.
@@ -1097,6 +1098,13 @@ Link for unit tests that I implemented:
  | /api/post/get-posts-by-user | | [PR 514](https://github.com/bounswe/bounswe2024group10/pull/514)
   | /api/post/{id} | [#498](https://github.com/bounswe/bounswe2024group10/issues/498) | |
  | /api/post/get-posts-by-tag || [PR 510](https://github.com/bounswe/bounswe2024group10/pull/510)|
+ | api/subforum/{id} | [#498](https://github.com/bounswe/bounswe2024group10/issues/498) | |
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- | --- |
+  | get-posts-by-user endpoint | [#512](https://github.com/bounswe/bounswe2024group10/issues/512) | [PR 514](https://github.com/bounswe/bounswe2024group10/pull/514)
+I have forgot the deadline but I have done many things. I am too ti"red to write all of the things that I have done. I am sorry :/
 
 
 ## 2.7 Nazlıcan Aka
