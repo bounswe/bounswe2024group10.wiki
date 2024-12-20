@@ -1213,6 +1213,7 @@ All pages must include:
 
 ## User Scenarios and mockups
 ## Project Plan
+Project plan is created using project libre, [link](https://github.com/bounswe/bounswe2024group10/blob/main/Tradeverse-App%20Project%20Plan-3.pod)
 ## Unit Tests
 
 Below are links for our prepared unit tests:
