@@ -1451,10 +1451,27 @@ Link for unit tests that I implemented:
 [Portfolio Service Unit test](https://github.com/bounswe/bounswe2024group10/commit/3c6a253df2eaf871d071adedccce11bb97a8b6f2)
 
 
+## 2.6 Melih Akpınar
+### Responsibilities
+### Main contributions
+
+### Code related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  |  |  |  |
 
 
+### Management related issues
+  | Task Name | Related issue | Related PRs |
+  | --- | --- | --- | 
+  |  |  |  |
 
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |
+  |  |  |
 
+### Additional Information
 
 
 
