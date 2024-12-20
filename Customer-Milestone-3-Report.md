@@ -218,8 +218,293 @@ During our project, we had some setbacks including both minor and major ones as 
 * 2.6.3 W3C Compliance
    * 2.6.3.1 ❌ The system shall adhere to W3C Web Annotation standards, ensuring compatibility and consistency with external platforms and future technologies.
 
-## API Endpoints
+# API Documentation
 
+### Base URL
+`http://35.246.188.121:8080`
+
+## Overview
+This API provides a set of endpoints for managing users, subforums, posts, comments, portfolios, and assets in the application. Below is an overview of each API group, explaining their purpose and usage.
+
+---
+
+## **User Controller**
+Endpoints related to user management:
+- **Set User Details**: Updates user-specific information such as email, bio, and profile photo. (`POST /api/user/set-user-details`)
+- **Get Profile**: Fetches the profile details of a user by username. (`GET /api/user/profile`)
+- **Get User Details**: Fethes user-specific information such as email, bio, and profile photo. (`GET /api/user/set-user-details/{username}`)
+
+---
+
+## **Subforum Controller**
+Endpoints for managing subforums:
+- **Create Subforum**: Allows authorized users to create a new subforum with a name, description, and tag color. (`POST /api/subforum/create`)
+- **Delete Subforum**: Deletes a subforum by ID. (`POST /api/subforum/delete`)
+- **Follow Subforum**: Enables users to follow a subforum for updates. (`POST /api/subforum/follow`)
+- **Unfollow Subforum**: Unfollows a specific subforum. (`POST /api/subforum/unfollow`)
+- **Get Subforum by ID**: Retrieves detailed information for a specific subforum by ID. (`GET /api/subforum/{id}`)
+- **Get Followed Subforums**: Lists all subforums followed by the user. (`GET /api/subforum/followed`)
+- **Get All Subforums**: Retrieves a list of all available subforums. (`GET /api/subforum/all`)
+
+---
+
+## **Post Controller**
+Endpoints for creating and managing posts:
+- **Create Post**: Lets users create a new post with a title, content, and subforum ID. (`POST /api/post/create`)
+- **Delete Post**: Deletes a specific post by its ID. (`POST /api/post/delete`)
+- **Get Post by ID**: Retrieves detailed information for a specific post by ID. (`GET /api/post/{id}`)
+- **Get Recent Posts**: Retrieves a list of the most recent posts. (`GET /api/post/recent`)
+- **Get Popular Posts**: Retrieves a list of the most popular posts. (`GET /api/post/popular`)
+- **Get Posts by User**: Fetches all posts created by a specific user. (`GET /api/post/get-posts-by-user`)
+- **Get Posts by Tag**: Retrieves all posts associated with a specific tag. (`GET /api/post/get-posts-by-tag`)
+- **Get Posts by Subforum**: Fetches all posts within a specific subforum. (`GET /api/post/get-posts-by-subforum`)
+- **Get Posts for You**: Displays posts recommended for the user based on preferences. (`GET /api/post/for-you`)
+- **Get Posts by Followed Topics**: Retrieves posts from subforums the user follows. (`GET /api/post/followed-topics`)
+- **Get Posts by Followed People**: Retrieves posts created by users followed by the current user. (`GET /api/post/followed-people`)
+
+---
+
+## **Portfolio Controller**
+Endpoints for managing user portfolios:
+- **Add Asset to Portfolio**: Adds an asset to the user’s portfolio with a specified amount. (`POST /api/portfolio/add-asset`)
+- **Get Portfolio**: Retrieves all portfolio data for a specific user. (`GET /api/portfolio/get-portfolio`)
+- **Get Portfolios by Asset**: Fetches portfolios associated with a specific asset. (`GET /api/portfolio/by-asset`)
+
+---
+
+## **Comment Controller**
+Endpoints for commenting on posts:
+- **Create Comment**: Adds a new comment to a specific post. (`POST /api/comment/create`)
+- **Delete Comment**: Deletes a specific comment by ID. (`POST /api/comment/delete`)
+- **Get Comments**: Retrieves all comments for a specific post by ID. (`GET /api/comment/get-comments`)
+
+---
+
+## **Asset Controller**
+Endpoints for managing assets:
+- **Add Asset**: Allows adding a new asset with details like name, symbol, and image URL. (`POST /api/asset/add`)
+- **Get Asset Details**: Fetches detailed information about a specific asset. (`POST /api/asset/details`)
+- **Get Asset by ID**: Retrieves detailed information for an asset by its ID. (`GET /api/asset/{id}`)
+- **Get Asset Chart**: Fetches historical chart data for a specific asset. (`GET /api/asset/chart`)
+- **Get All Assets**: Retrieves a list of all available assets. (`GET /api/asset/all`)
+
+---
+
+## **Authentication Controller**
+Endpoints for user authentication:
+- **Register**: Creates a new user account with a username, email, and password. (`POST /api/auth/register`)
+- **Login**: Authenticates a user and provides a token. (`POST /api/auth/login`)
+- **Validate Token**: Checks the validity of the provided authentication token. (`GET /api/auth/validate-token`)
+
+---
+
+## **Search Controller**
+Endpoints for searching resources:
+- **Search Users**: Retrieves a list of users matching the keyword. (`GET /api/search/user`)
+- **Search Tags**: Fetches tags associated with the keyword. (`GET /api/search/tag`)
+- **Search Subforums**: Retrieves subforums related to the keyword. (`GET /api/search/subforum`)
+- **Search Posts**: Finds posts related to the keyword. (`GET /api/search/post`)
+- **Search Assets**: Finds assets matching the keyword. (`GET /api/search/asset`)
+
+---
+
+## **Like Controller**
+Endpoints for managing post likes:
+- **Like Post**: Adds a like to a specific post. (`POST /api/like/like-post`)
+- **Unlike Post**: Removes a like from a specific post. (`POST /api/like/unlike-post`)
+- **Get Liked Posts**: Retrieves all posts liked by the user. (`GET /api/like/get-liked-posts`)
+
+---
+
+## **Follow Controller**
+Endpoints for managing user follow relationships:
+- **Follow User**: Adds a user to the current user’s follow list. (`POST /api/follow/follow-user`)
+- **Unfollow User**: Removes a user from the current user’s follow list. (`POST /api/follow/unfollow-user`)
+- **Get Followings**: Retrieves a list of users followed by the current user. (`GET /api/follow/get-followings`)
+- **Get Followers**: Retrieves a list of users following the current user. (`GET /api/follow/get-followers`)
+
+---
+
+## **Dislike Controller**
+Endpoints for managing post dislikes:
+- **Dislike Post**: Adds a dislike to a specific post. (`POST /api/dislike/dislike-post`)
+- **Undislike Post**: Removes a dislike from a specific post. (`POST /api/dislike/undislike-post`)
+
+---
+
+## **Image Controller**
+Endpoints for managing images:
+- **Get Image by Filename**: Retrieves an image file by its filename. (`GET /api/images/{filename}`)
+
+---
+
+
+# Example API Calls
+
+## Retrieve Portfolio Data
+**Endpoint:** `GET /api/portfolio/get-portfolio`
+
+### Parameters:
+- **username** (string): The username of the account.
+
+### Example Request:
+```http
+GET http://35.246.188.121:8080/api/portfolio/get-portfolio?username=johndoe
+
+ {
+  "isSuccessful": true,
+  "message": "Portfolios retrieved successfully",
+  "username": null,
+  "portfolios": [
+    {
+      "id": 1,
+      "asset": {
+        "id": 3,
+        "name": "Amazon.com, Inc.",
+        "yahooFinanceSymbol": "AMZN",
+        "tradingViewSymbol": "NASDAQ:AMZN",
+        "imageUrl": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMZN.png"
+      },
+      "amount": 1.0,
+      "totalCurrentPrice": 223.2899932861328
+    },
+    {
+      "id": 18,
+      "asset": {
+        "id": 1,
+        "name": "Apple Inc.",
+        "yahooFinanceSymbol": "AAPL",
+        "tradingViewSymbol": "NASDAQ:AAPL",
+        "imageUrl": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAPL.png"
+      },
+      "amount": 4.0,
+      "totalCurrentPrice": 999.1599731445312
+    }
+  ],
+  "totalValue": 1222.449966430664
+}
+```
+Create a Post
+Endpoint: POST /api/post/create
+
+Headers:
+Authorization (string): Bearer token for authentication (Bearer {token}).
+Request Body:
+```http
+{
+  "title": "BIST 100 Post performance 📈",
+  "content": [
+    {
+      "type": "text",
+      "value": "Did you know the BIST 100 reflects the performance of Turkey's top 100 companies?\nWhich sectors do you think perform best in this index? 🧐"
+    },
+    {
+      "type": "chart",
+      "value": "BIST:XU100"
+    }
+  ],
+  "subforumID": 2
+}
+```
+Example Response:
+```http
+{
+  "isSuccessful": true,
+  "message": "Post created successfully",
+  "id": 73
+}
+
+```
+Retrieve Comments
+Endpoint: GET /api/comment/get-comments
+
+Parameters:
+postId (int): The ID of the post to retrieve comments for.
+Example Request:
+   
+```http
+GET http://35.246.188.121:8080/api/comment/get-comments?postId=24
+
+```
+Example Response:
+
+```http
+[
+  {
+    "id": 6,
+    "content": [
+      {
+        "type": "text",
+        "value": "Why are manufacturing and exports important?"
+      }
+    ],
+    "createdBy": "ege_yalin",
+    "postID": 24,
+    "parentCommentID": null,
+    "creationDate": "2024-12-17T09:14:44.500795",
+    "replies": [
+      {
+        "id": 8,
+        "content": [
+          {
+            "type": "text",
+            "value": "Turkey’s manufacturing industry produces goods like cars, textiles, and electronics, which are sold to other countries (exports). This brings money into the economy and helps companies grow."
+          }
+        ],
+        "createdBy": "warrenthebuff",
+        "postID": 24,
+        "parentCommentID": 6,
+        "creationDate": "2024-12-17T09:17:33.065789",
+        "replies": [
+          {
+            "id": 9,
+            "content": [
+              {
+                "type": "text",
+                "value": "Thanks!"
+              }
+            ],
+            "createdBy": "ege_yalin",
+            "postID": 24,
+            "parentCommentID": 8,
+            "creationDate": "2024-12-17T09:20:02.817937",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "content": [
+      {
+        "type": "text",
+        "value": "What is value over hype?"
+      }
+    ],
+    "createdBy": "ege_yalin",
+    "postID": 24,
+    "parentCommentID": null,
+    "creationDate": "2024-12-17T09:16:03.306361",
+    "replies": []
+  },
+  {
+    "id": 14,
+    "content": [
+      {
+        "type": "text",
+        "value": "Interesting take! For beginners like me, what’s the best way to start analyzing these 'rising star' companies on the BIST? Any tools or resources you recommend? 📈"
+      }
+    ],
+    "createdBy": "karatashsyn",
+    "postID": 24,
+    "parentCommentID": null,
+    "creationDate": "2024-12-17T11:25:28.104471",
+    "replies": []
+  }
+]
+
+```
 
 ## User Interface / User Experience
 ### Links
