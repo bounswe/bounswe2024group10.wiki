@@ -1553,6 +1553,66 @@ Link for unit tests that I implemented:
 * Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
 * Supported inter-team efforts by reviewing PRs and providing feedback on changes affecting the backend.
 
+## 2.7 Nazlıcan Aka
+### Group: Group 10/Tradeverse, Subgroup: Backend
+### Responsibilities
+  * Collaborate mainly with backend team, and get feedbacks from frontend team.
+  * Test endpoints.
+  * Documentation of Milestone-3 report.
+  * Create project plan.  
+
+### Main contributions
+  * Fixed some endpoints according to feedback from the frontend team.
+  * Return “view counts” for posts.
+  * Return the date for posts and comments.
+  * Added unit tests for assets and portfolio endpoints.
+  * Increased forum activity with posts, comments, and interactions.
+  * Created the project plan using Project Libre according to progress in the team.
+  * Uploaded the project plan as a code for public accessibility.
+  * Separated the subsections of Milestone-3 report among teammates. 
+  * Documented scenario for the milestone-3 presentation for comprehensive coverage of all important features of Tradeverse.
+  * Took notes during milestone-3 presentation, document reflections from milestone-3 presentation.
+  * Document process improvements from previous milestones.
+  * Document API endpoints with 3 important features.
+  * Documented detailed and well-structured user manual for the system.
+
+
+### Code related issues
+  | Task Name | Related Issue | Related PR |
+  | --- | --- | --- |
+  | Fix portfolio endpoints  | [#460](https://github.com/bounswe/bounswe2024group10/issues/460)  |   [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |
+  | View count enhancement for posts | [#490](https://github.com/bounswe/bounswe2024group10/issues/490) | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) |
+  | Return the date for posts and comments | [#491](https://github.com/bounswe/bounswe2024group10/issues/491) | none |
+  | Unit test for assets | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469)|
+  | Hot fix unit test | [#461](https://github.com/bounswe/bounswe2024group10/issues/461) | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) |
+  | Upload project plan for milestone-3| [#558](https://github.com/bounswe/bounswe2024group10/issues/558) | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) |
+
+### Management related issues
+  | Task Name |Related Issue |
+  | Document scenario for presentation | [#496](https://github.com/bounswe/bounswe2024group10/issues/496) | 
+  | Increase Forum Activity with Posts, Comments, and Interactions | [#553](https://github.com/bounswe/bounswe2024group10/issues/553) | 
+  | Document Reflections from Milestone-3 | [#554](https://github.com/bounswe/bounswe2024group10/issues/554) | 
+  | Reflect and Document Process Improvements from Previous Milestones | [#555](https://github.com/bounswe/bounswe2024group10/issues/555) | 
+  | Document API Endpoints and Examples | [#556](https://github.com/bounswe/bounswe2024group10/issues/556) | 
+  | Get the Three important API | [#561](https://github.com/bounswe/bounswe2024group10/issues/561) | 
+  | Write the User Manual for the System | [#557](https://github.com/bounswe/bounswe2024group10/issues/557) | 
+ 
+### PRs
+  | Task Name | Related PR |
+  | --- | --- | 
+  | Fix portfolio endpoints  | [PR #492](https://github.com/bounswe/bounswe2024group10/pull/492) |  
+  | View count enhancement for posts | [PR #493](https://github.com/bounswe/bounswe2024group10/pull/493) | 
+  | Unit test for assets | [PR #469](https://github.com/bounswe/bounswe2024group10/pull/469) | 
+  | Hot fix unit test | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470) | 
+  | Upload project plan for milestone-3 | [#565](https://github.com/bounswe/bounswe2024group10/pull/565) | 
+  | User Unit Tests | [PR #528](https://github.com/bounswe/bounswe2024group10/pull/528), review | 
+
+### Unit Tests
+  | Task Name | Related PR |
+  | Unit test for assets | [PR #470](https://github.com/bounswe/bounswe2024group10/pull/470)  | 
+ 
+### Additional Information
+ Because team wanted to prepare all requirements to final as soon as possible, experienced people worked on code related parts more. I have tried to get some parts but frontend wanted endpoints completely accurate with no error, they did not want to spend time on error corrections. As a result of this, there was an injustice separating tasks in backend. I have done my best in code part in this situation, and worked on documentation.
 
 # Software Package
 ## Build Instructions
