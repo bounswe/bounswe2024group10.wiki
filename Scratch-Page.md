@@ -15,6 +15,7 @@
   * Added some unit tests [#528](https://github.com/bounswe/bounswe2024group10/pull/528)
   * Helped the team for adding realistic data to our application
   * Writing some parts of the Final Milestone Report
+  * Helped [Nazlıcan Aka](https://github.com/bounswe/bounswe2024group10/wiki/Nazl%C4%B1can-Aka) and [Gülşen Sabak](https://github.com/bounswe/bounswe2024group10/wiki/G%C3%BCl%C5%9Fen-Sabak) for writing the Final Milestone Presentation Scenario
 
 
 ### Code related significant issues
