@@ -322,6 +322,42 @@ Below are links for our prepared unit tests:
 
 3-) [User Service Unit Tests](https://github.com/bounswe/bounswe2024group10/blob/main/backend/src/test/java/service/UserServiceUnitTest.java)
 
+## 2.3 Yasin ATLI 
+### Group: Group 10/Tradeverse, Subgroup: Frontend / Backend
+### Responsibilities
+  * 
+
+### Main contributions
+  * xxx
+  * xxx
+
+
+### API contributions
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Code related issues
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Management related issues
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### PRs
+  | Task Name | Related PR |
+  | --- | --- |  
+  | --- | --- |
+
+### Additional Information
+  * xxx
+
+Below are links for our prepared unit tests:
+
+1-) 
 
 # Software Package
 ## Build Instructions
