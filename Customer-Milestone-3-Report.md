@@ -1510,16 +1510,12 @@ Link for unit tests that I implemented:
   | Fix like and dislike endpoints | [#483](https://github.com/bounswe/bounswe2024group10/issues/483) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
   | Feed and explore endpoints | [#482](https://github.com/bounswe/bounswe2024group10/issues/482) | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
   | Lab 8 - API and its documentation | [#455](https://github.com/bounswe/bounswe2024group10/issues/455) | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
-  | Portfolio endpoints | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Portfolio endpoints | [#360](https://github.com/bounswe/bounswe2024group10/issues/360) [#460](https://github.com/bounswe/bounswe2024group10/issues/460) [#523](https://github.com/bounswe/bounswe2024group10/issues/523) | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
 
 
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
   | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
 
 
@@ -1528,6 +1524,11 @@ Link for unit tests that I implemented:
   | Task Name | Related PR |
   | --- | --- |
   | Refactor everything related to assets | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
+  | Store images instead of storing their Base64 encoded versions. | [PR 465](https://github.com/bounswe/bounswe2024group10/pull/465) |
+  | Fix like and dislike endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Feed and explore endpoints | [PR 495](https://github.com/bounswe/bounswe2024group10/pull/495) |
+  | Lab 8 - API and its documentation | [PR 466](https://github.com/bounswe/bounswe2024group10/pull/466) |
+  | Portfolio endpoints | [PR 524](https://github.com/bounswe/bounswe2024group10/pull/524) |
 
 ### Additional Information
 * Actively collaborated with team members to ensure smooth implementation of features and architectural decisions.
