@@ -1490,7 +1490,17 @@ Link for unit tests that I implemented:
 
 ## 2.6 Melih Akpınar
 ### Responsibilities
+* Led the backend development.
+* Designed the current backend architecture and distributed tasks among the team.
+* Communicated with other teams for feature requests.
+
 ### Main contributions
+* Refactored the entire codebase to reduce technical debt.
+* Implemented asset endpoints and created the portfolio logic.
+* Scraped Yahoo Finance to retrieve YahooFinance links for assets.
+* Redesigned the request/response structure of all subforum, post, and comment endpoints.
+* Designed and implemented the "For You" and "Explore" algorithms.
+* Reviewed PRs from other backend members and some from other teams.
 
 ### Code related issues
   | Task Name | Related issue | Related PRs |
