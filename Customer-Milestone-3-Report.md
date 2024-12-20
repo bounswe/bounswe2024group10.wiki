@@ -1286,8 +1286,8 @@ Link for unit tests that I implemented:
 
 ### PRs
   | Task Name | Related PR |
-  | User Page | [#517](https://github.com/bounswe/bounswe2024group10/issues/517) | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
-  | Account Page | [#494](https://github.com/bounswe/bounswe2024group10/issues/494) | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
+  | User Page | [#522](https://github.com/bounswe/bounswe2024group10/pull/522) |  
+  | Account Page | [#516](https://github.com/bounswe/bounswe2024group10/pull/516) |
 
 ### Additional Information
   * For my project, I was in charge of the front-end development, focusing primarily on designing both the personal profile page and the user page. This involved crafting intuitive and visually appealing interfaces, ensuring seamless API connections, efficient routing, and a smooth user experience. I worked through various bugs and errors, optimizing functionality where needed. I made sure that users profiles and other user details are displayed accurately and responsively across the site.
