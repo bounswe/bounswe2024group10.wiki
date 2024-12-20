@@ -654,6 +654,136 @@ Ege Yalın is a student at Dokuz Eylül University studying Economics. He is a f
 
 # Project Artifacts
 ## User Manual
+Instructions for Using the Stock Forum System
+
+## Introduction
+The Stock Forum, branded as "Tradeverse," is an interactive platform designed for financial enthusiasts, investors, and analysts to discuss financial assets, view real-time asset values, filter news, and share personal financial portfolios. This manual provides step-by-step instructions for utilizing the platform's features efficiently.
+
+---
+
+## Table of Contents
+1. Getting Started
+   - Creating an Account
+   - Logging In
+   - Selecting User Type
+   - Navigating the Interface
+
+2. Features and Functionality
+   - Subforums and Discussions
+   - Posting and Commenting
+   - News Filtering
+   - Portfolio Management
+
+3. Search and Advanced Filters
+
+4. Admin Tools
+   - Managing Subforums
+   - Content Moderation
+
+5. Security and Best Practices
+
+6. Troubleshooting and Support
+
+---
+
+## 1. Getting Started
+
+### Creating an Account
+To access all features as a registered user:
+1. Click the **Register** button on the homepage.
+2. Provide your name, username, email, and password in the form that appears.
+3. Click **Next** to proceed.
+4. On the next screen, select your user type from the following options:
+   - Beginner
+   - Day Trader
+   - Investor
+   - Finance Enthusiast
+   - Financial Analyst
+5. Click **Submit** to complete your registration.
+
+**Note:** Guest users can view posts and comments without registering.
+
+### Logging In
+1. Enter your username/email and password on the login page.
+2. Click **Log In**.
+
+If you encounter login issues, use the **Forgot Password** option or contact support.
+
+### Selecting User Type
+- During registration, select your user type to customize your experience. 
+- Options include Beginner, Day Trader, Investor, Finance Enthusiast, or Financial Analyst.
+
+### Navigating the Interface
+- The homepage displays subforums such as BIST, NASDAQ, Crypto Insights, ETF Discussions, and Stock Picks.
+- Use the sidebar on the left to navigate between your account, search, and followed topics.
+- Access the personalized news feed and portfolio sections via the top navigation bar.
+
+---
+
+## 2. Features and Functionality
+
+### Subforums and Discussions
+- Explore subforums dedicated to specific topics, such as "NASDAQ" or "Crypto Insights."
+- Join subforums by clicking the **Follow** button.
+- View detailed discussions and posts related to the subforum’s topic.
+
+### Posting and Commenting
+- To create a post:
+  1. Select a subforum from the dropdown menu.
+  2. Add a title and write your post in the text area.
+  3. Optionally, attach an image or select a financial asset tag.
+  4. Click **Post 🚀** to publish.
+- Comment on posts by typing in the comment box and clicking **Comment**.
+
+### News Filtering
+- Access the **News Feed** section to view articles related to your selected financial assets.
+- Filter news by asset type or subforum topics for a personalized experience.
+
+### Portfolio Management
+- Create and share financial portfolios in the **Portfolio** section.
+- Add assets to your portfolio by clicking **Add Asset.**
+- View your portfolio’s total value, breakdown by assets, and individual performance metrics.
+
+---
+
+## 3. Search and Advanced Filters
+Use the search bar to:
+- Find subforums by name.
+- Locate posts or topics using tags.
+- Search for assets, posts, or users directly.
+
+Advanced filters allow sorting by asset type, tags, or users.
+
+---
+
+## 4. Admin Tools
+
+### Managing Subforums
+- Admin users can create or delete subforums.
+- Add or remove base tags to categorize subforums.
+
+### Content Moderation
+- Admins can flag or remove inappropriate content and ban disruptive users.
+
+---
+
+## 5. Security and Best Practices
+- Always use a strong, unique password.
+- Avoid sharing sensitive personal or financial information.
+- Log out after using public devices.
+
+---
+
+## 6. Troubleshooting and Support
+
+### Common Issues
+- **Cannot log in:** Ensure your credentials are correct or use the password reset feature.
+- **Missing features:** Check if you are logged in as a registered user.
+
+---
+
+## Conclusion
+Tradeverse is a comprehensive platform for financial discussions, networking, and portfolio sharing. Follow this manual to make the most of its features and enhance your experience.
 ## System Manual
 
 ### System Requirements
