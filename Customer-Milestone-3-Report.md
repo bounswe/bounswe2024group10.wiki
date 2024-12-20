@@ -1516,8 +1516,7 @@ Link for unit tests that I implemented:
 ### Management related issues
   | Task Name | Related issue | Related PRs |
   | --- | --- | --- | 
-  | Refactor everything related to assets | [#408](https://github.com/bounswe/bounswe2024group10/issues/408) | [PR 409](https://github.com/bounswe/bounswe2024group10/pull/409) |
-
+  | Meet and distribute backend tasks | [#359](https://github.com/bounswe/bounswe2024group10/issues/359) | |
 
 
 ### PRs
